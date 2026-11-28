@@ -8,6 +8,10 @@
     "taxonomy": {
         "problems": [
             {
+                "id": "social-content-testing",
+                "name": "Social content testing"
+            },
+            {
                 "id": "api-release-testing",
                 "name": "API release testing"
             },
@@ -191,6 +195,39 @@
         ]
     },
     "products": [
+        {
+            "id": "instagram-content-test-planner",
+            "name": "Instagram Content Test Planner & Scraper",
+            "summary": "Get a test brief from two public Instagram feeds and track how your own posts perform.",
+            "url": "https://howthtechnologyfactory.pro/products/instagram-content-test-planner.html",
+            "problems": [
+                "social-content-testing"
+            ],
+            "buyers": [
+                "website-seo-marketing"
+            ],
+            "types": [
+                "api",
+                "mcp",
+                "apify-actor"
+            ],
+            "access": [
+                "web",
+                "api",
+                "mcp"
+            ],
+            "ai_agent_compatible": true,
+            "shopfronts": [
+                {
+                    "id": "apify",
+                    "name": "Apify",
+                    "url": "https://apify.com/apifmcpfactory/htf-instagram-discovery"
+                }
+            ],
+            "searchTerms": "Instagram content format test carousel reel publishing competitor analysis public feeds scrape scorecard Apify",
+            "release_status": "live",
+            "release_label": "Available for Purchase"
+        },
         {
             "id": "fluxaisle-studio-cgtrader",
             "name": "FluxAisle Studio | HTF",
