@@ -9,9 +9,10 @@
   const collapsedPlatforms=new Set(['Apify','MCPize']);
   const openedPlatforms=new Set();
   const storageKey='htf-private-worklist-ticks-v1';
+  const isLive = entry => entry.status === 'Available for Purchase' || entry.published_on_marketplace === true;
   const groups=[
-    ['live','Available for Purchase',e=>e.status==='Available for Purchase'],
-    ['review','Developed and in Review',e=>e.status==='Developed and in Review'],
+    ['live','Live products',isLive],
+    ['review','Developed and in Review',e=>e.status==='Developed and in Review'&&!isLive(e)],
     ['built','Developed but not submitted',e=>e.status==='Developed but not submitted'],
     ['development','Coming Soon - in development',e=>e.status==='Coming Soon - in development']
   ];
@@ -253,7 +254,7 @@
       const compact=true;
       row.classList.add('compact-row');
       info.append(el('div',`${i+1} · ${e.platform}`,'platform'),el('div',e.product,'product'));
-      const cls=e.status==='Available for Purchase'?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
+      const cls=isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
       info.append(el('span',e.release_milestone || e.status,'badge '+cls),el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
       if(compact){const toggle=el('button','View checklist','row-toggle');toggle.type='button';toggle.setAttribute('aria-expanded','false');toggle.addEventListener('click',()=>{const open=row.classList.toggle('expanded');toggle.textContent=open?'Hide checklist':'View checklist';toggle.setAttribute('aria-expanded',String(open));});info.append(toggle);}
       if(e.note)info.append(el('p',e.note,'detail row-detail'));
