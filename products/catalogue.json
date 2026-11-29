@@ -2424,16 +2424,16 @@
             "types": ["plugin-integration"],
             "access": ["magento-open-source"],
             "ai_agent_compatible": false,
-            "release_status": "developed_not_submitted",
-            "release_label": "Developed but not submitted",
-            "release_note": "Adobe has started manual technical QA on version 1.0.0. Marketing resubmission is pending.",
+            "release_status": "submitted_for_review",
+            "release_label": "Developed and in Review",
+            "release_note": "Adobe received the corrected marketing submission on 29 November 2026. Marketing: Awaiting Marketing Review. Technical: In Manual QA.",
             "planned_pricing": "US$39 one-time",
             "reviews": [],
             "shopfronts": [],
             "image": "/assets/previews/tools/purchasing-workbench-magento.png",
             "imageAlt": "Magento test order showing five packs ordered, two received and three still due.",
             "searchTerms": "Adobe Commerce Marketplace Magento Open Source purchase orders purchasing receiving inventory source stock partial delivery supplier offers outstanding orders CSV receipts",
-            "status_verified": "2026-11-28"
+            "status_verified": "2026-11-29"
         },
         {
             "id": "questflow-narrative-studio",
