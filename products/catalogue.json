@@ -196,6 +196,27 @@
     },
     "products": [
         {
+            "id": "uk-food-venue-review",
+            "name": "UK Food Venue Finder & Hygiene Review",
+            "summary": "Compare UK food venues by council and recheck a shortlist against dated official hygiene records.",
+            "url": "https://howthtechnologyfactory.pro/products/uk-food-venue-review.html",
+            "problems": ["purchasing-receiving"],
+            "buyers": ["operations-automation"],
+            "types": ["api", "apify-actor"],
+            "access": ["web", "api"],
+            "ai_agent_compatible": false,
+            "shopfronts": [
+                {
+                    "id": "apify",
+                    "name": "Apify",
+                    "url": "https://apify.com/apifmcpfactory/food-venue-review"
+                }
+            ],
+            "searchTerms": "UK food hygiene rating venue shortlist Food Standards Agency council event procurement Apify",
+            "release_status": "live",
+            "release_label": "Available for Purchase"
+        },
+        {
             "id": "instagram-content-test-planner",
             "name": "Instagram Content Test Planner & Scraper",
             "summary": "Get a test brief from two public Instagram feeds and track how your own posts perform.",
