@@ -2,6 +2,7 @@
 (() => {
   const $ = s => document.querySelector(s);
   const aad = new TextEncoder().encode('HTF-private-checklist-v1');
+  const attachmentLabel = 'HTF-private-worklist-attachment-v1:';
   const encode = a => btoa(String.fromCharCode(...new Uint8Array(a)));
   const decode = s => Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')), c=>c.charCodeAt(0));
   const el = (tag, text, cls) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n; };
@@ -20,6 +21,44 @@
     if(envelope.v!==1)throw Error('version');
     const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(envelope.iv),additionalData:aad},secret,decode(envelope.data));
     return JSON.parse(new TextDecoder().decode(plain));
+  }
+  function renderSubmissionPack(pack){
+    if(!pack || !/^[a-z0-9-]+\.zip$/.test(pack.name) || !/^[a-f0-9]{64}$/.test(pack.sha256) ||
+      !Number.isInteger(pack.bytes) || pack.bytes < 1 || pack.bytes > 5 * 1024 * 1024) return null;
+    const control=el('div',undefined,'detail row-detail');
+    const button=el('button','Download submission pack','row-toggle');
+    const status=el('span',undefined,'meta');
+    button.type='button';
+    status.setAttribute('aria-live','polite');
+    button.addEventListener('click',async()=>{
+      button.disabled=true;
+      status.textContent='Preparing download…';
+      try{
+        const response=await fetch(`submission-${pack.sha256}.enc`,{credentials:'omit',referrerPolicy:'no-referrer'});
+        if(!response.ok)throw Error('fetch');
+        const encrypted=new Uint8Array(await response.arrayBuffer());
+        if(encrypted.byteLength!==pack.bytes+28)throw Error('size');
+        const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:encrypted.subarray(0,12),
+          additionalData:new TextEncoder().encode(attachmentLabel+pack.sha256)},secret,encrypted.subarray(12));
+        const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',plain)),b=>b.toString(16).padStart(2,'0')).join('');
+        if(digest!==pack.sha256)throw Error('checksum');
+        const link=el('a');
+        const url=URL.createObjectURL(new Blob([plain],{type:'application/zip'}));
+        link.href=url;
+        link.download=pack.name;
+        document.body.append(link);
+        link.click();
+        link.remove();
+        setTimeout(()=>URL.revokeObjectURL(url),1000);
+        status.textContent='Download prepared.';
+      }catch{
+        status.textContent='The submission pack could not be downloaded. Reload the checklist and try again.';
+      }finally{
+        button.disabled=false;
+      }
+    });
+    control.append(button,status);
+    return control;
   }
   async function saveTicks(){
     const iv=crypto.getRandomValues(new Uint8Array(12));
@@ -258,6 +297,8 @@
       info.append(el('span',e.release_milestone || e.status,'badge '+cls),el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
       if(compact){const toggle=el('button','View checklist','row-toggle');toggle.type='button';toggle.setAttribute('aria-expanded','false');toggle.addEventListener('click',()=>{const open=row.classList.toggle('expanded');toggle.textContent=open?'Hide checklist':'View checklist';toggle.setAttribute('aria-expanded',String(open));});info.append(toggle);}
       if(e.note)info.append(el('p',e.note,'detail row-detail'));
+      const submission=renderSubmissionPack(e.submission_pack);
+      if(submission)info.append(submission);
       if(e.completed.length)for(const text of e.completed){const item=el('div',undefined,'task');item.append(el('span','✓','done-icon'),el('span',text));done.append(item);}else done.append(el('p','No completed step recorded.','detail'));
       for(const task of e.tasks){
         const sharedDone=task.done===true;
