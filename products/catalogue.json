@@ -197,6 +197,7 @@
     "products": [
         {
             "id": "uk-food-venue-review",
+            "image": "/assets/uk-food-venue-review/01-check-food-venues.png",
             "name": "UK Food Venue Finder & Hygiene Review",
             "summary": "Compare UK food venues by council and recheck a shortlist against dated official hygiene records.",
             "url": "https://howthtechnologyfactory.pro/products/uk-food-venue-review.html",
@@ -218,6 +219,7 @@
         },
         {
             "id": "instagram-content-test-planner",
+            "image": "/assets/instagram-content-test-planner/01-format-test.png",
             "name": "Instagram Content Test Planner & Scraper",
             "summary": "Get a test brief from two public Instagram feeds and track how your own posts perform.",
             "url": "https://howthtechnologyfactory.pro/products/instagram-content-test-planner.html",
@@ -246,6 +248,105 @@
                 }
             ],
             "searchTerms": "Instagram content format test carousel reel publishing competitor analysis public feeds scrape scorecard Apify",
+            "release_status": "live",
+            "release_label": "Available for Purchase"
+        },
+        {
+            "id": "employer-job-change-monitor",
+            "name": "Employer Job Change Monitor",
+            "summary": "Run the same search across published Lever job boards and see what changed before you apply.",
+            "url": "https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html",
+            "problems": [
+                "hiring-market-intelligence"
+            ],
+            "buyers": [
+                "recruiting-talent"
+            ],
+            "types": [
+                "api",
+                "apify-actor"
+            ],
+            "access": [
+                "web",
+                "api"
+            ],
+            "ai_agent_compatible": false,
+            "shopfronts": [
+                {
+                    "id": "apify",
+                    "name": "Apify",
+                    "url": "https://apify.com/apifmcpfactory/employer-job-change-monitor"
+                }
+            ],
+            "image": "/assets/employer-job-change-monitor/01-hero.png",
+            "imageAlt": "Employer Job Change Monitor gallery preview",
+            "searchTerms": "Lever employer vacancies job change monitor direct application links saved snapshot hiring",
+            "release_status": "live",
+            "release_label": "Available for Purchase"
+        },
+        {
+            "id": "legal-entity-identity-review",
+            "name": "Legal Entity Identity Review",
+            "summary": "Check a vendor’s legal name and country against the open LEI registry, then review the original record.",
+            "url": "https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html",
+            "problems": [
+                "purchasing-receiving"
+            ],
+            "buyers": [
+                "operations-automation"
+            ],
+            "types": [
+                "api",
+                "apify-actor"
+            ],
+            "access": [
+                "web",
+                "api"
+            ],
+            "ai_agent_compatible": false,
+            "shopfronts": [
+                {
+                    "id": "apify",
+                    "name": "Apify",
+                    "url": "https://apify.com/apifmcpfactory/legal-entity-identity-review"
+                }
+            ],
+            "image": "/assets/legal-entity-identity-review/01-hero.png",
+            "imageAlt": "Legal Entity Identity Review gallery preview",
+            "searchTerms": "GLEIF legal entity identifier LEI vendor registry name country match source evidence",
+            "release_status": "live",
+            "release_label": "Available for Purchase"
+        },
+        {
+            "id": "website-business-contact-review",
+            "name": "Website Business Contact Review",
+            "summary": "Find published business contact channels and see the page that confirms each one.",
+            "url": "https://howthtechnologyfactory.pro/products/website-business-contact-review.html",
+            "problems": [
+                "website-tech-intelligence"
+            ],
+            "buyers": [
+                "operations-automation"
+            ],
+            "types": [
+                "api",
+                "apify-actor"
+            ],
+            "access": [
+                "web",
+                "api"
+            ],
+            "ai_agent_compatible": false,
+            "shopfronts": [
+                {
+                    "id": "apify",
+                    "name": "Apify",
+                    "url": "https://apify.com/apifmcpfactory/website-business-contact-review"
+                }
+            ],
+            "image": "/assets/website-business-contact-review/01-hero.png",
+            "imageAlt": "Website Business Contact Review gallery preview",
+            "searchTerms": "website contact review organisation role inbox telephone contact form source page Apify",
             "release_status": "live",
             "release_label": "Available for Purchase"
         },
