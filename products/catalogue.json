@@ -2789,6 +2789,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "google-search-position-review",
+      "name": "Google Search Position Review",
+      "url": "https://howthtechnologyfactory.pro/products/google-search-position-review.html",
+      "image": "/assets/google-search-position-review/01-hero.png",
+      "imageAlt": "Hosted illustrative comparison showing that an organic position and leading landing page changed.",
+      "summary": "See where watched domains rank and which landing page leads across two comparable Google Search samples.",
+      "problems": [
+        "website-tech-intelligence"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/google-search-position-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
