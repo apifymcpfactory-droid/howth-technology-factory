@@ -271,9 +271,11 @@
     $('#mcp-distribution-context').textContent=`${register.context||''} Updated ${register.checked_at||'not recorded'}. ${total} product/directory assessments. Expenditure: ${register.expenditure||'0'}. Submitted and pending entries are not verified publication.`;
     const discovery=register.health_readiness?.native_authenticated_discovery;
     if(discovery)$('#mcp-distribution-context').textContent+=` Authenticated native discovery: ${discovery.passed}/${discovery.actors} passed at ${discovery.checked_at}. This did not execute Actors.`;
+    $('#mcp-distribution-context').textContent+=` Separate shared launchers: ${register.coverage?.verified_shared_launcher_listings||0} public, ${register.coverage?.pending_shared_launcher_submissions||0} awaiting review.`;
     const container=$('#mcp-distribution-directories');container.replaceChildren();
     const labels={not_started:'Not started',draft_prepared:'Draft prepared',submitted:'Submitted',pending_review:'Pending review',pending_sync:'Awaiting directory import',pending_downstream_verification:'Awaiting public import verification',pending_security_scan:'Awaiting security scan',pending_client_test:'Client installation test needed',conditional_eligibility:'Eligibility requirements remain',nomination_preparation:'Nomination preparation',ready_to_submit:'Ready to submit',published_verified:'Verified live',blocked:'Blocked',not_eligible:'Not eligible',rejected:'Rejected',unassessed:'Not yet assessed'};
     Object.assign(labels,{blocked_security_consent:'Security approval needed',conditional_shared_launcher_route:'Shared launcher requirements remain',shared_launcher_listed_not_direct_actor_listing:'Covered by a shared launcher listing',blocked_ambiguous_update_target:'Exact listing update target unresolved',blocked_rate_limit:'Waiting for submission quota'});
+    labels.shared_launcher_pending_review_not_direct_actor_submission='Shared launcher awaiting review';
     const link=(title,url)=>{try{const u=new URL(url);if(u.protocol!=='https:')return el('span',title);const a=el('a',title);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;}catch{return el('span',title);}};
     const review=register.productisation_review;
     const reviewContainer=$('#mcp-productisation');reviewContainer.replaceChildren();
@@ -298,6 +300,7 @@
       for(const [label,value]of [['Account',directory.account_status],['Eligibility',directory.eligibility],['Free submission route',directory.submission_route],['Blocker',directory.blocker],['Traffic metrics',directory.metrics?.reason]])if(value)facts.append(el('p',`${label}: ${value}`));
       if(directory.profile_url)facts.append(link('Profile',directory.profile_url));
       if(directory.shared_listing){const shared=directory.shared_listing;facts.append(el('p','Shared launcher listing: separate from individual product listings.'));if(shared.live_url||shared.url)facts.append(link('Shared launcher',shared.live_url||shared.url));}
+      for(const shared of (register.shared_submissions||[]).filter(s=>s.directory_id===directory.id)){facts.append(el('p',`${shared.title}: shared launcher awaiting review; not an individual Actor submission.`),link('Submission route',shared.submission_url),el('p',shared.next_action));}
       const list=el('ul');
       for(const product of rows){
         const item=(product.directories||[]).find(d=>d.directory_id===directory.id);
