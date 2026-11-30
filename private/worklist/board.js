@@ -14,7 +14,7 @@
   const storageKey='htf-private-worklist-ticks-v1';
   const isLive = entry => entry.status === 'Available for Purchase' || entry.published_on_marketplace === true;
   const isInReview = entry => entry.status === 'Developed and in Review' && !isLive(entry);
-  const isReady = entry => entry.status === 'Developed but not submitted' && !isLive(entry) && Boolean(entry.submission_pack);
+  const hasPack = entry => entry.status === 'Developed but not submitted' && !isLive(entry) && Boolean(entry.submission_pack);
   const groups=[
     [numberedGroup,'Numbered Apify queue',e=>numbered.has(e.id)],
     ['live','Live products',isLive],
@@ -94,10 +94,12 @@
     section.hidden=numbered.size===0;
     if(!numbered.size){if(active===numberedGroup)active='live';return;}
     const entries=data.entries.filter(e=>numbered.has(e.id));
-    const live=entries.filter(isLive).length, inReview=entries.filter(isInReview).length, ready=entries.filter(isReady).length;
+    const live=entries.filter(isLive).length, inReview=entries.filter(isInReview).length, ready=entries.filter(e=>hasPack(e)&&!e.apify_commercial_review_pending).length;
+    const pending=entries.filter(e=>hasPack(e)&&e.apify_commercial_review_pending).length;
     const counts=[`${entries.length} original items`,`${live} live`,`${ready} ready to submit`];
+    if(pending)counts.push(String(pending)+' packs staged, commercial review open');
     if(inReview)counts.push(`${inReview} in review`);
-    counts.push(`${entries.length-live-inReview-ready} need more work`);
+    counts.push(`${entries.length-live-inReview-ready-pending} need more work`);
     $('#apify-numbered-counts').textContent=counts.join(' · ');
     $('#open-apify-numbered').onclick=()=>{
       $('#search').value='';selectGroup(numberedGroup);
@@ -389,7 +391,7 @@
       const original=numbered.get(e.id);
       info.append(el('div',original?`Apify #${original.number}`:`${i+1} · ${e.platform}`,'platform'),el('div',e.product,'product'));
       const cls=isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
-      info.append(el('span',e.release_milestone || e.status,'badge '+cls),el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
+      info.append(el('span',(e.apify_commercial_review_pending && !isLive(e) ? 'Commercial review open' : e.release_milestone) || e.status,'badge '+cls),el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
       if(original&&/^https:\/\/apify\.com\/[\w-]+\/[\w-]+$/.test(original.reference_url)){
         const paragraph=el('p',undefined,'detail');
         const link=el('a',original.label);link.href=original.reference_url;link.target='_blank';link.rel='noopener noreferrer';
