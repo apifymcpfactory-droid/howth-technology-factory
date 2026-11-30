@@ -266,11 +266,30 @@
     if(section.hidden)return;
     const rows=register.products||[], total=rows.reduce((n,p)=>n+(p.directories||[]).length,0);
     const live=rows.reduce((n,p)=>n+(p.directories||[]).filter(d=>d.status==='published_verified').length,0);
-    $('#mcp-distribution-overview').textContent=`${rows.length} products · ${register.directories.length} directories · ${live} verified live`;
+    const unhealthy=rows.reduce((n,p)=>n+(p.directories||[]).filter(d=>d.provider_reported_health==='unhealthy').length,0);
+    $('#mcp-distribution-overview').textContent=`${rows.length} products · ${register.directories.length} directories · ${live} live pages · ${unhealthy} failed directory health checks`;
     $('#mcp-distribution-context').textContent=`${register.context||''} Updated ${register.checked_at||'not recorded'}. ${total} product/directory assessments. Expenditure: ${register.expenditure||'0'}. Submitted and pending entries are not verified publication.`;
+    const discovery=register.health_readiness?.native_authenticated_discovery;
+    if(discovery)$('#mcp-distribution-context').textContent+=` Authenticated native discovery: ${discovery.passed}/${discovery.actors} passed at ${discovery.checked_at}. This did not execute Actors.`;
     const container=$('#mcp-distribution-directories');container.replaceChildren();
     const labels={not_started:'Not started',draft_prepared:'Draft prepared',submitted:'Submitted',pending_review:'Pending review',pending_sync:'Awaiting directory import',pending_downstream_verification:'Awaiting public import verification',pending_security_scan:'Awaiting security scan',pending_client_test:'Client installation test needed',conditional_eligibility:'Eligibility requirements remain',nomination_preparation:'Nomination preparation',ready_to_submit:'Ready to submit',published_verified:'Verified live',blocked:'Blocked',not_eligible:'Not eligible',rejected:'Rejected',unassessed:'Not yet assessed'};
+    Object.assign(labels,{blocked_security_consent:'Security approval needed',conditional_shared_launcher_route:'Shared launcher requirements remain',shared_launcher_listed_not_direct_actor_listing:'Covered by a shared launcher listing',blocked_ambiguous_update_target:'Exact listing update target unresolved',blocked_rate_limit:'Waiting for submission quota'});
     const link=(title,url)=>{try{const u=new URL(url);if(u.protocol!=='https:')return el('span',title);const a=el('a',title);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;}catch{return el('span',title);}};
+    const review=register.productisation_review;
+    const reviewContainer=$('#mcp-productisation');reviewContainer.replaceChildren();
+    if(review){
+      const detail=el('details',undefined,'mcp-directory');
+      detail.append(el('summary',`Future distribution product: ${review.issues?.length||0} observed issues`));
+      const body=el('div',undefined,'mcp-directory-body');body.append(el('p',review.scope));
+      const issues=el('ul');
+      for(const issue of review.issues||[]){
+        const item=el('li',undefined,'mcp-product');item.append(el('strong',issue.id.replaceAll('-',' ')),el('p',issue.observed),el('p',`Practical handling: ${issue.practical_handling}`));
+        for(const url of issue.source_urls||[]){const source=el('p');source.append(link('Source: '+url,url));item.append(source);}
+        if(issue.evidence_paths?.length){const evidence=el('details');evidence.append(el('summary','Saved evidence'));for(const path of issue.evidence_paths)evidence.append(el('p',path));item.append(evidence);}
+        issues.append(item);
+      }
+      body.append(issues);detail.append(body);reviewContainer.append(detail);
+    }
     for(const directory of register.directories){
       const detail=el('details',undefined,'mcp-directory');
       detail.append(el('summary',directory.name));
@@ -278,11 +297,13 @@
       facts.append(link('Open directory',directory.url));
       for(const [label,value]of [['Account',directory.account_status],['Eligibility',directory.eligibility],['Free submission route',directory.submission_route],['Blocker',directory.blocker],['Traffic metrics',directory.metrics?.reason]])if(value)facts.append(el('p',`${label}: ${value}`));
       if(directory.profile_url)facts.append(link('Profile',directory.profile_url));
+      if(directory.shared_listing){const shared=directory.shared_listing;facts.append(el('p','Shared launcher listing: separate from individual product listings.'));if(shared.live_url||shared.url)facts.append(link('Shared launcher',shared.live_url||shared.url));}
       const list=el('ul');
       for(const product of rows){
         const item=(product.directories||[]).find(d=>d.directory_id===directory.id);
         const li=el('li',undefined,'mcp-product');
-        li.append(link(product.title,product.apify_url),el('p',labels[item?.status]||item?.status||'Not yet assessed'));
+        const displayStatus=item?.status==='published_verified'&&item?.provider_reported_health==='unhealthy'?'Listed · directory health check failed':labels[item?.status]||item?.status||'Not yet assessed';
+        li.append(link(product.title,product.apify_url),el('p',displayStatus));
         if(product.website_url)li.append(link('HTF product guide',product.website_url));
         if(item?.acceptance_status==='corrections_required')li.append(el('p','Live listing needs corrections; publication is not full acceptance.'));
         if(item?.provider_reported_health)li.append(el('p',`Directory health report: ${item.provider_reported_health.replaceAll('_',' ')}. This is separate from authenticated native checks.`));
