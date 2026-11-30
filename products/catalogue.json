@@ -2853,6 +2853,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "youtube-video-review",
+      "name": "YouTube Video Review Queue",
+      "url": "https://howthtechnologyfactory.pro/products/youtube-video-review.html",
+      "image": "/assets/youtube-video-review/01-hero.png",
+      "imageAlt": "Hosted report for a public NASA video with the original source and a separate cite decision.",
+      "summary": "Turn eligible YouTube results into a dated watch, cite or skip queue with the original source beside each decision.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/youtube-video-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

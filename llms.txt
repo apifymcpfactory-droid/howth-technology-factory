@@ -13,6 +13,8 @@
 
 ## Products
 
+- [YouTube Video Review Queue](https://howthtechnologyfactory.pro/products/youtube-video-review.html): Turn eligible YouTube results into a dated watch, cite or skip queue with the original source beside each decision. Store: https://apify.com/apifmcpfactory/youtube-video-review.
+
 - [Facebook Page Post Change Review](https://howthtechnologyfactory.pro/products/facebook-post-change-review.html): Find the public Facebook Page posts whose reported likes, comments or shares changed between two dated captures. Store: https://apify.com/apifmcpfactory/facebook-post-change-review.
 
 - [Google Search Position Review](https://howthtechnologyfactory.pro/products/google-search-position-review.html): See where watched domains rank and which landing page leads across two comparable Google Search samples. Store: https://apify.com/apifmcpfactory/google-search-position-review.
