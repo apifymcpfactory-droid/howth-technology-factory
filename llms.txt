@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Google Maps Place ID Review](https://howthtechnologyfactory.pro/products/google-maps-place-review.html): Review a buyer-supplied location list before linking the rows to Google Maps. Store: https://apify.com/apifmcpfactory/google-maps-place-review Status: Available for Purchase.
+
 - [Searchable product catalogue](https://howthtechnologyfactory.pro/products/): Human-readable catalogue organised by problem, buyer, product type, access method and AI-agent compatibility.
 - [Machine-readable product catalogue](https://howthtechnologyfactory.pro/products/catalogue.json): Structured JSON inventory with stable product IDs, taxonomy facets, canonical pages and extensible shopfront arrays.
 
