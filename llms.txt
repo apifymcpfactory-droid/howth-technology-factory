@@ -13,6 +13,8 @@
 
 ## Products
 
+- [TikTok Discovery Change Review](https://howthtechnologyfactory.pro/products/tiktok-discovery-review.html): Compare two dated TikTok samples and keep the source links and engagement changes. Store: https://apify.com/apifmcpfactory/tiktok-discovery-review.
+
 - [Google Maps Place ID Review](https://howthtechnologyfactory.pro/products/google-maps-place-review.html): Review a buyer-supplied location list before linking the rows to Google Maps. Store: https://apify.com/apifmcpfactory/google-maps-place-review Status: Available for Purchase.
 
 - [Searchable product catalogue](https://howthtechnologyfactory.pro/products/): Human-readable catalogue organised by problem, buyer, product type, access method and AI-agent compatibility.
