@@ -338,7 +338,8 @@
         const displayStatus=item?.status==='published_verified'&&item?.provider_reported_health==='unhealthy'?'Listed · directory health check failed':labels[item?.status]||item?.status||'Not yet assessed';
         li.append(link(product.title,product.apify_url),el('p',displayStatus));
         if(product.website_url)li.append(link('HTF product guide',product.website_url));
-        if(item?.acceptance_status==='corrections_required')li.append(el('p','Live listing needs corrections; publication is not full acceptance.'));
+        if(item?.commercial_and_guide_links_verified && item?.thumbnail_saved)li.append(el('p','Public Apify link, HTF guide and thumbnail verified.'));
+        else if(item?.acceptance_status==='corrections_required')li.append(el('p','Live listing needs corrections; publication is not full acceptance.'));
         if(item?.provider_reported_health)li.append(el('p',`Directory health report: ${item.provider_reported_health.replaceAll('_',' ')}. This is separate from authenticated native checks.`));
         if(item?.publisher_profile_verified && item?.internal_support_contact_verified)li.append(el('p','Public publisher details and saved support contact verified.'));
         for(const [label,value]of [['Submitted',item?.submitted_at],['Verified',item?.verified_at],['Next step',item?.next_action],['Blocker',item?.blocker],['Metrics',item?.metrics?.reason]])if(value)li.append(el('p',`${label}: ${value}`));
