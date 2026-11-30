@@ -310,6 +310,7 @@
         if(product.website_url)li.append(link('HTF product guide',product.website_url));
         if(item?.acceptance_status==='corrections_required')li.append(el('p','Live listing needs corrections; publication is not full acceptance.'));
         if(item?.provider_reported_health)li.append(el('p',`Directory health report: ${item.provider_reported_health.replaceAll('_',' ')}. This is separate from authenticated native checks.`));
+        if(item?.publisher_profile_verified && item?.internal_support_contact_verified)li.append(el('p','Public publisher details and saved support contact verified.'));
         for(const [label,value]of [['Submitted',item?.submitted_at],['Verified',item?.verified_at],['Next step',item?.next_action],['Blocker',item?.blocker],['Metrics',item?.metrics?.reason]])if(value)li.append(el('p',`${label}: ${value}`));
         if(item?.live_url)li.append(link(item.status==='published_verified'?'Verified listing':'Recorded destination (not verified live)',item.live_url));
         if(item?.submission_url)li.append(link('Submission record',item.submission_url));
