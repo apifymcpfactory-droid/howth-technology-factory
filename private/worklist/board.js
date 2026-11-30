@@ -22,11 +22,11 @@
     const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(envelope.iv),additionalData:aad},secret,decode(envelope.data));
     return JSON.parse(new TextDecoder().decode(plain));
   }
-  function renderSubmissionPack(pack){
+  function renderSubmissionPack(pack, isDraft = false){
     if(!pack || !/^[a-z0-9-]+\.zip$/.test(pack.name) || !/^[a-f0-9]{64}$/.test(pack.sha256) ||
       !Number.isInteger(pack.bytes) || pack.bytes < 1 || pack.bytes > 5 * 1024 * 1024) return null;
     const control=el('div',undefined,'detail row-detail');
-    const button=el('button','Download submission pack','row-toggle');
+    const button=el('button',isDraft?'Download draft pack':'Download submission pack','row-toggle');
     const status=el('span',undefined,'meta');
     button.type='button';
     status.setAttribute('aria-live','polite');
@@ -52,7 +52,7 @@
         setTimeout(()=>URL.revokeObjectURL(url),1000);
         status.textContent='Download prepared.';
       }catch{
-        status.textContent='The submission pack could not be downloaded. Reload the checklist and try again.';
+        status.textContent='The pack could not be downloaded. Reload the checklist and try again.';
       }finally{
         button.disabled=false;
       }
@@ -260,9 +260,46 @@
     priorAttempts.hidden = !meetingList.children.length;
     section.hidden = !list.children.length && priorAttempts.hidden;
   }
+  function renderMcpDistribution(){
+    const section=$('#mcp-distribution'), register=data.mcp_distribution;
+    section.hidden=!register || !Array.isArray(register.directories);
+    if(section.hidden)return;
+    const rows=register.products||[], total=rows.reduce((n,p)=>n+(p.directories||[]).length,0);
+    const live=rows.reduce((n,p)=>n+(p.directories||[]).filter(d=>d.status==='published_verified').length,0);
+    $('#mcp-distribution-overview').textContent=`${rows.length} products · ${register.directories.length} directories · ${live} verified live`;
+    $('#mcp-distribution-context').textContent=`${register.context||''} Updated ${register.checked_at||'not recorded'}. ${total} product/directory assessments. Expenditure: ${register.expenditure||'0'}. Submitted and pending entries are not verified publication.`;
+    const container=$('#mcp-distribution-directories');container.replaceChildren();
+    const labels={not_started:'Not started',draft_prepared:'Draft prepared',submitted:'Submitted',pending_review:'Pending review',pending_sync:'Awaiting directory import',pending_downstream_verification:'Awaiting public import verification',pending_security_scan:'Awaiting security scan',pending_client_test:'Client installation test needed',conditional_eligibility:'Eligibility requirements remain',nomination_preparation:'Nomination preparation',ready_to_submit:'Ready to submit',published_verified:'Verified live',blocked:'Blocked',not_eligible:'Not eligible',rejected:'Rejected',unassessed:'Not yet assessed'};
+    const link=(title,url)=>{try{const u=new URL(url);if(u.protocol!=='https:')return el('span',title);const a=el('a',title);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;}catch{return el('span',title);}};
+    for(const directory of register.directories){
+      const detail=el('details',undefined,'mcp-directory');
+      detail.append(el('summary',directory.name));
+      const facts=el('div',undefined,'mcp-directory-body');
+      facts.append(link('Open directory',directory.url));
+      for(const [label,value]of [['Account',directory.account_status],['Eligibility',directory.eligibility],['Free submission route',directory.submission_route],['Blocker',directory.blocker],['Traffic metrics',directory.metrics?.reason]])if(value)facts.append(el('p',`${label}: ${value}`));
+      if(directory.profile_url)facts.append(link('Profile',directory.profile_url));
+      const list=el('ul');
+      for(const product of rows){
+        const item=(product.directories||[]).find(d=>d.directory_id===directory.id);
+        const li=el('li',undefined,'mcp-product');
+        li.append(link(product.title,product.apify_url),el('p',labels[item?.status]||item?.status||'Not yet assessed'));
+        if(product.website_url)li.append(link('HTF product guide',product.website_url));
+        if(item?.acceptance_status==='corrections_required')li.append(el('p','Live listing needs corrections; publication is not full acceptance.'));
+        if(item?.provider_reported_health)li.append(el('p',`Directory health report: ${item.provider_reported_health.replaceAll('_',' ')}. This is separate from authenticated native checks.`));
+        for(const [label,value]of [['Submitted',item?.submitted_at],['Verified',item?.verified_at],['Next step',item?.next_action],['Blocker',item?.blocker],['Metrics',item?.metrics?.reason]])if(value)li.append(el('p',`${label}: ${value}`));
+        if(item?.live_url)li.append(link(item.status==='published_verified'?'Verified listing':'Recorded destination (not verified live)',item.live_url));
+        if(item?.submission_url)li.append(link('Submission record',item.submission_url));
+        list.append(li);
+      }
+      facts.append(list);detail.append(facts);container.append(detail);
+    }
+    const filterDistribution=()=>{const term=$('#mcp-distribution-search').value.toLowerCase().trim();for(const entry of container.children)entry.hidden=!entry.textContent.toLowerCase().includes(term);};
+    $('#mcp-distribution-search').oninput=filterDistribution;filterDistribution();
+  }
   function render(){
     renderStaffMail();
     renderMarketplaceReadiness();
+    renderMcpDistribution();
     const blueprints=$('#blueprints');blueprints.replaceChildren();
     const blueprintRoutes = new Map([
       ['/private/production-platform/', 'Open blueprint and feature checklist'],
@@ -297,7 +334,7 @@
       info.append(el('span',e.release_milestone || e.status,'badge '+cls),el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
       if(compact){const toggle=el('button','View checklist','row-toggle');toggle.type='button';toggle.setAttribute('aria-expanded','false');toggle.addEventListener('click',()=>{const open=row.classList.toggle('expanded');toggle.textContent=open?'Hide checklist':'View checklist';toggle.setAttribute('aria-expanded',String(open));});info.append(toggle);}
       if(e.note)info.append(el('p',e.note,'detail row-detail'));
-      const submission=renderSubmissionPack(e.submission_pack);
+      const submission=e.submission_pack?renderSubmissionPack(e.submission_pack):renderSubmissionPack(e.draft_pack,true);
       if(submission)info.append(submission);
       if(e.completed.length)for(const text of e.completed){const item=el('div',undefined,'task');item.append(el('span','✓','done-icon'),el('span',text));done.append(item);}else done.append(el('p','No completed step recorded.','detail'));
       for(const task of e.tasks){

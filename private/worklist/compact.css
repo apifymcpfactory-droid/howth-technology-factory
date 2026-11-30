@@ -145,3 +145,12 @@
     gap: 3px;
   }
 }
+
+#mcp-distribution-search { display:block; width:min(100%,42rem); margin:8px 0 16px; padding:10px; font:inherit; }
+.mcp-directory { margin:10px 0; border:1px solid #ddd; border-radius:6px; }
+.mcp-directory > summary { padding:12px; cursor:pointer; font-weight:650; }
+.mcp-directory-body { padding:0 16px 16px; max-width:100ch; }
+.mcp-directory-body ul { display:block; padding-left:22px; }
+.mcp-product { margin:18px 0; padding-bottom:12px; border-bottom:1px solid #eee; }
+.mcp-product p { margin:5px 0; }
+.mcp-product a { display:block; overflow-wrap:anywhere; }
