@@ -2949,6 +2949,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "facebook-page-identity-review",
+      "name": "Facebook Page Identity Review",
+      "url": "https://howthtechnologyfactory.pro/products/facebook-page-identity-review.html",
+      "image": "/assets/facebook-page-identity-review/01-find-page-links.png",
+      "imageAlt": "Hosted report showing an organisation Facebook Page link, listed website domain and Wikidata source.",
+      "summary": "Find source-backed Facebook Page links for organisations and compare your dated Page records for identity changes.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/facebook-page-identity-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

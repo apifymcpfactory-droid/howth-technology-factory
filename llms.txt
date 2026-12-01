@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Facebook Page Identity Review](https://howthtechnologyfactory.pro/products/facebook-page-identity-review.html): Find source-backed Facebook Page links for organisations and compare your dated Page records for identity changes. Store: https://apify.com/apifmcpfactory/facebook-page-identity-review.
+
 - [LinkedIn Post Topic Review](https://howthtechnologyfactory.pro/products/linkedin-post-topic-review.html): Turn saved searches or a bounded public web search into a shortlist of LinkedIn posts with every matching topic and original rank. Store: https://apify.com/apifmcpfactory/linkedin-post-topic-review.
 
 - [LinkedIn Profile Post Timeline Review](https://howthtechnologyfactory.pro/products/linkedin-post-timeline-review.html): Compare two authorised snapshots of LinkedIn posts and see which posts appeared, where supplied text changed and how available counts moved. Store: https://apify.com/apifmcpfactory/linkedin-post-timeline-review.
