@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Professional People Evidence Search](https://howthtechnologyfactory.pro/products/professional-people-evidence-search.html): Find a bounded list of people with public employer evidence and keep the source behind each match. Store: https://apify.com/apifmcpfactory/professional-people-evidence-search.
+
 - [Company Profile Evidence Review](https://howthtechnologyfactory.pro/products/company-profile-evidence-review.html): Review a company link, listed website and dated staffing figures with the source evidence beside the result. Store: https://apify.com/apifmcpfactory/company-profile-evidence-review.
 
 - [Facebook Page Identity Review](https://howthtechnologyfactory.pro/products/facebook-page-identity-review.html): Find source-backed Facebook Page links for organisations and compare your dated Page records for identity changes. Store: https://apify.com/apifmcpfactory/facebook-page-identity-review.

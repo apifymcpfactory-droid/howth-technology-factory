@@ -3013,6 +3013,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "professional-people-evidence-search",
+      "name": "Professional People Evidence Search",
+      "url": "https://howthtechnologyfactory.pro/products/professional-people-evidence-search.html",
+      "image": "/assets/professional-people-evidence-search/01-people-with-evidence.png",
+      "imageAlt": "Actual hosted CERN search overview shows six matching records and describes the limits of employer and occupation evidence.",
+      "summary": "Find a bounded list of people with public employer evidence and keep the source behind each match.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/professional-people-evidence-search"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
