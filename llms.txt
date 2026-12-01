@@ -13,6 +13,8 @@
 
 ## Products
 
+- [LinkedIn Profile Post Timeline Review](https://howthtechnologyfactory.pro/products/linkedin-post-timeline-review.html): Compare two authorised snapshots of LinkedIn posts and see which posts appeared, where supplied text changed and how available counts moved. Store: https://apify.com/apifmcpfactory/linkedin-post-timeline-review.
+
 - [YouTube Video Review Queue](https://howthtechnologyfactory.pro/products/youtube-video-review.html): Turn eligible YouTube results into a dated watch, cite or skip queue with the original source beside each decision. Store: https://apify.com/apifmcpfactory/youtube-video-review.
 
 - [Facebook Page Post Change Review](https://howthtechnologyfactory.pro/products/facebook-post-change-review.html): Find the public Facebook Page posts whose reported likes, comments or shares changed between two dated captures. Store: https://apify.com/apifmcpfactory/facebook-post-change-review.

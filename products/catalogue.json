@@ -2885,6 +2885,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "linkedin-post-timeline-review",
+      "name": "LinkedIn Profile Post Timeline Review",
+      "url": "https://howthtechnologyfactory.pro/products/linkedin-post-timeline-review.html",
+      "image": "/assets/linkedin-post-timeline-review/01-hero.png",
+      "imageAlt": "Hosted timeline comparison showing a text change and a seven-like increase on fictional inputs.",
+      "summary": "Compare two authorised snapshots of LinkedIn posts and see which posts appeared, where supplied text changed and how available counts moved.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/linkedin-post-timeline-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
