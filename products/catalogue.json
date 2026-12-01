@@ -2917,6 +2917,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "linkedin-post-topic-review",
+      "name": "LinkedIn Post Topic Review",
+      "url": "https://howthtechnologyfactory.pro/products/linkedin-post-topic-review.html",
+      "image": "/assets/linkedin-post-topic-review/01-hero.png",
+      "imageAlt": "A hosted review combines ten search observations into nine distinct LinkedIn post links.",
+      "summary": "Turn saved searches or a bounded public web search into a shortlist of LinkedIn posts with every matching topic and original rank.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/linkedin-post-topic-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
