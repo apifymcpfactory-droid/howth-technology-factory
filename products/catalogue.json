@@ -2981,6 +2981,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "company-profile-evidence-review",
+      "name": "Company Profile Evidence Review",
+      "url": "https://howthtechnologyfactory.pro/products/company-profile-evidence-review.html",
+      "image": "/assets/company-profile-evidence-review/01-check-a-company.png",
+      "imageAlt": "The hosted Microsoft example shows the expected domain, domains listed by Wikidata and the original source.",
+      "summary": "Review a company link, listed website and dated staffing figures with the source evidence beside the result.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/company-profile-evidence-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
