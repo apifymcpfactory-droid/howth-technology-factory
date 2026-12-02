@@ -3173,6 +3173,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "reddit-thread-evidence-review",
+      "name": "Reddit Thread Evidence Review",
+      "url": "https://howthtechnologyfactory.pro/products/reddit-thread-evidence-review.html",
+      "image": "/assets/reddit-thread-evidence-review/01-find-cited-threads.png",
+      "imageAlt": "Hosted report with Wikipedia article coverage and a cited Reddit thread result, URL omitted.",
+      "summary": "Find Reddit thread links cited by public reference articles or compare counts in your authorised saved thread datasets.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/reddit-thread-evidence-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

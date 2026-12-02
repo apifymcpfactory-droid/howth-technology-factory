@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Reddit Thread Evidence Review](https://howthtechnologyfactory.pro/products/reddit-thread-evidence-review.html): Find Reddit thread links cited by public reference articles or compare counts in your authorised saved thread datasets. Store: https://apify.com/apifmcpfactory/reddit-thread-evidence-review.
+
 - [X Post Evidence Review](https://howthtechnologyfactory.pro/products/x-post-evidence-review.html): Build a shortlist of X posts with the articles that cite them and a dated publisher check on selected links. Store: https://apify.com/apifmcpfactory/x-post-evidence-review.
 
 - [Meta Ad Library Change Review](https://howthtechnologyfactory.pro/products/meta-ad-change-review.html): See which reported activity, delivery and publisher fields changed between comparable Meta Ad Library samples. Store: https://apify.com/apifmcpfactory/meta-ad-change-review.
