@@ -3077,6 +3077,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "employer-job-search-pay-review",
+      "name": "Employer Job Search and Pay Review",
+      "url": "https://howthtechnologyfactory.pro/products/employer-job-search-pay-review.html",
+      "image": "/assets/employer-job-search-pay-review/01-hero.png",
+      "imageAlt": "The hosted review shows the USD 150,000 annual filter and counts for the saved engineer search.",
+      "summary": "Search official employer boards and shortlist roles that meet your pay target using employer-published ranges.",
+      "problems": [
+        "hiring-market-intelligence"
+      ],
+      "buyers": [
+        "recruiting-talent"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/employer-job-search-pay-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

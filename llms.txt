@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Employer Job Search and Pay Review](https://howthtechnologyfactory.pro/products/employer-job-search-pay-review.html): Search official employer boards and shortlist roles that meet your pay target using employer-published ranges. Store: https://apify.com/apifmcpfactory/employer-job-search-pay-review.
+
 - [LinkedIn Profile Evidence Review](https://howthtechnologyfactory.pro/products/linkedin-profile-evidence-review.html): Check the sources and dates behind professional statements before preparing a speaker brief or sharing a partner profile. Store: https://apify.com/apifmcpfactory/linkedin-profile-evidence-review.
 
 - [Professional People Evidence Search](https://howthtechnologyfactory.pro/products/professional-people-evidence-search.html): Find a bounded list of people with public employer evidence and keep the source behind each match. Store: https://apify.com/apifmcpfactory/professional-people-evidence-search.
