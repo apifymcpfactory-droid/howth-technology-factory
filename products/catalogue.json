@@ -589,12 +589,13 @@
         "figma"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "searchTerms": "Presentation Builder & PPTX Delivery | HTF Figma offline local Eight original slide layouts Editable Figma and PPTX Speaker notes included",
-      "release_note": "The Figma plugin is developed and packaged. Remaining release checks and submission gates must be completed before marketplace submission; purchase is not yet available."
+      "release_note": "Figma received the plugin on 2 December 2026 for Community review at US$9 one-time. Installation and purchase are pending approval.",
+      "status_verified": "2026-12-02"
     },
     {
       "id": "email-html-studio-figma",
@@ -739,12 +740,13 @@
         "figma"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "searchTerms": "Device Mockup & Presentation Studio | HTF Figma offline local Four generic device shells Editable presentation scenes Refresh from source",
-      "release_note": "The Figma plugin is developed and packaged. Remaining release checks and submission gates must be completed before marketplace submission; purchase is not yet available."
+      "release_note": "Figma received the plugin on 2 December 2026 for Community review at US$7 one-time. Installation and purchase are pending approval.",
+      "status_verified": "2026-12-02"
     },
     {
       "id": "responsive-html-export-figma",
@@ -839,12 +841,13 @@
         "figma"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "searchTerms": "Figma image export delivery batch PNG JPG WebP SVG ZIP client assets naming collision presets social app web file size quality contain crop saved recipe",
-      "release_note": "The Figma plugin is developed and packaged. Remaining release checks and submission gates must be completed before marketplace submission; purchase is not yet available."
+      "release_note": "Figma received the plugin on 2 December 2026 for Community review at US$5 one-time. Installation and purchase are pending approval.",
+      "status_verified": "2026-12-02"
     },
     {
       "id": "content-review-localization-toolkit-figma",
@@ -2546,16 +2549,16 @@
         "magento-open-source"
       ],
       "ai_agent_compatible": false,
-      "release_status": "submitted_for_review",
-      "release_label": "Developed and in Review",
-      "release_note": "Adobe received the corrected marketing submission on 29 November 2026. Marketing: Awaiting Marketing Review. Technical: In Manual QA.",
+      "release_status": "developed_not_submitted",
+      "release_label": "Developed but not submitted",
+      "release_note": "Technical review passed. Adobe returned the marketing submission for corrections. Marketing resubmission is pending.",
       "planned_pricing": "US$39 one-time",
       "reviews": [],
       "shopfronts": [],
       "image": "/assets/previews/tools/purchasing-workbench-magento.png",
       "imageAlt": "Magento test order showing five packs ordered, two received and three still due.",
       "searchTerms": "Adobe Commerce Marketplace Magento Open Source purchase orders purchasing receiving inventory source stock partial delivery supplier offers outstanding orders CSV receipts",
-      "status_verified": "2026-11-29"
+      "status_verified": "2026-12-02"
     },
     {
       "id": "questflow-narrative-studio",
