@@ -3141,6 +3141,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "x-post-evidence-review",
+      "name": "X Post Evidence Review",
+      "url": "https://howthtechnologyfactory.pro/products/x-post-evidence-review.html",
+      "image": "/assets/x-post-evidence-review/01-hero.png",
+      "imageAlt": "Evidence shortlist showing a clean post link with the public reference article that cites it.",
+      "summary": "Build a shortlist of X posts with the articles that cite them and a dated publisher check on selected links.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/x-post-evidence-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
