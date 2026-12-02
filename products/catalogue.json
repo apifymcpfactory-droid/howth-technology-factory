@@ -3045,6 +3045,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "linkedin-profile-evidence-review",
+      "name": "LinkedIn Profile Evidence Review",
+      "url": "https://howthtechnologyfactory.pro/products/linkedin-profile-evidence-review.html",
+      "image": "/assets/linkedin-profile-evidence-review/01-hero.png",
+      "imageAlt": "Release report generated from fictional records, with an inverted date and references identified.",
+      "summary": "Check the sources and dates behind professional statements before preparing a speaker brief or sharing a partner profile.",
+      "problems": [
+        "project-context"
+      ],
+      "buyers": [
+        "operations-automation"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/linkedin-profile-evidence-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
