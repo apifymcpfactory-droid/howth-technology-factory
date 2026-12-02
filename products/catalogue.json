@@ -3109,6 +3109,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "meta-ad-change-review",
+      "name": "Meta Ad Library Change Review",
+      "url": "https://howthtechnologyfactory.pro/products/meta-ad-change-review.html",
+      "image": "/assets/meta-ad-change-review/01-hero.png",
+      "imageAlt": "A hosted fictional comparison shows a changed ad and a separate missing-from-sample result.",
+      "summary": "See which reported activity, delivery and publisher fields changed between comparable Meta Ad Library samples.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/meta-ad-change-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

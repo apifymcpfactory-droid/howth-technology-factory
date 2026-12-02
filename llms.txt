@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Meta Ad Library Change Review](https://howthtechnologyfactory.pro/products/meta-ad-change-review.html): See which reported activity, delivery and publisher fields changed between comparable Meta Ad Library samples. Store: https://apify.com/apifmcpfactory/meta-ad-change-review.
+
 - [Employer Job Search and Pay Review](https://howthtechnologyfactory.pro/products/employer-job-search-pay-review.html): Search official employer boards and shortlist roles that meet your pay target using employer-published ranges. Store: https://apify.com/apifmcpfactory/employer-job-search-pay-review.
 
 - [LinkedIn Profile Evidence Review](https://howthtechnologyfactory.pro/products/linkedin-profile-evidence-review.html): Check the sources and dates behind professional statements before preparing a speaker brief or sharing a partner profile. Store: https://apify.com/apifmcpfactory/linkedin-profile-evidence-review.
