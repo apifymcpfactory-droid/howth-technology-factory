@@ -3341,6 +3341,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "trending-now-region-review",
+      "name": "Trending Now Region Review",
+      "url": "https://howthtechnologyfactory.pro/products/trending-now-region-review.html",
+      "image": "/assets/trending-now-region-review/01-hero.png",
+      "imageAlt": "A monitor showing the hosted Google Trending Now comparison report.",
+      "summary": "Compare current Google Trending Now topics across up to five countries and see which titles appear in more than one market.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/trending-now-region-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

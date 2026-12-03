@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Trending Now Region Review](https://howthtechnologyfactory.pro/products/trending-now-region-review.html): Compare current Google Trending Now topics across up to five countries and see which titles appear in more than one market. Store: https://apify.com/apifmcpfactory/trending-now-region-review.
+
 - [Career Site Posting Index](https://howthtechnologyfactory.pro/products/career-site-posting-index.html): Find postings by employer domain and check removals. Export licensed job listings with source links from Sweden, USAJOBS and Île-de-France. Store: https://apify.com/apifmcpfactory/career-site-posting-index.
 
 - [Facebook Comment Thread Audit](https://howthtechnologyfactory.pro/products/facebook-comment-thread-audit.html): Find gaps and conflicting parent links in a saved Facebook comment export before relying on it. Store: https://apify.com/apifmcpfactory/facebook-comment-thread-audit.
