@@ -7,7 +7,7 @@
   const decode = s => Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')), c=>c.charCodeAt(0));
   const el = (tag, text, cls) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n; };
   const numberedGroup='apify-numbered';
-  let secret, data, ticks={}, saveChain=Promise.resolve(), numbered=new Map();
+  let secret, data, ticks={}, saveChain=Promise.resolve(), numbered=new Map(), approvedBatch=new Map();
   let active=new URLSearchParams(location.search).get('view')==='apify'?numberedGroup:'live';
   const collapsedPlatforms=new Set(['Apify','MCPize']);
   const openedPlatforms=new Set();
@@ -16,7 +16,7 @@
   const isInReview = entry => entry.status === 'Developed and in Review' && !isLive(entry);
   const hasPack = entry => entry.status === 'Developed but not submitted' && !isLive(entry) && Boolean(entry.submission_pack);
   const groups=[
-    [numberedGroup,'Numbered Apify queue',e=>numbered.has(e.id)],
+    [numberedGroup,'Apify submission list',e=>numbered.has(e.id)||approvedBatch.has(e.id)],
     ['live','Live products',isLive],
     ['review','Developed and in Review',isInReview],
     ['built','Developed but not submitted',e=>e.status==='Developed but not submitted'],
@@ -77,19 +77,30 @@
     const predicate=groups.find(g=>g[0]===active)[2];let shown=0;
     for(const row of $('#rows').querySelectorAll('.compact-row')){const e=data.entries[Number(row.dataset.index)];const matches=predicate(e)&&(platform==='all'||e.platform===platform)&&row.textContent.toLowerCase().includes(term);const collapsed=!ordered&&collapsedPlatforms.has(e.platform)&&!openedPlatforms.has(e.platform);row.hidden=!(matches&&!collapsed);if(matches)shown++;}
     for(const summary of $('#rows').querySelectorAll('.platform-summary')){const name=summary.dataset.platform;const entries=data.entries.filter(predicate).filter(e=>e.platform===name&&(platform==='all'||platform===name)&&(!term||e.platform.toLowerCase().includes(term)||e.product.toLowerCase().includes(term)));summary.hidden=ordered||entries.length===0;summary.querySelector('.platform-summary-count').textContent=`${entries.length} products in this status`;}
-    $('#count').textContent=ordered?`${shown} of ${numbered.size} numbered Apify entries shown`:`${shown} of ${data.entries.length} entries shown`;
+    $('#count').textContent=ordered?`${shown} of ${numbered.size+approvedBatch.size} Apify entries shown`:`${shown} of ${data.entries.length} entries shown`;
     $('#empty').hidden=shown>0;
   }
   function selectGroup(id){
     active=id;
     for(const button of $('#tabs').children)button.setAttribute('aria-current',String(button.dataset.group===id));
     $('#platform').disabled=id===numberedGroup;
+    const body=$('#rows');
+    const rows=[...body.querySelectorAll('.compact-row')];
+    function order(row){
+      const index=Number(row.dataset.index);
+      if(id!==numberedGroup)return index;
+      const entryId=data.entries[index].id;
+      return numbered.get(entryId)?.number ?? approvedBatch.get(entryId) ?? Number.MAX_SAFE_INTEGER;
+    }
+    body.append(...rows.sort((left,right)=>order(left)-order(right)));
     filter();
   }
   function renderNumberedSummary(){
     const reference=Array.isArray(data.apify_numbered_queue)?data.apify_numbered_queue:[];
     const allowedIds=new Set(data.entries.filter(e=>e.platform==='Apify').map(e=>e.id));
     numbered=new Map(reference.filter(item=>allowedIds.has(item.entry_id)).map(item=>[item.entry_id,item]));
+    const extra=Array.isArray(data.apify_approved_release_batch)?data.apify_approved_release_batch:[];
+    approvedBatch=new Map(extra.filter(id=>allowedIds.has(id)&&!numbered.has(id)).map((id,index)=>[id,numbered.size+index+1]));
     const section=$('#apify-numbered-summary');
     section.hidden=numbered.size===0;
     if(!numbered.size){if(active===numberedGroup)active='live';return;}
@@ -101,6 +112,14 @@
     if(inReview)counts.push(`${inReview} in review`);
     counts.push(`${entries.length-live-inReview-ready-pending} need more work`);
     $('#apify-numbered-counts').textContent=counts.join(' · ');
+    const additions=data.entries.filter(entry=>approvedBatch.has(entry.id));
+    const addedLive=additions.filter(isLive).length;
+    const addedReady=additions.filter(entry=>hasPack(entry)&&entry.release_milestone==='Ready to submit').length;
+    const batchSummary=$('#apify-approved-batch-counts');
+    if(batchSummary){
+      batchSummary.hidden=additions.length===0;
+      batchSummary.textContent=`Approved additions · ${additions.length} items · ${addedLive} live · ${addedReady} ready to submit`;
+    }
     $('#open-apify-numbered').onclick=()=>{
       $('#search').value='';selectGroup(numberedGroup);
       $('#tabs').scrollIntoView({block:'start'});
@@ -389,7 +408,9 @@
       const compact=true;
       row.classList.add('compact-row');
       const original=numbered.get(e.id);
-      info.append(el('div',original?`Apify #${original.number}`:`${i+1} · ${e.platform}`,'platform'),el('div',e.product,'product'));
+      const addition=approvedBatch.get(e.id);
+      const label=original?`Apify #${original.number}`:addition?`Apify · approved addition ${addition-numbered.size}`:`${i+1} · ${e.platform}`;
+      info.append(el('div',label,'platform'),el('div',e.product,'product'));
       const cls=isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
       info.append(el('span',(e.apify_commercial_review_pending && !isLive(e) ? 'Commercial review open' : e.release_milestone) || e.status,'badge '+cls),el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
       if(original&&/^https:\/\/apify\.com\/[\w-]+\/[\w-]+$/.test(original.reference_url)){
