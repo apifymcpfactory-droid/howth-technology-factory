@@ -461,6 +461,11 @@
           "id": "cgtrader",
           "name": "CGTrader",
           "url": "https://www.cgtrader.com/3d-models/industrial/other/flowdock-studio-warehouse-operations-environment-kit"
+        },
+        {
+          "id": "superhive",
+          "name": "Superhive",
+          "url": "https://superhivemarket.com/products/flowdock-studio-warehouse-scene-kit"
         }
       ],
       "planned_pricing": "$9.99 one-time",
@@ -470,14 +475,16 @@
           "platform": "Superhive",
           "name": "FlowDock Studio — Warehouse Scene Kit",
           "url": "https://howthtechnologyfactory.pro/products/flowdock-studio-superhive.html",
-          "release_status": "submitted_for_review",
-          "release_label": "Developed and in Review",
+          "release_status": "live",
+          "release_label": "Available for Purchase",
           "named_mesh_parts": 215,
           "submitted": "2026-11-17",
           "submitted_price_usd": 9.99,
           "approved_on": "2026-11-25",
           "scheduled_publication": "2026-12-02",
-          "summary": "Create warehouse visuals with an editable Blender scene and 215 named parts. Approved by Superhive. Sales are scheduled to open on 2 December 2026.",
+          "status_verified": "2026-12-03",
+          "marketplace_url": "https://superhivemarket.com/products/flowdock-studio-warehouse-scene-kit",
+          "summary": "Create warehouse visuals with an editable Blender scene and 215 named parts. Available on Superhive for US$9.99.",
           "image": "/assets/previews/tools/flowdock-studio-superhive.jpg",
           "imageAlt": "Render of the FlowDock warehouse scene with racks, pallets, conveyors and packing stations.",
           "searchTerms": "FlowDock Studio Superhive warehouse scene kit Blender warehouse layout 215 parts receiving storage picking packing dispatch"
