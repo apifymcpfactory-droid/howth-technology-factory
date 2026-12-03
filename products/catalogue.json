@@ -779,7 +779,7 @@
     {
       "id": "html-import-studio-figma",
       "name": "HTML Import & Redesign Studio | HTF",
-      "summary": "Preview local HTML and inline CSS, then create editable Figma text and shape layers for a redesign starting point. Planned $9 once.",
+      "summary": "Preview local HTML and inline CSS, then create editable Figma text and shape layers for a redesign starting point. US$9 one-time.",
       "url": "https://howthtechnologyfactory.pro/products/html-import-studio-figma.html",
       "problems": [
         "design-workflow"
@@ -794,12 +794,13 @@
         "figma"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "searchTerms": "HTML Import & Redesign Studio | HTF Figma offline local Safe offline preview Mobile to desktop widths Editable text and shapes",
-      "release_note": "The Figma plugin is developed and packaged. Remaining release checks and submission gates must be completed before marketplace submission; purchase is not yet available."
+      "release_note": "Figma received the plugin on 3 December 2026 for Community review at US$9 one-time. Installation and purchase are pending approval.",
+      "status_verified": "2026-12-03"
     },
     {
       "id": "motion-lottie-studio-figma",
