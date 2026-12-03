@@ -3208,6 +3208,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "tiktok-comment-question-review",
+      "name": "TikTok Comment Question Review",
+      "url": "https://howthtechnologyfactory.pro/products/tiktok-comment-question-review.html",
+      "image": "/assets/tiktok-comment-question-review/01-answer-the-next-question.png",
+      "imageAlt": "Hosted report in a monitor showing two question-mark comments about shipping from demo data.",
+      "summary": "Find repeated questions in saved TikTok comments and choose topics for your next video.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/tiktok-comment-question-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
