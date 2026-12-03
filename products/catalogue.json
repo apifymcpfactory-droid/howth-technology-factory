@@ -853,7 +853,7 @@
     {
       "id": "content-review-localization-toolkit-figma",
       "name": "Content Review & Localization Toolkit | HTF",
-      "summary": "Review Figma copy, detect source conflicts and create separate language versions. Planned Pro price: $5 once. Not submitted yet.",
+      "summary": "Review Figma copy, detect source conflicts and create separate language versions. Submitted to Figma for review at US$5 one-time.",
       "url": "https://howthtechnologyfactory.pro/products/content-review-localization-toolkit-figma.html",
       "problems": [
         "design-workflow"
@@ -868,12 +868,13 @@
         "figma"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "searchTerms": "Figma content review copy localization translation CSV JSON spreadsheet proof copywriter agency multilingual source conflict placeholder",
-      "release_note": "The Figma plugin is developed and packaged. Remaining release checks and submission gates must be completed before marketplace submission; purchase is not yet available."
+      "release_note": "Figma received the plugin on 3 December 2026 for Community review at US$5 one-time. Installation and purchase are pending approval.",
+      "status_verified": "2026-12-03"
     },
     {
       "id": "user-flow-handover-toolkit-figma",
