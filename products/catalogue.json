@@ -3305,6 +3305,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "career-site-posting-index",
+      "name": "Career Site Posting Index",
+      "url": "https://howthtechnologyfactory.pro/products/career-site-posting-index.html",
+      "image": "/assets/career-site-posting-index/01-original-job-links.png",
+      "imageAlt": "Verified public job rows with links inside a monitor.",
+      "summary": "Find postings by employer domain and check removals. Export licensed job listings with source links from Sweden, USAJOBS and Île-de-France.",
+      "problems": [
+        "hiring-market-intelligence"
+      ],
+      "buyers": [
+        "recruiting-talent"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/career-site-posting-index"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

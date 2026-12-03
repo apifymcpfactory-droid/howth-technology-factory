@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Career Site Posting Index](https://howthtechnologyfactory.pro/products/career-site-posting-index.html): Find postings by employer domain and check removals. Export licensed job listings with source links from Sweden, USAJOBS and Île-de-France. Store: https://apify.com/apifmcpfactory/career-site-posting-index.
+
 - [Facebook Comment Thread Audit](https://howthtechnologyfactory.pro/products/facebook-comment-thread-audit.html): Find gaps and conflicting parent links in a saved Facebook comment export before relying on it. Store: https://apify.com/apifmcpfactory/facebook-comment-thread-audit.
 
 - [Job Search and Eligibility Review](https://howthtechnologyfactory.pro/products/job-search-eligibility-review.html): Shortlist open US federal and international remote jobs with published pay, application paths and original source links. Store: https://apify.com/apifmcpfactory/job-search-eligibility-review.
