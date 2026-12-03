@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Facebook Comment Thread Audit](https://howthtechnologyfactory.pro/products/facebook-comment-thread-audit.html): Find gaps and conflicting parent links in a saved Facebook comment export before relying on it. Store: https://apify.com/apifmcpfactory/facebook-comment-thread-audit.
+
 - [Job Search and Eligibility Review](https://howthtechnologyfactory.pro/products/job-search-eligibility-review.html): Shortlist open US federal and international remote jobs with published pay, application paths and original source links. Store: https://apify.com/apifmcpfactory/job-search-eligibility-review.
 
 - [TikTok Comment Question Review](https://howthtechnologyfactory.pro/products/tiktok-comment-question-review.html): Find repeated questions in saved TikTok comments and choose topics for your next video. Store: https://apify.com/apifmcpfactory/tiktok-comment-question-review.

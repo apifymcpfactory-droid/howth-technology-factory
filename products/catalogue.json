@@ -3272,6 +3272,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "facebook-comment-thread-audit",
+      "name": "Facebook Comment Thread Audit",
+      "url": "https://howthtechnologyfactory.pro/products/facebook-comment-thread-audit.html",
+      "image": "/assets/facebook-comment-thread-audit/01-find-thread-gaps.png",
+      "imageAlt": "Hosted comment coverage report in a monitor using demo data.",
+      "summary": "Find gaps and conflicting parent links in a saved Facebook comment export before relying on it.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/facebook-comment-thread-audit"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
