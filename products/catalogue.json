@@ -626,7 +626,7 @@
     {
       "id": "chart-data-story-figma",
       "name": "Chart & Data Story Studio | HTF",
-      "summary": "Turn checked CSV or JSON into editable charts, with explicit mapping, small multiples, annotations and data integrity reports. Planned $9 once.",
+      "summary": "Turn checked CSV or JSON into editable charts, with explicit mapping, small multiples, annotations and data integrity reports. US$9 one-time.",
       "url": "https://howthtechnologyfactory.pro/products/chart-data-story-figma.html",
       "problems": [
         "design-workflow"
@@ -641,12 +641,13 @@
         "figma"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "searchTerms": "Chart & Data Story Studio | HTF Figma offline local Bars, lines, scatter and donut Explicit data validation Editable marks and source report",
-      "release_note": "The Figma plugin is developed and packaged. Remaining release checks and submission gates must be completed before marketplace submission; purchase is not yet available."
+      "release_note": "Figma received the plugin on 3 December 2026 for Community review at US$9 one-time. Installation and purchase are pending approval.",
+      "status_verified": "2026-12-03"
     },
     {
       "id": "system-architecture-c4-figma",
