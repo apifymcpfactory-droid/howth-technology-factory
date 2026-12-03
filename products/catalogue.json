@@ -751,7 +751,7 @@
     {
       "id": "responsive-html-export-figma",
       "name": "Responsive HTML Export Toolkit | HTF",
-      "summary": "Export supported Figma layouts as readable HTML, CSS and local image assets, with an explicit handoff report. Planned $9 once.",
+      "summary": "Export supported Figma layouts as readable HTML, CSS and local image assets, with an explicit handoff report. US$9 one-time.",
       "url": "https://howthtechnologyfactory.pro/products/responsive-html-export-figma.html",
       "problems": [
         "design-workflow"
@@ -766,12 +766,13 @@
         "figma"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "searchTerms": "Responsive HTML Export Toolkit | HTF Figma offline local Editable HTML text Supported flex layouts Local assets and report",
-      "release_note": "The Figma plugin is developed and packaged. Remaining release checks and submission gates must be completed before marketplace submission; purchase is not yet available."
+      "release_note": "Figma received the plugin on 3 December 2026 for Community review at US$9 one-time. Installation and purchase are pending approval.",
+      "status_verified": "2026-12-03"
     },
     {
       "id": "html-import-studio-figma",
