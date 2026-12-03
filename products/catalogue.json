@@ -2504,15 +2504,15 @@
         "future"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "image": "/assets/previews/production-operations/01-production-operations.png",
       "imageAlt": "Production Operations Suite: genuine Windows Stream Deck capture with external feature captions and a decorative silver monitor frame",
       "searchTerms": "Production Operations Suite OPS Elgato Stream Deck OBS Windows production checklist session notes timestamps incident resolution report JSON Markdown CSV local plugin",
-      "status_verified": "2026-11-26",
-      "release_note": "Elgato requested a short demonstration of the Stream Deck workflow before resubmission."
+      "status_verified": "2026-12-03",
+      "release_note": "The requested demo was sent to Elgato. Version 0.1 is pending review."
     },
     {
       "id": "receivables-workbench-zoho-books",
