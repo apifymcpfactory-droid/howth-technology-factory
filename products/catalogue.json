@@ -600,7 +600,7 @@
     {
       "id": "email-html-studio-figma",
       "name": "Email Builder & HTML Delivery | HTF",
-      "summary": "Compose a modular email design, preview the content and prepare table HTML, plain text, image assets and a delivery checklist. Planned $9 once.",
+      "summary": "Compose a modular email design, preview the content and prepare table HTML, plain text, image assets and a delivery checklist. US$9 one-time.",
       "url": "https://howthtechnologyfactory.pro/products/email-html-studio-figma.html",
       "problems": [
         "design-workflow"
@@ -615,12 +615,13 @@
         "figma"
       ],
       "ai_agent_compatible": false,
-      "release_status": "developed_not_submitted",
-      "release_label": "Developed but not submitted",
+      "release_status": "submitted_for_review",
+      "release_label": "Developed and in Review",
       "reviews": [],
       "shopfronts": [],
       "searchTerms": "Email Builder & HTML Delivery | HTF Figma offline local Eight original email modules 600 px table-based HTML Assets and delivery report",
-      "release_note": "The Figma plugin is developed and packaged. Remaining release checks and submission gates must be completed before marketplace submission; purchase is not yet available."
+      "release_note": "Figma received the plugin on 3 December 2026 for Community review at US$9 one-time. Installation and purchase are pending approval.",
+      "status_verified": "2026-12-03"
     },
     {
       "id": "chart-data-story-figma",
