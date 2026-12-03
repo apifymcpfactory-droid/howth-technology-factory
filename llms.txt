@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Job Search and Eligibility Review](https://howthtechnologyfactory.pro/products/job-search-eligibility-review.html): Shortlist open US federal and international remote jobs with published pay, application paths and original source links. Store: https://apify.com/apifmcpfactory/job-search-eligibility-review.
+
 - [TikTok Comment Question Review](https://howthtechnologyfactory.pro/products/tiktok-comment-question-review.html): Find repeated questions in saved TikTok comments and choose topics for your next video. Store: https://apify.com/apifmcpfactory/tiktok-comment-question-review.
 
 - [Reddit Thread Evidence Review](https://howthtechnologyfactory.pro/products/reddit-thread-evidence-review.html): Find Reddit thread links cited by public reference articles or compare counts in your authorised saved thread datasets. Store: https://apify.com/apifmcpfactory/reddit-thread-evidence-review.

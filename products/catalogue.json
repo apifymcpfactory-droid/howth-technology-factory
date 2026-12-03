@@ -3240,6 +3240,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "job-search-eligibility-review",
+      "name": "Job Search and Eligibility Review",
+      "url": "https://howthtechnologyfactory.pro/products/job-search-eligibility-review.html",
+      "image": "/assets/job-search-eligibility-review/01-check-open-jobs.png",
+      "imageAlt": "Hosted shortlist in a monitor with confirmed open jobs and counts for unconfirmed notices.",
+      "summary": "Shortlist open US federal and international remote jobs with published pay, application paths and original source links.",
+      "problems": [
+        "hiring-market-intelligence"
+      ],
+      "buyers": [
+        "recruiting-talent"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/job-search-eligibility-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
