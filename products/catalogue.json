@@ -3400,6 +3400,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "career-board-feed",
+      "name": "Career Board Feed",
+      "url": "https://howthtechnologyfactory.pro/products/career-board-feed.html",
+      "image": "/assets/career-board-feed/01-hero.png",
+      "imageAlt": "A monitor showing a hosted job feed from employer boards.",
+      "summary": "Refresh a curated job feed directly from employer boards and see which sources are safe to reconcile.",
+      "problems": [
+        "hiring-market-intelligence"
+      ],
+      "buyers": [
+        "recruiting-talent"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/career-board-feed"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
