@@ -161,6 +161,7 @@
             </div>
         </section>
 
+        <nav class="max-w-8xl mx-auto px-6 pt-5" aria-label="PDF implementation resources"><a href="#pdf-workflow-guides" class="text-sm font-medium text-gold hover:underline">PDF workflow and conversion guides</a></nav>
         <section id="mcpize-scope" class="max-w-8xl mx-auto px-6 py-12"><h2 class="font-display text-2xl mb-4">MCPize version</h2><p class="text-muted mb-3">Prepare document packs without moving between separate PDF tools. On MCPize, merge 2–20 PDFs, split by page ranges, apply structural compression, extract existing text, or combine up to 20 PNG/JPEG images into a PDF.</p><details class="mt-4"><summary class="cursor-pointer text-gold">Capabilities, limits and platform options</summary><div class="mt-3"><p class="text-muted mb-3">MCPize limits: 10 MB per input file, 25 MB total input and 8 MB per returned PDF or split part. Text extraction stops at 500 pages or 300,000 characters. No rotation, watermarking, OCR, web-page rendering, PDF-to-image or Office conversion is exposed by this MCPize server. Compression does not downsample images.</p><p class="text-muted">Apify offers additional PDF operations and bulk runs. MCPize provides the five operations and file limits above, with its own plans. <a class="text-gold underline" data-shopfront="mcpize" href="https://mcpize.com/mcp/pdf-toolkit-mcp">See current MCPize plans and setup</a>.</p></div></details></section>
 
         <!-- WHAT IT DOES -->
@@ -253,13 +254,14 @@
         </section>
 
         <!-- RELATED INSIGHT -->
-        <section class="border-t border-b border-borderc bg-surface/30">
+        <section id="pdf-workflow-guides" class="border-t border-b border-borderc bg-surface/30">
             <div class="max-w-8xl mx-auto px-6 py-16 md:py-20">
                 <p class="text-sm font-medium text-gold mb-3">Related Insight</p>
                 <div class="max-w-3xl">
                     <h2 class="font-display font-medium text-2xl md:text-4xl tracking-tight text-text mb-4">Before automating PDF work, define the boundaries</h2>
                     <p class="text-muted leading-relaxed mb-6">A practical checklist for inputs, network policy, page semantics, output contracts, retention, security and limits.</p>
                     <a href="/insights/pdf-automation-boundaries.html?utm_source=website&utm_medium=product_internal&utm_campaign=20260724_pdf_toolkit_ops_boundaries&utm_content=pdf_product_related_insight" class="inline-flex items-center gap-2 text-sm font-medium text-gold">Read the checklist <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                    <ul class="mt-4 space-y-2 text-sm text-muted"><li><a href="https://dev.to/howthtechnologyfactory/pdf-conversion-formats-compared-when-to-use-image-docx-or-flattened-output-1dd9" class="text-gold hover:underline">Compare PDF conversion formats on DEV</a></li><li><a href="https://dev.to/howthtechnologyfactory/idempotency-keys-for-pdf-jobs-why-retrying-an-api-call-shouldnt-duplicate-your-output-1fap" class="text-gold hover:underline">Design retries for PDF jobs on DEV</a></li></ul>
                 </div>
             </div>
         </section>
