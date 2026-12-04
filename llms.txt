@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Storefront Catalog Review](https://howthtechnologyfactory.pro/products/storefront-catalog-review.html): Compare published prices and stock signals across Shopify and WooCommerce stores you have permission to review. Store: https://apify.com/apifmcpfactory/storefront-catalog-review.
+
 - [Sheet Transfer Review](https://howthtechnologyfactory.pro/products/sheet-transfer-review.html): Preview an Apify dataset, write the chosen columns to a new Google Sheets tab and verify the saved values. Store: https://apify.com/apifmcpfactory/sheet-transfer-review.
 
 - [Career Board Feed](https://howthtechnologyfactory.pro/products/career-board-feed.html): Refresh a curated job feed directly from employer boards and see which sources are safe to reconcile. Store: https://apify.com/apifmcpfactory/career-board-feed.

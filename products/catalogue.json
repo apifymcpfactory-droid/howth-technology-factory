@@ -3464,6 +3464,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "storefront-catalog-review",
+      "name": "Storefront Catalog Review",
+      "url": "https://howthtechnologyfactory.pro/products/storefront-catalog-review.html",
+      "image": "/assets/storefront-catalog-review/01-hero.png",
+      "imageAlt": "A monitor showing the hosted Shopify provider demo report.",
+      "summary": "Compare published prices and stock signals across Shopify and WooCommerce stores you have permission to review.",
+      "problems": [
+        "project-context"
+      ],
+      "buyers": [
+        "operations-automation"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/storefront-catalog-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
