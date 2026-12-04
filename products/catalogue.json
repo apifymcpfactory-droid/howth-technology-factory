@@ -3368,6 +3368,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "eu-procurement-lead-review",
+      "name": "EU Procurement Lead Review",
+      "url": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html",
+      "image": "/assets/eu-procurement-lead-review/01-hero.png",
+      "imageAlt": "A monitor showing the hosted report built from official procurement notices.",
+      "summary": "Find recent EU tender notices in your category and see which published dates need a closer look before you bid.",
+      "problems": [
+        "project-context"
+      ],
+      "buyers": [
+        "operations-automation"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
