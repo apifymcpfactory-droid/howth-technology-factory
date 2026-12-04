@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Google Trends History Review](https://howthtechnologyfactory.pro/products/google-trends-history-review.html): Review Google Trends CSVs and licensed archives. See which terms led, spot missing periods and export original index values with their source. Store: https://apify.com/apifmcpfactory/google-trends-history-review.
+
 - [Storefront Catalog Review](https://howthtechnologyfactory.pro/products/storefront-catalog-review.html): Compare published prices and stock signals across Shopify and WooCommerce stores you have permission to review. Store: https://apify.com/apifmcpfactory/storefront-catalog-review.
 
 - [Sheet Transfer Review](https://howthtechnologyfactory.pro/products/sheet-transfer-review.html): Preview an Apify dataset, write the chosen columns to a new Google Sheets tab and verify the saved values. Store: https://apify.com/apifmcpfactory/sheet-transfer-review.

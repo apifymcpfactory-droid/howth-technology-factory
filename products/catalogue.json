@@ -3496,6 +3496,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "google-trends-history-review",
+      "name": "Google Trends History Review",
+      "url": "https://howthtechnologyfactory.pro/products/google-trends-history-review.html",
+      "image": "/assets/google-trends-history-review/01-compare-trends.png",
+      "imageAlt": "The actual Google Trends History Review report shows 53 weekly periods from 29 December 2024 to 28 December 2025 and explains the relative interest index.",
+      "summary": "Review Google Trends CSVs and licensed archives. See which terms led, spot missing periods and export original index values with their source.",
+      "problems": [
+        "website-tech-intelligence"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/google-trends-history-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
