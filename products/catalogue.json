@@ -2628,7 +2628,7 @@
       "ai_agent_compatible": false,
       "release_status": "live",
       "release_label": "Available for Purchase",
-      "release_note": "Available on CGTrader at a US$19.99 list price. The Creative Market edition is developed but not submitted.",
+      "release_note": "Available on CGTrader at a US$19.99 list price.",
       "reviews": [],
       "shopfronts": [
         {
@@ -2639,20 +2639,8 @@
       ],
       "image": "/assets/previews/tools/industrial-operations-scene-collection.jpg",
       "imageAlt": "Three editable industrial zones in the included Blender site plan.",
-      "searchTerms": "Industrial Operations Scene Collection Site Planner for Blender 3D editable receiving dock repair workshop data center centre aisle rack glTF warehouse technical visualization Creative Market CGTrader",
-      "status_verified": "2026-11-19",
-      "editions": [
-        {
-          "platform": "Creative Market",
-          "name": "Industrial Operations Scene Collection · Creative Market edition",
-          "summary": "The Creative Market edition is awaiting submission. Visit the product page to buy the published CGTrader edition.",
-          "release_status": "developed_not_submitted",
-          "release_label": "Developed but not submitted",
-          "access": [
-            "future"
-          ]
-        }
-      ]
+      "searchTerms": "Industrial Operations Scene Collection Site Planner for Blender 3D editable receiving dock repair workshop data center centre aisle rack glTF warehouse technical visualization CGTrader",
+      "status_verified": "2026-11-19"
     },
     {
       "id": "dialogue-quest-production-workbench-unity",
