@@ -129,6 +129,24 @@
       $('#tabs').scrollIntoView({block:'start'});
     };
   }
+  function renderRisingStars(){
+    const snapshot=data.apify_rising_stars_follow_on;
+    const items=Array.isArray(snapshot?.items)?snapshot.items:[];
+    const section=$('#apify-rising-stars');
+    const list=$('#apify-rising-stars-items');
+    list.replaceChildren();
+    for(const item of items){
+      if(!/^https:\/\/apify\.com\/[a-z0-9_-]+\/[a-z0-9_-]+$/.test(item.url))continue;
+      const link=el('a',item.title);
+      link.href=item.url;
+      const row=el('li');
+      row.append(link,el('p',item.description));
+      list.append(row);
+    }
+    section.hidden=list.childElementCount===0;
+    $('#apify-rising-stars-heading').textContent='Rising Stars · '+list.childElementCount+' references';
+    $('#apify-rising-stars-date').textContent=snapshot?.captured_on??'';
+  }
   function renderMarketplaceReadiness(){
     const audit = data.marketplace_readiness;
     const section = $('#marketplace-readiness');
@@ -379,6 +397,7 @@
   }
   function render(){
     renderNumberedSummary();
+    renderRisingStars();
     renderStaffMail();
     renderMarketplaceReadiness();
     renderMcpDistribution();
