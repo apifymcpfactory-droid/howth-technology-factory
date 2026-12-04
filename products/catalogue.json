@@ -3432,6 +3432,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "sheet-transfer-review",
+      "name": "Sheet Transfer Review",
+      "url": "https://howthtechnologyfactory.pro/products/sheet-transfer-review.html",
+      "image": "/assets/sheet-transfer-review/01-hero.png",
+      "imageAlt": "A monitor showing the reviewed results of a tested spreadsheet transfer.",
+      "summary": "Preview an Apify dataset, write the chosen columns to a new Google Sheets tab and verify the saved values.",
+      "problems": [
+        "project-context"
+      ],
+      "buyers": [
+        "operations-automation"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/sheet-transfer-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
