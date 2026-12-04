@@ -90,7 +90,9 @@
       const index=Number(row.dataset.index);
       if(id!==numberedGroup)return index;
       const entryId=data.entries[index].id;
-      return numbered.get(entryId)?.number ?? approvedBatch.get(entryId) ?? Number.MAX_SAFE_INTEGER;
+      const original=numbered.get(entryId);
+      if(original?.deferred_for_live_data_permission)return numbered.size+approvedBatch.size+original.number;
+      return original?.number ?? approvedBatch.get(entryId) ?? Number.MAX_SAFE_INTEGER;
     }
     body.append(...rows.sort((left,right)=>order(left)-order(right)));
     filter();
@@ -111,6 +113,8 @@
     if(pending)counts.push(String(pending)+' packs staged, commercial review open');
     if(inReview)counts.push(`${inReview} in review`);
     counts.push(`${entries.length-live-inReview-ready-pending} need more work`);
+    const deferred=entries.filter(e=>!isLive(e)&&numbered.get(e.id)?.deferred_for_live_data_permission).length;
+    if(deferred)counts.push(`${deferred} deferred for live data access or rights`);
     $('#apify-numbered-counts').textContent=counts.join(' · ');
     const additions=data.entries.filter(entry=>approvedBatch.has(entry.id));
     const addedLive=additions.filter(isLive).length;
@@ -411,6 +415,7 @@
       const addition=approvedBatch.get(e.id);
       const label=original?`Apify #${original.number}`:addition?`Apify · approved addition ${addition-numbered.size}`:`${i+1} · ${e.platform}`;
       info.append(el('div',label,'platform'),el('div',e.product,'product'));
+      if(original?.deferred_for_live_data_permission&&!isLive(e))info.append(el('p','Deferred pending live data access or rights.','detail blocker'));
       const cls=isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
       info.append(el('span',(e.apify_commercial_review_pending && !isLive(e) ? 'Commercial review open' : e.release_milestone) || e.status,'badge '+cls),el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
       if(original&&/^https:\/\/apify\.com\/[\w-]+\/[\w-]+$/.test(original.reference_url)){
