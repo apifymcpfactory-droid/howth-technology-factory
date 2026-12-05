@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Google Sheets Keyed Reconciliation](https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html): Review exact changes before updating a Google Sheets tab. Match rows by SKU, verify approved writes, and export JSON, CSV or Apify dataset rows. Store: https://apify.com/apifmcpfactory/sheet-keyed-reconciliation.
+
 - [Google Trends History Review](https://howthtechnologyfactory.pro/products/google-trends-history-review.html): Review Google Trends CSVs and licensed archives. See which terms led, spot missing periods and export original index values with their source. Store: https://apify.com/apifmcpfactory/google-trends-history-review.
 
 - [Storefront Catalog Review](https://howthtechnologyfactory.pro/products/storefront-catalog-review.html): Compare published prices and stock signals across Shopify and WooCommerce stores you have permission to review. Store: https://apify.com/apifmcpfactory/storefront-catalog-review.

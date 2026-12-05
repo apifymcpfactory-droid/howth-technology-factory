@@ -3528,6 +3528,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "sheet-keyed-reconciliation",
+      "name": "Google Sheets Keyed Reconciliation",
+      "url": "https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html",
+      "image": "/assets/sheet-keyed-reconciliation/01-google-sheets.png",
+      "imageAlt": "Review Google Sheets edits before you write. Actual hosted private preview excerpt · Fictional SKUs.",
+      "summary": "Review exact changes before updating a Google Sheets tab. Match rows by SKU, verify approved writes, and export JSON, CSV or Apify dataset rows.",
+      "problems": [
+        "purchasing-receiving"
+      ],
+      "buyers": [
+        "operations-automation"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
