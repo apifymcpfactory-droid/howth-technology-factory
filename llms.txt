@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Barcode Price History](https://howthtechnologyfactory.pro/products/barcode-price-history.html): Find dated Open Prices observations by barcode and compare reported regular prices for the same product, date and currency. Store: https://apify.com/apifmcpfactory/retail-catalog-change-evidence.
+
 - [Google Sheets Keyed Reconciliation](https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html): Review exact changes before updating a Google Sheets tab. Match rows by SKU, verify approved writes, and export JSON, CSV or Apify dataset rows. Store: https://apify.com/apifmcpfactory/sheet-keyed-reconciliation.
 
 - [Google Trends History Review](https://howthtechnologyfactory.pro/products/google-trends-history-review.html): Review Google Trends CSVs and licensed archives. See which terms led, spot missing periods and export original index values with their source. Store: https://apify.com/apifmcpfactory/google-trends-history-review.

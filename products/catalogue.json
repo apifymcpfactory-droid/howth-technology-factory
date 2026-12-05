@@ -3560,6 +3560,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "barcode-price-history",
+      "name": "Barcode Price History",
+      "url": "https://howthtechnologyfactory.pro/products/barcode-price-history.html",
+      "image": "/assets/barcode-price-history/01-find-past-retail-prices.png",
+      "imageAlt": "The Barcode Price History Apify dataset in a monitor, showing dated retailer observations.",
+      "summary": "Find dated Open Prices observations by barcode and compare reported regular prices for the same product, date and currency.",
+      "problems": [
+        "purchasing-receiving"
+      ],
+      "buyers": [
+        "operations-automation"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
