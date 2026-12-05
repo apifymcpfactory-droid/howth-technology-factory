@@ -3592,6 +3592,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "keyword-planner-export-review",
+      "name": "Keyword Planner Export Review",
+      "url": "https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html",
+      "image": "/assets/keyword-planner-export-review/01-review-keyword-planner-exports.png",
+      "imageAlt": "A monitor showing the keyword report and the original source settings.",
+      "summary": "Turn Google Keyword Planner exports into a report that preserves search counts, ranges, missing figures and historical bids in their original currency.",
+      "problems": [
+        "website-tech-intelligence"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/keyword-demand-evidence"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
