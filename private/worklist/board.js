@@ -349,6 +349,7 @@
     const labels={not_started:'Not started',draft_prepared:'Draft prepared',draft_pull_request:'Draft pull request',submitted:'Submitted',pending_review:'Pending review',pending_sync:'Awaiting directory import',pending_downstream_verification:'Awaiting public import verification',pending_upstream_publication:'Awaiting Registry publication',pending_security_scan:'Awaiting security scan',pending_client_test:'Client installation test needed',snapshot_record_verified:'Verified in directory snapshot',conditional_eligibility:'Eligibility requirements remain',nomination_preparation:'Nomination preparation',ready_to_submit:'Ready to submit',published_verified:'Verified live',blocked:'Blocked',blocked_rate_limit:'Waiting for the submission window',blocked_external_publish_transport:'Publishing endpoint unavailable',not_eligible:'Not eligible',rejected:'Rejected',unassessed:'Not yet assessed'};
     Object.assign(labels,{blocked_security_consent:'Security approval needed',conditional_shared_launcher_route:'Shared launcher requirements remain',shared_launcher_listed_not_direct_actor_listing:'Covered by a shared launcher listing',blocked_ambiguous_update_target:'Exact listing update target unresolved',blocked_rate_limit:'Waiting for submission quota'});
     labels.shared_launcher_pending_review_not_direct_actor_submission='Shared launcher awaiting review';
+    labels.public_redirected_to_other_actor='Redirects to a different product';
     const link=(title,url)=>{try{const u=new URL(url);if(u.protocol!=='https:')return el('span',title);const a=el('a',title);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;}catch{return el('span',title);}};
     const review=register.productisation_review;
     const reviewContainer=$('#mcp-productisation');reviewContainer.replaceChildren();
@@ -382,7 +383,10 @@
         li.append(link(product.title,product.apify_url),el('p',displayStatus));
         if(product.website_url)li.append(link('HTF product guide',product.website_url));
         if(item?.commercial_and_guide_links_verified && item?.thumbnail_saved)li.append(el('p','Public Apify link, HTF guide and thumbnail verified.'));
-        else if(item?.acceptance_status==='corrections_required')li.append(el('p','Live listing needs corrections; publication is not full acceptance.'));
+        else if(item?.publication_verified && item?.acceptance_status==='corrections_required')li.append(el('p','The live listing still needs corrections.'));
+        if(item?.ownership_claim?.status==='claimed_verified')li.append(el('p','Ownership verified.'));
+        if(item?.ownership_claim?.status==='proof_verified_pending_review')li.append(el('p','Ownership proof accepted. Directory review pending.'));
+        if(item?.public_redirect)li.append(link('Original listing address',item.public_redirect.url),link('Current redirect destination',item.public_redirect.destination));
         if(item?.provider_reported_health)li.append(el('p',`Directory health report: ${item.provider_reported_health.replaceAll('_',' ')}. This is separate from authenticated native checks.`));
         if(item?.publisher_profile_verified && item?.internal_support_contact_verified)li.append(el('p','Public publisher details and saved support contact verified.'));
         for(const [label,value]of [['Submitted',item?.submitted_at],['Verified',item?.verified_at],['Next step',item?.next_action],['Blocker',item?.blocker],['Metrics',item?.metrics?.reason]])if(value)li.append(el('p',`${label}: ${value}`));
