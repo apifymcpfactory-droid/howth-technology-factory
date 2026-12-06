@@ -117,6 +117,11 @@
   },
   "hasPart": [
     {
+      "@type": "WebPageElement",
+      "name": "Employer job boards",
+      "url": "https://howthtechnologyfactory.pro/insights/#hiring"
+    },
+    {
       "@type": "Article",
       "url": "https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html"
     },
@@ -163,7 +168,7 @@
 <p class="insight-kicker">Insights</p>
 <h1 class="font-display text-4xl md:text-6xl tracking-tight mb-5">Practical software workflows</h1>
 <p class="insight-intro">Guides and short notes on delivering documents, checking catalogue changes and reviewing evidence. Find the workflow you need, see the original discussion and compare tools for the job.</p>
-<nav class="insight-navigation" aria-label="Insight topics"><a href="#pdf">PDF delivery and automation</a><a href="#vat">VAT validation</a><a href="#catalogue">Catalogue and spreadsheet review</a><a href="#creative">Creative and campaign review</a><a href="#discovery">Website and agent discovery</a><a href="#compliance">Compliance workflow design</a></nav>
+<nav class="insight-navigation" aria-label="Insight topics"><a href="#pdf">PDF delivery and automation</a><a href="#vat">VAT validation</a><a href="#catalogue">Catalogue and spreadsheet review</a><a href="#creative">Creative and campaign review</a><a href="#discovery">Website and agent discovery</a><a href="#compliance">Compliance workflow design</a><a href="#hiring">Employer job boards</a></nav>
 </div></section>
 <div class="insight-wrap insight-library"><section id="pdf" class="insight-group" aria-labelledby="pdf-heading"><h2 id="pdf-heading">PDF delivery and automation</h2><p>Design the handoff, check the candidate output and keep a usable copy available through retries.</p><div class="insight-related"><a href="/insights/pdf-compression-delivery.html">Read the guide to selecting a PDF for delivery</a><a href="/insights/pdf-automation-boundaries.html">Read the PDF workflow checklist</a></div><div class="insight-buy"><a class="insight-button" href="/products/pdf-toolkit.html" data-campaign-id="HTF-20261206-INSIGHTS-SOCIAL-001" data-post-id="pdf-pdf-toolkit-product">Explore PDF Toolkit</a><a class="insight-store" href="https://apify.com/apifmcpfactory/pdf-toolkit" data-campaign-id="HTF-20261206-INSIGHTS-SOCIAL-001" data-post-id="pdf-pdf-toolkit-apify" data-shopfront="apify">PDF Toolkit pricing on Apify</a><a class="insight-store" href="https://mcpize.com/mcp/pdf-toolkit-mcp" data-campaign-id="HTF-20261206-INSIGHTS-SOCIAL-001" data-post-id="pdf-pdf-toolkit-mcpize" data-shopfront="mcpize">PDF Toolkit plans on MCPize</a></div><ul class="insight-source-list"><li><h3>Define what callers get when a PDF job fails</h3><p>Write the failure contract beside the success response, including whether the caller can retry and where it can find the original.</p><a class="source-link" href="https://medium.com/@apifymcpfactory/why-pdfs-are-still-awkward-for-modern-automation-c8dd445773d4" rel="noopener" aria-label="Medium original for Define what callers get when a PDF job fails">Read the Medium original</a></li>
 <li><h3>Make the next step explicit</h3><p>Return a clear outcome and a durable output reference so the next system knows whether to continue.</p><a class="source-link" href="https://x.com/HowthTech/status/2080657594515943662" rel="noopener" aria-label="X original for Make the next step explicit">Read the X original</a></li></ul><details><summary>More pdf delivery and automation notes (40)</summary><ul class="insight-source-list"><li><h3>Check the accepted inputs and returned files</h3><p>Before wiring a PDF tool into a queue, try an invalid input, a multi-file result and a request that expires.</p><a class="source-link" href="https://www.reddit.com/user/ApifyMCPFactory/comments/1v5co2a/the_checklist_i_use_before_putting_pdf/" rel="noopener" aria-label="Reddit original for Check the accepted inputs and returned files">Read the Reddit original</a></li>
@@ -291,7 +296,22 @@
 <li><h3>Measure missed and noisy matches together</h3><p>Test known outcomes when changing thresholds so lower reviewer workload does not obscure missed cases.</p><a class="source-link" href="https://medium.com/@apifymcpfactory/how-to-reduce-sanctions-false-positives-without-hiding-real-risk-d0a48a3a0439" rel="noopener" aria-label="Medium original for Measure missed and noisy matches together">Read the Medium original</a></li>
 <li><h3>Document the scope of each list check</h3><p>Have the appropriate owner determine which sources apply, then record coverage as part of the workflow.</p><a class="source-link" href="https://medium.com/@apifymcpfactory/which-sanctions-lists-should-your-business-actually-screen-8d8a52a27f85" rel="noopener" aria-label="Medium original for Document the scope of each list check">Read the Medium original</a></li>
 <li><h3>Turn repeated searches into a documented review process</h3><p>Write down the search inputs, correct sources and expected record before replacing the manual checks.</p><a class="source-link" href="https://medium.com/@apifymcpfactory/from-spreadsheet-searches-to-a-repeatable-sanctions-screening-workflow-4e6362a30114" rel="noopener" aria-label="Medium original for Turn repeated searches into a documented review process">Read the Medium original</a></li>
-<li><h3>Check incoming records before running a search</h3><p>Confirm the subject type and usable identifiers, and return incomplete items to the appropriate reviewer.</p><a class="source-link" href="https://medium.com/@apifymcpfactory/the-sanctions-screening-mistakes-that-create-risk-before-a-match-is-even-found-4fd101762658" rel="noopener" aria-label="Medium original for Check incoming records before running a search">Read the Medium original</a></li></ul></details></section></div>
+<li><h3>Check incoming records before running a search</h3><p>Confirm the subject type and usable identifiers, and return incomplete items to the appropriate reviewer.</p><a class="source-link" href="https://medium.com/@apifymcpfactory/the-sanctions-screening-mistakes-that-create-risk-before-a-match-is-even-found-4fd101762658" rel="noopener" aria-label="Medium original for Check incoming records before running a search">Read the Medium original</a></li></ul></details></section><section id="hiring" class="insight-group" aria-labelledby="hiring-heading">
+<h2 id="hiring-heading">Compare employer job boards without mistaking missing data for closed roles</h2>
+<p>If you maintain a recurring shortlist for a client or newsletter, compare the same public Lever boards and filters each time. Keep the employer's application link and the status of each source beside any change you intend to act on.</p>
+<ol>
+<li><strong>Save the first search.</strong> Start with one or two relevant boards. Record the board identifiers, filters and date so a colleague can repeat the search.</li>
+<li><strong>Review the differences.</strong> Open changed fields and new matches first. A job that no longer matches might still be open. Check the original board before removing it from the shortlist.</li>
+<li><strong>Set aside unavailable sources.</strong> Keep earlier roles from an incomplete board under review until someone checks the source. Start a fresh baseline if the boards or filters change.</li>
+</ol>
+<p>Our hosted two-board example returned 117 records. A later comparison found all 117 unchanged. In a separate controlled test using fictional postings, one role changed from remote to hybrid and another required a source check. <a href="/assets/employer-job-change-monitor/05-difference.png">See a saved comparison report</a>.</p>
+<p>The exact Apify tool is <code>apifmcpfactory/employer-job-change-monitor</code>. It accepts one to five public global or EU Lever boards. The comparison needs read access to an earlier run's key-value store with the same search. Review the current price before authorising runs. Two qualifying reports at the listed rate cost US$0.24 before any separate post-run storage charges.</p>
+<div class="insight-buy">
+<a class="insight-button" href="/products/employer-job-change-monitor.html" data-campaign-id="HTF-20261206-LEVER-COMPARE-001" data-post-id="insights-lever-compare-product">See the two-board example and input guide</a>
+<a class="insight-store" href="https://apify.com/apifmcpfactory/employer-job-change-monitor" data-campaign-id="HTF-20261206-LEVER-COMPARE-001" data-post-id="insights-lever-compare-apify" data-shopfront="apify">See Employer Job Change Monitor pricing on Apify</a>
+</div>
+</section>
+</div>
 </main>
     <footer class="border-t border-borderc"><div class="max-w-5xl mx-auto px-6 py-10 text-sm text-faint">© <span data-year></span> Agentic Systems Studio | HTF</div></footer>
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script><script src="../assets/js/main.js"></script>

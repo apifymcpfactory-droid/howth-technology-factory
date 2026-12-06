@@ -116,6 +116,7 @@
 - [Choose which PDF revision to deliver](https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html): Document recovery, byte counts and publishing a checked candidate.
 - [VAT validation](https://howthtechnologyfactory.pro/insights/#vat): Handling valid, invalid and temporarily unavailable VIES results.
 - [Catalogue and spreadsheet review](https://howthtechnologyfactory.pro/insights/#catalogue): Storefront checks, supplier SKU approvals and spreadsheet readback.
+- [Compare employer job boards](https://howthtechnologyfactory.pro/insights/#hiring): Repeat a fixed search over public Lever boards and verify missing or changed roles at the original source.
 - [Verify a storefront promotion](https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html): Match exact variants and check price, currency, availability and source pages across authorised stores.
 - [Approve an exact supplier spreadsheet update](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html): Stable SKU keys, stale approvals and Google Sheets readback.
 - [Creative and campaign review](https://howthtechnologyfactory.pro/insights/#creative): Timing checks on revised video and comparable snapshots of public ad data.
