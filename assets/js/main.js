@@ -1,4 +1,6 @@
 // Howth Technology Factory — minimal vanilla JS. No framework, no build step.
+const htfAnalyticsOnly = document.currentScript?.hasAttribute('data-analytics-only') === true;
+
 document.addEventListener('DOMContentLoaded', () => {
     const ATTRIBUTION_KEYS = [
         'utm_source',
@@ -63,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     // Preserve the originating campaign and post through owned-site navigation.
-    if (Object.keys(attribution).length) {
+    if (!htfAnalyticsOnly && Object.keys(attribution).length) {
         document.querySelectorAll('a[href]').forEach((link) => {
             let url;
             try {
@@ -104,7 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const common = {
             ...eventAttribution,
-            link_url: appendAttribution(url).href,
+            link_url: htfAnalyticsOnly ? url.href : appendAttribution(url).href,
             link_text: (link.textContent || '').trim().slice(0, 100),
             page_path: window.location.pathname,
             campaign_id: link.dataset.campaignId || eventAttribution.campaign_id,
@@ -124,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const shopfrontParameters = { ...common, shopfront_id: shopfront };
             sendEvent('shopfront_outbound_click', shopfrontParameters);
             if (safeShopfront) sendEvent(`${safeShopfront}_outbound_click`, shopfrontParameters);
-            link.href = common.link_url;
+            if (!htfAnalyticsOnly) link.href = common.link_url;
         }
 
         // Review destinations are evidence links, not campaign landing pages.
@@ -149,6 +151,9 @@ document.addEventListener('DOMContentLoaded', () => {
             sendEvent('insight_to_product_click', common);
         }
     });
+
+    // Pages that already provide their own UI can opt into measurement only.
+    if (htfAnalyticsOnly) return;
 
     // Icons (Lucide CDN)
     if (window.lucide) window.lucide.createIcons();

@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = fs.readFileSync(path.join(root, 'assets', 'js', 'main.js'), 'utf8');
 
-function runPage(pathname) {
+function runPage(pathname, { analyticsOnly = false } = {}) {
   const listeners = new Map();
   const events = [];
   const store = new Map();
@@ -33,6 +33,7 @@ function runPage(pathname) {
   };
   const location = new URL(`https://howthtechnologyfactory.pro${pathname}?utm_source=bluesky&utm_medium=organic&utm_campaign=stage1&utm_content=stage1-bsky-01&htf_product=pdf-toolkit&htf_campaign=HTF-STAGE1&htf_platform=bluesky&htf_post=HTF-STAGE1-BSKY-01`);
   const document = {
+    currentScript: { hasAttribute: (name) => analyticsOnly && name === 'data-analytics-only' },
     addEventListener(name, callback) {
       const callbacks = listeners.get(name) || [];
       callbacks.push(callback);
@@ -49,6 +50,7 @@ function runPage(pathname) {
       getItem(key) { return store.get(key) || null; },
       setItem(key, value) { store.set(key, value); },
     },
+    lucide: { createIcons() { assert.equal(analyticsOnly, false); } },
     gtag(name, eventName, parameters) {
       events.push({ name, eventName, parameters });
     },
@@ -101,5 +103,13 @@ assert.equal(demoEvent.parameters.product_id, 'projectkit-jira');
 assert.equal(demoEvent.parameters.demo_path, '/products/demos/projectkit/');
 assert.equal(demoEvent.parameters.campaign_id, 'HTF-STAGE1');
 assert.equal(demoEvent.parameters.post_id, 'HTF-STAGE1-BSKY-01');
+
+const analyticsOnly = runPage('/insights/pdf-automation-boundaries.html', { analyticsOnly: true });
+assert.equal(analyticsOnly.events[0].eventName, 'insight_view');
+const analyticsOnlyClick = analyticsOnly.events.find(({ eventName }) => eventName === 'future_shop_outbound_click');
+assert.equal(analyticsOnlyClick.parameters.post_id, 'HTF-STAGE1-BSKY-01');
+assert.equal(analyticsOnlyClick.parameters.link_url, 'https://future-shop.example/pdf-toolkit');
+assert.equal(analyticsOnly.shopfrontLink.href, 'https://future-shop.example/pdf-toolkit');
+assert.equal(analyticsOnly.ownedLink.href, 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html');
 
 console.log('tracking runtime tests passed');

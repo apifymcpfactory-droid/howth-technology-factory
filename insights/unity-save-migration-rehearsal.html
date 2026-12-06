@@ -47,6 +47,7 @@
     gtag('js', new Date());
     gtag('config', 'G-L6Z8NX31VS');
   </script>
+  <script defer src="/assets/js/main.js" data-analytics-only></script>
 </head>
 <body>
 <a class="skip-to-content" href="#main">Skip to content</a>
@@ -108,7 +109,7 @@
           <li>Restore a retained checkpoint on a disposable slot. Record what the game actually loaded.</li>
         </ol>
         <p>You can do this with a small fixture folder and your existing save code. Put the results in the release notes or QA record where the next developer can see which build, schema, checkpoint and restore path were checked. If a migration fails later, those four details save time because the person investigating knows what to reproduce.</p>
-        <p>If you want to inspect and rehearse versioned saves in Unity’s Editor, we build the <a href="https://howthtechnologyfactory.pro/products/save-game-migration-unity.html">Unity save migration and recovery workbench</a>. It can display records, rehearse supported changes on a copy and restore a retained generation. Check the <a href="https://assetstore.unity.com/packages/tools/utilities/save-game-migration-workbench-htf-425526">Unity Asset Store listing</a> for package scope and compatibility. Use your own fixtures and gameplay checks to decide whether your particular migration is ready.</p>
+        <p>If you want to inspect and rehearse versioned saves in Unity’s Editor, we build the <a href="https://howthtechnologyfactory.pro/products/save-game-migration-unity.html">Unity save migration and recovery workbench</a>. It can display records, rehearse supported changes on a copy and restore a retained generation. Check the <a href="https://assetstore.unity.com/packages/tools/utilities/save-game-migration-workbench-htf-425526" data-shopfront="unity" data-post-id="unity-rehearsal-marketplace">Unity Asset Store listing</a> for package scope and compatibility. Use your own fixtures and gameplay checks to decide whether your particular migration is ready.</p>
         <p>There’s a similar approval pattern in our guide to <a href="https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html">reviewing an update before it writes to a spreadsheet</a>. If you are designing file processing around failure and retries, see <a href="https://howthtechnologyfactory.pro/insights/pdf-automation-boundaries.html">how to define the boundaries of an automated file workflow</a>.</p>
       </section>
     </article>
