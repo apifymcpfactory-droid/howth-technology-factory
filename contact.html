@@ -103,9 +103,9 @@
                 <p class="text-muted text-sm">Thanks for reaching out - we'll get back to you shortly.</p>
             </div>
 
-            <p class="mb-6 text-sm text-muted">You can also <a class="text-gold underline" href="mailto:apifymcpfactory@gmail.com?subject=HTF%20product%20enquiry">email the studio</a> directly.</p>
+            <p class="mb-6 text-sm text-muted">You can also <a class="text-gold underline" href="mailto:apifymcpfactory@gmail.com?subject=HTF%20product%20enquiry" data-enquiry-email>email the studio</a> directly.</p>
             <div data-form-error class="hidden rounded-2xl border border-red-500/30 bg-red-500/5 p-6 text-center mb-8" role="alert">
-                <p class="text-sm text-text">We couldn't confirm delivery. If you haven't received a reply, <a class="text-gold underline" href="mailto:apifymcpfactory@gmail.com?subject=HTF%20product%20enquiry">email the studio</a> directly.</p>
+                <p class="text-sm text-text">We couldn't confirm delivery. If you haven't received a reply, <a class="text-gold underline" href="mailto:apifymcpfactory@gmail.com?subject=HTF%20product%20enquiry" data-enquiry-email>email the studio</a> directly.</p>
             </div>
 
             <form data-contact-form action="https://formsubmit.co/ajax/218574ae20552abf49afc439a073b508" method="POST" class="rounded-2xl border border-borderc bg-surface p-8 md:p-10 space-y-6" data-aos="fade-up">
@@ -187,6 +187,19 @@
     </footer>
     
     <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      const enquiryTopics = new Map([
+        ['storefront-catalog-review', 'Storefront Catalog Review'],
+        ['sheet-keyed-reconciliation', 'Google Sheets Keyed Reconciliation'],
+      ]);
+      const enquiryTopic = enquiryTopics.get(new URLSearchParams(location.search).get('htf_enquiry'));
+      if (enquiryTopic) {
+        const subject = encodeURIComponent('HTF product enquiry: ' + enquiryTopic);
+        document.querySelectorAll('[data-enquiry-email]').forEach((link) => {
+          link.href = 'mailto:apifymcpfactory@gmail.com?subject=' + subject;
+        });
+      }
+    </script>
     <script src="assets/js/main.js"></script>
     <script type="application/ld+json">
 {
