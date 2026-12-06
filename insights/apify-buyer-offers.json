@@ -178,6 +178,26 @@
         "description": "Example input matching GLEIF itself to its published LEI. This file is input only.",
         "sourceUrl": "https://api.gleif.org/api/v1/lei-records/506700GE1G29325QX363"
       }
+    },
+    {
+      "actor": "apifmcpfactory/domain-health-audit",
+      "actorId": "CezRHulUaDfaaYnEJ",
+      "buyerTask": "Prepare an independent record of publicly observable website and mail checks for an authorised client portfolio after cutover.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/domain-health-audit.html?utm_source=agent-catalogue&utm_medium=referral&utm_campaign=htf-20261206-domain-msp-001&utm_content=agent-domain-cutover-offer-01#apify-pricing",
+      "buyUrl": "https://apify.com/apifmcpfactory/domain-health-audit",
+      "pricingUrl": "https://apify.com/apifmcpfactory/domain-health-audit/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/CezRHulUaDfaaYnEJ",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fdomain-health-audit/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "Plan-dependent charges for each fully audited domain, the run start and a generated report. An optional deep DKIM scan can incur a separate charge.",
+      "evaluationNote": "Use the fictional worksheet to review what belongs in a handoff without starting a run. For a live trial, use only explicitly authorised domains, check the account-specific price and planned event quantities, and obtain approval for the maximum charge. Keep inconclusive lookups open. Published mail records do not verify message delivery.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/domain-health-audit/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/insights/domain-cutover-handoff-worksheet.csv",
+        "mediaType": "text/csv",
+        "description": "A five-row fictional agency handoff worksheet. It is an evaluation example, not Actor input or output."
+      }
     }
   ],
   "publisherBrand": "HTF Agentic",
