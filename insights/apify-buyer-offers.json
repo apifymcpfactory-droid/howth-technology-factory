@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "publisher": "Howth Technology Factory",
+  "currency": "USD",
+  "scope": "Four published Apify offers with public evaluation examples.",
+  "workflow": [
+    "Match the task and read the public example.",
+    "Open pricingUrl and confirm the current account terms and maximum charge.",
+    "Run only after the account holder approves the purchase scope and any external write."
+  ],
+  "offers": [
+    {
+      "actor": "apifmcpfactory/storefront-catalog-review",
+      "actorId": "Zy8CH2GlnZl0N8KwQ",
+      "buyerTask": "Compare a matched variant and promotion across authorised Shopify and WooCommerce catalogues.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html",
+      "buyUrl": "https://apify.com/apifmcpfactory/storefront-catalog-review",
+      "pricingUrl": "https://apify.com/apifmcpfactory/storefront-catalog-review/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/Zy8CH2GlnZl0N8KwQ",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review",
+      "billingUnit": "A saved review with at least one product from an authorised merchant catalogue.",
+      "evaluationNote": "Check the same variant, currency and promotion window. Use only catalogues you have permission to review."
+    },
+    {
+      "actor": "apifmcpfactory/sheet-keyed-reconciliation",
+      "actorId": "wFrw1WwgGueFvauhe",
+      "buyerTask": "Preview individual supplier spreadsheet changes by SKU before applying an approved batch.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html#agent-sample",
+      "buyUrl": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation",
+      "pricingUrl": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/wFrw1WwgGueFvauhe",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation",
+      "billingUnit": "Actor-start charges can vary with memory and current terms. Check export charges when selected.",
+      "evaluationNote": "Inspect the public four-cell example first. A workbook write requires explicit approval for that batch and authorised workbook access."
+    },
+    {
+      "actor": "apifmcpfactory/career-board-feed",
+      "actorId": "CMaNbl3jV6fgbBzm4",
+      "buyerTask": "Refresh a curated career-board feed and preserve earlier records when a source is incomplete.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/insights/#career-feed-replay",
+      "buyUrl": "https://apify.com/apifmcpfactory/career-board-feed",
+      "pricingUrl": "https://apify.com/apifmcpfactory/career-board-feed/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/CMaNbl3jV6fgbBzm4",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed",
+      "billingUnit": "A saved populated feed containing at least one verified posting.",
+      "evaluationNote": "Replay the fictional fixture first. Review source completeness before reconciling changes."
+    },
+    {
+      "actor": "apifmcpfactory/employer-job-change-monitor",
+      "actorId": "1TvcgbCwZpOGrokuX",
+      "buyerTask": "Repeat a fixed watchlist of public Lever job boards and review posting changes.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/insights/#hiring",
+      "buyUrl": "https://apify.com/apifmcpfactory/employer-job-change-monitor",
+      "pricingUrl": "https://apify.com/apifmcpfactory/employer-job-change-monitor/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/1TvcgbCwZpOGrokuX",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor",
+      "billingUnit": "A completed report from at least one readable employer board with postings.",
+      "evaluationNote": "A recurring comparison needs the same board selection and a readable prior dataset."
+    }
+  ]
+}
