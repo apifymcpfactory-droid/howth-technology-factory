@@ -113,6 +113,16 @@ document.addEventListener('DOMContentLoaded', () => {
             post_id: link.dataset.postId || link.dataset.contentId || eventAttribution.post_id,
         };
 
+        const supportProvider = link.dataset.marketplaceSupport;
+        if (supportProvider && url.origin !== window.location.origin) {
+            sendEvent('marketplace_support_click', {
+                ...common,
+                link_url: link.href,
+                shopfront_id: supportProvider,
+            });
+            return;
+        }
+
         const shopfront = link.dataset.shopfront?.trim().toLowerCase();
         if (link.dataset.productDemo && url.origin === window.location.origin && url.pathname.startsWith('/products/demos/')) {
             sendEvent('product_demo_click', {

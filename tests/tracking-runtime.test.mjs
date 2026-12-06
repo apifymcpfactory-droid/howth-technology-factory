@@ -21,6 +21,11 @@ function runPage(pathname, { analyticsOnly = false } = {}) {
     dataset: { shopfront: 'future_shop' },
     textContent: 'Future shop',
   };
+  const supportLink = {
+    href: 'https://future-shop.example/pdf-toolkit/issues',
+    dataset: { marketplaceSupport: 'future_shop', shopfront: 'future_shop' },
+    textContent: 'Report a problem',
+  };
   const reviewLink = {
     href: 'https://reviews.example/pdf-toolkit',
     dataset: { reviewSource: 'future_reviews', productId: 'pdf-toolkit' },
@@ -70,6 +75,7 @@ function runPage(pathname, { analyticsOnly = false } = {}) {
     callback({ target: { closest: () => shopfrontLink } });
     callback({ target: { closest: () => reviewLink } });
     callback({ target: { closest: () => demoLink } });
+    callback({ target: { closest: () => supportLink } });
   }
   return { events, ownedLink, shopfrontLink, reviewLink, stored: JSON.parse(store.get('htf_campaign_attribution')) };
 }
@@ -111,5 +117,11 @@ assert.equal(analyticsOnlyClick.parameters.post_id, 'HTF-STAGE1-BSKY-01');
 assert.equal(analyticsOnlyClick.parameters.link_url, 'https://future-shop.example/pdf-toolkit');
 assert.equal(analyticsOnly.shopfrontLink.href, 'https://future-shop.example/pdf-toolkit');
 assert.equal(analyticsOnly.ownedLink.href, 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html');
+
+const supportEvents = product.events.filter(({ eventName }) => eventName === 'marketplace_support_click');
+assert.equal(supportEvents.length, 1);
+assert.equal(supportEvents[0].parameters.link_url, 'https://future-shop.example/pdf-toolkit/issues');
+assert.equal(supportEvents[0].parameters.shopfront_id, 'future_shop');
+assert.equal(product.events.filter(({ eventName }) => eventName === 'shopfront_outbound_click').length, 1);
 
 console.log('tracking runtime tests passed');
