@@ -116,6 +116,24 @@
         "mediaType": "video/mp4",
         "description": "Studio walkthrough showing the completed contact sheet and the measured frames around a 500 ms cue."
       }
+    },
+    {
+      "actor": "apifmcpfactory/google-trends-history-review",
+      "actorId": "23wcAwnlZXCaodsSQ",
+      "buyerTask": "Turn one existing Google Trends Interest over time export into a cited comparison for a recurring client report.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/insights/#trends-one-export-csv",
+      "buyUrl": "https://apify.com/apifmcpfactory/google-trends-history-review",
+      "pricingUrl": "https://apify.com/apifmcpfactory/google-trends-history-review/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/23wcAwnlZXCaodsSQ",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review",
+      "billingUnit": "One saved comparison, billed as a compact or extended report.",
+      "evaluationNote": "Compare the two relative index columns in the saved CSV without running the Actor. For a live buyer trial, use one authorised English Interest over time CSV and keep its original Explore link. Check the report limits and the account price, set the intended maximum charge and obtain run approval.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/google-trends-history-review/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/google-trends-history-review/ireland-interest-over-time-2025.csv",
+        "mediaType": "text/csv",
+        "description": "The saved 53-week Google Trends export for Ireland. The source chart and the reported 28-to-25 comparison are linked from the evaluation page."
+      }
     }
   ],
   "publisherBrand": "HTF Agentic",
