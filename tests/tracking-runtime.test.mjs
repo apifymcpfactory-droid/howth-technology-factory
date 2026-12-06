@@ -16,6 +16,7 @@ function runPage(pathname, {
   referrer = '',
   ownedUrl = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html',
   resourceUrl,
+  exampleUrl,
 } = {}) {
   const listeners = new Map();
   const events = [];
@@ -98,6 +99,12 @@ function runPage(pathname, {
     callback({ target: { closest: () => reviewLink } });
     callback({ target: { closest: () => demoLink } });
     callback({ target: { closest: () => supportLink } });
+    if (exampleUrl) {
+      callback({ target: { closest: () => ({
+        href: exampleUrl,
+        dataset: { marketplaceExample: 'apify', campaignId: 'posting-coverage', postId: 'prefilled-example' },
+      }) } });
+    }
     if (resourceUrl) {
       callback({ target: { closest: () => ({
         href: resourceUrl,
@@ -234,6 +241,15 @@ assert.deepEqual(apifyReturn.stored, {});
 
 const newLink = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=email&utm_campaign=december&utm_content=reply-02';
 assert.equal(runPage('/insights/', { ownedUrl: newLink }).ownedLink.href, newLink);
+
+const exampleUrl = 'https://apify.com/apifmcpfactory/career-site-posting-index/examples/review-job-feed-coverage-before-removals';
+const prefilledExampleEvents = runPage('/products/career-site-posting-index.html', { search: '', exampleUrl }).events;
+const exampleClick = prefilledExampleEvents.find(({ eventName }) => eventName === 'marketplace_example_click');
+assert.equal(exampleClick.parameters.link_url, exampleUrl);
+assert.equal(exampleClick.parameters.product_id, 'career-site-posting-index');
+assert.equal(exampleClick.parameters.campaign_id, 'posting-coverage');
+assert.equal(exampleClick.parameters.post_id, 'prefilled-example');
+assert.equal(prefilledExampleEvents.filter(({ parameters }) => parameters.link_url === exampleUrl).length, 1);
 
 const replayUrl = 'https://howthtechnologyfactory.pro/assets/career-board-feed/partial-refresh-example.json';
 const replay = runPage('/insights/', { resourceUrl: replayUrl }).events

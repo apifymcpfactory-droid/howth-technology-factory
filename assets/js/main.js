@@ -170,6 +170,17 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
+        const exampleProvider = link.dataset.marketplaceExample;
+        if (exampleProvider && url.origin !== window.location.origin) {
+            sendEvent('marketplace_example_click', {
+                ...common,
+                link_url: link.href,
+                product_id: link.dataset.productId || productPageId || eventAttribution.product_id,
+                shopfront_id: exampleProvider,
+            });
+            return;
+        }
+
         const supportProvider = link.dataset.marketplaceSupport;
         if (supportProvider && url.origin !== window.location.origin) {
             sendEvent('marketplace_support_click', {

@@ -125,12 +125,18 @@ for (const product of liveCatalogue) {
 for (const file of fs.readdirSync(path.join(root, 'products')).filter((name) => name.endsWith('.html'))) {
   const html = fs.readFileSync(path.join(root, 'products', file), 'utf8');
   for (const match of html.matchAll(/<a\b[^>]*href=["']https:\/\/(?:apify\.com\/apifmcpfactory\/|mcpize\.com\/mcp\/)[^"']+["'][^>]*>/gi)) {
-    assert.match(match[0], /data-(?:shopfront|review-source|marketplace-support)=["'][a-z0-9_-]+["']/i, `${file} has an undeclared Apify or MCPize link`);
+    assert.match(match[0], /data-(?:shopfront|review-source|marketplace-support|marketplace-example)=["'][a-z0-9_-]+["']/i, `${file} has an undeclared Apify or MCPize link`);
     if (/href=["']https:\/\/apify\.com\/apifmcpfactory\/[a-z0-9-]+\/issues(?:[?#][^"']*)?["']/i.test(match[0])) {
       assert.match(match[0], /data-marketplace-support=["']apify["']/i,
         `${file} has an Apify issue link without support tracking`);
       assert.doesNotMatch(match[0], /data-shopfront=/i,
         `${file} counts an Apify support link as a marketplace visit`);
+    }
+    if (/href=["']https:\/\/apify\.com\/apifmcpfactory\/[a-z0-9-]+\/examples\//i.test(match[0])) {
+      assert.match(match[0], /data-marketplace-example=["']apify["']/i,
+        `${file} has an Apify example link without example tracking`);
+      assert.doesNotMatch(match[0], /data-shopfront=/i,
+        `${file} counts an Apify example link as a marketplace purchase click`);
     }
   }
 }
