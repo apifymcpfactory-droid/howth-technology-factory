@@ -13,6 +13,8 @@
 
 ## Products
 
+- [News Coverage Evidence](https://howthtechnologyfactory.pro/products/news-coverage-evidence.html): Find source-linked press coverage and official UK announcements. Export dated, attributed links and see which sources returned results or hit the cap. Store: https://apify.com/apifmcpfactory/news-coverage-evidence.
+
 - [Keyword Planner Export Review](https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html): Turn Google Keyword Planner exports into a report that preserves search counts, ranges, missing figures and historical bids in their original currency. Store: https://apify.com/apifmcpfactory/keyword-demand-evidence.
 
 - [Barcode Price History](https://howthtechnologyfactory.pro/products/barcode-price-history.html): Find dated Open Prices observations by barcode and compare reported regular prices for the same product, date and currency. Store: https://apify.com/apifmcpfactory/retail-catalog-change-evidence.

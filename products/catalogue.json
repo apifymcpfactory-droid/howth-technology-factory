@@ -3624,6 +3624,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "news-coverage-evidence",
+      "name": "News Coverage Evidence",
+      "url": "https://howthtechnologyfactory.pro/products/news-coverage-evidence.html",
+      "image": "/assets/news-coverage-evidence/01-find-source-linked-news.png",
+      "imageAlt": "Find the source behind a news story",
+      "summary": "Find source-linked press coverage and official UK announcements. Export dated, attributed links and see which sources returned results or hit the cap.",
+      "problems": [
+        "website-tech-intelligence"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/news-coverage-evidence"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
