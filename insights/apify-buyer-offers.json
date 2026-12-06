@@ -172,6 +172,21 @@
       "billingUnit": "USD 0.01 for a saved report with at least one conclusive registry result, including a confirmed no-match. Separate storage charges can apply after the run.",
       "evaluationNote": "Read the public source and input before any run. The schema accepts one to ten checks. Route mismatches, ambiguity and incomplete checks to a human. Obtain approval for the run scope and maximum charge. Do not treat a registry match as vendor approval.",
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review/input-schema",
+      "proxiedRunQuote": {
+        "provider": "Apify AGI",
+        "documentationUrl": "https://agi.apify.com/",
+        "openApiUrl": "https://agi.apify.com/openapi.json",
+        "protocol": "x402",
+        "scheme": "batch-settlement",
+        "network": "eip155:8453",
+        "currency": "USD",
+        "verifiedOn": "2026-12-06",
+        "unsignedHttpStatus": 402,
+        "minimumRunCeilingUsd": 1,
+        "advertisedDepositAtMinimumCeilingUsd": 5,
+        "outputScope": "One successful dataset read through the Apify proxy. Use the standard Apify account route if you need the HTML report or later dataset reads.",
+        "verification": "The unsigned request used the public example input and returned a payment challenge. The ceiling and deposit are separate from the Actor tariff. Require buyer approval before signing a payment or starting a run."
+      },
       "publicExample": {
         "url": "https://howthtechnologyfactory.pro/assets/legal-entity-identity-review/public-gleif-input.json",
         "mediaType": "application/json",
