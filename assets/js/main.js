@@ -13,6 +13,17 @@ document.addEventListener('DOMContentLoaded', () => {
         'htf_post',
     ];
     const ATTRIBUTION_STORE = 'htf_campaign_attribution';
+    const LEGACY_ATTRIBUTION_KEYS = {
+        htf_product: 'htf_product_id',
+        htf_campaign: 'htf_campaign_id',
+        htf_platform: 'htf_platform_id',
+        htf_post: 'htf_post_id',
+    };
+
+    const attributionValue = (params, key) => {
+        const legacyKey = LEGACY_ATTRIBUTION_KEYS[key];
+        return params.get(key) || (legacyKey ? params.get(legacyKey) : null);
+    };
 
     const sendEvent = (name, params = {}) => {
         if (typeof window.gtag === 'function') {
@@ -24,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // source, campaign or placement starts with its own attribution.
     const hasNewAttribution = (params, previous) => ATTRIBUTION_KEYS.some((key) => {
         if (key === 'htf_product') return false;
-        const value = params.get(key);
+        const value = attributionValue(params, key);
         return value && value.slice(0, 100) !== previous[key];
     });
 
@@ -44,7 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const attribution = {};
         for (const key of ATTRIBUTION_KEYS) {
-            const value = current.get(key) || stored[key];
+            const value = attributionValue(current, key) || stored[key];
             if (value) attribution[key] = value.slice(0, 100);
         }
         if (resetAttribution || Object.keys(attribution).length) {
@@ -72,7 +83,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const appendAttribution = (url) => {
         for (const [key, value] of Object.entries(attribution)) {
-            if (!url.searchParams.has(key)) url.searchParams.set(key, value);
+            if (!url.searchParams.has(key) && !attributionValue(url.searchParams, key)) {
+                url.searchParams.set(key, value);
+            }
         }
         return url;
     };

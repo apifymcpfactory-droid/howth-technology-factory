@@ -155,6 +155,23 @@ assert.equal(newCampaign.events[0].parameters.platform_id, 'email');
 assert.equal(newCampaign.stored.htf_campaign, undefined);
 assert.equal(newCampaign.stored.htf_post, undefined);
 
+const legacyPlacement = runPage('/products/career-board-feed.html', {
+  search: '?utm_source=reddit&utm_medium=organic&utm_campaign=htf-20261206-career-feed-001&utm_content=reddit-mcp-showcase-01&htf_product_id=career-board-feed&htf_campaign_id=htf-20261206-career-feed-001&htf_platform_id=reddit&htf_post_id=reddit-mcp-showcase-01',
+  prior: insight.stored,
+});
+assert.equal(legacyPlacement.events[0].parameters.product_id, 'career-board-feed');
+assert.equal(legacyPlacement.events[0].parameters.campaign_id, 'htf-20261206-career-feed-001');
+assert.equal(legacyPlacement.events[1].parameters.post_id, 'reddit-mcp-showcase-01');
+assert.equal(legacyPlacement.stored.htf_platform, 'reddit');
+
+const aliasOnly = runPage('/products/career-board-feed.html', {
+  search: '?htf_campaign_id=career-board-test&htf_post_id=legacy-post&htf_post=current-post',
+  prior: insight.stored,
+});
+assert.equal(aliasOnly.events[0].parameters.campaign_id, 'career-board-test');
+assert.equal(aliasOnly.events[1].parameters.post_id, 'current-post');
+assert.equal(aliasOnly.events[0].parameters.utm_source, undefined);
+
 const continuation = runPage('/products/pdf-toolkit.html', { search: '', prior: insight.stored });
 assert.equal(continuation.events[0].parameters.campaign_id, 'HTF-STAGE1');
 
