@@ -127,6 +127,19 @@
 <h2 id="before-shopify-import">Approve supplier changes before a Shopify import</h2>
 <p>If your team approves changes in a shared Google Sheet, review the proposed price and quantity cells against the current workbook. Keep the approved preview with the incoming file. Read back the applied cells before preparing the store import. Use <code>CHANGES.csv</code> as review evidence and prepare your import in the format your Shopify importer expects.</p>
 <p>Matrixify documents how to <a href="https://matrixify.app/tutorials/repeat-import-from-your-supplier-file-using-google-sheets/" rel="noopener">repeat a Shopify import from a supplier feed in Google Sheets</a>. Its <a href="https://matrixify.app/documentation/matrixify-import-export-job-options/" rel="noopener">Dry Run</a> checks the import file and simulates processing. Read the actual import results and check the affected variants in Shopify after the authorised import.</p>
+<div style="overflow-x:auto">
+  <table id="sheet-preview-example" class="w-full text-left text-sm">
+    <caption class="text-left font-semibold">Four cells from the saved fictional preview</caption>
+    <thead><tr><th scope="col">SKU</th><th scope="col">Field</th><th scope="col">Before</th><th scope="col">Proposed</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>001</code></th><td>Title</td><td>Previous</td><td><code>=Literal example</code> (text)</td></tr>
+      <tr><th scope="row"><code>003</code></th><td>SKU</td><td>No existing row</td><td><code>003</code></td></tr>
+      <tr><th scope="row"><code>003</code></th><td>Title</td><td>No existing row</td><td>New</td></tr>
+      <tr><th scope="row"><code>003</code></th><td>Quantity</td><td>No existing row</td><td><code>0</code></td></tr>
+    </tbody>
+  </table>
+</div>
+<p>The preview keeps the leading zeros in each SKU. The apostrophe in the CSV is an escape for the literal title. The new row has an explicit quantity of zero.</p>
 <p>Try the Sheets preview when an upstream reviewer needs to approve and check the values in the workbook. Use the <a href="/assets/sheet-keyed-reconciliation/sample-changes.csv" download>fictional four-cell preview</a> first, then <a href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/pricing?htf_post=insights-sheet-shopify-handoff-pricing" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="insights-sheet-shopify-handoff-pricing" data-shopfront="apify">check the Sheets preview price on Apify</a> if a recurring batch fits.</p>
 <h2>Try one recurring batch</h2>
 <p>Start with a test copy and one small supplier file. Ask the reviewer to check a key with leading zeros, a new key with an explicit zero and one row that should stay untouched. Compare the readback with the approved changes. Then repeat with a deliberate edit between preview and apply. Record how long review took and how often the same kind of file arrives before deciding whether to adopt the workflow.</p>
@@ -153,7 +166,7 @@
 <p>Use the same identifiers when you record the decision. Link the correction to the original batch and write down which fields were approved on the second pass. This makes it possible to trace a value without restoring an entire sheet to an earlier state and disturbing other work.</p>
 <div class="insight-buy">
 <a class="insight-button" href="/products/sheet-keyed-reconciliation.html" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="insights-sheet-approval-product">See the Sheets preview and workflow</a>
-<a class="insight-store" href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="insights-sheet-approval-apify" data-shopfront="apify">See Google Sheets Keyed Reconciliation pricing on Apify</a>
+<a class="insight-store" href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/pricing" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="insights-sheet-approval-apify" data-shopfront="apify">See Google Sheets Keyed Reconciliation pricing on Apify</a>
 </div>
 <p>If you review supplier changes every week, <a href="/contact.html?htf_enquiry=sheet-keyed-reconciliation">ask about a Sheets approval trial</a>. Tell us how often the file arrives, whether it has stable SKUs, and who approves the changes. A short description is enough for the first conversation.</p>
 <h2 id="new-tab-handoff">Hand off an Apify dataset in a new Google Sheets tab</h2>
