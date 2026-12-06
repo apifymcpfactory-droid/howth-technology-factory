@@ -161,6 +161,16 @@
             </div>
         </section>
 
+        <section id="mcp-connection" aria-labelledby="mcp-connection-title" class="border-b border-borderc bg-surface/40">
+            <div class="max-w-8xl mx-auto px-6 py-10">
+                <h2 id="mcp-connection-title" class="font-display font-medium text-2xl">Connect over MCP</h2>
+                <p class="text-muted mt-3 max-w-3xl">In an MCP client that supports Streamable HTTP, add this server URL and sign in with Apify OAuth.</p>
+                <p class="mt-3"><code class="break-all">https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit</code></p>
+                <p class="text-muted mt-3 max-w-3xl">If your client uses request headers, set <code>Authorization</code> to <code>Bearer &lt;APIFY_API_TOKEN&gt;</code> in its secure settings. Then select <code class="break-all">apifmcpfactory--pdf-toolkit</code>. Apify bills runs to the account you connect.</p>
+                <p class="mt-3"><a class="text-gold underline" href="https://docs.apify.com/mcp">Apify setup instructions</a> · <a class="text-gold underline" href="https://apify.com/apifmcpfactory/pdf-toolkit">Actor details and pricing</a></p>
+            </div>
+        </section>
+
         <nav class="max-w-8xl mx-auto px-6 pt-5" aria-label="PDF implementation resources"><a href="#pdf-workflow-guides" class="text-sm font-medium text-gold hover:underline">PDF workflow and conversion guides</a></nav>
         <section id="mcpize-scope" class="max-w-8xl mx-auto px-6 py-12"><h2 class="font-display text-2xl mb-4">MCPize version</h2><p class="text-muted mb-3">Prepare document packs without moving between separate PDF tools. On MCPize, merge 2–20 PDFs, split by page ranges, apply structural compression, extract existing text, or combine up to 20 PNG/JPEG images into a PDF.</p><details class="mt-4"><summary class="cursor-pointer text-gold">Capabilities, limits and platform options</summary><div class="mt-3"><p class="text-muted mb-3">MCPize limits: 10 MB per input file, 25 MB total input and 8 MB per returned PDF or split part. Text extraction stops at 500 pages or 300,000 characters. No rotation, watermarking, OCR, web-page rendering, PDF-to-image or Office conversion is exposed by this MCPize server. Compression does not downsample images.</p><p class="text-muted">Apify offers additional PDF operations and bulk runs. MCPize provides the five operations and file limits above, with its own plans. <a class="text-gold underline" data-shopfront="mcpize" href="https://mcpize.com/mcp/pdf-toolkit-mcp">See current MCPize plans and setup</a>.</p></div></details></section>
 
