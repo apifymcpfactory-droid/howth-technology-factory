@@ -111,6 +111,14 @@
 
 ## Insights
 
+- [Software workflow Insights](https://howthtechnologyfactory.pro/insights/): Original guides, rewritten publishing notes and links to the relevant products and marketplaces.
+- [PDF delivery and automation](https://howthtechnologyfactory.pro/insights/#pdf): Document handoffs, page ranges, retries and output verification.
+- [Choose which PDF revision to deliver](https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html): Document recovery, byte counts and publishing a checked candidate.
+- [VAT validation](https://howthtechnologyfactory.pro/insights/#vat): Handling valid, invalid and temporarily unavailable VIES results.
+- [Catalogue and spreadsheet review](https://howthtechnologyfactory.pro/insights/#catalogue): Storefront checks, supplier SKU approvals and spreadsheet readback.
+- [Creative and campaign review](https://howthtechnologyfactory.pro/insights/#creative): Timing checks on revised video and comparable snapshots of public ad data.
+- [Website and agent discovery](https://howthtechnologyfactory.pro/insights/#discovery): Canonical site references and public website technology evidence.
+- [Compliance workflow design](https://howthtechnologyfactory.pro/insights/#compliance): Source evidence, reviewer capacity and traceable decisions.
 - [Design VIES validation as a state machine](https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html): A practical workflow for preserving valid, invalid and temporarily unavailable VAT-validation outcomes.
 - [Before automating PDF work, define the boundaries](https://howthtechnologyfactory.pro/insights/pdf-automation-boundaries.html): A practical checklist for PDF inputs, network policy, page semantics, outputs, retention, security and limits.
 
