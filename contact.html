@@ -192,11 +192,19 @@
         ['storefront-catalog-review', 'Storefront Catalog Review'],
         ['sheet-keyed-reconciliation', 'Google Sheets Keyed Reconciliation'],
       ]);
-      const enquiryTopic = enquiryTopics.get(new URLSearchParams(location.search).get('htf_enquiry'));
+      const enquiryProduct = new URLSearchParams(location.search).get('htf_enquiry');
+      const enquiryTopic = enquiryTopics.get(enquiryProduct);
       if (enquiryTopic) {
         const subject = encodeURIComponent('HTF product enquiry: ' + enquiryTopic);
         document.querySelectorAll('[data-enquiry-email]').forEach((link) => {
           link.href = 'mailto:apifymcpfactory@gmail.com?subject=' + subject;
+          link.addEventListener('click', () => {
+            if (typeof window.gtag !== 'function') return;
+            window.gtag('event', 'product_enquiry_email_click', {
+              product_id: enquiryProduct,
+              page_location: location.origin + '/contact.html',
+            });
+          });
         });
       }
     </script>
