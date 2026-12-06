@@ -86,6 +86,21 @@ assert.doesNotMatch(js, /youtube_outbound_click/);
 
 const liveCatalogue = JSON.parse(fs.readFileSync(path.join(root, 'products', 'catalogue.json'), 'utf8'))
   .products.filter((product) => product.release_status === 'live');
+const insightsDirectory = path.join(root, 'insights');
+for (const file of fs.readdirSync(insightsDirectory).filter((name) => name.endsWith('.html'))) {
+  const html = fs.readFileSync(path.join(insightsDirectory, file), 'utf8');
+  for (const [anchor] of html.matchAll(/<a\b[^>]*\bdata-shopfront=["'][^"']+["'][^>]*>/gi)) {
+    const productId = anchor.match(/\bdata-product-id=["']([^"']+)["']/)?.[1];
+    const provider = anchor.match(/\bdata-shopfront=["']([^"']+)["']/)?.[1];
+    const target = new URL(anchor.match(/\bhref=["']([^"']+)["']/)[1]);
+    const product = liveCatalogue.find(({ id }) => id === productId);
+    assert.ok(product?.shopfronts.some((shopfront) => {
+      const listing = new URL(shopfront.url);
+      return shopfront.id === provider && target.origin === listing.origin &&
+        [listing.pathname, `${listing.pathname.replace(/\/$/, '')}/pricing`].includes(target.pathname);
+    }), `${file} has an incorrect or missing product ID for ${target.href}`);
+  }
+}
 for (const product of liveCatalogue) {
   const page = path.join(root, new URL(product.url).pathname.slice(1));
   const html = fs.readFileSync(page, 'utf8');
