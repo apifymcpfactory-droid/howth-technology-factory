@@ -3656,6 +3656,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "creative-cut-comparison",
+      "name": "Creative Cut Comparison",
+      "url": "https://howthtechnologyfactory.pro/products/creative-cut-comparison.html",
+      "image": "/assets/creative-cut-comparison/01-compare.png",
+      "imageAlt": "Hosted comparison of generated example MP4s",
+      "summary": "Compare two MP4 drafts against the same edit brief. See what changed in the opening, cut timing, runtime and supplied captions before approving a revision.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "product-designers"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/creative-cut-comparison"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

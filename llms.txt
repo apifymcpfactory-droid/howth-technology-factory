@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Creative Cut Comparison](https://howthtechnologyfactory.pro/products/creative-cut-comparison.html): Compare two MP4 drafts against the same edit brief. See what changed in the opening, cut timing, runtime and supplied captions before approving a revision. Store: https://apify.com/apifmcpfactory/creative-cut-comparison.
+
 - [News Coverage Evidence](https://howthtechnologyfactory.pro/products/news-coverage-evidence.html): Find source-linked press coverage and official UK announcements. Export dated, attributed links and see which sources returned results or hit the cap. Store: https://apify.com/apifmcpfactory/news-coverage-evidence.
 
 - [Keyword Planner Export Review](https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html): Turn Google Keyword Planner exports into a report that preserves search counts, ranges, missing figures and historical bids in their original currency. Store: https://apify.com/apifmcpfactory/keyword-demand-evidence.
