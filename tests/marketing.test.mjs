@@ -95,6 +95,16 @@ for (const product of liveCatalogue) {
     `${product.id} is missing Google tag configuration`);
   assert.match(html, /<script\b[^>]*\bsrc=["'][^"']*assets\/js\/main\.js["']/,
     `${product.id} is missing the shared marketplace tracking script`);
+  const outboundLinks = [...html.matchAll(/<a\b[^>]*\bhref=["'](https:\/\/[^"']+)["'][^>]*>/gi)];
+  for (const shopfront of product.shopfronts) {
+    const listing = new URL(shopfront.url);
+    const destinationPaths = [listing.pathname, `${listing.pathname.replace(/\/$/, '')}/pricing`];
+    assert.ok(outboundLinks.some(([anchor, href]) => {
+      const target = new URL(href);
+      return target.origin === listing.origin && destinationPaths.includes(target.pathname) &&
+        new RegExp(`\\bdata-shopfront=["']${shopfront.id}["']`).test(anchor);
+    }), `${product.id} is missing a tracked ${shopfront.id} purchase link to its catalogue listing`);
+  }
 }
 
 for (const file of fs.readdirSync(path.join(root, 'products')).filter((name) => name.endsWith('.html'))) {
