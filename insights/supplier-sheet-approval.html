@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","xrdxh8x5jv");
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Give each supplier spreadsheet update its own approval | Howth Technology Factory</title>
+    <meta name="description" content="Review incoming supplier changes by exact SKU, check whether approval is still current, and read back the values written to Google Sheets." />
+    <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Agentic Systems Studio | HTF" />
+    <meta property="og:title" content="Give each supplier spreadsheet update its own approval" />
+    <meta property="og:description" content="Review incoming supplier changes by exact SKU, check whether approval is still current, and read back the values written to Google Sheets." />
+    <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html" />
+    <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/default.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/utilities.css?v=20261111bw" />
+<link rel="stylesheet" href="../assets/css/main.css?v=20261111bw" />
+<meta property="article:published_time" content="2026-12-06" />
+<style>
+.insight-wrap{width:min(100% - 3rem,70rem);margin-inline:auto}
+.insight-kicker{color:#e8c77d;font-size:.875rem;letter-spacing:.03em}
+.insight-intro{max-width:49rem;color:#c5c6ce;font-size:1.12rem;line-height:1.65}
+.insight-navigation{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.4rem}
+.insight-navigation a,.insight-related a{display:inline-block;padding:.45rem .75rem;border:1px solid #444649;border-radius:.5rem;color:#f2d89d}
+.insight-library{padding-block:3rem 4rem}
+.insight-group{padding:clamp(1.05rem,3vw,2rem);margin-block:0 1.15rem;border:1px solid #34373d;border-radius:.9rem;background:#17191e;scroll-margin-top:6rem}
+.insight-group h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}
+.insight-group p{color:#c5c6ce;line-height:1.6;margin-block:.6rem 0}
+.insight-related,.insight-buy{display:flex;flex-wrap:wrap;gap:.55rem .85rem;margin-block:1rem}
+.insight-button{display:inline-flex;align-items:center;padding:.5rem .75rem;border-radius:.45rem;background:#e8c77d;color:#18140a;font-weight:650}
+.insight-store,.source-link{display:inline-flex;align-items:center;color:#f2d89d;text-decoration:underline;text-underline-offset:.2em}
+.insight-group details{border-top:1px solid #3b3e45;margin-top:1.25rem;padding-top:.85rem}
+.insight-group summary{cursor:pointer;color:#f2d89d;font-weight:650}
+.insight-source-list{list-style:none;padding:0;margin:0}
+.insight-source-list li{border-bottom:1px solid #34373d;padding:.93rem 0}
+.insight-source-list li:last-child{border-bottom:0}
+.insight-source-list h3{font-size:1rem;line-height:1.4}
+.insight-source-list p{margin-block:.22rem}
+.insight-source-list a{font-size:.875rem}
+.insight-article{max-width:52rem;margin:auto;padding-block:2rem 4rem}
+.insight-article p,.insight-article li{color:#c5c6ce;line-height:1.75;margin-block:1rem}
+.insight-article h2{font-size:clamp(1.25rem,3vw,1.65rem);margin-top:2rem;line-height:1.3}
+.insight-article table{border-collapse:collapse;line-height:1.5;margin:1.2rem 0}
+.insight-article caption{text-align:left;font-weight:650;margin-bottom:.6rem}
+.insight-article th,.insight-article td{padding:.55rem .7rem;border:1px solid #50525a;overflow-wrap:anywhere}
+.insight-article a:not(.insight-button){color:#f2d89d;text-decoration:underline;text-underline-offset:.2em}
+.insight-flow{margin:1.4rem 0;padding:1rem;border:1px solid #50525a;border-radius:.65rem}
+.insight-flow ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.9rem;padding:0;list-style-position:inside;margin-top:.7rem}
+.insight-flow li{margin:0;padding:.6rem;border-left:2px solid #e8c77d}
+@media(max-width:480px){.insight-wrap{width:calc(100% - 2rem)}.insight-buy a{width:100%;min-height:44px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Give each supplier spreadsheet update its own approval",
+  "description": "Review incoming supplier changes by exact SKU, check whether approval is still current, and read back the values written to Google Sheets.",
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html",
+  "author": {
+    "@type": "Organization",
+    "name": "Howth Technology Factory",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Howth Technology Factory",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "Supplier spreadsheet approval"
+  },
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://howthtechnologyfactory.pro/insights/#collection"
+  },
+  "citation": "https://howthtechnology.hashnode.dev/keep-the-original-pdf-unless-compression-makes-it-smaller"
+}
+</script>
+</head>
+<body class="bg-bg text-white font-sans antialiased">
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header data-site-header class="sticky top-0 z-50 header-blur border-b border-borderc">
+        <div class="max-w-8xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="/" class="font-display font-semibold">Agentic Systems Studio <span class="text-muted font-normal">| HTF</span></a>
+            <nav class="hidden md:flex items-center gap-8 text-sm">
+                <a href="/products/" class="text-muted hover:text-white">Products</a>
+                <a href="/insights/" aria-current="page" class="text-gold">Insights</a>
+                <a href="/about.html" class="text-muted hover:text-white">About</a>
+                <a href="/contact.html" class="bg-gold text-white px-4 py-2 rounded-full font-medium">Get in touch</a>
+            </nav>
+            <button data-nav-toggle aria-expanded="false" aria-label="Toggle menu" class="md:hidden p-2">Menu</button>
+        </div>
+        <div data-mobile-nav class="hidden md:hidden flex-col border-t border-borderc bg-bg/95">
+            <a href="/products/" class="px-6 py-3 text-muted">Products</a><a href="/insights/" class="px-6 py-3 text-gold">Insights</a>
+            <a href="/about.html" class="px-6 py-3 text-muted">About</a><a href="/contact.html" class="px-6 py-3 text-gold">Get in touch</a>
+        </div>
+    </header>
+    <main id="main" class="insight-wrap">
+<article class="insight-article">
+<nav aria-label="Breadcrumb"><a href="/insights/">Insights</a> / <a href="/insights/#catalogue">Catalogue and spreadsheet review</a></nav>
+<header class="mt-8"><h1 class="font-display text-4xl md:text-5xl tracking-tight">Give each supplier spreadsheet update its own approval</h1><p><time datetime="2026-12-06">6 December 2026</time></p></header>
+<p class="lead">An approval can go stale between the moment someone reviews a supplier update and the moment it gets written. A colleague might have corrected a quantity, or the supplier might have sent a replacement file. The approval should cover the exact changes the reviewer saw.</p>
+<figure class="insight-flow"><figcaption>One supplier batch from proposal to readback</figcaption><ol><li>Compare stable keys against the current sheet.</li><li>Record the cells, old values and proposed values.</li><li>Confirm the approved values after writing.</li></ol></figure>
+<h2>Show what will happen to each SKU</h2>
+<p>Keep SKU keys as text before matching. In the studio's fictional preview, <code>001</code> retained its leading zeros, and a new row for <code>003</code> came in with a quantity of zero. Those are different kinds of evidence. A supplied zero is a value. A missing row tells you only that the file did not include that key.</p>
+<p>Review changed cells and unmatched keys separately. For an update, show the value in the workbook beside the proposed value and keep the original column label. For a new key, show which values the source provided. Resolve duplicate or ambiguous keys before authorising a write. If a later system uses Shopify handles, check that mapping separately before importing to the store.</p>
+<h2>Check whether the source or destination changed</h2>
+<p>Keep a reference to the source file and the destination state used for preview. Before applying the update, compare the live sheet with the reviewed state. If a colleague has edited the destination since review, generate a fresh preview and ask for approval again. Coordinate edit access while applying a batch, and keep the previous values available so a reviewer can investigate an unexpected readback.</p>
+<p>In one hosted test with a private fictional workbook, the approved batch changed six cells. The tool read the written values back. Repeating the approved apply wrote zero additional cells. In a separate test it refused to apply after an intervening edit. These tests were for a Google Sheets tab. Any later update to a storefront uses its own import and checks.</p>
+<h2>Try one recurring batch</h2>
+<p>Start with a test copy and one small supplier file. Ask the reviewer to check a key with leading zeros, a new key with an explicit zero and one row that should stay untouched. Compare the readback with the approved changes. Then repeat with a deliberate edit between preview and apply. Record how long review took and how often the same kind of file arrives before deciding whether to adopt the workflow.</p>
+<p>HTF Agentic publishes Google Sheets Keyed Reconciliation. Its built-in fictional sample produces <code>CHANGES.csv</code> with four proposed changed cells, needs no Google credentials and does not write to a workbook. Check the current Apify price before running the sample.</p>
+<div class="insight-buy">
+<a class="insight-button" href="/products/sheet-keyed-reconciliation.html" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="insights-sheet-approval-product">See the Sheets preview and workflow</a>
+<a class="insight-store" href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="insights-sheet-approval-apify" data-shopfront="apify">See Google Sheets Keyed Reconciliation pricing on Apify</a>
+</div>
+<div class="insight-related"><a href="/insights/#catalogue">More catalogue and spreadsheet notes</a><a href="/products/storefront-catalog-review.html">Review published storefront prices and stock separately</a></div>
+</article>
+</main>
+    <footer class="border-t border-borderc"><div class="max-w-5xl mx-auto px-6 py-10 text-sm text-faint">© <span data-year></span> Agentic Systems Studio | HTF</div></footer>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script><script src="../assets/js/main.js"></script>
+</body>
+</html>
