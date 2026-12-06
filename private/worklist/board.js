@@ -148,6 +148,11 @@
       const row=el('li');
       row.value=item.number;
       row.append(link,el('p',item.description));
+      if(item.sprint?.status&&item.sprint?.reason){
+        const update=el('p');
+        update.append(el('strong',item.sprint.status),' · ',item.sprint.reason);
+        row.append(update);
+      }
       list.append(row);
     }
     $('#apify-rising-stars-date').textContent=snapshot?.captured_on??'';
