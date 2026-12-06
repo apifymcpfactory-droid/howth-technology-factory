@@ -196,7 +196,7 @@ body {
 }
 
 /* Skip link for keyboard/screen-reader users */
-.skip-link {
+a.skip-link[href] {
     position: absolute;
     left: -9999px;
     top: 0;
@@ -207,7 +207,7 @@ body {
     z-index: 100;
     font-weight: 600;
 }
-.skip-link:focus {
+a.skip-link[href]:focus {
     left: 0;
 }
 
