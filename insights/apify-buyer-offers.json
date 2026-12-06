@@ -198,6 +198,25 @@
         "mediaType": "text/csv",
         "description": "A five-row fictional agency handoff worksheet. It is an evaluation example, not Actor input or output."
       }
+    },
+    {
+      "actor": "apifmcpfactory/shoppable-video-margin-review",
+      "actorId": "DHQ8DXxBynugbfHWR",
+      "buyerTask": "Trace paid settlement and confirmed cost entries to a video and SKU, and keep ambiguous or missing matches in a review queue.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/shoppable-video-margin-review.html?htf_product=shoppable-video-margin-review&htf_campaign=HTF-20261206-SHOPPABLE-MARGIN-001&htf_post=agent-shoppable-settlement-offer-01#sample-walkthrough",
+      "buyUrl": "https://apify.com/apifmcpfactory/shoppable-video-margin-review",
+      "pricingUrl": "https://apify.com/apifmcpfactory/shoppable-video-margin-review/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/DHQ8DXxBynugbfHWR",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/shoppable-video-margin-review",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.05 per completed audit, including the built-in controlled demo. Apify lists platform usage as included.",
+      "evaluationNote": "Review the recorded fictional walkthrough without connecting a shop or starting a run. The signed-in scoped tool exposes a controlled_demo mode. For buyer data, confirm an existing repeat settlement reconciliation workflow, use authorised and sanitized normalized files in restricted storage, and obtain approval for the scope, handling and maximum charge before a run. Keep unallocated and incomplete entries for review. The workflow does not connect to a live shop.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/shoppable-video-margin-review/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/shoppable-video-margin-review/v012-audit-walkthrough.vtt",
+        "mediaType": "text/vtt",
+        "description": "Caption transcript of the recorded controlled demo. The video and SKU are fictional. The transcript is for evaluation and is not Actor input."
+      }
     }
   ],
   "publisherBrand": "HTF Agentic",
