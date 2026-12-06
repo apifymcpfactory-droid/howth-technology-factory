@@ -11,7 +11,7 @@
   <title>Private workspace | HTF</title>
   <link rel="stylesheet" href="board.css?v=20261113-blueprint">
   <link rel="stylesheet" href="compact.css?v=20261130-mcp-distribution">
-  <script src="board.js?v=20261204-rising-stars" defer></script>
+  <script src="board.js?v=20261206-apify-worklist" defer></script>
 </head>
 <body>
   <header><div class="brand">HOWTH TECHNOLOGY FACTORY <span>PRIVATE WORKSPACE</span></div><h1>Daily release checklist</h1><p>One useful step at a time. Quality products, submitted and live.</p></header>
@@ -20,17 +20,6 @@
     <div id="board" hidden>
       <div class="topline"><p id="updated"></p><a id="spec-shortcut" hidden>Product specification</a><button id="reload" type="button">Refresh shared progress</button></div>
       <div id="summary" class="summary"></div>
-      <section id="apify-numbered-summary" class="notice" aria-labelledby="apify-numbered-heading" hidden>
-        <h2 id="apify-numbered-heading">Apify submission list</h2>
-        <p id="apify-numbered-counts"></p>
-        <p id="apify-approved-batch-counts" hidden></p>
-        <button id="open-apify-numbered" type="button">Show the Apify list in order</button>
-        <details id="apify-rising-stars" hidden>
-          <summary><strong id="apify-rising-stars-heading">Rising Stars</strong></summary>
-          <p>Follow-on research after the original 50. Snapshot captured <time id="apify-rising-stars-date"></time>. <a href="https://apify.com/store/collections/rising-star">Apify collection</a></p>
-          <ol id="apify-rising-stars-items"></ol>
-        </details>
-      </section>
       <details id="staff-mail" class="marketplace-readiness" hidden>
         <summary><strong>Staff email</strong></summary>
         <ul id="staff-mailboxes" aria-label="Staff email accounts and signup status"></ul>
@@ -69,13 +58,20 @@
           <div id="mcp-distribution-directories"></div>
         </div>
       </details>
-      <h2 class="quick-links-title">Quick links</h2>
-      <nav id="tabs" class="tabs" aria-label="Checklist status quick links"></nav>
-      <div class="filters"><label>Find a product or task<input id="search" type="search" placeholder="Search the checklist"></label><label>Platform<select id="platform"><option value="all">All platforms</option></select></label></div>
+      <h2 class="quick-links-title">Apify</h2>
+      <nav id="apify-tabs" class="tabs" aria-label="Apify lists"></nav>
+      <h2 class="quick-links-title">Other platforms</h2>
+      <nav id="tabs" class="tabs" aria-label="Other platform status lists"></nav>
+      <div class="filters"><label>Find a product or task<input id="search" type="search" placeholder="Search the checklist"></label><label id="platform-filter">Platform<select id="platform"><option value="all">All platforms</option></select></label></div>
       <p id="count" role="status" aria-live="polite"></p>
-      <p class="help">Completed steps are verified shared records. Your extra ticks are encrypted and saved on this device only; HTF updates the shared checklist from evidence.</p>
+      <p id="entry-help" class="help">Completed steps are verified shared records. Your extra ticks are encrypted and saved on this device only; HTF updates the shared checklist from evidence.</p>
       <p id="save-status" role="status" aria-live="polite"></p>
-      <div class="table-wrap"><table><thead><tr><th scope="col">Platform &amp; product</th><th scope="col">Verified complete</th><th scope="col">To do, in order</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <div id="product-rows" class="table-wrap"><table><thead><tr><th scope="col">Platform &amp; product</th><th scope="col">Verified complete</th><th scope="col">To do, in order</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <section id="apify-rising-stars" class="notice" aria-labelledby="apify-rising-stars-heading" hidden>
+        <h2 id="apify-rising-stars-heading">Rising Stars</h2>
+        <p>Unstarted. Snapshot captured <time id="apify-rising-stars-date"></time>. <a href="https://apify.com/store/collections/rising-star">Apify collection</a></p>
+        <ol id="apify-rising-stars-items"></ol>
+      </section>
       <p id="empty" class="notice" hidden>No entries match these filters. Try another group, platform or search.</p>
       <details class="standards"><summary>Every release must meet these checks</summary><ul id="standards"></ul></details>
       <footer>Private link access: anyone with the complete link can open this checklist. Keep it private.<br>Historical public listings are not new quality certifications. Support pauses, no spending and required approvals remain in force.</footer>

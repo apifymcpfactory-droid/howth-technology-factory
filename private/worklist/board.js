@@ -6,17 +6,19 @@
   const encode = a => btoa(String.fromCharCode(...new Uint8Array(a)));
   const decode = s => Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')), c=>c.charCodeAt(0));
   const el = (tag, text, cls) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n; };
-  const numberedGroup='apify-numbered';
-  let secret, data, ticks={}, saveChain=Promise.resolve(), numbered=new Map(), approvedBatch=new Map();
-  let active=new URLSearchParams(location.search).get('view')==='apify'?numberedGroup:'live';
-  const collapsedPlatforms=new Set(['Apify','MCPize']);
+  const unfinishedGroup='apify-unfinished', risingGroup='apify-rising-stars';
+  const view=new URLSearchParams(location.search).get('view');
+  let active=view==='rising-stars'?risingGroup:view==='live'?'live':unfinishedGroup;
+  let secret, data, ticks={}, saveChain=Promise.resolve();
+  const collapsedPlatforms=new Set(['MCPize']);
   const openedPlatforms=new Set();
   const storageKey='htf-private-worklist-ticks-v1';
   const isLive = entry => entry.status === 'Available for Purchase' || entry.published_on_marketplace === true;
   const isInReview = entry => entry.status === 'Developed and in Review' && !isLive(entry);
-  const hasPack = entry => entry.status === 'Developed but not submitted' && !isLive(entry) && Boolean(entry.submission_pack);
+  const isApify = entry => entry.platform === 'Apify';
+  const isUnfinished = entry => isApify(entry) && entry.kind === 'product' && !isLive(entry) &&
+    ['Coming Soon - in development','Developed but not submitted'].includes(entry.status);
   const groups=[
-    [numberedGroup,'Apify submission list',e=>numbered.has(e.id)||approvedBatch.has(e.id)],
     ['live','Live products',isLive],
     ['review','Developed and in Review',isInReview],
     ['built','Developed but not submitted',e=>e.status==='Developed but not submitted'],
@@ -72,80 +74,83 @@
     $('#save-status').textContent='Your extra ticks are saved on this device.';
   }
   function filter(){
-    const ordered=active===numberedGroup;
-    const term=$('#search').value.trim().toLowerCase(), platform=ordered?'all':$('#platform').value;
-    const predicate=groups.find(g=>g[0]===active)[2];let shown=0;
-    for(const row of $('#rows').querySelectorAll('.compact-row')){const e=data.entries[Number(row.dataset.index)];const matches=predicate(e)&&(platform==='all'||e.platform===platform)&&row.textContent.toLowerCase().includes(term);const collapsed=!ordered&&collapsedPlatforms.has(e.platform)&&!openedPlatforms.has(e.platform);row.hidden=!(matches&&!collapsed);if(matches)shown++;}
-    for(const summary of $('#rows').querySelectorAll('.platform-summary')){const name=summary.dataset.platform;const entries=data.entries.filter(predicate).filter(e=>e.platform===name&&(platform==='all'||platform===name)&&(!term||e.platform.toLowerCase().includes(term)||e.product.toLowerCase().includes(term)));summary.hidden=ordered||entries.length===0;summary.querySelector('.platform-summary-count').textContent=`${entries.length} products in this status`;}
-    $('#count').textContent=ordered?`${shown} of ${numbered.size+approvedBatch.size} Apify entries shown`:`${shown} of ${data.entries.length} entries shown`;
+    const term=$('#search').value.trim().toLowerCase();
+    const stars=active===risingGroup;
+    const unfinished=active===unfinishedGroup;
+    $('#apify-rising-stars').hidden=!stars;
+    $('#product-rows').hidden=stars;
+    $('#entry-help').hidden=stars;
+    $('#platform-filter').hidden=stars||unfinished;
+    let shown=0;
+    let total=0;
+    if(stars){
+      for(const row of $('#apify-rising-stars-items').children){
+        row.hidden=!row.textContent.toLowerCase().includes(term);
+        if(!row.hidden)shown++;
+        total++;
+      }
+    }else{
+      const platform=unfinished?'all':$('#platform').value;
+      const isInGroup=unfinished?isUnfinished:groups.find(([id])=>id===active)[2];
+      const predicate=e=>isInGroup(e)&&(unfinished||!isApify(e))&&(platform==='all'||e.platform===platform);
+      for(const row of $('#rows').querySelectorAll('.compact-row')){
+        const entry=data.entries[Number(row.dataset.index)];
+        const inGroup=predicate(entry);
+        const matches=inGroup&&row.textContent.toLowerCase().includes(term);
+        row.hidden=!(matches&&(!collapsedPlatforms.has(entry.platform)||openedPlatforms.has(entry.platform)));
+        if(inGroup)total++;
+        if(matches)shown++;
+      }
+      for(const summary of $('#rows').querySelectorAll('.platform-summary')){
+        const name=summary.dataset.platform;
+        const entries=data.entries.filter(e=>predicate(e)&&e.platform===name&&
+          (!term||e.platform.toLowerCase().includes(term)||e.product.toLowerCase().includes(term)));
+        summary.hidden=unfinished||entries.length===0;
+        summary.querySelector('.platform-summary-count').textContent=String(entries.length);
+      }
+    }
+    $('#count').textContent=`${shown} of ${total} ${stars?'Rising Stars':unfinished?'unfinished Actors':'entries'} shown`;
     $('#empty').hidden=shown>0;
   }
   function selectGroup(id){
     active=id;
-    for(const button of $('#tabs').children)button.setAttribute('aria-current',String(button.dataset.group===id));
-    $('#platform').disabled=id===numberedGroup;
+    for(const button of document.querySelectorAll('#apify-tabs button, #tabs button')){
+      button.setAttribute('aria-current',String(button.dataset.group===id));
+    }
     const body=$('#rows');
     const rows=[...body.querySelectorAll('.compact-row')];
     function order(row){
       const index=Number(row.dataset.index);
-      if(id!==numberedGroup)return index;
-      const entryId=data.entries[index].id;
-      const original=numbered.get(entryId);
-      if(original?.deferred_for_live_data_permission)return numbered.size+approvedBatch.size+original.number;
-      return original?.number ?? approvedBatch.get(entryId) ?? Number.MAX_SAFE_INTEGER;
+      const entry=data.entries[index];
+      if(id!==unfinishedGroup)return index;
+      return entry.apify_reference?.number ?? 100 + (entry.apify_archived?data.entries.length:0) + index;
     }
     body.append(...rows.sort((left,right)=>order(left)-order(right)));
     filter();
   }
-  function renderNumberedSummary(){
-    const reference=Array.isArray(data.apify_numbered_queue)?data.apify_numbered_queue:[];
-    const allowedIds=new Set(data.entries.filter(e=>e.platform==='Apify').map(e=>e.id));
-    numbered=new Map(reference.filter(item=>allowedIds.has(item.entry_id)).map(item=>[item.entry_id,item]));
-    const extra=Array.isArray(data.apify_approved_release_batch)?data.apify_approved_release_batch:[];
-    approvedBatch=new Map(extra.filter(id=>allowedIds.has(id)&&!numbered.has(id)).map((id,index)=>[id,numbered.size+index+1]));
-    const section=$('#apify-numbered-summary');
-    section.hidden=numbered.size===0;
-    if(!numbered.size){if(active===numberedGroup)active='live';return;}
-    const entries=data.entries.filter(e=>numbered.has(e.id));
-    const live=entries.filter(isLive).length, inReview=entries.filter(isInReview).length, ready=entries.filter(e=>hasPack(e)&&!e.apify_commercial_review_pending).length;
-    const pending=entries.filter(e=>hasPack(e)&&e.apify_commercial_review_pending).length;
-    const counts=[`${entries.length} original items`,`${live} live`,`${ready} ready to submit`];
-    if(pending)counts.push(String(pending)+' packs staged, commercial review open');
-    if(inReview)counts.push(`${inReview} in review`);
-    counts.push(`${entries.length-live-inReview-ready-pending} need more work`);
-    const deferred=entries.filter(e=>!isLive(e)&&numbered.get(e.id)?.deferred_for_live_data_permission).length;
-    if(deferred)counts.push(`${deferred} deferred for live data access or rights`);
-    $('#apify-numbered-counts').textContent=counts.join(' · ');
-    const additions=data.entries.filter(entry=>approvedBatch.has(entry.id));
-    const addedLive=additions.filter(isLive).length;
-    const addedReady=additions.filter(entry=>hasPack(entry)&&entry.release_milestone==='Ready to submit').length;
-    const batchSummary=$('#apify-approved-batch-counts');
-    if(batchSummary){
-      batchSummary.hidden=additions.length===0;
-      batchSummary.textContent=`Approved additions · ${additions.length} items · ${addedLive} live · ${addedReady} ready to submit`;
-    }
-    $('#open-apify-numbered').onclick=()=>{
-      $('#search').value='';selectGroup(numberedGroup);
-      $('#tabs').scrollIntoView({block:'start'});
-    };
+  function tab(id,label,count){
+    const button=el('button',label);
+    button.type='button';
+    button.dataset.group=id;
+    button.append(el('span',count,'tab-count'));
+    button.addEventListener('click',()=>selectGroup(id));
+    return button;
   }
   function renderRisingStars(){
-    const snapshot=data.apify_rising_stars_follow_on;
-    const items=Array.isArray(snapshot?.items)?snapshot.items:[];
-    const section=$('#apify-rising-stars');
+    const snapshot=data.apify_rising_stars;
     const list=$('#apify-rising-stars-items');
     list.replaceChildren();
-    for(const item of items){
+    for(const item of snapshot?.items??[]){
       if(!/^https:\/\/apify\.com\/[a-z0-9_-]+\/[a-z0-9_-]+$/.test(item.url))continue;
       const link=el('a',item.title);
       link.href=item.url;
       const row=el('li');
+      row.value=item.number;
       row.append(link,el('p',item.description));
       list.append(row);
     }
-    section.hidden=list.childElementCount===0;
-    $('#apify-rising-stars-heading').textContent='Rising Stars · '+list.childElementCount+' references';
     $('#apify-rising-stars-date').textContent=snapshot?.captured_on??'';
+    return list.childElementCount;
   }
   function renderMarketplaceReadiness(){
     const audit = data.marketplace_readiness;
@@ -400,8 +405,7 @@
     $('#mcp-distribution-search').oninput=filterDistribution;filterDistribution();
   }
   function render(){
-    renderNumberedSummary();
-    renderRisingStars();
+    const risingCount=renderRisingStars();
     renderStaffMail();
     renderMarketplaceReadiness();
     renderMcpDistribution();
@@ -428,19 +432,29 @@
     const remaining=data.entries.reduce((count,entry)=>count+entry.tasks.filter(task=>task.done!==true).length,0);
     const metrics=[[data.platform_count,'retained platforms'],[data.product_entry_count,'product entries'],[verified,'verified completed steps'],[remaining,'remaining shared steps']];
     $('#summary').replaceChildren(...metrics.map(([v,label])=>{const n=el('div');n.append(el('strong',v),el('span',label));return n;}));
-    $('#tabs').replaceChildren(...groups.filter(([id])=>id!==numberedGroup||numbered.size).map(([id,label,predicate])=>{const b=el('button',label);b.type='button';b.dataset.group=id;b.setAttribute('aria-current',String(active===id));b.append(el('span',data.entries.filter(predicate).length,'tab-count'));b.addEventListener('click',()=>selectGroup(id));return b;}));
-    const previous=$('#platform').value;$('#platform').replaceChildren(new Option('All platforms','all'),...[...new Set(data.entries.map(e=>e.platform))].sort().map(p=>new Option(p,p)));$('#platform').value=previous;if(!$('#platform').value)$('#platform').value='all';
+    $('#apify-tabs').replaceChildren(
+      tab(unfinishedGroup,'Unfinished',data.entries.filter(isUnfinished).length),
+      tab(risingGroup,'Rising Stars',risingCount)
+    );
+    $('#tabs').replaceChildren(...groups.map(([id,label,predicate])=>
+      tab(id,label,data.entries.filter(e=>!isApify(e)&&predicate(e)).length)));
+    const previous=$('#platform').value;
+    const platforms=[...new Set(data.entries.filter(e=>!isApify(e)).map(e=>e.platform))].sort();
+    $('#platform').replaceChildren(new Option('All platforms','all'),...platforms.map(p=>new Option(p,p)));
+    $('#platform').value=platforms.includes(previous)?previous:'all';
     const rows=data.entries.map((e,i)=>{
       const row=el('tr');row.dataset.index=i;const info=el('td'),done=el('td'),todo=el('td');
       const compact=true;
       row.classList.add('compact-row');
-      const original=numbered.get(e.id);
-      const addition=approvedBatch.get(e.id);
-      const label=original?`Apify #${original.number}`:addition?`Apify · approved addition ${addition-numbered.size}`:`${i+1} · ${e.platform}`;
+      const original=e.apify_reference;
+      const archived=e.apify_archived===true;
+      const label=original?'Apify #'+original.number:e.platform;
       info.append(el('div',label,'platform'),el('div',e.product,'product'));
-      if(original?.deferred_for_live_data_permission&&!isLive(e))info.append(el('p','Deferred pending live data access or rights.','detail blocker'));
-      const cls=isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
-      info.append(el('span',(e.apify_commercial_review_pending && !isLive(e) ? 'Commercial review open' : e.release_milestone) || e.status,'badge '+cls),el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
+      if(original?.deferred_for_live_data_permission&&!isLive(e))info.append(el('p','Parked pending data access or rights.','detail blocker'));
+      const cls=archived?'setup':isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
+      const status=archived?'Archived':(e.apify_commercial_review_pending&&!isLive(e)?'Commercial review open':e.release_milestone)||e.status;
+      info.append(el('span',status,'badge '+cls));
+      if(!archived)info.append(el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
       if(original&&/^https:\/\/apify\.com\/[\w-]+\/[\w-]+$/.test(original.reference_url)){
         const paragraph=el('p',undefined,'detail');
         const link=el('a',original.label);link.href=original.reference_url;link.target='_blank';link.rel='noopener noreferrer';
@@ -449,9 +463,9 @@
       if(compact){const toggle=el('button','View checklist','row-toggle');toggle.type='button';toggle.setAttribute('aria-expanded','false');toggle.addEventListener('click',()=>{const open=row.classList.toggle('expanded');toggle.textContent=open?'Hide checklist':'View checklist';toggle.setAttribute('aria-expanded',String(open));});info.append(toggle);}
       if(e.note)info.append(el('p',e.note,'detail row-detail'));
       const submission=e.submission_pack?renderSubmissionPack(e.submission_pack):renderSubmissionPack(e.draft_pack,true);
-      if(submission)info.append(submission);
+      if(submission&&!archived)info.append(submission);
       if(e.completed.length)for(const text of e.completed){const item=el('div',undefined,'task');item.append(el('span','✓','done-icon'),el('span',text));done.append(item);}else done.append(el('p','No completed step recorded.','detail'));
-      for(const task of e.tasks){
+      for(const task of archived?[]:e.tasks){
         const sharedDone=task.done===true;
         const label=el('label',undefined,'task'),box=el('input'),text=el('span');
         const mark=el('span',sharedDone?'Verified in shared checklist':'Marked done on this device','local-mark');
@@ -469,11 +483,12 @@
         label.append(box,text);
         todo.append(label);
       }
-      if(!e.tasks.length)todo.append(el('p','Historical release. No maintenance task authorised.','detail'));
+      if(archived)todo.append(el('p','Standalone development and submission are closed.','detail'));
+      else if(!e.tasks.length)todo.append(el('p','Historical release. No maintenance task authorised.','detail'));
       row.append(info,done,todo);return row;
     });
     const output=[];
-    for(const name of ['Apify','MCPize']){const summary=el('tr',undefined,'platform-summary');summary.dataset.platform=name;summary.dataset.index=data.entries.findIndex(e=>e.platform===name);const cell=el('td');cell.colSpan=3;const button=el('button',undefined,'platform-toggle');button.type='button';button.append(el('strong',name),el('span','Products collapsed to keep the active list short','platform-summary-note'),el('span','','platform-summary-count'));button.addEventListener('click',()=>{if(openedPlatforms.has(name))openedPlatforms.delete(name);else openedPlatforms.add(name);button.setAttribute('aria-expanded',String(openedPlatforms.has(name)));filter();});button.setAttribute('aria-expanded','false');cell.append(button);summary.append(cell);output.push(summary);}
+    for(const name of collapsedPlatforms){const summary=el('tr',undefined,'platform-summary');summary.dataset.platform=name;summary.dataset.index=data.entries.findIndex(e=>e.platform===name);const cell=el('td');cell.colSpan=3;const button=el('button',undefined,'platform-toggle');button.type='button';button.append(el('strong',name),el('span','Products collapsed to keep the active list short','platform-summary-note'),el('span','','platform-summary-count'));button.addEventListener('click',()=>{if(openedPlatforms.has(name))openedPlatforms.delete(name);else openedPlatforms.add(name);button.setAttribute('aria-expanded',String(openedPlatforms.has(name)));filter();});button.setAttribute('aria-expanded','false');cell.append(button);summary.append(cell);output.push(summary);}
     output.push(...rows);$('#rows').replaceChildren(...output);$('#standards').replaceChildren(...data.shared_release_checklist.map(t=>el('li',t)));
     $('#locked').hidden=true;$('#board').hidden=false;selectGroup(active);
   }
