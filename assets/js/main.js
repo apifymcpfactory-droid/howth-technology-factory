@@ -20,14 +20,24 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
+    // Keep an untagged navigation in its current campaign, but never combine
+    // an explicitly different source, campaign or placement with saved IDs.
+    const hasNewAttribution = (params, previous) => ATTRIBUTION_KEYS.some((key) => {
+        if (key === 'htf_product') return false;
+        const value = params.get(key);
+        return value && value.slice(0, 100) !== previous[key];
+    });
+
     const readAttribution = () => {
         const current = new URLSearchParams(window.location.search);
         let stored = {};
         try {
-            stored = JSON.parse(window.sessionStorage.getItem(ATTRIBUTION_STORE) || '{}');
+            stored = JSON.parse(window.sessionStorage.getItem(ATTRIBUTION_STORE) || '{}') || {};
         } catch {
             stored = {};
         }
+
+        if (hasNewAttribution(current, stored)) stored = {};
 
         const attribution = {};
         for (const key of ATTRIBUTION_KEYS) {
@@ -73,7 +83,11 @@ document.addEventListener('DOMContentLoaded', () => {
             } catch {
                 return;
             }
-            if (url.origin === window.location.origin && /^https?:$/.test(url.protocol)) {
+            if (
+                url.origin === window.location.origin &&
+                /^https?:$/.test(url.protocol) &&
+                !hasNewAttribution(url.searchParams, attribution)
+            ) {
                 link.href = appendAttribution(url).href;
             }
         });

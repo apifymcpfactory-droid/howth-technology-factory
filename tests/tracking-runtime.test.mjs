@@ -7,12 +7,19 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = fs.readFileSync(path.join(root, 'assets', 'js', 'main.js'), 'utf8');
 
-function runPage(pathname, { analyticsOnly = false } = {}) {
+const blueskyQuery = '?utm_source=bluesky&utm_medium=organic&utm_campaign=stage1&utm_content=stage1-bsky-01&htf_product=pdf-toolkit&htf_campaign=HTF-STAGE1&htf_platform=bluesky&htf_post=HTF-STAGE1-BSKY-01';
+
+function runPage(pathname, {
+  analyticsOnly = false,
+  search = blueskyQuery,
+  prior = {},
+  ownedUrl = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html',
+} = {}) {
   const listeners = new Map();
   const events = [];
-  const store = new Map();
+  const store = new Map([['htf_campaign_attribution', JSON.stringify(prior)]]);
   const ownedLink = {
-    href: 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html',
+    href: ownedUrl,
     dataset: {},
     textContent: 'PDF Toolkit',
   };
@@ -36,7 +43,7 @@ function runPage(pathname, { analyticsOnly = false } = {}) {
     dataset: { productDemo: 'projectkit-jira' },
     textContent: 'Try browser demo',
   };
-  const location = new URL(`https://howthtechnologyfactory.pro${pathname}?utm_source=bluesky&utm_medium=organic&utm_campaign=stage1&utm_content=stage1-bsky-01&htf_product=pdf-toolkit&htf_campaign=HTF-STAGE1&htf_platform=bluesky&htf_post=HTF-STAGE1-BSKY-01`);
+  const location = new URL(pathname + search, 'https://howthtechnologyfactory.pro');
   const document = {
     currentScript: { hasAttribute: (name) => analyticsOnly && name === 'data-analytics-only' },
     addEventListener(name, callback) {
@@ -123,5 +130,21 @@ assert.equal(supportEvents.length, 1);
 assert.equal(supportEvents[0].parameters.link_url, 'https://future-shop.example/pdf-toolkit/issues');
 assert.equal(supportEvents[0].parameters.shopfront_id, 'future_shop');
 assert.equal(product.events.filter(({ eventName }) => eventName === 'shopfront_outbound_click').length, 1);
+
+const newCampaign = runPage('/products/pdf-toolkit.html', {
+  search: '?utm_source=email&utm_medium=outreach&utm_campaign=december&utm_content=reply-01',
+  prior: insight.stored,
+});
+assert.equal(newCampaign.events[0].parameters.campaign_id, 'december');
+assert.equal(newCampaign.events[0].parameters.post_id, 'reply-01');
+assert.equal(newCampaign.events[0].parameters.platform_id, 'email');
+assert.equal(newCampaign.stored.htf_campaign, undefined);
+assert.equal(newCampaign.stored.htf_post, undefined);
+
+const continuation = runPage('/products/pdf-toolkit.html', { search: '', prior: insight.stored });
+assert.equal(continuation.events[0].parameters.campaign_id, 'HTF-STAGE1');
+
+const newLink = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=email&utm_campaign=december&utm_content=reply-02';
+assert.equal(runPage('/insights/', { ownedUrl: newLink }).ownedLink.href, newLink);
 
 console.log('tracking runtime tests passed');
