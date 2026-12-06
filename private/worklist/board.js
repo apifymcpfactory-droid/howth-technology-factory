@@ -110,6 +110,10 @@
       }
     }
     $('#count').textContent=`${shown} of ${total} ${stars?'Rising Stars':unfinished?'unfinished Actors':'entries'} shown`;
+    if(unfinished&&!term){
+      const activeCount=data.entries.filter(e=>isUnfinished(e)&&!e.apify_archived).length;
+      $('#count').textContent=activeCount+' to finish · '+(total-activeCount)+' archived';
+    }
     $('#empty').hidden=shown>0;
   }
   function selectGroup(id){
@@ -123,7 +127,8 @@
       const index=Number(row.dataset.index);
       const entry=data.entries[index];
       if(id!==unfinishedGroup)return index;
-      return entry.apify_reference?.number ?? 100 + (entry.apify_archived?data.entries.length:0) + index;
+      const position=entry.apify_reference?.number ?? 100+index;
+      return entry.apify_archived?position+100+data.entries.length:position;
     }
     body.append(...rows.sort((left,right)=>order(left)-order(right)));
     filter();
@@ -433,7 +438,7 @@
     const metrics=[[data.platform_count,'retained platforms'],[data.product_entry_count,'product entries'],[verified,'verified completed steps'],[remaining,'remaining shared steps']];
     $('#summary').replaceChildren(...metrics.map(([v,label])=>{const n=el('div');n.append(el('strong',v),el('span',label));return n;}));
     $('#apify-tabs').replaceChildren(
-      tab(unfinishedGroup,'Unfinished',data.entries.filter(isUnfinished).length),
+      tab(unfinishedGroup,'Unfinished',data.entries.filter(e=>isUnfinished(e)&&!e.apify_archived).length),
       tab(risingGroup,'Rising Stars',risingCount)
     );
     $('#tabs').replaceChildren(...groups.map(([id,label,predicate])=>
@@ -450,7 +455,7 @@
       const archived=e.apify_archived===true;
       const label=original?'Apify #'+original.number:e.platform;
       info.append(el('div',label,'platform'),el('div',e.product,'product'));
-      if(original?.deferred_for_live_data_permission&&!isLive(e))info.append(el('p','Parked pending data access or rights.','detail blocker'));
+      if(!archived&&original?.deferred_for_live_data_permission&&!isLive(e))info.append(el('p','Parked pending data access or rights.','detail blocker'));
       const cls=archived?'setup':isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
       const status=archived?'Archived':(e.apify_commercial_review_pending&&!isLive(e)?'Commercial review open':e.release_milestone)||e.status;
       info.append(el('span',status,'badge '+cls));
