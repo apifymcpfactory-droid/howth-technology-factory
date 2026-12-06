@@ -16,7 +16,7 @@
   const isLive = entry => entry.status === 'Available for Purchase' || entry.published_on_marketplace === true;
   const isInReview = entry => entry.status === 'Developed and in Review' && !isLive(entry);
   const isApify = entry => entry.platform === 'Apify';
-  const isUnfinished = entry => isApify(entry) && entry.kind === 'product' && !isLive(entry) &&
+  const isUnfinished = entry => isApify(entry) && entry.kind === 'product' && !entry.apify_archived && !isLive(entry) &&
     ['Coming Soon - in development','Developed but not submitted'].includes(entry.status);
   const groups=[
     ['live','Live products',isLive],
@@ -110,10 +110,7 @@
       }
     }
     $('#count').textContent=`${shown} of ${total} ${stars?'Rising Stars':unfinished?'unfinished Actors':'entries'} shown`;
-    if(unfinished&&!term){
-      const activeCount=data.entries.filter(e=>isUnfinished(e)&&!e.apify_archived).length;
-      $('#count').textContent=activeCount+' to finish · '+(total-activeCount)+' archived';
-    }
+    if(unfinished&&!term)$('#count').textContent=total===1?'1 Actor to finish':total+' Actors to finish';
     $('#empty').hidden=shown>0;
   }
   function selectGroup(id){
@@ -127,8 +124,7 @@
       const index=Number(row.dataset.index);
       const entry=data.entries[index];
       if(id!==unfinishedGroup)return index;
-      const position=entry.apify_reference?.number ?? 100+index;
-      return entry.apify_archived?position+100+data.entries.length:position;
+      return entry.apify_reference?.number ?? 100+index;
     }
     body.append(...rows.sort((left,right)=>order(left)-order(right)));
     filter();
@@ -433,12 +429,13 @@
     if (specification) shortcut.href = specification.route + location.hash;
     shortcut.hidden = !specification;
     $('#updated').textContent='Shared progress updated '+data.as_of+' · '+(data.focus||'Work one eligible release at a time.');
-    const verified=data.entries.reduce((n,e)=>n+e.completed.length,0);
-    const remaining=data.entries.reduce((count,entry)=>count+entry.tasks.filter(task=>task.done!==true).length,0);
-    const metrics=[[data.platform_count,'retained platforms'],[data.product_entry_count,'product entries'],[verified,'verified completed steps'],[remaining,'remaining shared steps']];
+    const entries=data.entries.filter(e=>!e.apify_archived);
+    const verified=entries.reduce((n,e)=>n+e.completed.length,0);
+    const remaining=entries.reduce((count,entry)=>count+entry.tasks.filter(task=>task.done!==true).length,0);
+    const metrics=[[data.platform_count,'retained platforms'],[entries.filter(e=>e.kind==='product').length,'product entries'],[verified,'verified completed steps'],[remaining,'remaining shared steps']];
     $('#summary').replaceChildren(...metrics.map(([v,label])=>{const n=el('div');n.append(el('strong',v),el('span',label));return n;}));
     $('#apify-tabs').replaceChildren(
-      tab(unfinishedGroup,'Unfinished',data.entries.filter(e=>isUnfinished(e)&&!e.apify_archived).length),
+      tab(unfinishedGroup,'Unfinished',data.entries.filter(isUnfinished).length),
       tab(risingGroup,'Rising Stars',risingCount)
     );
     $('#tabs').replaceChildren(...groups.map(([id,label,predicate])=>
@@ -447,19 +444,19 @@
     const platforms=[...new Set(data.entries.filter(e=>!isApify(e)).map(e=>e.platform))].sort();
     $('#platform').replaceChildren(new Option('All platforms','all'),...platforms.map(p=>new Option(p,p)));
     $('#platform').value=platforms.includes(previous)?previous:'all';
-    const rows=data.entries.map((e,i)=>{
+    const rows=data.entries.flatMap((e,i)=>{
+      if(e.apify_archived)return [];
       const row=el('tr');row.dataset.index=i;const info=el('td'),done=el('td'),todo=el('td');
       const compact=true;
       row.classList.add('compact-row');
       const original=e.apify_reference;
-      const archived=e.apify_archived===true;
       const label=original?'Apify #'+original.number:e.platform;
       info.append(el('div',label,'platform'),el('div',e.product,'product'));
-      if(!archived&&original?.deferred_for_live_data_permission&&!isLive(e))info.append(el('p','Parked pending data access or rights.','detail blocker'));
-      const cls=archived?'setup':isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
-      const status=archived?'Archived':(e.apify_commercial_review_pending&&!isLive(e)?'Commercial review open':e.release_milestone)||e.status;
+      if(original?.deferred_for_live_data_permission&&!isLive(e))info.append(el('p','Parked pending data access or rights.','detail blocker'));
+      const cls=isLive(e)?'live':e.status==='Developed and in Review'?'review':e.status==='Developed but not submitted'?'built':'development';
+      const status=(e.apify_commercial_review_pending&&!isLive(e)?'Commercial review open':e.release_milestone)||e.status;
       info.append(el('span',status,'badge '+cls));
-      if(!archived)info.append(el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
+      info.append(el('p',e.setup,'detail'+(['Waiting','Blocked','Owner action'].includes(e.lane)?' blocker':'')));
       if(original&&/^https:\/\/apify\.com\/[\w-]+\/[\w-]+$/.test(original.reference_url)){
         const paragraph=el('p',undefined,'detail');
         const link=el('a',original.label);link.href=original.reference_url;link.target='_blank';link.rel='noopener noreferrer';
@@ -468,9 +465,9 @@
       if(compact){const toggle=el('button','View checklist','row-toggle');toggle.type='button';toggle.setAttribute('aria-expanded','false');toggle.addEventListener('click',()=>{const open=row.classList.toggle('expanded');toggle.textContent=open?'Hide checklist':'View checklist';toggle.setAttribute('aria-expanded',String(open));});info.append(toggle);}
       if(e.note)info.append(el('p',e.note,'detail row-detail'));
       const submission=e.submission_pack?renderSubmissionPack(e.submission_pack):renderSubmissionPack(e.draft_pack,true);
-      if(submission&&!archived)info.append(submission);
+      if(submission)info.append(submission);
       if(e.completed.length)for(const text of e.completed){const item=el('div',undefined,'task');item.append(el('span','✓','done-icon'),el('span',text));done.append(item);}else done.append(el('p','No completed step recorded.','detail'));
-      for(const task of archived?[]:e.tasks){
+      for(const task of e.tasks){
         const sharedDone=task.done===true;
         const label=el('label',undefined,'task'),box=el('input'),text=el('span');
         const mark=el('span',sharedDone?'Verified in shared checklist':'Marked done on this device','local-mark');
@@ -488,9 +485,8 @@
         label.append(box,text);
         todo.append(label);
       }
-      if(archived)todo.append(el('p','Standalone development and submission are closed.','detail'));
-      else if(!e.tasks.length)todo.append(el('p','Historical release. No maintenance task authorised.','detail'));
-      row.append(info,done,todo);return row;
+      if(!e.tasks.length)todo.append(el('p','Historical release. No maintenance task authorised.','detail'));
+      row.append(info,done,todo);return [row];
     });
     const output=[];
     for(const name of collapsedPlatforms){const summary=el('tr',undefined,'platform-summary');summary.dataset.platform=name;summary.dataset.index=data.entries.findIndex(e=>e.platform===name);const cell=el('td');cell.colSpan=3;const button=el('button',undefined,'platform-toggle');button.type='button';button.append(el('strong',name),el('span','Products collapsed to keep the active list short','platform-summary-note'),el('span','','platform-summary-count'));button.addEventListener('click',()=>{if(openedPlatforms.has(name))openedPlatforms.delete(name);else openedPlatforms.add(name);button.setAttribute('aria-expanded',String(openedPlatforms.has(name)));filter();});button.setAttribute('aria-expanded','false');cell.append(button);summary.append(cell);output.push(summary);}
