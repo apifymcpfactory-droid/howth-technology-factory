@@ -1,0 +1,22 @@
+{
+  "description": "Fictional import replay for a publisher. All board names and jobs are invented. The same three boards and input scope were used in the previous and current refreshes.",
+  "previous": [
+    { "provider": "greenhouse", "board": "sample-studio", "sourceKey": "greenhouse:sample-studio:1", "title": "Studio producer" },
+    { "provider": "greenhouse", "board": "sample-studio", "sourceKey": "greenhouse:sample-studio:2", "title": "Production assistant" },
+    { "provider": "lever", "board": "sample-workshop", "sourceKey": "lever:sample-workshop:3", "title": "Workshop coordinator" },
+    { "provider": "ashby", "board": "sample-collective", "sourceKey": "ashby:sample-collective:4", "title": "Operations coordinator" }
+  ],
+  "incoming": [
+    { "provider": "greenhouse", "board": "sample-studio", "sourceKey": "greenhouse:sample-studio:1", "title": "Senior studio producer", "observedAt": "2026-12-06T12:00:00Z" }
+  ],
+  "manifest": {
+    "schemaVersion": 1,
+    "observedAt": "2026-12-06T12:00:00Z",
+    "totalRows": 1,
+    "coverage": [
+      { "provider": "greenhouse", "board": "sample-studio", "state": "capped", "exported": 1, "canReconcileRemovals": false },
+      { "provider": "lever", "board": "sample-workshop", "state": "complete-empty", "exported": 0, "canReconcileRemovals": true },
+      { "provider": "ashby", "board": "sample-collective", "state": "unavailable", "exported": 0, "canReconcileRemovals": false }
+    ]
+  }
+}
