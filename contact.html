@@ -131,6 +131,7 @@
                     <textarea id="message" name="message" rows="5" required
                         class="w-full rounded-xl border border-borderc bg-surface2 px-4 py-3 text-text placeholder:text-faint focus:outline-none focus:ring-2 focus:ring-gold/40 focus:border-gold/40 transition-all resize-none"
                         placeholder="How can we help?"></textarea>
+                    <p id="storefront-enquiry-guide" hidden class="mt-2 text-sm text-muted">Tell us how many storefronts you check, how often you compare them, and how you match variants. Leave out client names, order data and login details.</p>
                 </div>
                 <div class="flex items-start gap-3">
                     <input id="consent" name="consent" type="checkbox" required
@@ -195,10 +196,28 @@
       const enquiryProduct = new URLSearchParams(location.search).get('htf_enquiry');
       const enquiryTopic = enquiryTopics.get(enquiryProduct);
       if (enquiryTopic) {
-        document.querySelector('[data-contact-form]').dataset.enquiryProduct = enquiryProduct;
-        const subject = encodeURIComponent('HTF product enquiry: ' + enquiryTopic);
+        const form = document.querySelector('[data-contact-form]');
+        const subject = 'HTF product enquiry: ' + enquiryTopic;
+        const isStorefrontEnquiry = enquiryProduct === 'storefront-catalog-review';
+        form.dataset.enquiryProduct = enquiryProduct;
+
+        let body = '';
+        if (isStorefrontEnquiry) {
+          form.querySelector('[name="_subject"]').value = subject;
+          document.getElementById('storefront-enquiry-guide').hidden = false;
+          const message = document.getElementById('message');
+          message.setAttribute('aria-describedby', 'storefront-enquiry-guide');
+          body = '&body=' + encodeURIComponent([
+            'Number of storefronts:',
+            'How often we check:',
+            'How we match variants:',
+            '',
+            'Please leave out client names, order data and login details.',
+          ].join('\n'));
+        }
+
         document.querySelectorAll('[data-enquiry-email]').forEach((link) => {
-          link.href = 'mailto:apifymcpfactory@gmail.com?subject=' + subject;
+          link.href = 'mailto:apifymcpfactory@gmail.com?subject=' + encodeURIComponent(subject) + body;
           link.dataset.enquiryProduct = enquiryProduct;
         });
       }
