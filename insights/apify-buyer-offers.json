@@ -82,5 +82,11 @@
       }
     }
   ],
-  "publisherBrand": "HTF Agentic"
+  "publisherBrand": "HTF Agentic",
+  "pricingMetadata": {
+    "documentationUrl": "https://docs.apify.com/api/v2/actor-get",
+    "recordArray": "data.pricingInfos",
+    "effectiveFromField": "startedAt",
+    "rule": "Use the record with the most recent startedAt at or before evaluation time. Confirm the price for the buyer account and planned input at pricingUrl before approval."
+  }
 }
