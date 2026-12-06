@@ -195,12 +195,14 @@
                     </ul>
                 </div>
                 <div data-aos="fade-up" data-aos-delay="80">
-                    <h2 class="font-display font-medium text-2xl mb-6">Apify pricing</h2>
+                    <h2 id="apify-pricing" class="font-display font-medium text-2xl mb-6">Apify pricing</h2>
                     <div class="rounded-2xl border border-gold/25 bg-surface p-7">
                         <div class="flex items-center gap-2 text-gold mb-3"><i data-lucide="credit-card" class="w-4 h-4"></i><span class="text-xs font-semibold uppercase tracking-wide">Pay per event</span></div>
-                        <p class="text-text text-lg font-medium mb-2">$0.012 per domain audited.</p>
-                        <p class="text-sm text-muted mb-2">$0.08 per report, however many domains it covers.</p>
-                        <p class="text-sm text-faint">No subscription, and the per-domain price drops as volume rises. Domains that cannot be checked do not generate a successful-domain event; Apify Actor-start and platform charges can still apply. Sender inventory, subdomain discovery, white-label reporting and change monitoring are all included rather than sold separately.</p>
+                        <p class="text-text text-lg font-medium mb-2">Example: 1,000 successful audits and one client report</p>
+                        <ul class="space-y-2 text-sm text-muted mb-4"><li>Starter &mdash; about $8.05</li><li>Scale &mdash; about $5.04</li><li>Business &mdash; about $3.03</li></ul>
+                        <p class="text-sm text-muted mb-4">Amounts are in USD and include one Actor start. Your Apify plan subscription and optional deep DKIM scans are separate. Check your plan allowance and the live event rates before running a batch.</p>
+                        <p class="text-sm text-muted mb-4">For a recurring portfolio, budget for the domains you are authorised to check, how often you need a report, and whether you need the optional deep scan.</p>
+                        <a class="text-gold underline" data-shopfront="apify" data-post-id="domain-portfolio-pricing-01" href="https://apify.com/apifmcpfactory/domain-health-audit/pricing?htf_post=domain-portfolio-pricing-01">See current Apify rates and plan allowances</a>
                     </div>
                 </div>
             </div>
@@ -427,11 +429,10 @@
     "offers": [
         {
             "@type": "Offer",
-            "price": 0.012,
             "priceCurrency": "USD",
-            "url": "https://apify.com/apifmcpfactory/domain-health-audit",
+            "url": "https://apify.com/apifmcpfactory/domain-health-audit/pricing",
             "availability": "https://schema.org/InStock",
-            "description": "$0.012 per domain audited, and $0.08 per report generated.",
+            "description": "Apify charges by event. Successful audits, reports and deep DKIM scans have separate rates that vary by plan. An Actor start is a separate event.",
             "seller": {
                 "@type": "Organization",
                 "name": "Apify"
