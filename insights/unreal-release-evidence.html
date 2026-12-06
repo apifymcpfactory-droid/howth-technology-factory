@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Compare Unreal project evidence with a reviewed baseline, verify the packaged build and hand off a release candidate someone else can check.">
+  <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/unreal-release-evidence.html">
+  <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
+  <title>What changed since the last Unreal build you reviewed? | HTF Agentic</title>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="HTF Agentic">
+  <meta property="og:title" content="What changed since the last Unreal build you reviewed?">
+  <meta property="og:description" content="Compare Unreal project evidence with a reviewed baseline, verify the packaged build and hand off a release candidate someone else can check.">
+  <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/unreal-release-evidence.html">
+  <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What changed since the last Unreal build you reviewed?",
+  "description": "Compare Unreal project evidence with a reviewed baseline, verify the packaged build and hand off a release candidate someone else can check.",
+  "datePublished": "2026-12-06",
+  "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/unreal-release-evidence.html",
+  "author": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "isPartOf": {
+    "@id": "https://howthtechnologyfactory.pro/insights/#collection"
+  }
+}</script>
+</head>
+<body>
+<a class="skip-to-content" href="#main">Skip to content</a>
+<div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>HTF Agentic</strong></a><nav aria-label="Main"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="kicker">Insights / Unreal development</p>
+    <h1>What changed since the last Unreal build you reviewed?</h1>
+    <p class="intro">Compare Unreal project evidence with a reviewed baseline, verify the packaged build and hand off a release candidate someone else can check.</p>
+  </div></div>
+  <div class="wrap layout">
+    <article class="prose flow">
+<p>On Thursday, someone checked that a demonstration map opened. On Friday, someone exported a list of launch blockers. On Monday, the person handing the build to QA has both messages and a new candidate. They still have to ask a basic question. Which of those checks applies to the build in front of them?</p>
+<p>Putting the checks in a single document helps. It helps more if the document tells you exactly what was observed, what changed since a review you trust, and what still needs a person to look at it. If you have two people and a small Unreal project, a shared sheet and a short checklist can do this. If you have more checks to run every week, the same method gives an Editor scan somewhere useful to fit.</p>
+<figure class="insight-flow">
+<img src="/assets/insights/unreal-release.svg" width="880" height="540" alt="Record the candidate, compare project findings with a reviewed baseline and run the actual package. Assign failures or missing evidence to a reviewer. When the observed results support handoff, record the decision against that candidate." style="display:block;width:100%;height:auto">
+<figcaption>Put the project check and the package observation beside the same candidate ID.</figcaption>
+</figure>
+<h2 id="name-the-decision-and-the-candidate">Name the decision and the candidate</h2>
+<p>Start with who needs to say yes and what they are saying yes to. A build for internal playtesting has a different bar from a build for a client demonstration. The latter might need a particular showcase map and an agreed list of enabled plugins. The former might chiefly need a candidate that boots on the test machine and lets the team reach the area under review.</p>
+<p>Record a candidate identifier early. Use the source revision, build ID or another reference your team can retrieve. Write down the project name, the Unreal version and the platform you are checking. If a separate machine makes the packaged build, record that output identifier beside the project scan. A clean project check made on one revision has limited value alongside a package produced from another.</p>
+<p>Start with three observations someone can repeat. For a small demo, check that the intended map is present, that the authorised plugin set is enabled and that the Windows package starts at the right place. The first two can often be observed in the project. The third needs someone to run the package. Putting them next to each other in a report makes the gap between a project check and a player check visible as early as possible.</p>
+<h2 id="write-checks-that-survive-a-change-of-wording">Write checks that survive a change of wording</h2>
+<p>Give each check a stable identifier and a plain description. A label such as “Check the demo map” is helpful for the person reading the report. An identifier such as DEMO-MAP lets you compare results from two scans after someone changes the label to “Required showcase map”. The identifier should continue to refer to the same decision. If the team changes what the check means, record the rule revision or use a new identifier.</p>
+<p>Attach the expected observation to the check. For a required map that might be the team-approved project path and a decision to hold the handoff if it is missing. For an enabled plugin it might be the plugin identifier and the reason it is expected. For a budget, say what was measured. A project Content folder budget helps a team notice a sudden change in that folder. The packaged download size is a separate measurement, taken from the package people will receive.</p>
+<p>Keep the evidence small enough to read. A line with the subject, expected value, observed value and source location is usually more helpful than an entire configuration dump. If the result is unavailable, say what the reviewer would need in order to finish the check. They might need access to the project file, a copy of the package, or a run performed on the intended machine. Give the open item to a named reviewer in your own process so it has a route to resolution.</p>
+<h2 id="save-a-baseline-after-somebody-reviews-it">Save a baseline after somebody reviews it</h2>
+<p>A baseline is a saved reference that a reviewer understands. Pick the last candidate the team actually reviewed and retain enough context to identify it again. Keep the report, its rule set and the decision made at the time. A baseline can contain accepted warnings. It might be perfectly reasonable to accept a known warning for an internal demo while requiring that it be resolved before commercial release. Store that reason with the baseline.</p>
+<p>When the next candidate comes in, run the same profile or checklist. Review the differences in the evidence and in the checklist itself. A finding can disappear because someone fixed the issue, because the rule was removed, or because the relevant source became inaccessible. Ask which one happened before you treat the disappearance as progress. It is worth writing a line about rule changes because otherwise the report can make two unlike checks look identical.</p>
+<p>For a manual process, two sheets and a keyed comparison are enough to start. Store check IDs in the first column and pin the source review to one sheet. Give the new results their own sheet so a reviewer can see both at once. The result should let someone distinguish a genuinely new observation from an old warning with a new label.</p>
+<h2 id="work-through-a-friday-handoff">Work through a Friday handoff</h2>
+<p>Imagine an environment team sending a Windows walkthrough to an internal stakeholder. The approved baseline contains the showcase map, the team’s required plugin is enabled and the team has recorded a reviewed warning against the size of development content. A tester also wrote down where the packaged build opened and which route they walked.</p>
+<p>In the Friday candidate the required map check passes, but the path in the report points to an old copy left in the project. An Editor check has found what the check asked for. The reviewer now needs to settle whether that old file is still the intended entry point. They open the packaged Windows build and land in the old scene. The scan was accurate about the project's contents. The run exposed a handoff problem the scan did not cover.</p>
+<p>Next the reviewer sees a new result for a plugin. The earlier reference shows it enabled. The current report says the evidence was unavailable because one input could not be read. The reviewer keeps that check open. With the correct input available, they repeat the same check and record the result. The handoff can now distinguish the initial uncertainty from the observed configuration.</p>
+<p>Finally the new candidate is above the Content folder budget. Before removing files on the strength of the number, the reviewer compares like with like and asks what changed in that folder. The person responsible for delivery separately checks the packaged artifact against its own size requirement. The size of one can help explain why the other deserves attention, but the figures answer different questions. This is a useful place to keep both measurements and their locations in the handoff.</p>
+<p>The team resolves the entry-point mistake, repeats the packaged run and records the outcome against the corrected candidate. The original failed handoff evidence stays attached to the earlier candidate. The person who signs off can now see what was wrong, what was checked after the fix and which remaining warning they are accepting for this specific internal delivery.</p>
+<h2 id="give-the-next-reviewer-a-small-handoff">Give the next reviewer a small handoff</h2>
+<p>The first page of the handoff needs the candidate ID, the baseline ID, the conditions still open and the intended recipient. Under each open item give the observed evidence, its owner and the action that would close it. Put the complete report behind that summary for people who need the detail. For a failed smoke test, include the point reached, the expected next action and what actually happened. A short reproduction is worth more than a page of unrelated project data.</p>
+<p>Check the handoff itself before sharing it. A useful report can still contain absolute paths, proprietary names or configuration values from a project. Agree the fields your recipient needs and open the exported copy once before sending it. If the bundle refers to another file, make sure the recipient can use that reference. A local path that works for the exporter may tell the recipient nothing more than which machine created the report.</p>
+<p>The simplest acceptance test for the handoff is to give it to the person taking over. Ask them to identify the build to test and the single condition that still needs a decision. If they pick the wrong build, or have to ask whether a check was run, revise the report before adding further detail.</p>
+<h2 id="try-it-on-one-build-first">Try it on one build first</h2>
+<p>Choose a studio-owned project, keep one known review and make a deliberate change in a disposable copy. Remove the map expected by a check or change a safe project setting the team tracks. Rerun the same checks and make sure the handoff shows the change against the correct reference. Then create one case where the evidence is unavailable and check that the reviewer can tell it apart from a pass.</p>
+<p>Use the <a href="https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html">Unity save migration rehearsal</a> as a related example of checking what someone can actually do after a build or data change. For Unreal teams that want the project-side observations in the Editor, we build <a href="https://howthtechnologyfactory.pro/products/buildscope-release-readiness-studio.html">BuildScope for Unreal release-readiness reviews</a>. It is available on Fab for Unreal Engine 5.8 on the Windows Editor. It supports configured checks, reviewed local baselines and JSON, CSV or offline HTML exports. Your team still owns the package smoke test and the decision about whether the candidate is ready.</p>
+</article>
+    <aside class="aside" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="navlist"><li><a href="#name-the-decision-and-the-candidate">Name the decision and the candidate</a></li>
+<li><a href="#write-checks-that-survive-a-change-of-wording">Write checks that survive a change of wording</a></li>
+<li><a href="#save-a-baseline-after-somebody-reviews-it">Save a baseline after somebody reviews it</a></li>
+<li><a href="#work-through-a-friday-handoff">Work through a Friday handoff</a></li>
+<li><a href="#give-the-next-reviewer-a-small-handoff">Give the next reviewer a small handoff</a></li>
+<li><a href="#try-it-on-one-build-first">Try it on one build first</a></li></ul>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><a href="/insights/">More Insights</a> | HTF Agentic · <a href="https://howthtechnologyfactory.pro/">Howth Technology Factory</a></div></footer>
+</body>
+</html>
