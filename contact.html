@@ -195,6 +195,7 @@
       const enquiryProduct = new URLSearchParams(location.search).get('htf_enquiry');
       const enquiryTopic = enquiryTopics.get(enquiryProduct);
       if (enquiryTopic) {
+        document.querySelector('[data-contact-form]').dataset.enquiryProduct = enquiryProduct;
         const subject = encodeURIComponent('HTF product enquiry: ' + enquiryTopic);
         document.querySelectorAll('[data-enquiry-email]').forEach((link) => {
           link.href = 'mailto:apifymcpfactory@gmail.com?subject=' + subject;

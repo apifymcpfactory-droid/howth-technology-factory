@@ -200,17 +200,28 @@ document.addEventListener('DOMContentLoaded', () => {
             if (submitBtn) submitBtn.disabled = true;
             if (submitLabel) submitLabel.textContent = 'Sending…';
 
+            const controller = new AbortController();
+            const timeout = setTimeout(() => controller.abort(), 15000);
             try {
+                const data = new FormData(formEl);
+                const product = formEl.dataset.enquiryProduct;
+                if (product) data.set('Product', product);
                 const response = await fetch(formEl.action, {
                     method: 'POST',
                     headers: { Accept: 'application/json' },
-                    body: new FormData(formEl),
+                    body: data,
+                    signal: controller.signal,
                 });
                 if (!response.ok) throw new Error(`Request failed: ${response.status}`);
+                const receipt = await response.json();
+                if (receipt?.success !== true && receipt?.success !== 'true') {
+                    throw new Error('Form provider did not acknowledge submission');
+                }
 
                 sendEvent('contact_submit', {
                     form_id: formEl.id || 'contact',
                     page_path: window.location.pathname,
+                    ...(product ? { product_id: product } : {}),
                 });
                 formEl.classList.add('hidden');
                 successEl.classList.remove('hidden');
@@ -219,6 +230,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 errorEl?.classList.remove('hidden');
                 if (submitBtn) submitBtn.disabled = false;
                 if (submitLabel) submitLabel.textContent = 'Send message';
+            } finally {
+                clearTimeout(timeout);
             }
         });
     }
