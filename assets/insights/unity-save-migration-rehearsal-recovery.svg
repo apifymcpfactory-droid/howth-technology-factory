@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="385" viewBox="0 0 800 385" role="img" aria-labelledby="title desc">
+  <title id="title">What the Unity recovery test showed</title>
+  <desc id="desc">The studio's fictional Unity fixture saved level 4 as generation 3. Restoring generation 1 created generation 4. A fresh Play session then loaded level 2, and the previous generations remained.</desc>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#222"/></marker></defs>
+  <rect x="1" y="1" width="798" height="383" rx="20" fill="#f7f7f5" stroke="#d9d9d6" stroke-width="2"/>
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <text x="31" y="52" font-size="18" font-weight="700" fill="#444">Recorded Unity Editor test · fictional data</text>
+    <text x="30" y="94" font-size="33" font-weight="800">A new generation can hold older progress</text>
+    <rect x="30" y="141" width="220" height="134" rx="10" fill="#fff" stroke="#a9a9a5"/>
+    <rect x="290" y="141" width="220" height="134" rx="10" fill="#fff" stroke="#a9a9a5"/>
+    <rect x="550" y="141" width="220" height="134" rx="10" fill="#101010"/>
+    <path d="M253 208h32M513 208h32" fill="none" stroke="#222" stroke-width="2" marker-end="url(#arrow)"/>
+    <g fill="#111">
+      <text x="48" y="179" font-size="20" font-weight="700">Before recovery</text>
+      <text x="48" y="218" font-size="25" font-weight="800">Generation 3</text>
+      <text x="48" y="249" font-size="20">Level 4</text>
+      <text x="308" y="179" font-size="20" font-weight="700">Restore source</text>
+      <text x="308" y="218" font-size="25" font-weight="800">Generation 1</text>
+      <text x="308" y="249" font-size="20">Level 2</text>
+    </g>
+    <g fill="#fff">
+      <text x="568" y="179" font-size="20" font-weight="700">Fresh Play session</text>
+      <text x="568" y="218" font-size="25" font-weight="800">Generation 4</text>
+      <text x="568" y="249" font-size="20">Level 2 loaded</text>
+    </g>
+    <path d="M30 304h740" stroke="#bdbdb7"/>
+    <text x="31" y="344" font-size="21" fill="#292929">Generations 1, 2 and 3 remained in the slot history.</text>
+  </g>
+</svg>

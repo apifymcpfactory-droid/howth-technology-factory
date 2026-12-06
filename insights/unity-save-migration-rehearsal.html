@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="A practical Unity save migration rehearsal that protects the original save, checks gameplay and proves recovery before a release.">
+  <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html">
+  <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
+  <title>How to rehearse a Unity save migration before release | HTF Agentic</title>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="HTF Agentic">
+  <meta property="og:title" content="How to rehearse a Unity save migration before release">
+  <meta property="og:description" content="A practical Unity save migration rehearsal that protects the original save, checks gameplay and proves recovery before a release.">
+  <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html">
+  <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to rehearse a Unity save migration before release",
+  "description": "A practical Unity save migration rehearsal that protects the original save, checks gameplay and proves recovery before a release.",
+  "datePublished": "2026-12-06",
+  "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html",
+  "author": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "isPartOf": {
+    "@id": "https://howthtechnologyfactory.pro/insights/#collection"
+  }
+}</script>
+</head>
+<body>
+<a class="skip-to-content" href="#main">Skip to content</a>
+<div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/favicon.svg" width="36" height="36" alt=""><strong>HTF Agentic</strong></a><nav aria-label="Pilot"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="kicker">Insights / Unity development</p>
+    <h1>How to rehearse a Unity save migration before release</h1>
+    <p class="intro">Run the change on a copy, check what the player can actually do after loading, and prove that an older save still opens if the update goes wrong.</p>
+  </div></div>
+  <div class="wrap layout">
+    <article class="prose flow">
+      <section id="contract">
+        <h2>Start with a save the new build didn’t make</h2>
+        <p>Loading a save made by today’s build is a useful smoke test. An update creates a different problem. It has to read a save written by the old build, and the player expects to pick up where they left off. If you have renamed a checkpoint field, moved an inventory record, or changed the meaning of a quest flag, the file can open cleanly and still put the player in the wrong place.</p>
+        <p>Make the first migration test from a checkpoint created by the version people already have. Keep the original in a test-fixture folder and rehearse on a copy. Give it a name that tells the next developer what it contains, such as a save made just after the floodgate opens. A generic slot called <code>example</code> can prove that a file opens. It gives you very little to check once the scene loads.</p>
+        <p>Write down the old schema, the generation or file you copied, and two or three facts you can verify in the game. For a checkpoint, that could mean the player appears on the far side of the floodgate, the gate stays open, and the spent key is absent from the inventory. Take those observations from the old build before changing the fixture. You’ll have a baseline that survives changes to the code, the test project and the person doing the check.</p>
+      </section>
+      <section id="fixture">
+        <h2>Write the new contract in player terms</h2>
+        <p>Here is a fictional example you can adapt. The old schema stores a record named <code>checkpoint</code> with the value <code>canal-east</code>. The new schema expects the same value in a record named <code>respawn-point</code>. The team has agreed that after migration, the checkpoint still resolves to the eastern quay, opening the gate stays permanent, and the key stays spent. The name of the save record changes. What the player did in that session remains the same.</p>
+        <dl class="spec">
+          <div><dt>Source fixture</dt><dd>Schema 1, just after the floodgate opens.</dd></div>
+          <div><dt>Expected record change</dt><dd><code>checkpoint</code> becomes <code>respawn-point</code>. The value stays <code>canal-east</code>.</dd></div>
+          <div><dt>Expected game state</dt><dd>Player on the eastern quay, gate open, key spent.</dd></div>
+          <div><dt>Refusal case</dt><dd>An unknown checkpoint ID stays available for inspection and fails the rehearsal.</dd></div>
+        </dl>
+        <p>A happy-path fixture should make the change obvious. Also keep a second fixture containing a value the new build cannot resolve. Decide what your game should do with it before release. If automatically picking a default checkpoint would lose progress, make the case fail visibly and leave the old data available. If a safe mapping exists, name that mapping and test the resulting position in the scene. The choice depends on what that field means in your game.</p>
+        <p>Separate the version of the saved data from the version printed on the game’s title screen. A patch might keep the same schema. Another update might need a sequence of migrations because players skipped a release. If you support schemas 1 and 2, test both as inputs to the current build. An older version of the game reading a new save is a separate compatibility decision. Record it before offering a rollback to players.</p>
+      </section>
+      <section id="rehearse">
+        <h2>Rehearse on a copy and read the diff</h2>
+        <p>Run the migration in a disposable project or against an isolated slot. Review the keys it adds, changes or removes. In the example, you should see the old key removed and the new key added with the same value. Other records should only change where the migration plan calls for it. If the inventory or gate state also changes, trace that change before committing anything. A diff shows where to look. It cannot say whether changing an unrelated record is safe.</p>
+        <figure><img src="/assets/insights/unity-save-migration-rehearsal-approval.svg" width="640" height="610" alt="Inspect the original save, rehearse on a copy and verify gameplay. Stop on failure or a changed source. Otherwise commit a new generation and test recovery."><figcaption>Review the output before committing it. A changed source sends the migration back to inspection.</figcaption></figure>
+        <p>Record the source generation and make sure it still matches at commit time. A playtest session or autosave may write a newer generation while someone reviews the diff. If that happens, read the current slot and rehearse again against the new source. The approval was for a migration from a particular checkpoint. It tells you nothing about a save made after that checkpoint, even if both files have the same schema.</p>
+        <p>Keep simple record edits separate from transformations that need game logic. Renaming a record can be checked with a key comparison. Splitting a journal into quest states requires decisions about duplicate entries, missing fields and the meaning of legacy values. Write those rules as explicit migration steps and test their inputs and outputs. A text replacement can change bytes. It cannot settle an ambiguous game rule.</p>
+      </section>
+      <section id="play">
+        <h2>Load the result in a fresh session</h2>
+        <p>Once the diff looks right, start the new build or a fresh Play session and load the migrated save. This matters when an object in memory could still have the right position, key count or quest state from an earlier test. Check the visible checkpoint, open the journal and try the door. If the fixture was made after the key was used, confirm that it hasn’t reappeared. If a nearby NPC still behaves as though the gate is closed, follow that state into its own record or initialisation path.</p>
+        <p>Save again from that fresh session and reload. The first load proves that the new build can read the migrated result. The second catches a different problem. The game might display a value correctly and then write it back under the old key, or skip a migrated field during the next autosave. For an update that changes what gets written, a fresh load followed by a save and reload is worth putting in the release checklist.</p>
+        <p>Use a development slot on the same player target you plan to ship. <a href="https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Application-persistentDataPath.html">Unity’s persistent data path reference</a> explains how the location varies between platforms. An Editor check covers a useful part of the workflow. Target builds, identifiers, save locations and file behaviour still need their own checks. Keep the original fixtures away from the test build’s writable path so that running the suite never silently rewrites its starting point.</p>
+      </section>
+      <section id="recovery">
+        <h2>Prove that recovery gets the player back into the game</h2>
+        <p>A recovery option has to do more than display an earlier save in a list. Take a disposable slot with at least two valid generations. Make the latest generation unreadable in the fixture, using a failure you can identify later. Confirm that your loader reports the rejected generation and clearly distinguishes an older valid checkpoint from a completely new game. If your game offers recovery, say when the recovered progress was saved and what the player can expect to lose.</p>
+        <p>Then run a restore and start a fresh session. The best proof is a game-specific observation, such as the earlier level counter or the character’s actual position. Keep the failed generation for diagnosis. If your system supports creating a new generation from the old one, verify that it retains the source history. That gives the team a way to investigate the failure and lets the player continue from known progress.</p>
+        <figure><img src="/assets/insights/unity-save-migration-rehearsal-recovery.svg" width="800" height="385" alt="Recorded Unity test: the fixture held level 4 in generation 3. Restoring generation 1 created generation 4, which loaded level 2 in a fresh Play session. Earlier generations remained."><figcaption>In the studio’s recorded Windows Unity Editor test with fictional data, recovery created generation 4 and a fresh Play session loaded level 2. The earlier generations remained available.</figcaption></figure>
+        <p>Decide what the game should do when there are no valid generations. Creating a fresh profile may be an option the player chooses. It should have its own clear action and should leave the old evidence where you can investigate it. A checksum can help identify damaged data, but a checksum doesn’t confirm that the new build applied a quest flag correctly. Validate the save and the game state separately.</p>
+        <p>Finally, double-check storage and retention. A successful rehearsal does not tell you how many copies will fit on the player’s device, or whether the power-loss behaviour matches what you saw in the Editor. Test the actual write path, try a deliberately interrupted write on an expendable slot, and agree how much history to keep. Preserve a demonstrably good generation while replacing or pruning newer ones.</p>
+      </section>
+      <section id="checklist">
+        <h2>A release check you can hand to someone else</h2>
+        <ol>
+          <li>Pick one known old save and one deliberately bad fixture. Retain the originals.</li>
+          <li>Describe the visible state before migration and the expected state after it.</li>
+          <li>Rehearse on a copy. Compare record keys and check the source generation before committing.</li>
+          <li>Load in a fresh session, verify progress, then save and reload on the target build.</li>
+          <li>Restore a retained checkpoint on a disposable slot. Record what the game actually loaded.</li>
+        </ol>
+        <p>You can do this with a small fixture folder and your existing save code. Put the results in the release notes or QA record where the next developer can see which build, schema, checkpoint and restore path were checked. If a migration fails later, those four details save time because the person investigating knows what to reproduce.</p>
+        <p>If you want to inspect and rehearse versioned saves in Unity’s Editor, we build the <a href="https://howthtechnologyfactory.pro/products/save-game-migration-unity.html">Unity save migration and recovery workbench</a>. It can display records, rehearse supported changes on a copy and restore a retained generation. Check the <a href="https://assetstore.unity.com/packages/tools/utilities/save-game-migration-workbench-htf-425526">Unity Asset Store listing</a> for package scope and compatibility. Use your own fixtures and gameplay checks to decide whether your particular migration is ready.</p>
+        <p>There’s a similar approval pattern in our guide to <a href="https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html">reviewing an update before it writes to a spreadsheet</a>. If you are designing file processing around failure and retries, see <a href="https://howthtechnologyfactory.pro/insights/pdf-automation-boundaries.html">how to define the boundaries of an automated file workflow</a>.</p>
+      </section>
+    </article>
+    <aside class="aside" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="navlist">
+        <li><a href="#contract">Choose an old save</a></li><li><a href="#fixture">Write the contract</a></li><li><a href="#rehearse">Rehearse and compare</a></li><li><a href="#play">Load in a fresh session</a></li><li><a href="#recovery">Test recovery</a></li><li><a href="#checklist">Release checklist</a></li>
+      </ul>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><a href="/insights/">More Insights</a> | HTF Agentic · <a href="https://howthtechnologyfactory.pro/">Howth Technology Factory</a></div></footer>
+</body>
+</html>

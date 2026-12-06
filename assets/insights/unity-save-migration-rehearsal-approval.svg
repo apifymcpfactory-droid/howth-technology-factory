@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="610" viewBox="0 0 640 610" role="img" aria-labelledby="title summary">
+  <title id="title">A save migration approval workflow</title>
+  <desc id="summary">Keep the original save, rehearse on a copy, and check gameplay. If checks fail, keep evidence and stop. If checks pass and the source is unchanged, commit a new generation and test recovery.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#e9e9e7"/></pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#222"/></marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="608" rx="20" fill="#f8f8f7" stroke="#d7d7d3" stroke-width="2"/>
+  <rect x="12" y="12" width="616" height="586" rx="12" fill="url(#grid)"/>
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <text x="34" y="57" font-size="32" font-weight="800" fill="#101010">Rehearse. Check. Commit.</text>
+    <text x="35" y="86" font-size="18" fill="#404040">A release gate for a versioned save slot</text>
+    <g fill="#fff" stroke="#202020" stroke-width="1.5">
+      <rect x="36" y="116" width="568" height="68" rx="9"/>
+      <rect x="36" y="214" width="568" height="68" rx="9"/>
+      <rect x="36" y="324" width="240" height="103" rx="9"/>
+      <rect x="319" y="324" width="285" height="103" rx="9"/>
+      <rect x="319" y="468" width="285" height="99" rx="9" fill="#101010"/>
+    </g>
+    <g fill="none" stroke="#222" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M320 184v26"/>
+      <path d="M320 284v17H158v20"/>
+      <path d="M320 284v17h140v20"/>
+      <path d="M461 428v35"/>
+    </g>
+    <g fill="#101010" font-size="24" font-weight="700">
+      <text x="55" y="146">01  Inspect the original</text>
+      <text x="55" y="245">02  Rehearse on a copy</text>
+      <text x="54" y="359">Stop and review</text>
+      <text x="337" y="359">Commit a new save</text>
+      <text x="337" y="504" fill="#fff">Test recovery</text>
+    </g>
+    <g fill="#404040" font-size="17">
+      <text x="56" y="171">Record the slot, schema and generation.</text>
+      <text x="56" y="270">Compare records and check the loaded game.</text>
+      <text x="55" y="387">Checks failed or the slot</text>
+      <text x="55" y="409">changed. Keep the evidence.</text>
+      <text x="338" y="387">Checks passed and the</text>
+      <text x="338" y="409">source generation is unchanged.</text>
+      <text x="338" y="531" fill="#e6e6e6">Load a valid older generation</text>
+      <text x="338" y="553" fill="#e6e6e6">in your test build.</text>
+    </g>
+  </g>
+</svg>
