@@ -166,7 +166,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Enhanced Measurement covers CSV downloads but omits JSON links.
         if (link.dataset.workflowResource && url.origin === window.location.origin && url.pathname.endsWith('.json')) {
-            sendEvent('workflow_resource_click', { ...common, link_url: link.href });
+            sendEvent('workflow_resource_click', {
+                ...common,
+                link_url: link.href,
+                product_id: link.dataset.productId || productPageId,
+            });
             return;
         }
 

@@ -16,6 +16,7 @@ function runPage(pathname, {
   referrer = '',
   ownedUrl = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html',
   resourceUrl,
+  resourceProductId,
   exampleUrl,
 } = {}) {
   const listeners = new Map();
@@ -108,7 +109,7 @@ function runPage(pathname, {
     if (resourceUrl) {
       callback({ target: { closest: () => ({
         href: resourceUrl,
-        dataset: { workflowResource: 'json', campaignId: 'career-replay', postId: 'replay-json' },
+        dataset: { workflowResource: 'json', productId: resourceProductId, campaignId: 'career-replay', postId: 'replay-json' },
       }) } });
     }
   }
@@ -252,12 +253,24 @@ assert.equal(exampleClick.parameters.post_id, 'prefilled-example');
 assert.equal(prefilledExampleEvents.filter(({ parameters }) => parameters.link_url === exampleUrl).length, 1);
 
 const replayUrl = 'https://howthtechnologyfactory.pro/assets/career-board-feed/partial-refresh-example.json';
-const replay = runPage('/insights/', { resourceUrl: replayUrl }).events
+const replay = runPage('/insights/', { resourceUrl: replayUrl, resourceProductId: 'career-board-feed' }).events
   .filter(({ eventName }) => eventName === 'workflow_resource_click');
 assert.equal(replay.length, 1);
 assert.equal(replay[0].parameters.link_url, replayUrl);
 assert.equal(replay[0].parameters.campaign_id, 'career-replay');
 assert.equal(replay[0].parameters.post_id, 'replay-json');
+assert.equal(replay[0].parameters.product_id, 'career-board-feed');
+
+const leiGuide = '/products/legal-entity-identity-review.html';
+const leiExample = 'https://howthtechnologyfactory.pro/assets/legal-entity-identity-review/public-gleif-input.json';
+const leiResourceClick = runPage(leiGuide, { resourceUrl: leiExample }).events
+  .find(({ eventName }) => eventName === 'workflow_resource_click');
+assert.equal(leiResourceClick.parameters.product_id, 'legal-entity-identity-review');
+
+const catalogueUrl = 'https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json';
+const catalogueClick = runPage('/insights/', { resourceUrl: catalogueUrl }).events
+  .find(({ eventName }) => eventName === 'workflow_resource_click');
+assert.equal(catalogueClick.parameters.product_id, undefined);
 for (const resourceUrl of [replayUrl.replace('.json', '.csv'), 'https://outside.example/replay.json']) {
   assert.equal(runPage('/insights/', { resourceUrl }).events
     .some(({ eventName }) => eventName === 'workflow_resource_click'), false);
