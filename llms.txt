@@ -123,6 +123,7 @@
 - [Verify a storefront promotion](https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html): Match exact variants and check price, currency, availability and source pages across authorised stores.
 - [Approve an exact supplier spreadsheet update](https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html): Stable SKU keys, stale approvals and Google Sheets readback.
 - [Creative and campaign review](https://howthtechnologyfactory.pro/insights/#creative): Timing checks on revised video and comparable snapshots of public ad data.
+- [Saved Meta Ad Library comparison](https://howthtechnologyfactory.pro/insights/#meta-saved-sample): Compare dated exports, verify missing ads at source and find the current Apify price.
 - [Website and agent discovery](https://howthtechnologyfactory.pro/insights/#discovery): Canonical site references and public website technology evidence.
 - [Compliance workflow design](https://howthtechnologyfactory.pro/insights/#compliance): Source evidence, reviewer capacity and traceable decisions.
 - [Design VIES validation as a state machine](https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html): A practical workflow for preserving valid, invalid and temporarily unavailable VAT-validation outcomes.
