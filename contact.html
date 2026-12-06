@@ -202,7 +202,7 @@
             if (typeof window.gtag !== 'function') return;
             window.gtag('event', 'product_enquiry_email_click', {
               product_id: enquiryProduct,
-              page_location: location.origin + '/contact.html',
+              page_location: location.origin + '/contact.html?htf_enquiry=' + enquiryProduct,
             });
           });
         });
