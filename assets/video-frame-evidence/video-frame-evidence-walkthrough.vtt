@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.800
+In Apify, choose your restricted clip and enter the times you need reviewed.
+
+00:00:06.000 --> 00:00:10.800
+Open the completed sheet. Expand the source fingerprint to identify the supplied clip.
+
+00:00:11.000 --> 00:00:14.000
+At the 500 ms cue, the visible frame started at 250 ms. The next frame starts at 750 ms.
+
+00:00:14.100 --> 00:00:17.900
+Frame labels are test artwork. Use the measured timestamps above.
+
+00:00:18.000 --> 00:00:25.200
+The sheet flags cues outside the clip. Review the time and adjust it before starting a new run.

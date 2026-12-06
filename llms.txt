@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Video Frame Evidence](https://howthtechnologyfactory.pro/products/video-frame-evidence.html): See which frame was on screen at an edit cue and which frame came next. Download a printable contact sheet and timestamped JSON for your review. Store: https://apify.com/apifmcpfactory/video-frame-evidence.
+
 - [Creative Cut Comparison](https://howthtechnologyfactory.pro/products/creative-cut-comparison.html): Compare two MP4 drafts against the same edit brief. See what changed in the opening, cut timing, runtime and supplied captions before approving a revision. Store: https://apify.com/apifmcpfactory/creative-cut-comparison.
 
 - [News Coverage Evidence](https://howthtechnologyfactory.pro/products/news-coverage-evidence.html): Find source-linked press coverage and official UK announcements. Export dated, attributed links and see which sources returned results or hit the cap. Store: https://apify.com/apifmcpfactory/news-coverage-evidence.

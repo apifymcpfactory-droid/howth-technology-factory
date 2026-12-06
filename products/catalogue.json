@@ -3688,6 +3688,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "video-frame-evidence",
+      "name": "Video Frame Evidence",
+      "url": "https://howthtechnologyfactory.pro/products/video-frame-evidence.html",
+      "image": "/assets/video-frame-evidence/01-review-the-cut.png",
+      "imageAlt": "Check the frame at an edit cue",
+      "summary": "See which frame was on screen at an edit cue and which frame came next. Download a printable contact sheet and timestamped JSON for your review.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "product-designers"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/video-frame-evidence"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
