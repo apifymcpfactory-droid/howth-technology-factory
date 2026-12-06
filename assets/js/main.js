@@ -143,6 +143,18 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
+        const enquiryProduct = link.dataset.enquiryProduct;
+        if (enquiryProduct && url.protocol === 'mailto:') {
+            const pageLocation = new URL(window.location.pathname, window.location.origin);
+            pageLocation.searchParams.set('htf_enquiry', enquiryProduct);
+            sendEvent('product_enquiry_email_click', {
+                ...eventAttribution,
+                product_id: enquiryProduct,
+                page_location: pageLocation.href,
+            });
+            return;
+        }
+
         const common = {
             ...eventAttribution,
             link_url: htfAnalyticsOnly ? url.href : appendAttribution(url).href,
@@ -273,9 +285,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
 
                 sendEvent('contact_submit', {
+                    ...eventAttribution,
                     form_id: formEl.id || 'contact',
                     page_path: window.location.pathname,
-                    ...(product ? { product_id: product } : {}),
+                    product_id: product,
                 });
                 formEl.classList.add('hidden');
                 successEl.classList.remove('hidden');
