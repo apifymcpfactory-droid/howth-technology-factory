@@ -75,7 +75,7 @@ export function buildCampaignLinks({ check = false } = {}) {
     const output = path.join(ROOT, 'go', entry.slug, 'index.html');
     const expected = render(entry);
     if (check) {
-      if (!fs.existsSync(output) || fs.readFileSync(output, 'utf8') !== expected) throw new Error(`campaign redirect is missing or stale: /go/${entry.slug}/`);
+      if (!fs.existsSync(output) || fs.readFileSync(output, 'utf8').replaceAll('\r\n', '\n') !== expected) throw new Error(`campaign redirect is missing or stale: /go/${entry.slug}/`);
       continue;
     }
     fs.mkdirSync(path.dirname(output), { recursive: true });
