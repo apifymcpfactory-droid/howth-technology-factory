@@ -20,7 +20,7 @@ function showReplay(previous, rows) {
     const nextKeys = new Set(rows.map(row => row.sourceKey));
     const removed = previous.filter(row => !nextKeys.has(row.sourceKey));
     const removalSummary = document.createElement('p');
-    removalSummary.textContent = removed.length + ' records removed from the current view.';
+    removalSummary.textContent = 'Removed from the current view (' + removed.length + ').';
     const removalList = document.createElement('ul');
     for (const row of removed) {
         const item = document.createElement('li');
