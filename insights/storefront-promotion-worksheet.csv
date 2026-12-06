@@ -1,0 +1,4 @@
+Record type,Common variant key,Store,Store variant key,Product page,Observed at UTC,Currency,Expected promo price,Observed price,Source coverage,Reviewer action
+Fictional example,MUG-BLUE-350ML,Shopify example,MUG-BLU-350,https://shopify.example/products/blue-mug,2026-12-06T09:00:00Z,EUR,9.50,9.50,Variant verified on product page,No follow-up for this variant
+Fictional example,MUG-BLUE-350ML,WooCommerce example,BLUE-MUG-035,https://woocommerce.example/product/blue-mug,2026-12-06T09:05:00Z,EUR,9.50,12.00,Variant verified on product page,Recheck the promotion window and variant rule
+Template,,,,,,,,,,
