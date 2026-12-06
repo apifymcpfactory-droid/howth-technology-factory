@@ -179,6 +179,7 @@ const output = execFileSync(process.execPath, [
 ], { cwd: root, encoding: 'utf8' });
 const dryRun = JSON.parse(output);
 assert.equal(dryRun.shopfront_verification.length, 2);
+assert.ok(dryRun.shopfront_verification.some(({ url }) => url === 'https://apify.com/apifmcpfactory/pdf-toolkit/pricing'));
 assert.notEqual(dryRun.angle, ledger.campaigns[0].angle);
 assert.match(dryRun.campaign_id, /^HTF-\d{8}-[A-Z0-9]+-\d{3}$/);
 assert.equal(new Set(dryRun.publications.map((item) => item.post_id)).size, dryRun.publications.length);

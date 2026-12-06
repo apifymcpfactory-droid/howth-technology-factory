@@ -52,7 +52,15 @@ function readShopfrontLinks(html) {
     }
     const normalized = stripTracking(url.href);
     const existing = shopfronts.get(name);
-    if (existing && existing !== normalized) fail(`shopfront ${name} has conflicting listing URLs.`);
+    if (existing && existing !== normalized) {
+      const listing = /^https:\/\/apify\.com\/[\w-]+\/[\w-]+$/;
+      if (name === 'apify' && listing.test(existing) && normalized === `${existing}/pricing`) {
+        shopfronts.set(name, normalized);
+        continue;
+      }
+      if (name === 'apify' && listing.test(normalized) && existing === `${normalized}/pricing`) continue;
+      fail(`shopfront ${name} has conflicting listing URLs.`);
+    }
     shopfronts.set(name, normalized);
   }
   if (!shopfronts.size) fail('the product page declares no shopfront links with data-shopfront.');

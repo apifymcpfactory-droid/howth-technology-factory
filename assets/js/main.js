@@ -114,11 +114,12 @@ document.addEventListener('DOMContentLoaded', () => {
         page_path: window.location.pathname,
         page_location: window.location.href,
     };
+    const productPageId = window.location.pathname.match(/^\/products\/([^/]+)\.html$/)?.[1];
     if (/^\/insights\/[^/]+\.html$/.test(window.location.pathname)) {
         sendEvent('insight_view', pageParameters);
     }
-    if (/^\/products\/[^/]+\.html$/.test(window.location.pathname)) {
-        sendEvent('product_view', pageParameters);
+    if (productPageId) {
+        sendEvent('product_view', { ...pageParameters, product_id: productPageId });
     }
 
     document.querySelectorAll('video[data-product-video]').forEach((video) => {
@@ -190,7 +191,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (shopfront && url.origin !== window.location.origin) {
             const safeShopfront = shopfront.replace(/[^a-z0-9_]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 25);
-            const shopfrontParameters = { ...common, shopfront_id: shopfront };
+            const shopfrontParameters = {
+                ...common,
+                product_id: link.dataset.productId || productPageId || eventAttribution.product_id,
+                shopfront_id: shopfront,
+            };
             sendEvent('shopfront_outbound_click', shopfrontParameters);
             if (safeShopfront) sendEvent(`${safeShopfront}_outbound_click`, shopfrontParameters);
             if (!htfAnalyticsOnly) link.href = common.link_url;
