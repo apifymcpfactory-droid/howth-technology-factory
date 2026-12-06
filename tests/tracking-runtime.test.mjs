@@ -197,6 +197,32 @@ const onsiteNavigation = runPage('/products/pdf-toolkit.html', {
 });
 assert.equal(onsiteNavigation.events[0].parameters.campaign_id, 'HTF-STAGE1');
 
+const worksheetPlacement = runPage('/insights/storefront-promotion-check.html', {
+  search: '?htf_post=home-storefront-worksheet-01',
+  prior: insight.stored,
+  referrer: 'https://howthtechnologyfactory.pro/',
+});
+assert.equal(worksheetPlacement.events[0].parameters.campaign_id, 'HTF-STAGE1');
+assert.equal(worksheetPlacement.events[0].parameters.platform_id, 'bluesky');
+assert.equal(worksheetPlacement.events[0].parameters.utm_content, 'stage1-bsky-01');
+assert.equal(worksheetPlacement.events[0].parameters.post_id, 'home-storefront-worksheet-01');
+
+const newOnsiteCampaign = runPage('/insights/storefront-promotion-check.html', {
+  search: '?htf_campaign=worksheet-challenge&htf_post=worksheet-challenge-example',
+  prior: insight.stored,
+  referrer: 'https://howthtechnologyfactory.pro/',
+});
+assert.equal(newOnsiteCampaign.events[0].parameters.campaign_id, 'worksheet-challenge');
+assert.equal(newOnsiteCampaign.events[0].parameters.utm_source, undefined);
+
+const externalPlacement = runPage('/insights/storefront-promotion-check.html', {
+  search: '?htf_post=external-worksheet-share',
+  prior: insight.stored,
+  referrer: 'https://howthtechnology.hashnode.dev/',
+});
+assert.equal(externalPlacement.events[0].parameters.post_id, 'external-worksheet-share');
+assert.equal(externalPlacement.events[0].parameters.campaign_id, undefined);
+
 const apifyReturn = runPage('/products/pdf-toolkit.html', {
   search: '',
   prior: insight.stored,

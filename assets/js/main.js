@@ -31,10 +31,9 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    // Keep an untagged internal navigation in its current campaign. A new
-    // source, campaign or placement starts with its own attribution.
-    const hasNewAttribution = (params, previous) => ATTRIBUTION_KEYS.some((key) => {
-        if (key === 'htf_product') return false;
+    // Same-site placement links can label an action within the active campaign.
+    const hasNewAttribution = (params, previous, sameSiteReferrer = false) => ATTRIBUTION_KEYS.some((key) => {
+        if (key === 'htf_product' || (sameSiteReferrer && key === 'htf_post')) return false;
         const value = attributionValue(params, key);
         return value && value.slice(0, 100) !== previous[key];
     });
@@ -48,9 +47,9 @@ document.addEventListener('DOMContentLoaded', () => {
             stored = {};
         }
 
-        const externalReferrer = document.referrer &&
-            new URL(document.referrer).origin !== window.location.origin;
-        const resetAttribution = externalReferrer || hasNewAttribution(current, stored);
+        const referrerOrigin = document.referrer && new URL(document.referrer).origin;
+        const sameSiteReferrer = referrerOrigin === window.location.origin;
+        const resetAttribution = (referrerOrigin && !sameSiteReferrer) || hasNewAttribution(current, stored, sameSiteReferrer);
         if (resetAttribution) stored = {};
 
         const attribution = {};
