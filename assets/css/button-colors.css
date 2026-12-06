@@ -116,3 +116,34 @@ a.purchase-link:hover {
 .purchase-cta__hero {
     margin-block: 1rem;
 }
+
+a.purchase-status-link.product-release-status.status-live {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    margin: 1rem 0;
+    padding: .45rem .75rem;
+    border: 1px solid #000 !important;
+    border-radius: 999px;
+    background: #000 !important;
+    color: #fff !important;
+    font-size: .78rem;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+a.purchase-status-link:hover {
+    text-decoration: underline;
+    text-underline-offset: .15em;
+}
+
+.home-card-details-link::after {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    content: "";
+}

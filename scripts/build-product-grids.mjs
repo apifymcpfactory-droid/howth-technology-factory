@@ -18,7 +18,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderFeatured } from './featured-products.mjs';
 import { prepareSearch } from './prepare-search.mjs';
-import { releaseLabel, renderReleaseStatus } from './product-status.mjs';
+import { linkHomepagePurchaseStatus, releaseLabel, releaseStatusMarkup, renderReleaseStatus } from './product-status.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8').replace(/\r\n/g, '\n');
@@ -76,21 +76,22 @@ function productArtwork(p){
 }
 
 // ---------------------------------------------------------------- homepage cards
-function homepageCards(products) {
+function homepageCards(products, platform) {
     return products.map((p, i) => {
         const delay = (i % 3) * 80;
-        return `<a href="products/${p.id}.html" data-aos="fade-up" data-aos-delay="${delay}"
+        const card = `<a href="products/${p.id}.html" data-aos="fade-up" data-aos-delay="${delay}"
    class="frame-hover group relative flex flex-col gap-5 rounded-2xl border border-borderc bg-surface p-7 hover:bg-surface2">
     <div class="tool-card-art">${productArtwork(p)}</div>
     <div class="flex-1">
         <h3 class="font-display font-semibold text-lg text-text mb-1.5">${esc(p.name)}</h3>
         <p class="text-sm text-muted leading-relaxed">${esc(p.summary)}</p>
-        ${renderReleaseStatus(p)}
+        ${renderReleaseStatus(p, { link: false })}
     </div>
     <div class="flex items-center gap-1.5 text-sm font-medium text-gold opacity-0 group-hover:opacity-100 transition-opacity">
         Learn more <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
     </div>
 </a>`;
+        return linkHomepagePurchaseStatus(card, p, platform);
     }).join('\n');
 }
 
@@ -170,13 +171,13 @@ function groupedCards(renderCards, cataloguePage = false) {
         <h3 id="platform-${platform}" class="flex items-center gap-3 font-display text-2xl">${icon ? `<img src="/assets/platform-icons/${icon}" width="32" height="32" style="background:#fff;border-radius:6px;padding:4px;object-fit:contain" alt="">` : ''}${esc(name)}</h3>${publisherLink ? `\n        ${publisherLink}` : ''}
     </div>
     <div class="grid ${grid} gap-5">
-${renderCards(products)}
+${renderCards(products, platform)}
     </div>
 </section>`;
     }).filter(Boolean).join('\n');
 }
 
-function indexCards(products) {
+function indexCards(products, platform) {
     const rank = (product) => product.marketplace_publication || product.release_status === 'live' ? 0
         : product.release_status === 'developed_not_submitted' ? 1
         : product.release_status === 'submitted_for_review' ? 2 : 3;
@@ -185,7 +186,7 @@ function indexCards(products) {
         const href = esc(new URL(p.url).pathname);
         const filterStatus = p.marketplace_publication && p.release_status !== 'live' ? 'published' : p.release_status;
         return `                        <article class="catalogue-card frame-hover bg-surface border border-borderc rounded-2xl p-6" data-product-card data-product-id="${esc(p.id)}" data-status="${esc(filterStatus)}" data-problems="${esc(p.problems.join(' '))}" data-buyers="${esc(p.buyers.join(' '))}" data-types="${esc(p.types.join(' '))}" data-access="${esc(p.access.join(' '))}" data-ai="${p.ai_agent_compatible ? 'yes' : 'no'}" data-search="${esc(searchTerms(p))}">
-                            <a class="tool-card-art" href="${href}" aria-label="Explore ${esc(p.name)}">${productArtwork(p)}</a><p class="text-xs text-gold uppercase tracking-wider">${esc(eyebrow)}</p><h3 class="font-display text-xl mt-2"><a class="hover:text-gold" href="${href}">${esc(p.name)}</a></h3><p class="text-muted text-sm mt-3">${esc(p.summary)}</p>${renderReleaseStatus(p)}<p class="text-xs text-faint mt-5">${esc(p.access.map((id) => accessLabel[id]).join(' · '))}</p>
+                            <a class="tool-card-art" href="${href}" aria-label="Explore ${esc(p.name)}">${productArtwork(p)}</a><p class="text-xs text-gold uppercase tracking-wider">${esc(eyebrow)}</p><h3 class="font-display text-xl mt-2"><a class="hover:text-gold" href="${href}">${esc(p.name)}</a></h3><p class="text-muted text-sm mt-3">${esc(p.summary)}</p>${renderReleaseStatus(p, { platform })}<p class="text-xs text-faint mt-5">${esc(p.access.map((id) => accessLabel[id]).join(' · '))}</p>
                         </article>`;
     }).join('\n');
 }
@@ -257,7 +258,7 @@ const outputs = [];
 for (const product of catalogue.products) {
     const file = new URL(product.url).pathname.slice(1);
     let html = read(file);
-    html = html.replace(/<p\b[^>]*data-release-status="[^"]*"[^>]*>[\s\S]*?<\/p>/g, '');
+    html = html.replace(releaseStatusMarkup, '');
     if (!/<h1\b[\s\S]*?<\/h1>/.test(html)) throw Error(`${file}: missing product heading`);
     html = html.replace(/(<h1\b[\s\S]*?<\/h1>)/, (_, heading) => heading + renderReleaseStatus(product));
     html = html.replace(/(<dt>Status<\/dt>\s*<dd>)[\s\S]*?(<\/dd>)/g, (_, open, close) => open + releaseLabel(product) + close);
