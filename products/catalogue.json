@@ -3720,6 +3720,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "release-feedback-evidence",
+      "name": "Release Feedback Evidence",
+      "url": "https://howthtechnologyfactory.pro/products/release-feedback-evidence.html",
+      "image": "/assets/release-feedback-evidence/01-release.png",
+      "imageAlt": "Release-feedback report showing the same fix list across two real studio QA builds",
+      "summary": "Compare two releases against specific issues and fixes. See which phrases appear in the supplied feedback, with counts and evidence IDs.",
+      "problems": [
+        "api-release-testing"
+      ],
+      "buyers": [
+        "developers-ai"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/release-feedback-evidence"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
