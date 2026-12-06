@@ -132,6 +132,7 @@
                         class="w-full rounded-xl border border-borderc bg-surface2 px-4 py-3 text-text placeholder:text-faint focus:outline-none focus:ring-2 focus:ring-gold/40 focus:border-gold/40 transition-all resize-none"
                         placeholder="How can we help?"></textarea>
                     <p id="storefront-enquiry-guide" hidden class="mt-2 text-sm text-muted">Tell us how many storefronts you check, how often you compare them, and how you match variants. Leave out client names, order data and login details.</p>
+                    <p id="domain-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many domains you manage, how often you need a review, and what the handoff should show. Leave out client names, domain lists and login details.</p>
                 </div>
                 <div class="flex items-start gap-3">
                     <input id="consent" name="consent" type="checkbox" required
@@ -190,30 +191,31 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
       const enquiryTopics = new Map([
-        ['storefront-catalog-review', 'Storefront Catalog Review'],
-        ['sheet-keyed-reconciliation', 'Google Sheets Keyed Reconciliation'],
+        ['storefront-catalog-review', {
+          subject: 'HTF product enquiry: Storefront Catalog Review',
+          guide: 'storefront-enquiry-guide',
+          prompts: ['Number of storefronts:', 'How often we check:', 'How we match variants:', '', 'Please leave out client names, order data and login details.'],
+        }],
+        ['sheet-keyed-reconciliation', { subject: 'HTF product enquiry: Google Sheets Keyed Reconciliation' }],
+        ['domain-health-audit', {
+          subject: 'HTF Domain Health portfolio enquiry',
+          guide: 'domain-enquiry-guide',
+          prompts: ['Approximate number of domains:', 'How often we need a review:', 'What the handoff should show:', '', 'Please leave out client names, domain lists and login details.'],
+        }],
       ]);
       const enquiryProduct = new URLSearchParams(location.search).get('htf_enquiry');
-      const enquiryTopic = enquiryTopics.get(enquiryProduct);
-      if (enquiryTopic) {
+      const enquiry = enquiryTopics.get(enquiryProduct);
+      if (enquiry) {
         const form = document.querySelector('[data-contact-form]');
-        const subject = 'HTF product enquiry: ' + enquiryTopic;
-        const isStorefrontEnquiry = enquiryProduct === 'storefront-catalog-review';
+        const subject = enquiry.subject;
         form.dataset.enquiryProduct = enquiryProduct;
 
         let body = '';
-        if (isStorefrontEnquiry) {
+        if (enquiry.guide) {
           form.querySelector('[name="_subject"]').value = subject;
-          document.getElementById('storefront-enquiry-guide').hidden = false;
-          const message = document.getElementById('message');
-          message.setAttribute('aria-describedby', 'storefront-enquiry-guide');
-          body = '&body=' + encodeURIComponent([
-            'Number of storefronts:',
-            'How often we check:',
-            'How we match variants:',
-            '',
-            'Please leave out client names, order data and login details.',
-          ].join('\n'));
+          document.getElementById(enquiry.guide).hidden = false;
+          document.getElementById('message').setAttribute('aria-describedby', enquiry.guide);
+          body = '&body=' + encodeURIComponent(enquiry.prompts.join('\n'));
         }
 
         document.querySelectorAll('[data-enquiry-email]').forEach((link) => {
