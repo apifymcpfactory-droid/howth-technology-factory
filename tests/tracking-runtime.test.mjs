@@ -44,6 +44,15 @@ function runPage(pathname, {
     textContent: 'Try browser demo',
   };
   const location = new URL(pathname + search, 'https://howthtechnologyfactory.pro');
+  let playVideo;
+  const video = {
+    dataset: { productVideo: 'creative-cut-comparison' },
+    addEventListener(name, callback, options) {
+      assert.equal(name, 'playing');
+      assert.equal(options.once, true);
+      playVideo = callback;
+    },
+  };
   const document = {
     currentScript: { hasAttribute: (name) => analyticsOnly && name === 'data-analytics-only' },
     addEventListener(name, callback) {
@@ -52,7 +61,10 @@ function runPage(pathname, {
       listeners.set(name, callbacks);
     },
     querySelector() { return null; },
-    querySelectorAll(selector) { return selector === 'a[href]' ? [ownedLink] : []; },
+    querySelectorAll(selector) {
+      if (selector === 'a[href]') return [ownedLink];
+      return selector === 'video[data-product-video]' && pathname.includes('creative-cut-comparison') ? [video] : [];
+    },
   };
   const window = {
     location,
@@ -84,7 +96,7 @@ function runPage(pathname, {
     callback({ target: { closest: () => demoLink } });
     callback({ target: { closest: () => supportLink } });
   }
-  return { events, ownedLink, shopfrontLink, reviewLink, stored: JSON.parse(store.get('htf_campaign_attribution')) };
+  return { events, ownedLink, shopfrontLink, reviewLink, playVideo, stored: JSON.parse(store.get('htf_campaign_attribution')) };
 }
 
 const insight = runPage('/insights/pdf-automation-boundaries.html');
@@ -146,5 +158,12 @@ assert.equal(continuation.events[0].parameters.campaign_id, 'HTF-STAGE1');
 
 const newLink = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=email&utm_campaign=december&utm_content=reply-02';
 assert.equal(runPage('/insights/', { ownedUrl: newLink }).ownedLink.href, newLink);
+
+const walkthrough = runPage('/products/creative-cut-comparison.html');
+assert.equal(walkthrough.events.some(({ eventName }) => eventName === 'product_video_start'), false);
+walkthrough.playVideo();
+const videoStarts = walkthrough.events.filter(({ eventName }) => eventName === 'product_video_start');
+assert.equal(videoStarts.length, 1);
+assert.equal(videoStarts[0].parameters.product_id, 'creative-cut-comparison');
 
 console.log('tracking runtime tests passed');

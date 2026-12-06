@@ -105,6 +105,15 @@ document.addEventListener('DOMContentLoaded', () => {
         sendEvent('product_view', pageParameters);
     }
 
+    document.querySelectorAll('video[data-product-video]').forEach((video) => {
+        video.addEventListener('playing', () => {
+            sendEvent('product_video_start', {
+                ...pageParameters,
+                product_id: video.dataset.productVideo,
+            });
+        }, { once: true });
+    });
+
     // Delegated measurement keeps future shopfronts covered when their product
     // links declare data-shopfront="<stable-name>". No hostname allow-list is used.
     document.addEventListener('click', (event) => {
