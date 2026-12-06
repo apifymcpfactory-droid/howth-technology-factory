@@ -374,7 +374,7 @@
 <p>For a publisher refreshing Greenhouse, Lever and Ashby boards together, try this fictional three-board input. One Greenhouse listing updates and another stays because the export was capped. The Ashby listing stays while its source is unavailable. The old Lever listing can be removed after the same-scope source returns a successful empty result.</p>
 <p><a href="/assets/career-board-feed/partial-refresh-example.json" data-workflow-resource="json" data-campaign-id="HTF-20261206-CAREER-FEED-001" data-post-id="insights-career-feed-replay-json" download>Download the fictional import replay JSON</a>. Download the <a href="/assets/career-board-feed/reconcile.mjs" download>JavaScript example</a> and pass the previous rows, incoming rows and manifest to its <code>reconcile</code> function. Expect three retained rows. The example rejects an incomplete import. You can run the replay locally without an Apify account.</p>
 <section class="insight-flow" aria-label="Job-feed replay">
-  <p>Run the fictional replay here. You can also try an incomplete import to see how the example handles it.</p>
+  <p>The replay shows the next snapshot and a separate list of records the importer can safely remove from its current view. Generate that list only after validating the same-scope refresh. Try the incomplete import below to see why it produces neither a replacement snapshot nor a removal list.</p>
   <div class="insight-buy">
     <button class="insight-button" type="button" data-career-feed-replay disabled>Replay the refresh</button>
     <button class="insight-button" type="button" data-career-feed-incomplete disabled>Try an incomplete import</button>

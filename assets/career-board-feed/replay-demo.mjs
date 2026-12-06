@@ -8,16 +8,26 @@ function countReplay(eventName) {
     if (typeof window.gtag === 'function') window.gtag('event', eventName);
 }
 
-function showRows(rows) {
+function showReplay(previous, rows) {
     const summary = document.createElement('p');
-    summary.textContent = rows.length + ' records in the next snapshot. The complete-empty board has no retained record.';
+    summary.textContent = rows.length + ' records in the next snapshot.';
     const list = document.createElement('ul');
     for (const row of rows) {
         const item = document.createElement('li');
         item.textContent = row.title + ' (' + row.provider + ')';
         list.append(item);
     }
-    result.replaceChildren(summary, list);
+    const nextKeys = new Set(rows.map(row => row.sourceKey));
+    const removed = previous.filter(row => !nextKeys.has(row.sourceKey));
+    const removalSummary = document.createElement('p');
+    removalSummary.textContent = removed.length + ' records removed from the current view.';
+    const removalList = document.createElement('ul');
+    for (const row of removed) {
+        const item = document.createElement('li');
+        item.textContent = row.title + ' (' + row.provider + ')';
+        removalList.append(item);
+    }
+    result.replaceChildren(summary, list, removalSummary, removalList);
 }
 
 async function setup() {
@@ -28,7 +38,7 @@ async function setup() {
 
         replayButton.addEventListener('click', () => {
             try {
-                showRows(reconcile(previous, incoming, manifest));
+                showReplay(previous, reconcile(previous, incoming, manifest));
                 countReplay('career_feed_replay');
             } catch {
                 result.textContent = 'The replay could not run. You can still download the example above.';
