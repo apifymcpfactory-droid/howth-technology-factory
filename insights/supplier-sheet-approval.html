@@ -130,6 +130,12 @@
 <a class="insight-button" href="/products/sheet-keyed-reconciliation.html" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="insights-sheet-approval-product">See the Sheets preview and workflow</a>
 <a class="insight-store" href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="insights-sheet-approval-apify" data-shopfront="apify">See Google Sheets Keyed Reconciliation pricing on Apify</a>
 </div>
+<h2 id="agent-sample">Evaluate the sample with an agent</h2>
+<ol>
+  <li>Start with the <a href="/assets/sheet-keyed-reconciliation/sample-changes.csv">published CSV</a>. It contains four proposed changes and can be read without an Apify account, a workbook or a paid run.</li>
+  <li>Use the exact Actor name <code>apifmcpfactory/sheet-keyed-reconciliation</code> (ID <code>wFrw1WwgGueFvauhe</code>). In an Apify-connected client, inspect the <a href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/input-schema">input schema</a> and <a href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/pricing">current price</a>. Prepare <code>{"mode":"sample"}</code> and get approval for the charge before starting a run.</li>
+  <li>After a successful run, use its <code>defaultKeyValueStoreId</code> to read <code>OUTPUT</code> or <code>CHANGES.csv</code> from the key-value store. The fictional sample leaves the default dataset empty. A live workbook trial requires separate access and an approved preview before any write.</li>
+</ol>
 <div class="insight-related"><a href="https://howthtechnology.hashnode.dev/test-a-spreadsheet-preview-with-a-zero-a-missing-value-and-a-leading-zero" rel="noopener">Read the Hashnode preview test</a><a href="/insights/#catalogue">More catalogue and spreadsheet notes</a><a href="/products/storefront-catalog-review.html">Review published storefront prices and stock separately</a></div>
 </article>
 </main>
