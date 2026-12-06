@@ -84,10 +84,29 @@ assert.doesNotMatch(js, /hostname === ['"]apify\.com/);
 assert.doesNotMatch(js, /hostname === ['"]mcpize\.com/);
 assert.doesNotMatch(js, /youtube_outbound_click/);
 
+const liveCatalogue = JSON.parse(fs.readFileSync(path.join(root, 'products', 'catalogue.json'), 'utf8'))
+  .products.filter((product) => product.release_status === 'live');
+for (const product of liveCatalogue) {
+  const page = path.join(root, new URL(product.url).pathname.slice(1));
+  const html = fs.readFileSync(page, 'utf8');
+  assert.match(html, /googletagmanager\.com\/gtag\/js\?id=G-L6Z8NX31VS["']/,
+    `${product.id} is missing the studio Google tag`);
+  assert.match(html, /gtag\(\s*['"]config['"]\s*,\s*['"]G-L6Z8NX31VS['"]/,
+    `${product.id} is missing Google tag configuration`);
+  assert.match(html, /<script\b[^>]*\bsrc=["'][^"']*assets\/js\/main\.js["']/,
+    `${product.id} is missing the shared marketplace tracking script`);
+}
+
 for (const file of fs.readdirSync(path.join(root, 'products')).filter((name) => name.endsWith('.html'))) {
   const html = fs.readFileSync(path.join(root, 'products', file), 'utf8');
   for (const match of html.matchAll(/<a\b[^>]*href=["']https:\/\/(?:apify\.com\/apifmcpfactory\/|mcpize\.com\/mcp\/)[^"']+["'][^>]*>/gi)) {
     assert.match(match[0], /data-(?:shopfront|review-source|marketplace-support)=["'][a-z0-9_-]+["']/i, `${file} has an undeclared Apify or MCPize link`);
+    if (/href=["']https:\/\/apify\.com\/apifmcpfactory\/[a-z0-9-]+\/issues(?:[?#][^"']*)?["']/i.test(match[0])) {
+      assert.match(match[0], /data-marketplace-support=["']apify["']/i,
+        `${file} has an Apify issue link without support tracking`);
+      assert.doesNotMatch(match[0], /data-shopfront=/i,
+        `${file} counts an Apify support link as a marketplace visit`);
+    }
   }
 }
 
