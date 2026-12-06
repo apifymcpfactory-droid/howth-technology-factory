@@ -2,7 +2,7 @@
   "version": 1,
   "publisher": "Howth Technology Factory",
   "currency": "USD",
-  "scope": "Four published Apify offers with public evaluation examples.",
+  "scope": "Selected published Apify offers with public evaluation examples.",
   "workflow": [
     "Match the task and read the public example.",
     "Open pricingUrl and confirm the current account terms and maximum charge.",
@@ -79,6 +79,24 @@
         "url": "https://howthtechnologyfactory.pro/assets/employer-job-change-monitor/05-difference.png",
         "mediaType": "image/png",
         "description": "Saved comparison report shown in the public guide."
+      }
+    },
+    {
+      "actor": "apifmcpfactory/creative-cut-comparison",
+      "actorId": "eyqMTGDibLdxtefIV",
+      "buyerTask": "Compare opening, timing, pacing and supplied captions across two authorised MP4 drafts against the same edit brief.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/creative-cut-comparison.html#sample-walkthrough",
+      "buyUrl": "https://apify.com/apifmcpfactory/creative-cut-comparison",
+      "pricingUrl": "https://apify.com/apifmcpfactory/creative-cut-comparison/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/eyqMTGDibLdxtefIV",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/creative-cut-comparison",
+      "billingUnit": "A completed side-by-side comparison of two supplied draft MP4s, with HTML, CSV and JSON.",
+      "evaluationNote": "Watch the saved walkthrough before choosing a run. Use two draft videos you have permission to process and check your account rate and maximum charge before authorising execution. The walkthrough is a saved demonstration.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/creative-cut-comparison/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/creative-cut-comparison/creative-cut-comparison-walkthrough.mp4",
+        "mediaType": "video/mp4",
+        "description": "Studio walkthrough showing a hosted comparison of two fictional draft cuts."
       }
     }
   ],

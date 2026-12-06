@@ -113,7 +113,7 @@
 
 ## Insights
 
-- [Apify buyer offers (JSON)](https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json): Match four workflow examples to the exact Actor, pricing source and MCP connection.
+- [Apify buyer offers (JSON)](https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json): Match worked examples to the exact Actor, pricing source and MCP connection.
 
 - [Software workflow Insights](https://howthtechnologyfactory.pro/insights/): Original guides, rewritten publishing notes and links to the relevant products and marketplaces.
 - [PDF delivery and automation](https://howthtechnologyfactory.pro/insights/#pdf): Document handoffs, page ranges, retries and output verification.
