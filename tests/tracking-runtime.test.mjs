@@ -15,6 +15,7 @@ function runPage(pathname, {
   prior = {},
   referrer = '',
   ownedUrl = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html',
+  resourceUrl,
 } = {}) {
   const listeners = new Map();
   const events = [];
@@ -97,6 +98,12 @@ function runPage(pathname, {
     callback({ target: { closest: () => reviewLink } });
     callback({ target: { closest: () => demoLink } });
     callback({ target: { closest: () => supportLink } });
+    if (resourceUrl) {
+      callback({ target: { closest: () => ({
+        href: resourceUrl,
+        dataset: { workflowResource: 'json', campaignId: 'career-replay', postId: 'replay-json' },
+      }) } });
+    }
   }
   return { events, ownedLink, shopfrontLink, reviewLink, playVideo, stored: JSON.parse(store.get('htf_campaign_attribution')) };
 }
@@ -193,6 +200,18 @@ assert.deepEqual(apifyReturn.stored, {});
 
 const newLink = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=email&utm_campaign=december&utm_content=reply-02';
 assert.equal(runPage('/insights/', { ownedUrl: newLink }).ownedLink.href, newLink);
+
+const replayUrl = 'https://howthtechnologyfactory.pro/assets/career-board-feed/partial-refresh-example.json';
+const replay = runPage('/insights/', { resourceUrl: replayUrl }).events
+  .filter(({ eventName }) => eventName === 'workflow_resource_click');
+assert.equal(replay.length, 1);
+assert.equal(replay[0].parameters.link_url, replayUrl);
+assert.equal(replay[0].parameters.campaign_id, 'career-replay');
+assert.equal(replay[0].parameters.post_id, 'replay-json');
+for (const resourceUrl of [replayUrl.replace('.json', '.csv'), 'https://outside.example/replay.json']) {
+  assert.equal(runPage('/insights/', { resourceUrl }).events
+    .some(({ eventName }) => eventName === 'workflow_resource_click'), false);
+}
 
 const walkthrough = runPage('/products/creative-cut-comparison.html');
 assert.equal(walkthrough.events.some(({ eventName }) => eventName === 'product_video_start'), false);

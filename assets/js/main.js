@@ -164,6 +164,12 @@ document.addEventListener('DOMContentLoaded', () => {
             post_id: link.dataset.postId || link.dataset.contentId || eventAttribution.post_id,
         };
 
+        // Enhanced Measurement covers CSV downloads but omits JSON links.
+        if (link.dataset.workflowResource && url.origin === window.location.origin && url.pathname.endsWith('.json')) {
+            sendEvent('workflow_resource_click', { ...common, link_url: link.href });
+            return;
+        }
+
         const supportProvider = link.dataset.marketplaceSupport;
         if (supportProvider && url.origin !== window.location.origin) {
             sendEvent('marketplace_support_click', {
