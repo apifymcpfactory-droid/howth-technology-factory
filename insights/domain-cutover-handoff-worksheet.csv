@@ -1,0 +1,6 @@
+example_only,change_id,hostname,check,intent,baseline,expected,observed,observation_utc,observation_source,decision,next_owner,next_action
+yes,EXAMPLE-001,shop.example,Website DNS,Change,A 192.0.2.10,A 192.0.2.20,A 192.0.2.20,2026-01-15T10:10:00Z,Fictional authoritative answer,Reviewed,Web lead,Record the approved destination.
+yes,EXAMPLE-001,shop.example,HTTPS,Verify,Valid for shop.example,Valid for shop.example,Valid for shop.example,2026-01-15T10:12:00Z,Fictional browser check,Reviewed,Web lead,Record certificate validity and the client test separately.
+yes,EXAMPLE-001,shop.example,MX,Keep,10 mail.provider.example,10 mail.provider.example,10 mail.provider.example,2026-01-15T10:14:00Z,Fictional authoritative answer,Reviewed,Mail lead,Record DNS continuity. Run a separately authorised delivery check if required.
+yes,EXAMPLE-001,_dmarc.shop.example,DMARC,Keep,v=DMARC1; p=none,v=DMARC1; p=none,v=DMARC1; p=reject,2026-01-15T10:15:00Z,Fictional authoritative answer,Unexpected change,Mail lead,Confirm whether a mail policy change was separately approved before sign-off.
+yes,EXAMPLE-001,selector1._domainkey.shop.example,DKIM,Verify,Published key at the agreed selector,Published key at the agreed selector,,2026-01-15T10:17:00Z,Fictional lookup timeout,Recheck,Mail lead,Confirm the configured selector and recheck the record.
