@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Give an Unreal teammate the build, starting state and ordered steps they need to reproduce a reported problem and verify the next candidate.">
+  <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/reprocase-unreal-report.html">
+  <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
+  <title>Write a bug report an Unreal teammate can replay | HTF Agentic</title>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="HTF Agentic">
+  <meta property="og:title" content="Write a bug report an Unreal teammate can replay">
+  <meta property="og:description" content="Give an Unreal teammate the build, starting state and ordered steps they need to reproduce a reported problem and verify the next candidate.">
+  <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/reprocase-unreal-report.html">
+  <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Write a bug report an Unreal teammate can replay",
+  "description": "Give an Unreal teammate the build, starting state and ordered steps they need to reproduce a reported problem and verify the next candidate.",
+  "datePublished": "2026-12-06",
+  "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/reprocase-unreal-report.html",
+  "author": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "isPartOf": {
+    "@id": "https://howthtechnologyfactory.pro/insights/#collection"
+  }
+}</script>
+</head>
+<body>
+<a class="skip-to-content" href="#main">Skip to content</a>
+<div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>HTF Agentic</strong></a><nav aria-label="Main"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="kicker">Insights / Unreal development</p>
+    <h1>Write a bug report an Unreal teammate can replay</h1>
+    <p class="intro">Give an Unreal teammate the build, starting state and ordered steps they need to reproduce a reported problem and verify the next candidate.</p>
+  </div></div>
+  <div class="wrap layout">
+    <article class="prose flow">
+<p>“The door gets stuck sometimes” is a fair first observation. It is also a difficult report to hand to somebody who was not there. They may open a different map, start from a different save, press the interaction key once and see the door open. They have learned something about their session. The original observation is still waiting for a useful second attempt.</p>
+<p>Keep the first report short, but carry the details that let another person reach the same situation. Give them the build, the starting state, the actions in order and the thing to look for. If the behaviour is intermittent, write down how the attempt ended and which conditions were shared across attempts. The next tester can then tell whether they reached the right moment before deciding what the result means.</p>
+<figure class="insight-flow"><img src="/assets/insights/unreal-bug-replay.svg" width="1040" height="512" alt="Hand over a bug someone can replay. Start. Identify the build, map and starting state. Try. Record the inputs in order and the expected outcome. Observe. Keep the actual result and any missing evidence. Verify. Repeat on the fixed candidate against the same setup." style="display:block;width:100%;height:auto"><figcaption>Match each observed result to the build and sequence that produced it.</figcaption></figure>
+<h2 id="define-a-starting-point-someone-else-can-reach">Define a starting point someone else can reach</h2>
+<p>Begin with the exact build identifier or source revision. If the issue appeared in a packaged build, give its package ID and the target it was made for. If it appeared in an editor session, say which map was open and how play started. A developer can reproduce the act of pressing a key in many places. They need enough context to press it in the situation that produced the observation.</p>
+<p>Record a starting save, fixture or set of in-game conditions if they matter. For a door, the relevant scope might be a checkpoint, the key in the inventory and a companion standing nearby. A colleague should be able to recognise those conditions before they try the steps. If the starting save is proprietary or contains player data, make a studio-owned reproduction fixture where possible and share it through the team’s usual channel. Keep the report precise about which fixture it uses.</p>
+<p>The version alone rarely explains how the tester got there. Write down any preparation that would be easy to skip. If the first attempt took place after returning from a menu, include that menu action. If the next attempt starts after a fresh launch, keep the difference visible. Those two conditions may produce different results even when everything at the door looks the same.</p>
+<h2 id="put-the-observation-at-the-end-of-the-steps">Put the observation at the end of the steps</h2>
+<p>A useful ordered sequence has a clear point of comparison. Imagine an internal Unreal walkthrough where a storehouse key is recovered from a chest. The tester returns to the storehouse, unlocks the door, opens the pause menu and resumes, then tries to walk through. The expected outcome is that the opening stays clear after resuming. In the observed attempt, the door appears open but movement stops at the threshold. Give the next tester that visible or audible outcome so they know which behaviour to record.</p>
+<p>The cause can wait. “The collision state was never cleared” is a plausible engineering hypothesis. The visible event is the player being stopped at the threshold while the door looks open. Record a timestamp or a short clip reference if it makes the observation easier to find. If somebody later confirms a collision-state problem, attach the evidence for that finding to the engineering work. The original report should still make sense if the cause turns out to be elsewhere.</p>
+<p>Remove irrelevant actions when you can do so without losing the observation. Test the shorter sequence before substituting it for the first report. If removing the pause-menu action also removes the issue, keep it in the reproduction and note that the simpler sequence was tried. A failed simplification can help the next person narrow down the setup.</p>
+<h2 id="record-intermittent-results-without-guessing">Record intermittent results without guessing</h2>
+<p>Suppose the first report contains three illustrative attempts. One fresh session opens the door normally. A second with the pause-menu sequence shows the blocked threshold. A third with the same sequence opens normally. Write down that small history and label which steps and build were used for each. The report can still be useful even when there is no reliable on-demand reproduction.</p>
+<p>Keep a few conditions stable while you vary one part of the attempt. Use the same build and starting save to compare a run with the pause menu and one without it. Record the result in both cases. If another teammate tests on a different package or starts with a different save, give their attempt its own row. You can compare those observations, but each row should be traceable to the conditions under which it was made.</p>
+<p>Give a prevented attempt a clear state. A tester may be unable to reach the chest after a different issue, or the referenced fixture may be missing. Record where they got and what they need to continue. That result tells the report owner what to supply. Treat it differently from an attempt that reached the threshold and passed. When somebody later looks at a series of checks, they should be able to count how many actually tried the condition in question.</p>
+<h2 id="check-the-evidence-you-are-handing-over">Check the evidence you are handing over</h2>
+<p>A screenshot is useful if it shows the state being described. An image of an open door, by itself, cannot show that movement stopped. A short clip with a clear starting point or a note about the input and camera state may be more helpful. Use the smallest evidence that lets the tester find the relevant moment. Give an attachment a descriptive name and link it to the attempt where it was captured.</p>
+<p>Open the export as the recipient would. Confirm it includes the build and fixture identifiers, and that any links resolve from the environment the recipient uses. A path into a developer’s machine may be valuable in a local report but useless to a teammate who cannot reach it. If you have to rewrite the path for the handoff, check that the referenced asset really is the same one.</p>
+<p>Review the attachment as well as the report. An editor screenshot may include internal project paths or unrelated panels. A log or replay can contain identifiers from outside the issue. Choose an authorised copy that keeps the evidence needed to reproduce the bug. Record where the complete original is stored for the people who need it. Preserve it when preparing a shorter copy for a wider group, so the sequence described in the report remains traceable.</p>
+<h2 id="use-the-report-again-when-the-fix-is-ready">Use the report again when the fix is ready</h2>
+<p>When a candidate fix arrives, run the original conditions first. Record the new build and whether the same outcome appeared. Then use a short neighbouring check if it helps. With the door example, confirm that you can still unlock it from the normal route, still pause and resume, and still walk across the threshold. A fix can affect the player’s route even when the original symptom is gone.</p>
+<p>Keep the original report with the result from the repaired candidate. If the earlier observation was intermittent, record how many attempts you made and under what conditions. A handful of passed repetitions provides a bounded result. The next owner should be able to see the actual check rather than a general claim that the issue can never return.</p>
+<p>Then try a small review with a teammate who has not heard the story. Give them the report and ask them to identify the build, load the starting state and tell you which outcome to look for. If they can do that without you talking them through the setup, the handoff is already more useful. Ask what piece of evidence they would add if they were the person investigating.</p>
+<h2 id="keep-a-trail-when-the-issue-changes-shape">Keep a trail when the issue changes shape</h2>
+<p>Reports sometimes accumulate several similar symptoms. A teammate may follow the sequence and see the animation fail to play, even though the original report was about movement through an open door. Keep the new observation and the attempt that produced it. Give the team room to decide whether it belongs under the same issue. The shared starting state makes comparison possible without assuming the two outcomes have the same cause.</p>
+<p>Write down what would make a later observation genuinely comparable. Perhaps both attempts need the same checkpoint and pause-menu sequence. Perhaps the original symptom was specific to one input device and the new attempt used a different one. The next tester should be able to see that difference before comparing the outcomes. Once the issue is resolved, that trail gives the team a practical starting point if somebody reports a similar problem on a later build.</p>
+<p>When handing the issue back to QA, put the candidate and the check to run at the top. Leave the longer explanation underneath for the person who needs to examine the history. That gives the tester an immediate action while keeping the reasoning and the original evidence available.</p>
+<p>At HTF Agentic we build <a href="https://howthtechnologyfactory.pro/products/reprocase-unreal.html">ReproCase for Unreal bug-report evidence</a>. The available Fab release targets Unreal Engine 5.8 on Windows in the Win64 Editor. It supports recording reproduction details, checking report completeness, comparing a retained recovery copy and exporting versioned JSON or readable Markdown for engineering review. You can use the same report structure with a shared document or an issue tracker. For release evidence around an entire candidate, use the <a href="https://howthtechnologyfactory.pro/insights/unreal-release-evidence.html">Unreal build handoff guide</a> to keep package checks and open findings together.</p>
+</article>
+    <aside class="aside" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="navlist"><li><a href="#define-a-starting-point-someone-else-can-reach">Define a starting point someone else can reach</a></li><li><a href="#put-the-observation-at-the-end-of-the-steps">Put the observation at the end of the steps</a></li><li><a href="#record-intermittent-results-without-guessing">Record intermittent results without guessing</a></li><li><a href="#check-the-evidence-you-are-handing-over">Check the evidence you are handing over</a></li><li><a href="#use-the-report-again-when-the-fix-is-ready">Use the report again when the fix is ready</a></li><li><a href="#keep-a-trail-when-the-issue-changes-shape">Keep a trail when the issue changes shape</a></li></ul>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><a href="/insights/">More Insights</a> | HTF Agentic · <a href="https://howthtechnologyfactory.pro/">Howth Technology Factory</a></div></footer>
+</body>
+</html>

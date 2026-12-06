@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="512" viewBox="0 0 1040 512" role="img" aria-labelledby="title description">
+  <title id="title">Keep VIES lookup states distinct</title>
+  <desc id="description">Log one request ID with the submitted value. Record a valid or invalid response, or keep an unavailable check open for review or retry. Preserve every attempt.</desc>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0l7 3.5L0 7z" fill="#222"/></marker></defs>
+  <g font-family="Inter, Segoe UI, sans-serif" fill="#111">
+    <rect x="1" y="1" width="1038" height="510" rx="16" fill="#f7f7f7" stroke="#bdbdbd"/>
+    <text x="35" y="58" font-size="35" font-weight="700">Keep VIES lookup states distinct</text>
+    <rect x="260" y="86" width="520" height="77" rx="12" fill="#fff" stroke="#333"/>
+    <text x="283" y="119" font-size="25" font-weight="700">Log the request</text>
+    <text x="283" y="146" font-size="20">Use one ID for the submitted value and lookup time.</text>
+    <g fill="none" stroke="#222" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M520 163v23H179v20"/><path d="M520 163v43"/><path d="M520 163v23h341v20"/>
+      <path d="M179 322v28h341v30"/><path d="M520 322v58"/><path d="M861 322v28H520v30"/>
+    </g>
+    <rect x="34" y="208" width="290" height="114" rx="12" fill="#fff" stroke="#333"/>
+    <rect x="375" y="208" width="290" height="114" rx="12" fill="#fff" stroke="#333"/>
+    <rect x="716" y="208" width="290" height="114" rx="12" fill="#fff" stroke="#333"/>
+    <text x="54" y="246" font-size="24" font-weight="700">Valid</text>
+    <text x="54" y="276" font-size="20">Save the submitted value</text><text x="54" y="301" font-size="20">and observed result.</text>
+    <text x="395" y="246" font-size="24" font-weight="700">Invalid</text>
+    <text x="395" y="276" font-size="20">Save the response and let</text><text x="395" y="301" font-size="20">a reviewer verify the input.</text>
+    <text x="736" y="246" font-size="24" font-weight="700">Unavailable</text>
+    <text x="736" y="276" font-size="20">Keep the check open</text><text x="736" y="301" font-size="20">for review or retry.</text>
+    <rect x="210" y="382" width="620" height="94" rx="12" fill="#111"/>
+    <text x="235" y="421" font-size="25" font-weight="700" fill="#fff">Handoff</text>
+    <text x="235" y="451" font-size="20" fill="#fff">Keep each attempt with the request it belongs to.</text>
+  </g>
+</svg>
