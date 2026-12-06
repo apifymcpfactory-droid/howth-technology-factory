@@ -20,8 +20,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    // Keep an untagged navigation in its current campaign, but never combine
-    // an explicitly different source, campaign or placement with saved IDs.
+    // Keep an untagged internal navigation in its current campaign. A new
+    // source, campaign or placement starts with its own attribution.
     const hasNewAttribution = (params, previous) => ATTRIBUTION_KEYS.some((key) => {
         if (key === 'htf_product') return false;
         const value = params.get(key);
@@ -37,14 +37,17 @@ document.addEventListener('DOMContentLoaded', () => {
             stored = {};
         }
 
-        if (hasNewAttribution(current, stored)) stored = {};
+        const externalReferrer = document.referrer &&
+            new URL(document.referrer).origin !== window.location.origin;
+        const resetAttribution = externalReferrer || hasNewAttribution(current, stored);
+        if (resetAttribution) stored = {};
 
         const attribution = {};
         for (const key of ATTRIBUTION_KEYS) {
             const value = current.get(key) || stored[key];
             if (value) attribution[key] = value.slice(0, 100);
         }
-        if (Object.keys(attribution).length) {
+        if (resetAttribution || Object.keys(attribution).length) {
             try {
                 window.sessionStorage.setItem(ATTRIBUTION_STORE, JSON.stringify(attribution));
             } catch {

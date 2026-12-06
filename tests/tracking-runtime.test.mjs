@@ -13,6 +13,7 @@ function runPage(pathname, {
   analyticsOnly = false,
   search = blueskyQuery,
   prior = {},
+  referrer = '',
   ownedUrl = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html',
 } = {}) {
   const listeners = new Map();
@@ -54,6 +55,7 @@ function runPage(pathname, {
     },
   };
   const document = {
+    referrer,
     currentScript: { hasAttribute: (name) => analyticsOnly && name === 'data-analytics-only' },
     addEventListener(name, callback) {
       const callbacks = listeners.get(name) || [];
@@ -155,6 +157,22 @@ assert.equal(newCampaign.stored.htf_post, undefined);
 
 const continuation = runPage('/products/pdf-toolkit.html', { search: '', prior: insight.stored });
 assert.equal(continuation.events[0].parameters.campaign_id, 'HTF-STAGE1');
+
+const onsiteNavigation = runPage('/products/pdf-toolkit.html', {
+  search: '',
+  prior: insight.stored,
+  referrer: 'https://howthtechnologyfactory.pro/insights/',
+});
+assert.equal(onsiteNavigation.events[0].parameters.campaign_id, 'HTF-STAGE1');
+
+const apifyReturn = runPage('/products/pdf-toolkit.html', {
+  search: '',
+  prior: insight.stored,
+  referrer: 'https://apify.com/',
+});
+assert.equal(apifyReturn.events[0].parameters.campaign_id, undefined);
+assert.equal(apifyReturn.events[1].parameters.post_id, undefined);
+assert.deepEqual(apifyReturn.stored, {});
 
 const newLink = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=email&utm_campaign=december&utm_content=reply-02';
 assert.equal(runPage('/insights/', { ownedUrl: newLink }).ownedLink.href, newLink);
