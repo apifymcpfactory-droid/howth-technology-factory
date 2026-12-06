@@ -133,6 +133,7 @@
                         placeholder="How can we help?"></textarea>
                     <p id="storefront-enquiry-guide" hidden class="mt-2 text-sm text-muted">Tell us how many storefronts you check, how often you compare them, and how you match variants. Leave out client names, order data and login details.</p>
                     <p id="sheets-enquiry-guide" hidden class="mt-2 text-sm text-muted">Tell us roughly how many rows arrive per batch, how often you update the sheet, and which SKU changes need approval. Leave out client names, workbook links and login details.</p>
+                    <p id="shoppable-video-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share how often you reconcile settled orders, roughly how many rows you review, and which IDs link videos, orders and SKUs. Leave out client names, account details and financial files.</p>
                     <p id="domain-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many domains you manage, how often you need a review, and what the handoff should show. Leave out client names, domain lists and login details.</p>
                 </div>
                 <div class="flex items-start gap-3">
@@ -201,6 +202,11 @@
           subject: 'HTF product enquiry: Google Sheets Keyed Reconciliation',
           guide: 'sheets-enquiry-guide',
           prompts: ['Approximate rows per batch:', 'How often we update the sheet:', 'Which SKU changes need approval:', '', 'Please leave out client names, workbook links and login details.'],
+        }],
+        ['shoppable-video-margin-review', {
+          subject: 'HTF product enquiry: Shoppable Video Margin Review',
+          guide: 'shoppable-video-enquiry-guide',
+          prompts: ['How often we reconcile settled orders:', 'Approximate rows per review:', 'IDs that link videos, orders and SKUs:', '', 'Please leave out client names, account details and financial files.'],
         }],
         ['domain-health-audit', {
           subject: 'HTF Domain Health portfolio enquiry',
