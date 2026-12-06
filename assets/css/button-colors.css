@@ -7,7 +7,7 @@
         .htf-intro__link, .spotlight-button, .spotlight-link, .skip-link, .skip,
         .support-link, .featured-carousel__all, [data-shopfront]),
     :where(a.inline-flex.border:is(.rounded-full, .rounded-lg), .product-routes a,
-        .insight-related a, .insight-buy a, .product-preview .button)) {
+        .insight-navigation a, .insight-related a, .insight-buy a, .product-preview .button)) {
     --button-background: #fff;
     --button-foreground: #000;
     background-color: var(--button-background) !important;
@@ -25,7 +25,7 @@
         .htf-intro__link, .spotlight-button, .spotlight-link, .skip-link, .skip,
         .support-link, .featured-carousel__all, [data-shopfront]),
     :where(a.inline-flex.border:is(.rounded-full, .rounded-lg), .product-routes a,
-        .insight-related a, .insight-buy a, .product-preview .button)) :where(*) {
+        .insight-navigation a, .insight-related a, .insight-buy a, .product-preview .button)) :where(*) {
     color: inherit !important;
 }
 
@@ -47,7 +47,7 @@
         .htf-intro__link, .spotlight-button, .spotlight-link, .skip-link, .skip,
         .support-link, .featured-carousel__all, [data-shopfront]),
     :where(a.inline-flex.border:is(.rounded-full, .rounded-lg), .product-routes a,
-        .insight-related a, .insight-buy a, .product-preview .button)):focus-visible {
+        .insight-navigation a, .insight-related a, .insight-buy a, .product-preview .button)):focus-visible {
     outline: 2px solid #000 !important;
     outline-offset: 2px !important;
     box-shadow: 0 0 0 2px #fff !important;
