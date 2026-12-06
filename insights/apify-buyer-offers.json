@@ -157,6 +157,27 @@
         "mediaType": "text/csv",
         "description": "The saved 53-week Google Trends export for Ireland. The source chart and the reported 28-to-25 comparison are linked from the evaluation page."
       }
+    },
+    {
+      "actor": "apifmcpfactory/legal-entity-identity-review",
+      "actorId": "pwfKggzftvVs04lUe",
+      "buyerTask": "Check a supplied vendor LEI and retain dated registry evidence for human review.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html#public-registry-example",
+      "buyUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review",
+      "pricingUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/pwfKggzftvVs04lUe",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Flegal-entity-identity-review/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.01 for a saved report with at least one conclusive registry result, including a confirmed no-match. Separate storage charges can apply after the run.",
+      "evaluationNote": "Read the public source and input before any run. The schema accepts one to ten checks. Route mismatches, ambiguity and incomplete checks to a human. Obtain approval for the run scope and maximum charge. Do not treat a registry match as vendor approval.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/legal-entity-identity-review/public-gleif-input.json",
+        "mediaType": "application/json",
+        "description": "Example input matching GLEIF itself to its published LEI. This file is input only.",
+        "sourceUrl": "https://api.gleif.org/api/v1/lei-records/506700GE1G29325QX363"
+      }
     }
   ],
   "publisherBrand": "HTF Agentic",
