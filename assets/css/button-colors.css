@@ -3,12 +3,11 @@
     input:is([type="button"], [type="submit"], [type="reset"]),
     [role="button"],
     [role="tab"],
-    a:is(.button, .btn, .cta, .primary, .secondary, .bg-gold, .htf-intro__button,
+    a:is(.button, .btn, .cta, .primary, .secondary, .bg-gold, .htf-intro__button, .insight-button, .purchase-link,
         .htf-intro__link, .spotlight-button, .spotlight-link, .skip-link, .skip,
         .support-link, .featured-carousel__all, [data-shopfront]),
-    a.inline-flex.border:is(.rounded-full, .rounded-lg),
-    .product-routes a,
-    .product-preview .button) {
+    :where(a.inline-flex.border:is(.rounded-full, .rounded-lg), .product-routes a,
+        .insight-related a, .insight-buy a, .product-preview .button)) {
     --button-background: #fff;
     --button-foreground: #000;
     background-color: var(--button-background) !important;
@@ -22,18 +21,17 @@
     input:is([type="button"], [type="submit"], [type="reset"]),
     [role="button"],
     [role="tab"],
-    a:is(.button, .btn, .cta, .primary, .secondary, .bg-gold, .htf-intro__button,
+    a:is(.button, .btn, .cta, .primary, .secondary, .bg-gold, .htf-intro__button, .insight-button, .purchase-link,
         .htf-intro__link, .spotlight-button, .spotlight-link, .skip-link, .skip,
         .support-link, .featured-carousel__all, [data-shopfront]),
-    a.inline-flex.border:is(.rounded-full, .rounded-lg),
-    .product-routes a,
-    .product-preview .button) :where(*) {
+    :where(a.inline-flex.border:is(.rounded-full, .rounded-lg), .product-routes a,
+        .insight-related a, .insight-buy a, .product-preview .button)) :where(*) {
     color: inherit !important;
 }
 
 :is(button:not(.secondary):is(.primary, .accent, .bg-gold, .send-button, [type="submit"]),
     input[type="submit"],
-    a:not(.secondary):is(.button, .btn, .primary, .bg-gold, .htf-intro__button, .spotlight-button),
+    a:not(.secondary):is(.button, .btn, .primary, .bg-gold, .htf-intro__button, .spotlight-button, .insight-button, .purchase-link),
     a:is(.skip-link, .skip),
     .product-preview .button,
     :is(button, [role="button"], [role="tab"]):is([aria-pressed="true"], [aria-selected="true"], .active)) {
@@ -45,12 +43,11 @@
     input:is([type="button"], [type="submit"], [type="reset"]),
     [role="button"],
     [role="tab"],
-    a:is(.button, .btn, .cta, .primary, .secondary, .bg-gold, .htf-intro__button,
+    a:is(.button, .btn, .cta, .primary, .secondary, .bg-gold, .htf-intro__button, .insight-button, .purchase-link,
         .htf-intro__link, .spotlight-button, .spotlight-link, .skip-link, .skip,
         .support-link, .featured-carousel__all, [data-shopfront]),
-    a.inline-flex.border:is(.rounded-full, .rounded-lg),
-    .product-routes a,
-    .product-preview .button):focus-visible {
+    :where(a.inline-flex.border:is(.rounded-full, .rounded-lg), .product-routes a,
+        .insight-related a, .insight-buy a, .product-preview .button)):focus-visible {
     outline: 2px solid #000 !important;
     outline-offset: 2px !important;
     box-shadow: 0 0 0 2px #fff !important;
@@ -71,4 +68,51 @@ button.swatch[data-bg]::before {
     border: 1px solid currentColor;
     border-radius: 50%;
     background-color: var(--swatch-color);
+}
+
+.purchase-cta {
+    border-top: 1px solid #d4d4d4;
+    background: #fff;
+    color: #000;
+}
+
+.purchase-cta__inner {
+    box-sizing: border-box;
+    max-width: 85rem;
+    margin-inline: auto;
+    padding: 1.75rem 1.5rem;
+}
+
+.purchase-cta__inner h2 {
+    margin: 0 0 .75rem;
+    color: #000;
+    font: inherit;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.purchase-cta__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+
+a.purchase-link {
+    display: inline-flex;
+    align-items: center;
+    padding: .7rem 1.15rem;
+    border: 1px solid #000;
+    border-radius: 999px;
+    line-height: 1.4;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+a.purchase-link:hover {
+    text-decoration: underline;
+    text-underline-offset: .15em;
+}
+
+.purchase-cta__hero {
+    margin-block: 1rem;
 }
