@@ -306,6 +306,10 @@
 </ol>
 <p>Our hosted two-board example returned 117 records. A later comparison found all 117 unchanged. In a separate controlled test using fictional postings, one role changed from remote to hybrid and another required a source check. <a href="/assets/employer-job-change-monitor/05-difference.png">See a saved comparison report</a>.</p>
 <p>The exact Apify tool is <code>apifmcpfactory/employer-job-change-monitor</code>. It accepts one to five public global or EU Lever boards. The comparison needs read access to an earlier run's key-value store with the same search. Review the current price before authorising runs. Two qualifying reports at the listed rate cost US$0.24 before any separate post-run storage charges.</p>
+<h3 id="lever-first-run">Prepare a first run on two boards</h3>
+<p>Paste this example into the JSON tab of the <a href="https://apify.com/apifmcpfactory/employer-job-change-monitor/input-schema">Apify input page</a>. Replace the sample board names with the public Lever boards you want to review. Leave <code>previousStoreId</code> empty to create a baseline.</p>
+<pre class="overflow-x-auto text-sm"><code>{"boards":["global:spotify","global:wealthfront"],"workplace":"any"}</code></pre>
+<p>Use the same boards and filters for the comparison and supply the earlier run's key-value store ID with read access. Check the current rate and set your maximum charge before each run.</p>
 <div class="insight-buy">
 <a class="insight-button" href="/products/employer-job-change-monitor.html" data-campaign-id="HTF-20261206-LEVER-COMPARE-001" data-post-id="insights-lever-compare-product">See the two-board example and input guide</a>
 <a class="insight-store" href="https://apify.com/apifmcpfactory/employer-job-change-monitor" data-campaign-id="HTF-20261206-LEVER-COMPARE-001" data-post-id="insights-lever-compare-apify" data-shopfront="apify">See Employer Job Change Monitor pricing on Apify</a>
