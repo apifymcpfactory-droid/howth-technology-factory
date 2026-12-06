@@ -19,7 +19,13 @@
       "metadataUrl": "https://api.apify.com/v2/acts/Zy8CH2GlnZl0N8KwQ",
       "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review",
       "billingUnit": "A saved review with at least one product from an authorised merchant catalogue.",
-      "evaluationNote": "Check the same variant, currency and promotion window. Use only catalogues you have permission to review."
+      "evaluationNote": "Check the same variant, currency and promotion window. Use only catalogues you have permission to review.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/storefront-catalog-review/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/insights/storefront-promotion-worksheet.csv",
+        "mediaType": "text/csv",
+        "description": "Fictional worksheet with two filled rows and a blank template row."
+      }
     },
     {
       "actor": "apifmcpfactory/sheet-keyed-reconciliation",
@@ -30,8 +36,14 @@
       "pricingUrl": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/pricing",
       "metadataUrl": "https://api.apify.com/v2/acts/wFrw1WwgGueFvauhe",
       "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation",
-      "billingUnit": "Actor-start charges can vary with memory and current terms. Check export charges when selected.",
-      "evaluationNote": "Inspect the public four-cell example first. A workbook write requires explicit approval for that batch and authorised workbook access."
+      "billingUnit": "Actor starts are billed based on allocated run memory. Preview and Apply start separate runs. Use the current Apify price and set the permitted charge for each.",
+      "evaluationNote": "Read the public four-cell CSV first. A workbook write requires explicit approval for that batch and authorised workbook access.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/sheet-keyed-reconciliation/sample-changes.csv",
+        "mediaType": "text/csv",
+        "description": "Four proposed cell changes from the fictional hosted sample."
+      }
     },
     {
       "actor": "apifmcpfactory/career-board-feed",
@@ -43,7 +55,13 @@
       "metadataUrl": "https://api.apify.com/v2/acts/CMaNbl3jV6fgbBzm4",
       "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed",
       "billingUnit": "A saved populated feed containing at least one verified posting.",
-      "evaluationNote": "Replay the fictional fixture first. Review source completeness before reconciling changes."
+      "evaluationNote": "Replay the fictional fixture first. Review source completeness before reconciling changes.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/career-board-feed/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/career-board-feed/partial-refresh-example.json",
+        "mediaType": "application/json",
+        "description": "Fictional previous rows, incoming rows and source coverage for the partial refresh replay."
+      }
     },
     {
       "actor": "apifmcpfactory/employer-job-change-monitor",
@@ -55,7 +73,14 @@
       "metadataUrl": "https://api.apify.com/v2/acts/1TvcgbCwZpOGrokuX",
       "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor",
       "billingUnit": "A completed report from at least one readable employer board with postings.",
-      "evaluationNote": "A recurring comparison needs the same board selection and a readable prior dataset."
+      "evaluationNote": "Start with one or two relevant public Lever boards. For a comparison, use the same boards and filters and a readable prior key-value store.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/employer-job-change-monitor/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/employer-job-change-monitor/05-difference.png",
+        "mediaType": "image/png",
+        "description": "Saved comparison report shown in the public guide."
+      }
     }
-  ]
+  ],
+  "publisherBrand": "HTF Agentic"
 }
