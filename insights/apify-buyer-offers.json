@@ -98,6 +98,24 @@
         "mediaType": "video/mp4",
         "description": "Studio walkthrough showing a hosted comparison of two fictional draft cuts."
       }
+    },
+    {
+      "actor": "apifmcpfactory/video-frame-evidence",
+      "actorId": "TV1pj0oXIeGZxawrI",
+      "buyerTask": "Verify the displayed frame at an edit cue and the next frame in one authorised WebM clip.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/insights/#video-frame-cue-review",
+      "buyUrl": "https://apify.com/apifmcpfactory/video-frame-evidence",
+      "pricingUrl": "https://apify.com/apifmcpfactory/video-frame-evidence/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/TV1pj0oXIeGZxawrI",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/video-frame-evidence",
+      "billingUnit": "A completed contact sheet and timestamp manifest for an uploaded clip.",
+      "evaluationNote": "Review the saved example before choosing a run. Use an authorised WebM in a restricted Apify key-value store, supply the cue times, and confirm the account price and maximum charge before running.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/video-frame-evidence/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/video-frame-evidence/video-frame-evidence-demo.mp4",
+        "mediaType": "video/mp4",
+        "description": "Studio walkthrough showing the completed contact sheet and the measured frames around a 500 ms cue."
+      }
     }
   ],
   "publisherBrand": "HTF Agentic",
