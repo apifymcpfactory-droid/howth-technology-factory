@@ -3752,6 +3752,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "shoppable-video-margin-review",
+      "name": "Shoppable Video Margin Review",
+      "url": "https://howthtechnologyfactory.pro/products/shoppable-video-margin-review.html",
+      "image": "/assets/shoppable-video-margin-review/v012-01-find-video-contribution.png",
+      "imageAlt": "Actual breakdown. Demo video A and SKU BLUE show USD 61.00 in covered contribution.",
+      "summary": "Match supplied video and SKU evidence to paid settlements and recorded costs. See which contributions you can substantiate and which entries need review.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/shoppable-video-margin-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

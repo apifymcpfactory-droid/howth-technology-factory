@@ -13,6 +13,8 @@
 
 ## Products
 
+- [Shoppable Video Margin Review](https://howthtechnologyfactory.pro/products/shoppable-video-margin-review.html): Match supplied video and SKU evidence to paid settlements and recorded costs. See which contributions you can substantiate and which entries need review. Store: https://apify.com/apifmcpfactory/shoppable-video-margin-review.
+
 - [Release Feedback Evidence](https://howthtechnologyfactory.pro/products/release-feedback-evidence.html): Compare two releases against specific issues and fixes. See which phrases appear in the supplied feedback, with counts and evidence IDs. Store: https://apify.com/apifmcpfactory/release-feedback-evidence.
 
 - [Video Frame Evidence](https://howthtechnologyfactory.pro/products/video-frame-evidence.html): See which frame was on screen at an edit cue and which frame came next. Download a printable contact sheet and timestamped JSON for your review. Store: https://apify.com/apifmcpfactory/video-frame-evidence.
