@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Sign off a batch of website migrations | Howth Technology Factory</title>
+  <meta name="description" content="Build a client handoff for a batch of website migrations. Count sites ready for sign-off, keep ambiguous DNS and certificate checks open, and assign each recheck.">
+  <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html">
+  <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Sign off a batch of website migrations">
+  <meta property="og:description" content="Count sites ready for handoff and give each remaining check an owner and a deadline.">
+  <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html">
+  <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/default.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Sign off a batch of website migrations",
+    "description": "How to turn individual migration checks into a client handoff with the remaining exceptions and owners.",
+    "datePublished": "2026-12-07",
+    "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html",
+    "author": {"@type": "Organization", "name": "Howth Technology Factory", "url": "https://howthtechnologyfactory.pro/"},
+    "isPartOf": {"@id": "https://howthtechnologyfactory.pro/insights/#collection"}
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6Z8NX31VS');
+  </script>
+  <script defer src="/assets/js/main.js" data-analytics-only></script>
+</head>
+<body>
+<a class="skip-to-content" href="#main">Skip to content</a>
+<div class="top"><header><a href="/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>Howth Technology Factory</strong></a><nav aria-label="Main"><a href="/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <h1>Sign off a batch of website migrations</h1>
+    <p class="intro">Count sites ready for handoff. Give each remaining check an owner and a deadline.</p>
+  </div></div>
+  <div class="wrap layout">
+    <article class="prose flow">
+      <p>At the end of a migration window, the next engineer needs to know which sites can be handed back and which still need attention. A count of successful lookups can hide the answer. One site with a live homepage and a valid certificate can still have an unresolved mail change.</p>
+      <h2 id="define-the-batch">Define what is in the batch</h2>
+      <p>Write down the client site list, the change window and the systems affected. Give each site one row in the summary, with an owner and a link to its individual checks. List the hostnames separately in the evidence where a site has both an apex and a www name.</p>
+      <p>Test the website destination, the certificate users see and any mail records that the change plan says should stay in place. If mail delivery is part of acceptance, record that test separately. Public mail records show configuration, and a delivery test shows what happened to a message.</p>
+      <h2 id="count-sites">Count sites ready for handoff</h2>
+      <p>Mark a site ready only once its required observations match the agreed state. Put an unexpected observation under review. If the check times out or the required observation is unavailable, schedule a recheck. Put sites excluded before the move outside the batch total and record the reason.</p>
+      <p>In a fictional 12-site batch, nine sites meet the plan, one has an unexpected mail-policy value and two have lookups that timed out. The handoff should say “9 of 12 ready, 1 to investigate, 2 to recheck.” Keep the three open sites visible when another site passes a late check.</p>
+      <h2 id="assign-the-exceptions">Assign the remaining checks</h2>
+      <p>Give each open item a named role, the next check and a time to report back. If caches may still hold an older answer, compare the authoritative and user-facing observations and save both timestamps. Have the mail owner verify an unexpected mail record against the change plan before making a correction.</p>
+      <p>Use the <a href="/insights/domain-cutover-handoff-worksheet.csv" download>fictional cutover worksheet</a> to rehearse the handoff. It shows a website move, a retained mail destination, an unexpected policy value and a lookup that needs another check. For a single-site walkthrough, start with the <a href="/insights/#dev-domain-cutover">web and mail cutover checklist</a>.</p>
+      <h2 id="evaluate-a-report">Evaluate a saved report</h2>
+      <p><a href="/products/domain-health-audit.html?htf_product=domain-health-audit&amp;htf_campaign=HTF-20261206-DOMAIN-MSP-001&amp;htf_post=insights-domain-batch-signoff-product-01#apify-pricing" data-campaign-id="HTF-20261206-DOMAIN-MSP-001" data-post-id="insights-domain-batch-signoff-product-01">Domain Health Audit</a> can collect public DNS, certificate and email-configuration observations for an authorised portfolio. Compare its report with the change plan before signing off a site.</p>
+      <ul>
+        <li><a href="https://apify.com/apifmcpfactory/domain-health-audit/pricing?htf_post=insights-domain-batch-signoff-apify-01" data-shopfront="apify" data-product-id="domain-health-audit" data-campaign-id="HTF-20261206-DOMAIN-MSP-001" data-post-id="insights-domain-batch-signoff-apify-01">Check portfolio pricing on Apify</a></li>
+        <li><a href="https://mcpize.com/mcp/domain-health-audit-mcp?htf_post=insights-domain-batch-signoff-mcpize-01" data-shopfront="mcpize" data-product-id="domain-health-audit" data-campaign-id="HTF-20261206-DOMAIN-MSP-001" data-post-id="insights-domain-batch-signoff-mcpize-01">See the separate MCPize plans and limits</a></li>
+        <li><a href="/contact.html?htf_enquiry=domain-health-audit&amp;htf_product=domain-health-audit&amp;htf_campaign=HTF-20261206-DOMAIN-MSP-001&amp;htf_post=insights-domain-batch-signoff-enquiry-01">Ask about a recurring portfolio handoff</a></li>
+      </ul>
+    </article>
+    <aside class="aside" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="navlist">
+        <li><a href="#define-the-batch">Define what is in the batch</a></li>
+        <li><a href="#count-sites">Count sites ready for handoff</a></li>
+        <li><a href="#assign-the-exceptions">Assign the remaining checks</a></li>
+        <li><a href="#evaluate-a-report">Evaluate a saved report</a></li>
+      </ul>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><a href="/insights/">More Insights</a> · <a href="/">Howth Technology Factory</a></div></footer>
+</body>
+</html>
