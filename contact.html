@@ -136,6 +136,7 @@
                     <p id="shoppable-video-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share how often you reconcile settled orders, roughly how many rows you review, and which IDs link videos, orders and SKUs. Leave out client names, account details and financial files.</p>
                     <p id="domain-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many domains you manage, how often you need a review, and what the handoff should show. Leave out client names, domain lists and login details.</p>
                     <p id="pdf-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many PDFs you process per batch, how often you run it, and what the output must preserve. Leave out client names, document links and private files.</p>
+                    <p id="lever-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share the number of public Lever boards, how often you compare the same search and which changes or source gaps need review. Leave out candidate information and login details.</p>
                     <p id="jobs-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many public employer boards you monitor, the hiring platforms you need, and how often the feed should refresh. Leave out candidate information and login details.</p>
                 </div>
                 <div class="flex items-start gap-3">
@@ -219,6 +220,11 @@
           subject: 'HTF PDF catalogue batch enquiry',
           guide: 'pdf-enquiry-guide',
           prompts: ['Approximate PDFs per batch:', 'How often we run it:', 'What the output must preserve:', '', 'Please leave out client names, document links and private files.'],
+        }],
+        ['employer-job-change-monitor', {
+          subject: 'HTF Lever comparison enquiry',
+          guide: 'lever-enquiry-guide',
+          prompts: ['Number of public Lever boards:', 'How often we compare them:', 'Which changes or source gaps we review:', '', 'Please leave out candidate information and login details.'],
         }],
         ['jobs-api-all-sources', {
           subject: 'HTF Jobs API feed enquiry',
