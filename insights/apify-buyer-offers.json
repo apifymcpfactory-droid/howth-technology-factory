@@ -233,6 +233,13 @@
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
       "billingUnit": "USD 0.05 per completed audit, including the built-in controlled demo. Apify lists platform usage as included.",
       "evaluationNote": "Review the recorded fictional walkthrough without connecting a shop or starting a run. The signed-in scoped tool exposes a controlled_demo mode. For buyer data, confirm an existing repeat settlement reconciliation workflow, use authorised and sanitized normalized files in restricted storage, and obtain approval for the scope, handling and maximum charge before a run. Keep unallocated and incomplete entries for review. The workflow does not connect to a live shop.",
+      "evaluationResources": [
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/shoppable-settlement-field-map.csv?htf_post=agent-shoppable-field-map-01",
+          "mediaType": "text/csv",
+          "purpose": "Map approved source-export columns to the exact attribution, settlement and costs fields before approving a run. The worksheet includes blank mapping and review columns and is separate from the three Actor input files."
+        }
+      ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/shoppable-video-margin-review/input-schema",
       "publicExample": {
         "url": "https://howthtechnologyfactory.pro/assets/shoppable-video-margin-review/v012-audit-walkthrough.vtt",
