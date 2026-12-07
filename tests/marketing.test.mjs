@@ -69,7 +69,7 @@ assert.doesNotMatch(vatProduct, /official VIES database/);
 assert.doesNotMatch(vatProduct, /proof of a reverse-charge check/);
 assert.match(vatProduct, /national VAT databases/);
 assert.match(vatProduct, /consultation number/);
-assert.match(vatProduct, /vies-validation-state-machine\.svg/);
+assert.match(vatProduct, /property="og:image" content="https:\/\/howthtechnologyfactory\.pro\/assets\/og\/vies-review-queue\.png"/);
 assert.doesNotMatch(vatProduct, /assets\/og\/default\.png/);
 assert.match(sitemap, /https:\/\/howthtechnologyfactory\.pro\/insights\//);
 for (const event of ['insight_view','product_view','shopfront_outbound_click','contact_submit','insight_to_product_click']) {

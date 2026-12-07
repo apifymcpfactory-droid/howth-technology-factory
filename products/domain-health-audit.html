@@ -211,8 +211,38 @@
                                 <li><strong class="text-text">Four weekly checks of the same 250 domains.</strong> About $12.32 in events on Free or $8.20 on Starter for 1,000 successful audits and four reports. Check your credit before choosing a plan.</li>
                                 <li><strong class="text-text">Four checks with a deep DKIM scan for every domain each time.</strong> Add $15 on Free or $10 on Starter if all 1,000 deep scan events are billed.</li>
                             </ul>
+                            <form id="domain-portfolio-estimate" class="rounded-xl border border-borderc bg-surface p-5 space-y-4 mb-4" hidden>
+                                <h4 class="text-text font-medium">Estimate charges for your portfolio</h4>
+                                <div>
+                                    <label for="domain-budget-plan" class="block text-text mb-1">Apify plan</label>
+                                    <select id="domain-budget-plan" name="plan" class="rounded border border-borderc bg-surface2 p-2 text-text">
+                                        <option value="free">Free</option>
+                                        <option value="starter" selected>Starter</option>
+                                        <option value="scale">Scale</option>
+                                        <option value="business">Business</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="domain-budget-audits" class="block text-text mb-1">Successful audits across all runs</label>
+                                    <input id="domain-budget-audits" name="audits" class="rounded border border-borderc bg-surface2 p-2 text-text" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="1000" required>
+                                </div>
+                                <div>
+                                    <label for="domain-budget-reports" class="block text-text mb-1">Reports generated</label>
+                                    <input id="domain-budget-reports" name="reports" class="rounded border border-borderc bg-surface2 p-2 text-text" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="4" required>
+                                </div>
+                                <div>
+                                    <label for="domain-budget-scans" class="block text-text mb-1">Billed deep DKIM scans</label>
+                                    <input id="domain-budget-scans" name="scans" class="rounded border border-borderc bg-surface2 p-2 text-text" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="0" required>
+                                </div>
+                                <div>
+                                    <label for="domain-budget-starts" class="block text-text mb-1">Billable Actor start events</label>
+                                    <input id="domain-budget-starts" name="starts" class="rounded border border-borderc bg-surface2 p-2 text-text" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="4" required>
+                                </div>
+                                <button class="rounded border border-borderc p-2 text-gold hover:underline" type="submit">Calculate event charges</button>
+                                <output for="domain-budget-plan domain-budget-audits domain-budget-reports domain-budget-scans domain-budget-starts" class="block text-text font-medium" aria-live="polite"></output>
+                            </form>
                             <p class="text-sm text-muted mb-4">USD estimates based on rates checked 7 December 2026. They assume one report and one billable start event per run. Apify charges additional start events for larger memory allocations. Apply your remaining plan credit and check the account-specific total before authorising any run.</p>
-                            <p class="text-sm text-muted mb-4"><a class="text-gold underline" href="https://apify.com/apifmcpfactory/domain-health-audit/pricing?htf_post=product-domain-four-checks-pricing-01" data-shopfront="apify" data-product-id="domain-health-audit" data-campaign-id="HTF-20261206-DOMAIN-MSP-001" data-post-id="product-domain-four-checks-pricing-01">Check current Apify rates and plan credit</a></p>
+                            <p class="text-sm text-muted mb-4"><a class="text-gold underline" href="https://apify.com/apifmcpfactory/domain-health-audit/pricing?htf_post=product-domain-portfolio-calc-pricing-01" data-shopfront="apify" data-product-id="domain-health-audit" data-campaign-id="HTF-20261206-DOMAIN-MSP-001" data-post-id="product-domain-portfolio-calc-pricing-01">Check current Apify rates and plan credit</a></p>
                         </div>
                         <p class="text-sm text-muted mt-4"><a class="text-gold underline" href="/contact.html?htf_enquiry=domain-health-audit&amp;htf_product=domain-health-audit&amp;htf_campaign=HTF-20261206-DOMAIN-MSP-001&amp;htf_post=product-domain-portfolio-enquiry-01">Ask about a recurring portfolio audit</a>. Share a rough domain count, how often you need a report, and what the client handoff should cover. Keep client names and domain lists out of the first email.</p>
                     </div>
@@ -398,6 +428,7 @@
     
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/domain-portfolio-estimate.js" defer></script>
     <script type="application/ld+json">{
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
