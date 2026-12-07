@@ -225,6 +225,13 @@
       "billingUnit": "USD 0.01 for a saved report with at least one conclusive registry result, including a confirmed no-match. Separate storage charges can apply after the run.",
       "evaluationNote": "Read the public source and input before any run. The schema accepts one to ten checks. Route mismatches, ambiguity and incomplete checks to a human. Obtain approval for the run scope and maximum charge. Do not treat a registry match as vendor approval.",
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review/input-schema",
+      "evaluationResources": [
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html?htf_product=legal-entity-identity-review&htf_campaign=HTF-20261206-LEI-AGENT-001&htf_post=agent-lei-two-entities-01#verify-the-entity-named-by-the-store",
+          "mediaType": "text/html",
+          "purpose": "Compare the seller and manufacturer named in a public store imprint with their respective GLEIF records. It illustrates how to retain a mismatch for human review."
+        }
+      ],
       "proxiedRunQuote": {
         "provider": "Apify AGI",
         "documentationUrl": "https://agi.apify.com/",
