@@ -1,0 +1,73 @@
+{
+  "example": true,
+  "description": "Fictional 12-site migration handoff for review. This is a training example, not Actor input or output.",
+  "asOfUtc": "2026-01-15T10:20:00Z",
+  "summary": {
+    "inScope": 12,
+    "ready": 9,
+    "investigate": 1,
+    "recheck": 2
+  },
+  "sites": [
+    {
+      "siteId": "site-01",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-02",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-03",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-04",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-05",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-06",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-07",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-08",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-09",
+      "status": "ready"
+    },
+    {
+      "siteId": "site-10",
+      "status": "investigate",
+      "check": "mail policy",
+      "ownerRole": "Mail lead",
+      "nextAction": "Compare the observed policy with the authorised change plan.",
+      "updateDueUtc": "2026-01-15T10:45:00Z"
+    },
+    {
+      "siteId": "site-11",
+      "status": "recheck",
+      "check": "website DNS",
+      "ownerRole": "Web lead",
+      "nextAction": "Repeat the lookup and retain the result and observation time.",
+      "updateDueUtc": "2026-01-15T10:30:00Z"
+    },
+    {
+      "siteId": "site-12",
+      "status": "recheck",
+      "check": "mail routing",
+      "ownerRole": "Mail lead",
+      "nextAction": "Repeat the mail routing lookup and compare it with the agreed result.",
+      "updateDueUtc": "2026-01-15T10:30:00Z"
+    }
+  ]
+}

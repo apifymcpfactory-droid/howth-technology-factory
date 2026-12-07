@@ -265,6 +265,16 @@
           "url": "https://howthtechnologyfactory.pro/products/domain-health-audit.html?htf_product=domain-health-audit&htf_campaign=HTF-20261206-DOMAIN-MSP-001&htf_post=agent-domain-portfolio-calc-01#portfolio-budget",
           "mediaType": "text/html",
           "purpose": "Estimate nominal USD event charges from plan, successful audits, reports, optional deep DKIM scans and billed start events. The calculator runs locally in the browser."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/domain-migration-handoff-example.json?htf_post=agent-domain-handoff-json-01",
+          "mediaType": "application/json",
+          "purpose": "Inspect a fictional portfolio decision handoff with nine sites ready and three open items. Check status reconciliation and ownership of exceptions before proposing a buyer-authorised run."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/contact.html?htf_enquiry=domain-health-audit&htf_campaign=HTF-20261206-DOMAIN-MSP-001&htf_product=domain-health-audit&htf_post=agent-domain-portfolio-enquiry-01",
+          "mediaType": "text/html",
+          "purpose": "Share this optional form with a buyer to discuss approximate portfolio size, cadence and handoff requirements. The buyer supplies and submits their own contact details. Leave out client names, domain lists and login details."
         }
       ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/domain-health-audit/input-schema",
