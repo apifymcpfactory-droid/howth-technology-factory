@@ -19,6 +19,26 @@
   },
   "offers": [
     {
+      "actor": "apifymcpfactory/eu-procurement-lead-review",
+      "actorId": "pdiTbbXGoe0gINCGb",
+      "buyerTask": "Review recent EU TED notices for a known procurement category and flag published dates for lot-level verification.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html?htf_campaign=HTF-20261206-TED-DEADLINES-001&htf_product=eu-procurement-lead-review&htf_post=agent-ted-deadline-example-01#ted-deadline-example",
+      "buyUrl": "https://apify.com/apifymcpfactory/eu-procurement-lead-review",
+      "pricingUrl": "https://apify.com/apifymcpfactory/eu-procurement-lead-review/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/pdiTbbXGoe0gINCGb",
+      "mcpUrl": "https://mcp.apify.com?tools=apifymcpfactory/eu-procurement-lead-review",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Feu-procurement-lead-review/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.005 per saved procurement report containing at least one verified TED notice row.",
+      "evaluationNote": "Review the dated IT-services example first. Treat missing or multiple dates as reasons to inspect the official notice. Confirm the relevant lot, deadline, time zone and any corrections in TED before acting.",
+      "inputSchemaUrl": "https://apify.com/apifymcpfactory/eu-procurement-lead-review/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/eu-procurement-lead-review/04-missing.png",
+        "mediaType": "image/png",
+        "description": "Hosted example showing notice records whose deadline fields require review in TED."
+      }
+    },
+    {
       "actor": "apifmcpfactory/storefront-catalog-review",
       "actorId": "Zy8CH2GlnZl0N8KwQ",
       "buyerTask": "Compare a matched variant and promotion across authorised Shopify and WooCommerce catalogues.",

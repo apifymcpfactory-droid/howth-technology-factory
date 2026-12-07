@@ -37,7 +37,7 @@
 
 - [Career Board Feed](https://howthtechnologyfactory.pro/products/career-board-feed.html): Refresh a curated job feed directly from employer boards and see which sources are safe to reconcile. Store: https://apify.com/apifmcpfactory/career-board-feed.
 
-- [EU Procurement Lead Review](https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html): Find recent EU tender notices in your category and see which published dates need a closer look before you bid. Store: https://apify.com/apifmcpfactory/eu-procurement-lead-review.
+- [EU Procurement Lead Review](https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html): Find recent EU tender notices in your category and see which published dates need a closer look before you bid. Store: https://apify.com/apifmcpfactory/eu-procurement-lead-review. [See the dated TED example](https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html?htf_campaign=HTF-20261206-TED-DEADLINES-001&htf_product=eu-procurement-lead-review&htf_post=llms-ted-deadline-example-01#ted-deadline-example). [Apify pricing](https://apify.com/apifmcpfactory/eu-procurement-lead-review/pricing).
 
 - [Trending Now Region Review](https://howthtechnologyfactory.pro/products/trending-now-region-review.html): Compare current Google Trending Now topics across up to five countries and see which titles appear in more than one market. Store: https://apify.com/apifmcpfactory/trending-now-region-review.
 
