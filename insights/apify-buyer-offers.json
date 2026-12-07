@@ -353,6 +353,38 @@
         "url": "https://mcpize.com/mcp/pdf-toolkit-mcp",
         "note": "Separate tools, file limits and pricing. Inspect this listing for the planned operation before approving any use."
       }
+    },
+    {
+      "actor": "apifmcpfactory/eu-vat-validator",
+      "actorId": "dCCWxhe2Z2y6RbpHe",
+      "buyerTask": "Separate temporary VIES outages from conclusive registration results and retain a retry history for an authorised batch.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html?htf_product=eu-vat-validator&htf_campaign=HTF-20260726-EUVATVAL-001&htf_post=agent-vies-retry-offer-01#vies-service-unavailable",
+      "buyUrl": "https://apify.com/apifmcpfactory/eu-vat-validator",
+      "pricingUrl": "https://apify.com/apifmcpfactory/eu-vat-validator/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/dCCWxhe2Z2y6RbpHe",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Feu-vat-validator/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "Apify lists USD 0.005 per VAT number validated and USD 0.001 per billable Actor start event. Start-event count depends on run memory.",
+      "evaluationNote": "Replay the fictional three-request queue without connecting an account. It illustrates how a later round rechecks only the unavailable request while preserving the previous evidence. For an authorised live batch, confirm charges and approval before any run and retain original statuses. Treat VIES results as registration evidence. Decisions about tax treatment require separate review.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/eu-vat-validator/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/insights/vies-retry-queue-fixture.json",
+        "mediaType": "application/json",
+        "description": "A fictional two-round retry queue with no VAT identifiers and no live registry results."
+      },
+      "evaluationResources": [
+        {
+          "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/check-vat-number-vies/index_en.htm",
+          "mediaType": "text/html",
+          "purpose": "European Commission guidance on VIES responses, unavailable national databases and retention of evidence."
+        }
+      ],
+      "alternateMarketplace": {
+        "name": "MCPize",
+        "url": "https://mcpize.com/mcp/eu-vat-validator-mcp",
+        "note": "Separate single and batch tools, plans and call quotas. Check this listing for the intended use."
+      }
     }
   ],
   "publisherBrand": "HTF Agentic",
