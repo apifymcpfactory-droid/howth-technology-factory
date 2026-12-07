@@ -3784,6 +3784,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "creator-sample-budget-review",
+      "name": "Creator Sample Budget Review",
+      "url": "https://howthtechnologyfactory.pro/products/creator-sample-budget-review.html",
+      "image": "/assets/creator-sample-budget-review/01-budget.png",
+      "imageAlt": "Creator sample budget report with separate GBP and USD allocations",
+      "summary": "Review your next creator sample budget against settled contribution and actual sample costs. Trace each proposed allocation to the records that support it.",
+      "problems": [
+        "purchasing-receiving"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/creator-sample-budget-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
