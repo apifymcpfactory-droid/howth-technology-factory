@@ -51,6 +51,13 @@
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
       "billingUnit": "Actor starts are billed based on allocated run memory. Preview and Apply start separate runs. Use the current Apify price and set the permitted charge for each.",
       "evaluationNote": "Read the public four-cell CSV first. A workbook write requires explicit approval for that batch and authorised workbook access.",
+      "evaluationResources": [
+        {
+          "url": "https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html?htf_product=sheet-keyed-reconciliation&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_post=agent-sheets-monthly-estimate-01#monthly-run-estimate",
+          "mediaType": "text/html",
+          "purpose": "Estimate charges for initial Preview, approved Apply and additional billable starts at up to 1 GB per run. Uses local browser input without starting a run."
+        }
+      ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/input-schema",
       "publicExample": {
         "url": "https://howthtechnologyfactory.pro/assets/sheet-keyed-reconciliation/sample-changes.csv",

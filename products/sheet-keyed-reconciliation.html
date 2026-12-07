@@ -52,15 +52,25 @@
       <figure class="mt-8 max-w-3xl"><img class="w-full rounded-xl" src="/assets/sheet-keyed-reconciliation/08-workflow.png" alt="From incoming records to verified changes. Workflow guide · Keep one writer active during Apply." width="1280" height="720" loading="lazy" decoding="async"><figcaption class="mt-2 text-sm text-muted">From incoming records to verified changes</figcaption></figure>
     </section>
 
-    <section class="max-w-8xl mx-auto px-6 py-12 border-t border-borderc">
+    <section id="monthly-run-estimate" class="max-w-8xl mx-auto px-6 py-12 border-t border-borderc">
       <h2 class="font-display text-2xl mb-4">What you pay</h2>
       <p class="text-muted max-w-xl">US$0.0045 per run at up to 1 GB of memory. Preview and Apply are separate runs. Apify platform usage is included. Optional exported rows carry no separate event fee.</p>
       <p class="text-muted max-w-xl mt-3">One Preview followed by one Apply costs US$0.009 when both runs use up to 1 GB. If someone changes the workbook after approval, budget for another Preview before applying the new decision.</p>
+      <p class="text-muted max-w-xl mt-3">For example, 25 previews, 20 approved applies and 5 extra starts cost US$0.225 at up to 1 GB per run.</p>
+      <form id="sheets-monthly-estimate" class="rounded-xl border border-borderc bg-surface p-5 space-y-4 max-w-xl mt-4" hidden>
+        <p>Estimate one month's event charges at up to 1 GB per run.</p>
+        <label class="block">Initial Preview starts <input class="block w-full rounded-lg border border-borderc bg-surface2 p-2" type="number" name="previews" min="0" step="1" value="25" required></label>
+        <label class="block">Approved Apply starts <input class="block w-full rounded-lg border border-borderc bg-surface2 p-2" type="number" name="applies" min="0" step="1" value="20" required></label>
+        <label class="block">Other starts, including fresh previews or retries <input class="block w-full rounded-lg border border-borderc bg-surface2 p-2" type="number" name="extra" min="0" step="1" value="5" required></label>
+        <output class="block font-semibold" aria-live="polite">Estimated event charges: US$0.2250 for 50 starts</output>
+      </form>
+      <p class="text-muted max-w-xl mt-3">Budget separately for any runs above 1 GB. Account credits, subscriptions and taxes can affect what you pay. <a class="text-gold underline" href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/pricing?htf_post=product-sheets-monthly-estimate-price-01" data-shopfront="apify" data-product-id="sheet-keyed-reconciliation" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="product-sheets-monthly-estimate-price-01">Check current pricing on Apify</a>.</p>
       <p class="text-muted max-w-xl mt-3"><a class="text-gold underline" href="/assets/sheet-keyed-reconciliation/sample-changes.csv?htf_post=product-sheets-price-sample-01" download="sample-changes.csv">Download the four-cell fictional preview (CSV)</a> to see what the reviewer gets before starting a run.</p>
     </section>
     <section class="purchase-cta" data-product-purchase aria-labelledby="product-purchase-heading"><div class="purchase-cta__inner"><h2 id="product-purchase-heading">Get this product</h2><div class="purchase-cta__links"><a class="purchase-link" data-shopfront="apify" href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/pricing?htf_post=product-sheet-keyed-reconciliation-footer-pricing" data-campaign-id="HTF-20261206-SHEET-RECON-001" data-post-id="product-sheet-keyed-reconciliation-footer-pricing">See pricing on Apify</a></div></div></section>
 </main>
   <footer class="border-t border-borderc mt-12"><div class="max-w-8xl mx-auto px-6 py-8 text-sm text-faint flex flex-wrap justify-between gap-4"><span>© 2026 Howth Technology Factory.</span><a class="text-gold" href="/privacy.html">Privacy</a><a class="text-gold" href="https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/issues" data-marketplace-support="apify">Get support</a></div></footer>
   <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/sheets-monthly-estimate.js" defer></script>
 </body>
 </html>
