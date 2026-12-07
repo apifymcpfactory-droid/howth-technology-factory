@@ -14,6 +14,8 @@
 
 ## Products
 
+- [Short Video Retention Review](https://howthtechnologyfactory.pro/products/short-video-retention-review.html): Compare retention evidence for matched short-video variants. Confirm the measurement and reporting window before sharing the difference. Store: https://apify.com/apifmcpfactory/short-video-retention-review.
+
 - [Creator Sample Budget Review](https://howthtechnologyfactory.pro/products/creator-sample-budget-review.html): Review your next creator sample budget against settled contribution and actual sample costs. Trace each proposed allocation to the records that support it. Store: https://apify.com/apifmcpfactory/creator-sample-budget-review.
 
 - [Shoppable Video Margin Review](https://howthtechnologyfactory.pro/products/shoppable-video-margin-review.html): Match supplied video and SKU evidence to paid settlements and recorded costs. See which contributions you can substantiate and which entries need review. Store: https://apify.com/apifmcpfactory/shoppable-video-margin-review. [See the settlement worksheet](https://howthtechnologyfactory.pro/insights/video-sku-settlement-review.html?htf_campaign=HTF-20261206-SHOPPABLE-MARGIN-001&htf_product=shoppable-video-margin-review&htf_post=llms-shoppable-review-01#review-one-cycle). [Apify pricing](https://apify.com/apifmcpfactory/shoppable-video-margin-review/pricing).

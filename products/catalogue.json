@@ -3816,6 +3816,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "short-video-retention-review",
+      "name": "Short Video Retention Review",
+      "url": "https://howthtechnologyfactory.pro/products/short-video-retention-review.html",
+      "image": "/assets/short-video-retention-review/v011-01-match-video-retention.png",
+      "imageAlt": "Actual output shows A at 60.00%, B at 70.00%, and a descriptive difference of +10.00 points.",
+      "summary": "Compare retention evidence for matched short-video variants. Confirm the measurement and reporting window before sharing the difference.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/short-video-retention-review"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
