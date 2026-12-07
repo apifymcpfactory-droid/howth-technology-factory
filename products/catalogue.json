@@ -3880,6 +3880,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "ad-billing-reconciliation",
+      "name": "Ad Billing Reconciliation",
+      "url": "https://howthtechnologyfactory.pro/products/ad-billing-reconciliation.html",
+      "image": "/assets/ad-billing-reconciliation/01-close.png",
+      "imageAlt": "Ad Billing Reconciliation showing a worked close by ad account and currency",
+      "summary": "Review your ad billing close by account and currency. Trace matched receipts and ledger entries, and find the discrepancies that need action.",
+      "problems": [
+        "financial-validation"
+      ],
+      "buyers": [
+        "accountants-finance"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/ad-billing-reconciliation"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {

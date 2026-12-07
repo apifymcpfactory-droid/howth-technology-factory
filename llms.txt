@@ -14,6 +14,8 @@
 
 ## Products
 
+- [Ad Billing Reconciliation](https://howthtechnologyfactory.pro/products/ad-billing-reconciliation.html): Review your ad billing close by account and currency. Trace matched receipts and ledger entries, and find the discrepancies that need action. Store: https://apify.com/apifmcpfactory/ad-billing-reconciliation.
+
 - [Caption Change Control](https://howthtechnologyfactory.pro/products/caption-change-control.html): Find outdated wording in supplied caption files and verify changes in revised captions with exact timecodes. Store: https://apify.com/apifmcpfactory/caption-change-control.
 
 - [Short Video Retention Review](https://howthtechnologyfactory.pro/products/short-video-retention-review.html): Compare retention evidence for matched short-video variants. Confirm the measurement and reporting window before sharing the difference. Store: https://apify.com/apifmcpfactory/short-video-retention-review.
