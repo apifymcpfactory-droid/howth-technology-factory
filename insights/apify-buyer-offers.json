@@ -265,6 +265,37 @@
       ]
     },
     {
+      "actor": "apifmcpfactory/llms-txt-suite",
+      "actorId": "d8gBJMhax90lsBplC",
+      "buyerTask": "Save a public llms.txt baseline for a site you manage and compare checks after a release.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/llms-txt-suite.html?utm_source=agent-catalogue&utm_medium=referral&utm_campaign=htf-20261206-llms-release-001&utm_content=agent-llms-release-offer-01#apify-pricing",
+      "buyUrl": "https://apify.com/apifmcpfactory/llms-txt-suite",
+      "pricingUrl": "https://apify.com/apifmcpfactory/llms-txt-suite/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/d8gBJMhax90lsBplC",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fllms-txt-suite/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.01 per completed audit, USD 0.03 per completed generation and USD 0.005 per completed monitor event. The separate USD 0.00005 start-event count depends on run memory.",
+      "evaluationNote": "Read the public audit setup before connecting an account. For a release comparison, budget for one Apify Monitor run to save a baseline and one to compare after the change. Use a public site you manage, review the account price and maximum charge, and obtain buyer approval before running. The check rubric and sampled links help reviewers identify changes. A numeric score gives no evidence of a search ranking or citation outcome.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/llms-txt-suite/input-schema",
+      "publicExample": {
+        "url": "https://apify.com/apifmcpfactory/llms-txt-suite/examples/check-a-public-llms-txt-before-release.md",
+        "mediaType": "text/markdown",
+        "description": "Read-only audit setup and expected output fields for the studio site. The preset does not establish a monitor baseline or show measured results."
+      },
+      "nativeExamples": [
+        {
+          "url": "https://apify.com/apifmcpfactory/llms-txt-suite/examples/check-a-public-llms-txt-before-release",
+          "purpose": "Inspect the prefilled audit, including sample link checking and the robots policy setting."
+        }
+      ],
+      "alternateMarketplace": {
+        "name": "MCPize",
+        "url": "https://mcpize.com/mcp/llms-txt-suite-mcp",
+        "note": "Separate plans for auditing and drafting. Use Apify Monitor for a stored release baseline and later comparison."
+      }
+    },
+    {
       "actor": "apifmcpfactory/pdf-toolkit",
       "actorId": "4UBNtCls5YHSk6obP",
       "buyerTask": "Extract page 2 from a public catalogue or compare an optimised candidate with the original before publishing a replacement.",
