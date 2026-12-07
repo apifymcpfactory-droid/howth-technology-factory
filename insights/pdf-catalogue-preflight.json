@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "publisher": "Howth Technology Factory",
+  "purpose": "Evaluate a PDF catalogue candidate before replacing a live download.",
+  "evidenceScope": "The input is a fictional studio-owned catalogue. The checks describe expected candidate properties. No processed output or measured size reduction is included.",
+  "guideUrl": "https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html#catalogue-preflight",
+  "input": {
+    "url": "https://howthtechnologyfactory.pro/insights/catalogue-pdf-evaluation-sample.pdf",
+    "mediaType": "application/pdf",
+    "sha256": "a63a5c5e5589a91e7ee9191da04ecc36336efabc4cb94b3dc32e0dec377ac80a",
+    "bytes": 7191,
+    "pageCount": 2
+  },
+  "sourceChecks": [
+    {
+      "id": "loft-tray-width",
+      "sourcePage": 1,
+      "item": "Loft tray",
+      "sku": "SAMPLE-LT-01",
+      "field": "Width",
+      "expectedValue": "240 mm"
+    },
+    {
+      "id": "finish-swatches",
+      "sourcePage": 2,
+      "expectedReadableLabels": ["Clay", "Stone"]
+    },
+    {
+      "id": "studio-guide-link",
+      "sourcePage": 2,
+      "expectedTarget": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html"
+    }
+  ],
+  "candidateChecks": {
+    "compression": {
+      "presetUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/examples/check-a-catalogue-pdf-after-compression",
+      "expectedSourcePagesInOrder": [1, 2],
+      "requiredChecks": ["loft-tray-width", "finish-swatches", "studio-guide-link"],
+      "smallerThanSourceRequiredForReplacement": true,
+      "ifCheckFails": "Keep the source as the published copy and review the candidate."
+    },
+    "pageExtraction": {
+      "presetUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/examples/extract-a-page-from-a-catalogue-pdf",
+      "expectedSourcePagesInOrder": [2],
+      "requiredChecks": ["finish-swatches", "studio-guide-link"],
+      "absentChecks": ["loft-tray-width"],
+      "ifCheckFails": "Review the page range and retained content before using the extract."
+    }
+  },
+  "purchase": {
+    "actor": "apifmcpfactory/pdf-toolkit",
+    "pricingUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/pricing",
+    "approvalRule": "Before running, confirm the account price, expected number of results and buyer-approved maximum charge. Before replacing a live download, check the current published revision and obtain separate publishing approval."
+  }
+}

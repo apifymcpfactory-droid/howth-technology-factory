@@ -283,6 +283,11 @@
         "mediaType": "application/pdf",
         "description": "Studio-owned fictional two-page catalogue. It is the input for the two Apify example setups."
       },
+      "readOnlyEvidence": {
+        "url": "https://howthtechnologyfactory.pro/insights/pdf-catalogue-preflight.json",
+        "mediaType": "application/json",
+        "description": "Input hash and exact checks for compression and page extraction. The record describes the input and acceptance criteria without a processed result."
+      },
       "nativeExamples": [
         {
           "url": "https://apify.com/apifmcpfactory/pdf-toolkit/examples/extract-a-page-from-a-catalogue-pdf",
