@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>Howth Technology Factory Insights</title>
+    <title>HTF Agentic Insights</title>
     <link>https://howthtechnologyfactory.pro/insights/</link>
     <description>Practical workflows and examples for software buyers and operators.</description>
     <atom:link href="https://howthtechnologyfactory.pro/insights/feed.xml" rel="self" type="application/rss+xml" />
