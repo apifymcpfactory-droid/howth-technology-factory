@@ -482,6 +482,47 @@
         "url": "https://mcpize.com/mcp/eu-vat-validator-mcp",
         "note": "Separate single and batch tools, plans and call quotas. Check this listing for the intended use."
       }
+    },
+    {
+      "actor": "apifmcpfactory/career-site-posting-index",
+      "actorId": "Z4wWZgANWGnPtdsf0",
+      "buyerTask": "Review public job-feed coverage before removing postings from a maintained feed.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/career-site-posting-index.html?htf_product=career-site-posting-index&htf_campaign=HTF-20261206-POSTING-COVERAGE-001&htf_post=agent-posting-coverage-offer-01#public-job-feed-example",
+      "buyUrl": "https://apify.com/apifmcpfactory/career-site-posting-index",
+      "pricingUrl": "https://apify.com/apifmcpfactory/career-site-posting-index/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/Z4wWZgANWGnPtdsf0",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fcareer-site-posting-index/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.01 for a saved report with a matched listing or an absence confirmed by a complete board. Confirm current account terms and the charge limit.",
+      "evaluationNote": "Inspect the existing capped batch example. Keep an earlier listing open when a source is capped, incomplete or unreadable. Confirm the source terms before reuse. This evaluation covers public-feed batch mode. Employer-domain Server usage and its separate supplier quota are outside this example.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/career-site-posting-index/input-schema",
+      "nativeExamples": [
+        {
+          "url": "https://apify.com/apifmcpfactory/career-site-posting-index/examples/review-job-feed-coverage-before-removals",
+          "purpose": "Inspect the prefilled Platsbanken, USAJOBS and Île-de-France batch with four rows per source before approving any paid run."
+        }
+      ]
+    },
+    {
+      "actor": "apifmcpfactory/sheet-transfer-review",
+      "actorId": "9RpetTmBwVdrpGaNT",
+      "buyerTask": "Prepare a fresh Google Sheets review tab from an authorised Apify dataset and verify the saved values.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?htf_product=sheet-transfer-review&htf_campaign=HTF-20261206-SHEET-TRANSFER-001&htf_post=agent-sheet-transfer-offer-01#new-tab-handoff",
+      "buyUrl": "https://apify.com/apifmcpfactory/sheet-transfer-review",
+      "pricingUrl": "https://apify.com/apifmcpfactory/sheet-transfer-review/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/9RpetTmBwVdrpGaNT",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fsheet-transfer-review/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.003 per verified new Google Sheets tab or saved export with at least one row. Confirm current account terms.",
+      "evaluationNote": "Read the public example and preview the chosen dataset rows and columns first. Request separate explicit buyer approval for any charge and workbook write. Verify access, the exact destination workbook and the new tab name before proceeding. Check the saved values after the authorised write.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/sheet-transfer-review/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/sheet-transfer-review/05-value-types.png",
+        "mediaType": "image/png",
+        "description": "Public studio example showing value types checked during the verified transfer workflow."
+      }
     }
   ],
   "publisherBrand": "HTF Agentic",
