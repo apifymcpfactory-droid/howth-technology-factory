@@ -265,6 +265,11 @@
           "url": "https://howthtechnologyfactory.pro/insights/shoppable-settlement-field-map.csv?htf_post=agent-shoppable-field-map-01",
           "mediaType": "text/csv",
           "purpose": "Map approved source-export columns to the exact attribution, settlement and costs fields before approving a run. The worksheet includes blank mapping and review columns and is separate from the three Actor input files."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/video-sku-settlement-review.html?htf_product=shoppable-video-margin-review&htf_campaign=HTF-20261206-SHOPPABLE-MARGIN-001&htf_post=agent-shoppable-us-export-check-01#tiktok-shop-us-export-check",
+          "mediaType": "text/html",
+          "purpose": "Check the documented US Seller Center export fields, posting window and posting-level costs before preparing the normalized audit inputs."
         }
       ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/shoppable-video-margin-review/input-schema",
