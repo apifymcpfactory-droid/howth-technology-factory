@@ -135,6 +135,8 @@
                     <p id="sheets-enquiry-guide" hidden class="mt-2 text-sm text-muted">Tell us roughly how many rows arrive per batch, how often you update the sheet, and which SKU changes need approval. Leave out client names, workbook links and login details.</p>
                     <p id="shoppable-video-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share how often you reconcile settled orders, roughly how many rows you review, and which IDs link videos, orders and SKUs. Leave out client names, account details and financial files.</p>
                     <p id="domain-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many domains you manage, how often you need a review, and what the handoff should show. Leave out client names, domain lists and login details.</p>
+                    <p id="pdf-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many PDFs you process per batch, how often you run it, and what the output must preserve. Leave out client names, document links and private files.</p>
+                    <p id="jobs-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many public employer boards you monitor, the hiring platforms you need, and how often the feed should refresh. Leave out candidate information and login details.</p>
                 </div>
                 <div class="flex items-start gap-3">
                     <input id="consent" name="consent" type="checkbox" required
@@ -212,6 +214,16 @@
           subject: 'HTF Domain Health portfolio enquiry',
           guide: 'domain-enquiry-guide',
           prompts: ['Approximate number of domains:', 'How often we need a review:', 'What the handoff should show:', '', 'Please leave out client names, domain lists and login details.'],
+        }],
+        ['pdf-toolkit', {
+          subject: 'HTF PDF catalogue batch enquiry',
+          guide: 'pdf-enquiry-guide',
+          prompts: ['Approximate PDFs per batch:', 'How often we run it:', 'What the output must preserve:', '', 'Please leave out client names, document links and private files.'],
+        }],
+        ['jobs-api-all-sources', {
+          subject: 'HTF Jobs API feed enquiry',
+          guide: 'jobs-enquiry-guide',
+          prompts: ['Approximate number of public employer boards:', 'Hiring platforms needed:', 'How often the feed should refresh:', '', 'Please leave out candidate information and login details.'],
         }],
       ]);
       const enquiryProduct = new URLSearchParams(location.search).get('htf_enquiry');
