@@ -1,0 +1,8 @@
+"Check","Fictional example criterion","Candidate observation","Decision or next action"
+"Source revision","Fictional catalogue PDF, 2 pages and 7191 bytes","","Record source and current public revision before processing."
+"Page order","Compression: source pages 1 then 2. Extraction: source page 2 only.","","Keep the current copy if required pages are missing."
+"Dimension","Compression: Loft tray width remains 240 mm on page 1. Extraction: this page is outside the selection.","","Record an unexpected dimension for review."
+"Labels","Both operations: Clay and Stone remain readable.","","Check at the viewing size readers use."
+"Link","Both operations: link still opens https://howthtechnologyfactory.pro/products/pdf-toolkit.html","","Open the link from the candidate."
+"Candidate file size","Compression: fewer than 7191 bytes for this replacement.","","Keep the current copy if unchanged or larger."
+"Release decision","Record candidate revision, approver, current public revision and rollback copy.","","Recheck the public revision and obtain publishing approval before replacing the link."
