@@ -14,6 +14,8 @@
 
 ## Products
 
+- [Caption Change Control](https://howthtechnologyfactory.pro/products/caption-change-control.html): Find outdated wording in supplied caption files and verify changes in revised captions with exact timecodes. Store: https://apify.com/apifmcpfactory/caption-change-control.
+
 - [Short Video Retention Review](https://howthtechnologyfactory.pro/products/short-video-retention-review.html): Compare retention evidence for matched short-video variants. Confirm the measurement and reporting window before sharing the difference. Store: https://apify.com/apifmcpfactory/short-video-retention-review.
 
 - [Creator Sample Budget Review](https://howthtechnologyfactory.pro/products/creator-sample-budget-review.html): Review your next creator sample budget against settled contribution and actual sample costs. Trace each proposed allocation to the records that support it. Store: https://apify.com/apifmcpfactory/creator-sample-budget-review.

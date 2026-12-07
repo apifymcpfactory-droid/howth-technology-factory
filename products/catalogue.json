@@ -3848,6 +3848,38 @@
       ],
       "release_status": "live",
       "release_label": "Available for Purchase"
+    },
+    {
+      "id": "caption-change-control",
+      "name": "Caption Change Control",
+      "url": "https://howthtechnologyfactory.pro/products/caption-change-control.html",
+      "image": "/assets/caption-change-control/v014-01-find-the-clips.png",
+      "imageAlt": "Actual audit shows seven studio test clips, open edits and a verified replacement.",
+      "summary": "Find outdated wording in supplied caption files and verify changes in revised captions with exact timecodes.",
+      "problems": [
+        "social-content-testing"
+      ],
+      "buyers": [
+        "website-seo-marketing"
+      ],
+      "types": [
+        "api",
+        "apify-actor"
+      ],
+      "access": [
+        "web",
+        "api"
+      ],
+      "ai_agent_compatible": false,
+      "shopfronts": [
+        {
+          "id": "apify",
+          "name": "Apify",
+          "url": "https://apify.com/apifmcpfactory/caption-change-control"
+        }
+      ],
+      "release_status": "live",
+      "release_label": "Available for Purchase"
     }
   ],
   "release_statuses": {
