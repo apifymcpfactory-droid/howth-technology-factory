@@ -2,7 +2,7 @@
   "version": 1,
   "publisher": "Howth Technology Factory",
   "purpose": "Evaluate a PDF catalogue candidate before replacing a live download.",
-  "evidenceScope": "The input is a fictional studio-owned catalogue. The checks describe expected candidate properties. No processed output or measured size reduction is included.",
+  "evidenceScope": "The source is a fictional studio-owned catalogue. The optional local candidate demonstrates preflight checks using pypdf. No hosted compression result is included.",
   "guideUrl": "https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html#catalogue-preflight",
   "input": {
     "url": "https://howthtechnologyfactory.pro/insights/catalogue-pdf-evaluation-sample.pdf",
@@ -23,7 +23,10 @@
     {
       "id": "finish-swatches",
       "sourcePage": 2,
-      "expectedReadableLabels": ["Clay", "Stone"]
+      "expectedReadableLabels": [
+        "Clay",
+        "Stone"
+      ]
     },
     {
       "id": "studio-guide-link",
@@ -34,16 +37,30 @@
   "candidateChecks": {
     "compression": {
       "presetUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/examples/check-a-catalogue-pdf-after-compression",
-      "expectedSourcePagesInOrder": [1, 2],
-      "requiredChecks": ["loft-tray-width", "finish-swatches", "studio-guide-link"],
+      "expectedSourcePagesInOrder": [
+        1,
+        2
+      ],
+      "requiredChecks": [
+        "loft-tray-width",
+        "finish-swatches",
+        "studio-guide-link"
+      ],
       "smallerThanSourceRequiredForReplacement": true,
       "ifCheckFails": "Keep the source as the published copy and review the candidate."
     },
     "pageExtraction": {
       "presetUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/examples/extract-a-page-from-a-catalogue-pdf",
-      "expectedSourcePagesInOrder": [2],
-      "requiredChecks": ["finish-swatches", "studio-guide-link"],
-      "absentChecks": ["loft-tray-width"],
+      "expectedSourcePagesInOrder": [
+        2
+      ],
+      "requiredChecks": [
+        "finish-swatches",
+        "studio-guide-link"
+      ],
+      "absentChecks": [
+        "loft-tray-width"
+      ],
       "ifCheckFails": "Review the page range and retained content before using the extract."
     }
   },
@@ -51,5 +68,23 @@
     "actor": "apifmcpfactory/pdf-toolkit",
     "pricingUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/pricing",
     "approvalRule": "Before running, confirm the account price, expected number of results and buyer-approved maximum charge. Before replacing a live download, check the current published revision and obtain separate publishing approval."
+  },
+  "localEvaluation": {
+    "url": "https://howthtechnologyfactory.pro/insights/catalogue-pdf-local-candidate.pdf",
+    "mediaType": "application/pdf",
+    "bytes": 3523,
+    "sha256": "7d133edb320ac8994dcb7969ca0368df232ba8ee756c643e626cd8cb21676a6b",
+    "method": "pypdf 7.3.0, level 9 content-stream recompression. Poppler at 144 dpi.",
+    "samePageRenders": [
+      true,
+      true
+    ],
+    "preserved": [
+      "two pages in order",
+      "240 mm width",
+      "Clay and Stone labels",
+      "exact product guide hyperlink"
+    ],
+    "decision": "candidate_can_go_to_publisher_review"
   }
 }
