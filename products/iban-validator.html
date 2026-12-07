@@ -109,8 +109,8 @@
                     <h1 class="font-display font-medium tracking-tight text-3xl sm:text-4xl md:text-5xl text-text leading-[1.12] mb-5">IBAN Validator: Verify & Bulk-Check Bank IBANs</h1><a class="product-release-status status-live purchase-status-link" data-release-status="live" data-shopfront="apify" href="https://apify.com/apifmcpfactory/iban-validator" aria-label="Available for Purchase on Apify for IBAN Validator">Available for Purchase <span aria-hidden="true">↗</span></a>
                     <p class="text-lg text-muted leading-relaxed mb-8 max-w-xl">Validate IBANs offline against ISO 13616 - checksum, structure and SEPA coverage, single or bulk.</p>
                     <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-                        <a data-shopfront="apify" href="https://apify.com/apifmcpfactory/iban-validator" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gold text-white font-medium px-6 py-3.5 rounded-full hover:brightness-105 transition-all">
-                            Try it on Apify <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        <a data-shopfront="apify" data-product-id="iban-validator" data-campaign-id="HTF-20261207-IBAN-CHECKSUM-001" data-post-id="iban-hero-checksum-pricing-01" href="https://apify.com/apifmcpfactory/iban-validator/pricing?htf_post=iban-hero-checksum-pricing-01" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gold text-white font-medium px-6 py-3.5 rounded-full hover:brightness-105 transition-all">
+                            See IBAN check pricing on Apify <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                         </a>
                         <a data-shopfront="mcpize" href="https://mcpize.com/mcp/iban-validator-mcp" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-transparent border-2 border-[#8542F0] text-[#8542F0] font-medium px-[22px] py-3 rounded-full hover:bg-[#8542F0]/10 transition-all">
                             Get it on MCPize <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
@@ -190,6 +190,18 @@
                     <p class="text-muted leading-relaxed">SEPA membership is reported separately from IBAN format, because they are different questions. Some countries use IBANs without participating in the SEPA scheme, and a payment run that assumes otherwise will fail at the bank rather than at your validation step.</p>
                     <p class="text-muted leading-relaxed">The country registry ships inside the tool, so validation uses bundled reference data without contacting a bank. Inputs are sent to the hosting platform for processing; they are not checked on your own device.</p>
                     <p class="text-muted leading-relaxed">The registry covers roughly seventy-six IBAN-using countries. A country outside it returns an unknown-country result, which means it is not in the bundled registry rather than that it is not a real place.</p>
+            </div>
+        </section>
+
+        <section class="border-t border-borderc" aria-labelledby="iban-checksum-example">
+            <div class="max-w-8xl mx-auto px-6 py-12">
+                <h2 id="iban-checksum-example" class="font-display font-medium text-2xl mb-4">What an invalid IBAN checksum means</h2>
+                <p class="text-muted max-w-2xl">The Mod-97 check tests the characters in the IBAN. Swift's published Austrian test case <code>AT90&nbsp;1234&nbsp;5002&nbsp;3457&nbsp;3201</code> returns a remainder of 34. A passing checksum requires a remainder of 1. This is a published test case for a failed check.</p>
+                <p class="text-muted max-w-2xl mt-4">Keep a failed checksum on the exception list and confirm the original details through your established supplier verification process. Check country format separately. A passing checksum confirms a calculation on the supplied characters. Verify ownership and payment instructions separately.</p>
+                <ul class="mt-4 space-y-3">
+                    <li><a class="text-gold underline" href="https://www.swift.com/swift-resource/12361/download#page=12">See Swift's published test case</a></li>
+                    <li><a class="text-gold underline" data-shopfront="apify" data-product-id="iban-validator" data-campaign-id="HTF-20261207-IBAN-CHECKSUM-001" data-post-id="iban-checksum-example-pricing-01" href="https://apify.com/apifmcpfactory/iban-validator/pricing?htf_post=iban-checksum-example-pricing-01">Check bulk validation pricing on Apify</a></li>
+                </ul>
             </div>
         </section>
 
