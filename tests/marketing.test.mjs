@@ -111,6 +111,16 @@ for (const product of liveCatalogue) {
   assert.match(html, /<script\b[^>]*\bsrc=["'][^"']*assets\/js\/main\.js["']/,
     `${product.id} is missing the shared marketplace tracking script`);
   const outboundLinks = [...html.matchAll(/<a\b[^>]*\bhref=["'](https:\/\/[^"']+)["'][^>]*>/gi)];
+  for (const [anchor, href] of outboundLinks.filter(([link]) => /\bdata-post-id=["']product-apify-pricing-/.test(link))) {
+    const target = new URL(href);
+    const productId = anchor.match(/\bdata-product-id=["']([^"']+)["']/)?.[1];
+    assert.equal(productId, product.id, `${product.id} pricing analytics must use the website product ID`);
+    const apify = product.shopfronts.find(({ id }) => id === 'apify');
+    assert.ok(apify, `${product.id} is missing the Apify shopfront for its price link`);
+    const listing = new URL(apify.url);
+    assert.equal(target.origin, listing.origin, product.id);
+    assert.equal(target.pathname, `${listing.pathname.replace(/\/$/, '')}/pricing`, product.id);
+  }
   for (const shopfront of product.shopfronts) {
     const listing = new URL(shopfront.url);
     const destinationPaths = [listing.pathname, `${listing.pathname.replace(/\/$/, '')}/pricing`];
