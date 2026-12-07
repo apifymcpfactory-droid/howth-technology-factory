@@ -207,6 +207,13 @@
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
       "billingUnit": "Plan-dependent charges for each fully audited domain, the run start and a generated report. An optional deep DKIM scan can incur a separate charge.",
       "evaluationNote": "Use the fictional worksheet to review what belongs in a handoff without starting a run. Review the budget examples on the evaluation page before selecting a cadence. For a live trial, use only explicitly authorised domains, confirm the account-specific price and planned events, and obtain approval for the maximum charge. Keep inconclusive lookups open. Published mail records do not verify message delivery.",
+      "evaluationResources": [
+        {
+          "url": "https://howthtechnologyfactory.pro/products/domain-health-audit.html?htf_product=domain-health-audit&htf_campaign=HTF-20261206-DOMAIN-MSP-001&htf_post=agent-domain-portfolio-calc-01#portfolio-budget",
+          "mediaType": "text/html",
+          "purpose": "Estimate nominal USD event charges from plan, successful audits, reports, optional deep DKIM scans and billed start events. The calculator runs locally in the browser."
+        }
+      ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/domain-health-audit/input-schema",
       "publicExample": {
         "url": "https://howthtechnologyfactory.pro/insights/domain-cutover-handoff-worksheet.csv",
@@ -308,6 +315,18 @@
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
       "billingUnit": "The current Apify event record lists USD 0.02 per result in the default dataset and USD 0.00005 per Actor start event. Start event count depends on memory. Confirm the price, output count and maximum charge before a run.",
       "evaluationNote": "Open the public example PDF and inspect either preset setup without a run. Use documents you are authorised to process. Confirm a buyer-approved charge cap before starting. Check page range and readability on the result. For compression, confirm the candidate is smaller and that important links still work before publishing.",
+      "evaluationResources": [
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/pdf-catalogue-review-worksheet.csv",
+          "mediaType": "text/csv",
+          "purpose": "Review checklist with blank candidate observations. The criteria are fictional and the worksheet contains no candidate output."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html?htf_product=pdf-toolkit&htf_campaign=PDF-TOOLKIT-001&htf_post=agent-pdf-batch-cost-01#pdf-batch-cost",
+          "mediaType": "text/html",
+          "purpose": "Estimate nominal USD event charges using expected successful results and billable Actor start events. The calculator runs locally in the browser."
+        }
+      ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/input-schema",
       "publicExample": {
         "url": "https://howthtechnologyfactory.pro/insights/catalogue-pdf-evaluation-sample.pdf",

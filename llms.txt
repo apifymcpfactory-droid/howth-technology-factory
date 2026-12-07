@@ -117,7 +117,7 @@
 
 ## Insights
 
-- [Apify buyer offers (JSON)](https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json): Match worked examples to the exact Actor, pricing source and MCP connection.
+- [Apify buyer offers (JSON)](https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json): Match worked examples to the exact Actor, pricing source and MCP connection. Selected offers link to cost calculators and downloadable review worksheets.
 
 - [Software workflow Insights](https://howthtechnologyfactory.pro/insights/): Original guides, rewritten publishing notes and links to the relevant products and marketplaces.
 - [Sign off a batch of website migrations](https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html): Count sites ready for handoff, record DNS and certificate exceptions, and give open checks an owner.
