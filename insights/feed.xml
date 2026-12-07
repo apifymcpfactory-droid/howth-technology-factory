@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Howth Technology Factory Insights</title>
+    <link>https://howthtechnologyfactory.pro/insights/</link>
+    <description>Practical workflows and examples for software buyers and operators.</description>
+    <atom:link href="https://howthtechnologyfactory.pro/insights/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sign off a batch of website migrations</title>
+      <link>https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-insights-feed&amp;utm_content=domain-batch#choose-a-check</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html</guid>
+      <description>Reconcile sites and domains before signing off a hosting move. Check website and email evidence separately, with an example handoff and a portfolio cost estimate.</description>
+    </item>
+    <item>
+      <title>How to choose which PDF revision to deliver</title>
+      <link>https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-insights-feed&amp;utm_content=pdf-preflight#catalogue-preflight</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html</guid>
+      <description>Use a fictional catalogue to check page order, technical details and links before delivering a compressed copy. The guide includes a review worksheet and a batch cost estimate.</description>
+    </item>
+    <item>
+      <title>Check what each storefront shows after a promotion</title>
+      <link>https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-insights-feed&amp;utm_content=storefront-promotion#promotion-price-rehearsal</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html</guid>
+      <description>Try an approved local price, an unexpected price and a missing variant. Use the planned price for each storefront and verify incomplete evidence directly.</description>
+    </item>
+    <item>
+      <title>Give each supplier spreadsheet update its own approval</title>
+      <link>https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-insights-feed&amp;utm_content=supplier-sheet</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html</guid>
+      <description>Review the proposed changes by supplier SKU before updating your workbook. Keep blank, zero and missing values distinct.</description>
+    </item>
+    <item>
+      <title>Review shoppable video contribution after settlement</title>
+      <link>https://howthtechnologyfactory.pro/insights/video-sku-settlement-review.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-insights-feed&amp;utm_content=video-settlement</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/video-sku-settlement-review.html</guid>
+      <description>Reconcile video and SKU evidence against approved exports before assigning contribution to a campaign.</description>
+    </item>
+    <item>
+      <title>Compare employer job boards without mistaking missing data for closed roles</title>
+      <link>https://howthtechnologyfactory.pro/insights/employer-job-board-comparison.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-insights-feed&amp;utm_content=job-board-coverage</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/employer-job-board-comparison.html</guid>
+      <description>Use comparable snapshots and coverage evidence before treating a missing listing as a removal.</description>
+    </item>
+    <item>
+      <title>Design VIES validation as a state machine</title>
+      <link>https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-insights-feed&amp;utm_content=vat-retry</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html</guid>
+      <description>Record valid, invalid and unavailable outcomes separately. Review a fictional queue that retries only the unavailable check.</description>
+    </item>
+  </channel>
+</rss>

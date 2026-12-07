@@ -120,6 +120,7 @@
 - [Apify buyer offers (JSON)](https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json): Match worked examples to the exact Actor, pricing source and MCP connection. Selected offers link to cost calculators and downloadable review worksheets.
 
 - [Software workflow Insights](https://howthtechnologyfactory.pro/insights/): Original guides, rewritten publishing notes and links to the relevant products and marketplaces.
+- [Insights feed (RSS)](https://howthtechnologyfactory.pro/insights/feed.xml): Subscribe to selected workflow guides and examples.
 - [Sign off a batch of website migrations](https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html): Count sites ready for handoff, record DNS and certificate exceptions, and give open checks an owner.
 - [PDF delivery and automation](https://howthtechnologyfactory.pro/insights/#pdf): Document handoffs, page ranges, retries and output verification.
 - [Choose which PDF revision to deliver](https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html): Document recovery, byte counts and publishing a checked candidate.
