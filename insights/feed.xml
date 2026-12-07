@@ -6,6 +6,13 @@
     <description>Practical workflows and examples for software buyers and operators.</description>
     <atom:link href="https://howthtechnologyfactory.pro/insights/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Compare a smaller catalogue PDF with its source</title>
+      <link>https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=pdf-toolkit-001&amp;utm_content=rss-pdf-local-candidate-01&amp;htf_campaign=PDF-TOOLKIT-001&amp;htf_product=pdf-toolkit&amp;htf_post=rss-pdf-local-candidate-01#pdf-local-candidate</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html#pdf-local-candidate</guid>
+      <pubDate>Mon, 07 Dec 2026 06:14:00 GMT</pubDate>
+      <description>Compare both files after a local pypdf test. The candidate still shows the original dimensions, finish labels and guide link. Use those checks before evaluating a hosted batch.</description>
+    </item>
+    <item>
       <title>Rehearse the PDF replacement decision in n8n</title>
       <link>https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-20261206-pdf-n8n-001&amp;utm_content=rss-pdf-n8n-rehearsal-01&amp;htf_campaign=HTF-20261206-PDF-N8N-001&amp;htf_product=pdf-toolkit&amp;htf_post=rss-pdf-n8n-rehearsal-01#pdf-n8n-rehearsal</link>
       <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/pdf-compression-delivery.html#pdf-n8n-rehearsal</guid>
@@ -21,7 +28,7 @@
     </item>
     <item>
       <title>Sign off a batch of website migrations</title>
-      <link>https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-insights-feed&amp;utm_content=domain-batch#choose-a-check</link>
+      <link>https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-20261206-domain-msp-001&amp;utm_content=rss-domain-handoff-01&amp;htf_campaign=HTF-20261206-DOMAIN-MSP-001&amp;htf_product=domain-health-audit&amp;htf_post=rss-domain-handoff-01#count-sites</link>
       <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html</guid>
       <description>Reconcile sites and domains before signing off a hosting move. Check website and email evidence separately, with an example handoff and a portfolio cost estimate.</description>
     </item>
