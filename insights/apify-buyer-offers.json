@@ -297,6 +297,13 @@
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
       "billingUnit": "USD 0.0015 for each returned job and USD 0.00005 per billable Actor start event. Apify lists platform usage as included. The start-event count depends on run memory.",
       "evaluationNote": "Read the public preset and schema before connecting an account. Match the needed source URLs and fields to the supported inputs. For a live trial, use authorised public job boards, keep unavailable boards under review, and confirm the account price and buyer-approved maximum charge before starting a run. Verify original application links before relying on the feed. Keep candidate records out of this workflow.",
+      "evaluationResources": [
+        {
+          "url": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html?htf_product=jobs-api-all-sources&htf_campaign=HTF-20261207-MULTI-ATS-FEED-001&htf_post=agent-multi-ats-activepieces-01#activepieces-saved-jobs",
+          "mediaType": "text/html",
+          "purpose": "Plan a read-only handoff of a completed jobs dataset into an existing Activepieces review flow. The guide shows pagination and source checks before publishing a shortlist."
+        }
+      ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources/input-schema",
       "publicExample": {
         "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/sample-a-mixed-set-of-employer-job-boards.md",
