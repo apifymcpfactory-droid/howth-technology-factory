@@ -139,6 +139,7 @@
                     <p id="lever-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share the number of public Lever boards, how often you compare the same search and which changes or source gaps need review. Leave out candidate information and login details.</p>
                     <p id="jobs-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many public employer boards you monitor, the hiring platforms you need, and how often the feed should refresh. Leave out candidate information and login details.</p>
                     <p id="ted-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share the procurement categories, roughly how many public notices you review, and how often you verify deadlines. Leave out client names, bid details and private documents.</p>
+                    <p id="video-frame-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many short clips you review, how often you need cue evidence, and which details the recipient needs. Leave out clip links, footage, client names and unreleased project details.</p>
                 </div>
                 <div class="flex items-start gap-3">
                     <input id="consent" name="consent" type="checkbox" required
@@ -236,6 +237,11 @@
           subject: 'HTF TED shortlist enquiry',
           guide: 'ted-enquiry-guide',
           prompts: ['Procurement categories:', 'Approximate number of public notices:', 'How often we verify deadlines:', '', 'Please leave out client names, bid details and private documents.'],
+        }],
+        ['video-frame-evidence', {
+          subject: 'HTF video frame review enquiry',
+          guide: 'video-frame-enquiry-guide',
+          prompts: ['Approximate number of short clips:', 'How often we need cue evidence:', 'Details the recipient needs:', '', 'Please leave out clip links, footage, client names and unreleased project details.'],
         }],
       ]);
       const enquiryProduct = new URLSearchParams(location.search).get('htf_enquiry');
