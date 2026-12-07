@@ -6,6 +6,7 @@
 
 ## Pages
 
+- [Apify buyer offers (JSON)](https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json): Match worked examples to the exact Actor, pricing source and MCP connection. Selected offers link to cost calculators and downloadable review worksheets.
 - [Home](https://howthtechnologyfactory.pro/): Overview of Agentic Systems Studio | HTF and the full product grid.
 - [About](https://howthtechnologyfactory.pro/about.html): Agentic Systems Studio | HTF, what we build and where our tools are available.
 - [Contact](https://howthtechnologyfactory.pro/contact.html): Get in touch with the team.
@@ -117,7 +118,6 @@
 
 ## Insights
 
-- [Apify buyer offers (JSON)](https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json): Match worked examples to the exact Actor, pricing source and MCP connection. Selected offers link to cost calculators and downloadable review worksheets.
 
 - [Software workflow Insights](https://howthtechnologyfactory.pro/insights/): Original guides, rewritten publishing notes and links to the relevant products and marketplaces.
 - [Insights feed (RSS)](https://howthtechnologyfactory.pro/insights/feed.xml): Subscribe to selected workflow guides and examples.
