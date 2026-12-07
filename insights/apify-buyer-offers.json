@@ -56,7 +56,14 @@
       "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review",
       "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fstorefront-catalog-review/versions/latest",
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
-      "billingUnit": "A saved review with at least one product from an authorised merchant catalogue.",
+      "billingUnit": "USD 0.005 per saved report containing at least one product from an authorised catalogue. One report can cover two permitted storefronts. Two populated reports, before and after a promotion, model USD 0.01 in report charges.",
+      "evaluationResources": [
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/storefront-promotion-check.html?htf_campaign=HTF-20261206-STOREFRONT-DRIFT-001&htf_product=storefront-catalog-review&htf_post=agent-storefront-promotion-budget-01#budget-a-promotion-check",
+          "mediaType": "text/html",
+          "purpose": "Estimate report charges for a promotion across two authorised storefronts before requesting run approval."
+        }
+      ],
       "evaluationNote": "Check the same variant, currency and promotion window. Use only catalogues you have permission to review.",
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/storefront-catalog-review/input-schema",
       "publicExample": {
