@@ -232,6 +232,41 @@
         "mediaType": "text/vtt",
         "description": "Caption transcript of the recorded controlled demo. The video and SKU are fictional. The transcript is for evaluation and is not Actor input."
       }
+    },
+    {
+      "actor": "apifmcpfactory/pdf-toolkit",
+      "actorId": "4UBNtCls5YHSk6obP",
+      "buyerTask": "Extract page 2 from a public catalogue or compare an optimised candidate with the original before publishing a replacement.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=agent-catalogue&utm_medium=referral&utm_campaign=pdf-toolkit-001&utm_content=agent-pdf-catalogue-offer-01#pdf-workflow-guides",
+      "buyUrl": "https://apify.com/apifmcpfactory/pdf-toolkit",
+      "pricingUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/4UBNtCls5YHSk6obP",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fpdf-toolkit/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "The current Apify event record lists USD 0.02 per result in the default dataset and USD 0.00005 per Actor start event. Start event count depends on memory. Confirm the price, output count and maximum charge before a run.",
+      "evaluationNote": "Open the public example PDF and inspect either preset setup without a run. Use documents you are authorised to process. Confirm a buyer-approved charge cap before starting. Check page range and readability on the result. For compression, confirm the candidate is smaller and that important links still work before publishing.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/insights/catalogue-pdf-evaluation-sample.pdf",
+        "mediaType": "application/pdf",
+        "description": "Studio-owned fictional two-page catalogue. It is the input for the two Apify example setups."
+      },
+      "nativeExamples": [
+        {
+          "url": "https://apify.com/apifmcpfactory/pdf-toolkit/examples/extract-a-page-from-a-catalogue-pdf",
+          "purpose": "Prepare an extraction of page 2 into its own PDF."
+        },
+        {
+          "url": "https://apify.com/apifmcpfactory/pdf-toolkit/examples/check-a-catalogue-pdf-after-compression",
+          "purpose": "Prepare a compression candidate for comparison with the original."
+        }
+      ],
+      "alternateMarketplace": {
+        "name": "MCPize",
+        "url": "https://mcpize.com/mcp/pdf-toolkit-mcp",
+        "note": "Separate tools, file limits and pricing. Inspect this listing for the planned operation before approving any use."
+      }
     }
   ],
   "publisherBrand": "HTF Agentic",
