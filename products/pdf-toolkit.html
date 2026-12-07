@@ -209,7 +209,8 @@
                     <h2 class="font-display font-medium text-2xl mb-6">Apify pricing</h2>
                     <div class="rounded-2xl border border-gold/25 bg-surface p-7">
                         <div class="flex items-center gap-2 text-gold mb-3"><i data-lucide="credit-card" class="w-4 h-4"></i><span class="text-xs font-semibold uppercase tracking-wide">Pay per event</span></div>
-                        <p class="text-text text-lg font-medium mb-2">$0.02 per successful result - pay only for the files you actually get back.</p>
+                        <p class="text-text text-lg font-medium mb-2">$0.02 per successful result plus $0.00005 per Actor start on Apify.</p>
+                        <p class="mb-3"><a href="#pdf-batch-cost" class="text-gold hover:underline">Estimate your PDF batch cost</a></p>
                         <p class="text-sm text-faint">Apify Actor-start and platform charges can apply separately from result events. Check the listing for current billing terms.</p>
                     </div>
                 </div>
@@ -259,6 +260,29 @@
                         <div class="text-faint mb-3"># Example call</div>
                         <pre class="whitespace-pre-wrap">{ "action": "merge", "files": ["https://example.com/a.pdf", "https://example.com/b.pdf"] }</pre>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pdf-batch-cost" class="border-t border-borderc">
+            <div class="max-w-8xl mx-auto px-6 py-12">
+                <div class="max-w-3xl">
+                    <h2 class="font-display font-medium text-2xl md:text-4xl text-text mb-4">Estimate the Apify cost of your PDF batch</h2>
+                    <p class="text-muted mb-4">Count expected successful results and total Actor starts separately. Include any planned retries in the start count. One thousand results across ten starts would incur $20.00050 in nominal event charges.</p>
+                    <form id="pdf-batch-estimate" class="rounded-xl border border-borderc bg-surface p-5 space-y-4 mb-4" hidden>
+                        <div>
+                            <label for="pdf-batch-results" class="block text-text mb-1">Expected successful results</label>
+                            <input id="pdf-batch-results" name="results" class="rounded border border-borderc bg-surface2 p-2 text-text" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="1000" required>
+                        </div>
+                        <div>
+                            <label for="pdf-batch-starts" class="block text-text mb-1">Expected Actor starts</label>
+                            <input id="pdf-batch-starts" name="starts" class="rounded border border-borderc bg-surface2 p-2 text-text" type="number" inputmode="numeric" min="0" max="1000000" step="1" value="10" required>
+                        </div>
+                        <button class="rounded border border-borderc p-2 text-gold hover:underline" type="submit">Calculate event charges</button>
+                        <output for="pdf-batch-results pdf-batch-starts" class="block text-text font-medium" aria-live="polite"></output>
+                    </form>
+                    <p class="text-sm text-muted mb-4">USD. Rates checked 7 December 2026. Your plan fee, credits and taxes are separate. Check your account limits and the current tariff before starting a run.</p>
+                    <p><a class="text-gold hover:underline" href="https://apify.com/apifmcpfactory/pdf-toolkit/pricing?htf_post=product-pdf-batch-cost-pricing-01" data-shopfront="apify" data-product-id="pdf-toolkit" data-campaign-id="PDF-TOOLKIT-001" data-post-id="product-pdf-batch-cost-pricing-01">Check current Apify pricing</a></p>
                 </div>
             </div>
         </section>
@@ -370,6 +394,7 @@
     
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/pdf-batch-estimate.js" defer></script>
     <script type="application/ld+json">{
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -405,7 +430,7 @@
             "priceCurrency": "USD",
             "url": "https://apify.com/apifmcpfactory/pdf-toolkit",
             "availability": "https://schema.org/InStock",
-            "description": "$0.02 per successful result - pay only for the files you actually get back.",
+            "description": "$0.02 per successful result plus $0.00005 per Actor start on Apify.",
             "seller": {
                 "@type": "Organization",
                 "name": "Apify"
