@@ -87,6 +87,18 @@ assert.doesNotMatch(js, /youtube_outbound_click/);
 const liveCatalogue = JSON.parse(fs.readFileSync(path.join(root, 'products', 'catalogue.json'), 'utf8'))
   .products.filter((product) => product.release_status === 'live');
 const insightsDirectory = path.join(root, 'insights');
+
+const apifyListings = new Set(liveCatalogue.flatMap(({ shopfronts }) =>
+  shopfronts.filter(({ id }) => id === 'apify').map(({ url }) => url.replace(/\/$/, ''))));
+const agentOffers = JSON.parse(fs.readFileSync(path.join(insightsDirectory, 'apify-buyer-offers.json'), 'utf8')).offers;
+for (const offer of agentOffers) {
+  const listing = `https://apify.com/${offer.actor}`;
+  assert.ok(apifyListings.has(listing), `${offer.actor} must match a live Apify shopfront`);
+  assert.equal(offer.buyUrl, listing);
+  assert.equal(offer.pricingUrl, `${listing}/pricing`);
+  if (offer.inputSchemaUrl) assert.equal(offer.inputSchemaUrl, `${listing}/input-schema`);
+  assert.equal(new URL(offer.mcpUrl).searchParams.get('tools'), offer.actor);
+}
 for (const file of fs.readdirSync(insightsDirectory).filter((name) => name.endsWith('.html'))) {
   const html = fs.readFileSync(path.join(insightsDirectory, file), 'utf8');
   for (const [anchor] of html.matchAll(/<a\b[^>]*\bdata-shopfront=["'][^"']+["'][^>]*>/gi)) {

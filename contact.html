@@ -138,6 +138,7 @@
                     <p id="pdf-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many PDFs you process per batch, how often you run it, and what the output must preserve. Leave out client names, document links and private files.</p>
                     <p id="lever-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share the number of public Lever boards, how often you compare the same search and which changes or source gaps need review. Leave out candidate information and login details.</p>
                     <p id="jobs-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many public employer boards you monitor, the hiring platforms you need, and how often the feed should refresh. Leave out candidate information and login details.</p>
+                    <p id="ted-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share the procurement categories, roughly how many public notices you review, and how often you verify deadlines. Leave out client names, bid details and private documents.</p>
                 </div>
                 <div class="flex items-start gap-3">
                     <input id="consent" name="consent" type="checkbox" required
@@ -230,6 +231,11 @@
           subject: 'HTF Jobs API feed enquiry',
           guide: 'jobs-enquiry-guide',
           prompts: ['Approximate number of public employer boards:', 'Hiring platforms needed:', 'How often the feed should refresh:', '', 'Please leave out candidate information and login details.'],
+        }],
+        ['eu-procurement-lead-review', {
+          subject: 'HTF TED shortlist enquiry',
+          guide: 'ted-enquiry-guide',
+          prompts: ['Procurement categories:', 'Approximate number of public notices:', 'How often we verify deadlines:', '', 'Please leave out client names, bid details and private documents.'],
         }],
       ]);
       const enquiryProduct = new URLSearchParams(location.search).get('htf_enquiry');
