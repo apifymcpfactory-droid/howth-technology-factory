@@ -90,6 +90,11 @@
           "url": "https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html?htf_product=sheet-keyed-reconciliation&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_post=agent-sheets-monthly-estimate-01#monthly-run-estimate",
           "mediaType": "text/html",
           "purpose": "Estimate charges for initial Preview, approved Apply and additional billable starts at up to 1 GB per run. Uses local browser input without starting a run."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?htf_product=sheet-keyed-reconciliation&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_post=agent-sheets-woocommerce-handoff-01#before-woocommerce-sync",
+          "mediaType": "text/html",
+          "purpose": "Evaluate supplier-file changes in an authorised workbook before a separate WooCommerce sync. Includes a fictional four-cell preview and a link to the native WooCommerce dry-run guide."
         }
       ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/input-schema",
