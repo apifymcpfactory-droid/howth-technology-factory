@@ -535,6 +535,102 @@
         "mediaType": "image/png",
         "description": "Public studio example showing value types checked during the verified transfer workflow."
       }
+    },
+    {
+      "actor": "apifmcpfactory/keyword-demand-evidence",
+      "actorId": "5ByEJp5jVOlxCW8FD",
+      "buyerTask": "Review a supplied Keyword Planner export before handing search estimates and historical bids to a client.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html?htf_campaign=HTF-20261207-MCP-DIRECTORY-001&htf_product=keyword-planner-export-review&htf_post=agent-toolsdk-keyword-planner-export-review-01#main",
+      "buyUrl": "https://apify.com/apifmcpfactory/keyword-demand-evidence",
+      "pricingUrl": "https://apify.com/apifmcpfactory/keyword-demand-evidence/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/5ByEJp5jVOlxCW8FD",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/keyword-demand-evidence",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fkeyword-demand-evidence/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.004 per saved report for up to 1,000 supplied keywords. Confirm current account terms and the approved maximum charge.",
+      "evaluationNote": "Check the original targeting, network, period and currency. Preserve shown ranges and missing cells. This workflow reviews supplied figures. Use a separate source if the buyer needs fresh research or average CPC.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/keyword-demand-evidence/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/keyword-planner-export-review/02-check-searches-and-bids.png",
+        "mediaType": "image/png",
+        "description": "Public report capture based on the published Admiral dataset, showing original INR bids and missing figures."
+      },
+      "evaluationResources": [
+        {
+          "url": "https://toolsdk-ai.github.io/toolsdk-mcp-registry/packages/marketing/htf-keyword-demand-evidence.json",
+          "mediaType": "application/json",
+          "purpose": "Verified public ToolSDK package with the exact Actor, guide and connector."
+        },
+        {
+          "url": "https://support.google.com/google-ads/answer/7337243",
+          "mediaType": "text/html",
+          "purpose": "Official Keyword Planner source and scope documentation."
+        }
+      ]
+    },
+    {
+      "actor": "apifmcpfactory/retail-catalog-change-evidence",
+      "actorId": "hwIprR11Trwb3ffWb",
+      "buyerTask": "Compare dated regular price observations for exact barcodes using the same product, day and currency.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/barcode-price-history.html?htf_campaign=HTF-20261207-MCP-DIRECTORY-001&htf_product=barcode-price-history&htf_post=agent-toolsdk-barcode-price-history-01#main",
+      "buyUrl": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence",
+      "pricingUrl": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/hwIprR11Trwb3ffWb",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/retail-catalog-change-evidence",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fretail-catalog-change-evidence/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.004 per saved report with readable coverage and at least one usable price observation from Open Prices. Confirm current account terms and the approved maximum charge.",
+      "evaluationNote": "Start with up to four exact barcodes and a bounded period. Check coverage and original currency and price basis before drawing conclusions. Preserve Open Prices attribution and ODbL terms. Use other evidence for current checkout price or stock.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/barcode-price-history/02-check-the-same-day-result.png",
+        "mediaType": "image/png",
+        "description": "Public capture of the verified same-day comparison based on Open Prices observations."
+      },
+      "evaluationResources": [
+        {
+          "url": "https://toolsdk-ai.github.io/toolsdk-mcp-registry/packages/search-data-extraction/htf-retail-catalog-change-evidence.json",
+          "mediaType": "application/json",
+          "purpose": "Verified public ToolSDK package with the exact Actor, guide and connector."
+        },
+        {
+          "url": "https://openfoodfacts.github.io/open-prices/guides/data/",
+          "mediaType": "text/html",
+          "purpose": "Official Open Prices source, licensing and reuse documentation."
+        }
+      ]
+    },
+    {
+      "actor": "apifmcpfactory/trending-now-region-review",
+      "actorId": "2BvytcEU1e5ZKyUqu",
+      "buyerTask": "Check which current Google Trending Now topic titles appear in more than one selected market.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/trending-now-region-review.html?htf_campaign=HTF-20261207-MCP-DIRECTORY-001&htf_product=trending-now-region-review&htf_post=agent-toolsdk-trending-now-region-review-01#main",
+      "buyUrl": "https://apify.com/apifmcpfactory/trending-now-region-review",
+      "pricingUrl": "https://apify.com/apifmcpfactory/trending-now-region-review/pricing",
+      "metadataUrl": "https://api.apify.com/v2/acts/2BvytcEU1e5ZKyUqu",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Ftrending-now-region-review/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.01 per saved regional report containing at least one topic. Confirm current account terms and the approved maximum charge.",
+      "evaluationNote": "Inspect the dated Ireland, UK and US example before approving a run. Keep each feed's observation time, coverage and original volume labels. Unavailable feeds remain unresolved. Treat matching titles as a review queue for editors.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/trending-now-region-review/input-schema",
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/assets/trending-now-region-review/04-coverage.png",
+        "mediaType": "image/png",
+        "description": "Public capture of regional feed coverage from a three-market hosted example."
+      },
+      "evaluationResources": [
+        {
+          "url": "https://toolsdk-ai.github.io/toolsdk-mcp-registry/packages/marketing/htf-trending-now-region-review.json",
+          "mediaType": "application/json",
+          "purpose": "Verified public ToolSDK package with the exact Actor, guide and connector."
+        },
+        {
+          "url": "https://trends.google.com/trending",
+          "mediaType": "text/html",
+          "purpose": "Google Trending Now gives a direct one-market view for checking the source."
+        }
+      ]
     }
   ],
   "publisherBrand": "HTF Agentic",
