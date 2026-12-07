@@ -95,6 +95,11 @@
           "url": "https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?htf_product=sheet-keyed-reconciliation&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_post=agent-sheets-woocommerce-handoff-01#before-woocommerce-sync",
           "mediaType": "text/html",
           "purpose": "Evaluate supplier-file changes in an authorised workbook before a separate WooCommerce sync. Includes a fictional four-cell preview and a link to the native WooCommerce dry-run guide."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/supplier-sheet-approval.html?htf_product=sheet-keyed-reconciliation&htf_campaign=HTF-20261206-SHEET-RECON-001&htf_post=agent-sheets-linked-workbook-01#separate-review-from-live-sync",
+          "mediaType": "text/html",
+          "purpose": "For sheets with two-way WooCommerce sync, confirm the preview workbook is outside the monitored connection before any test write. Obtain separate buyer approval before changing a monitored workbook or triggering store sync."
         }
       ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation/input-schema",
