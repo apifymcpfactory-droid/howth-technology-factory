@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "actor": "apifmcpfactory/shoppable-video-margin-review",
+  "scope": "controlled_demo",
+  "description": "Studio-created fictional inputs and selected expected results from the controlled demo. Read this evidence without starting an Actor run. This file is not Actor input.",
+  "settlementPostingWindowUtc": {
+    "start": "2026-10-01",
+    "end": "2026-10-31"
+  },
+  "moneyUnits": "Signed minor-unit integers, separate for each shop and currency. Null contribution means no eligible contribution could be calculated.",
+  "sourceFiles": {
+    "ATTRIBUTION.csv": {
+      "sha256": "144d615d1bd957e1e387df04675afcf9b99a12bc6248720566329d2ae63a3052",
+      "csv": "shop_id,order_id,sku_id,currency,video_id\nDEMO-SHOP,DEMO-ORDER-01,SKU-BLUE,USD,DEMO-VIDEO-A\nDEMO-SHOP,DEMO-ORDER-02,SKU-RED,USD,DEMO-VIDEO-B\nDEMO-SHOP,DEMO-ORDER-03,SKU-BLUE,USD,DEMO-VIDEO-A\nDEMO-SHOP,DEMO-ORDER-04,SKU-RED,USD,DEMO-VIDEO-B\nDEMO-SHOP,DEMO-ORDER-04,SKU-RED,USD,DEMO-VIDEO-C\nDEMO-SHOP,DEMO-ORDER-05,SKU-RED,GBP,DEMO-VIDEO-B\nDEMO-SHOP,DEMO-ORDER-06,SKU-RED,USD,DEMO-VIDEO-B\nDEMO-SHOP,DEMO-ORDER-09,SKU-BLUE,USD,DEMO-VIDEO-A\n"
+    },
+    "SETTLEMENTS.csv": {
+      "sha256": "0457c1db482b5eef76f4fdaccd87e9e7614fb060f7184fdbf903f65a617bd20c",
+      "csv": "shop_id,order_id,sku_id,currency,entry_id,posted_on,status,net_minor\nDEMO-SHOP,DEMO-ORDER-01,SKU-BLUE,USD,SET-01,2026-10-10,paid,12000\nDEMO-SHOP,DEMO-ORDER-01,SKU-BLUE,USD,SET-01-REFUND,2026-10-20,paid,-2000\nDEMO-SHOP,DEMO-ORDER-02,SKU-RED,USD,SET-02,2026-10-11,paid,6500\nDEMO-SHOP,DEMO-ORDER-03,SKU-BLUE,USD,SET-03,2026-10-21,pending,8800\nDEMO-SHOP,DEMO-ORDER-04,SKU-RED,USD,SET-04,2026-10-12,paid,1700\nDEMO-SHOP,DEMO-ORDER-05,SKU-RED,GBP,SET-05,2026-10-12,paid,4200\nDEMO-SHOP,DEMO-ORDER-06,SKU-RED,USD,SET-06,2026-10-13,paid,3800\nDEMO-SHOP,DEMO-ORDER-07,SKU-RED,USD,SET-07,2026-10-14,failed,1800\nDEMO-SHOP,,,USD,SET-SHOP-FEE,2026-10-16,paid,-725\n"
+    },
+    "COSTS.csv": {
+      "sha256": "49feed329551239171f4cf60677e7120fbc098586dd5d9cec0c73f3e30a9d651",
+      "csv": "shop_id,currency,settlement_entry_id,cost_id,category,treatment,amount_minor\nDEMO-SHOP,USD,SET-01,GOODS-01,goods,external,3500\nDEMO-SHOP,USD,SET-01,ADS-01,ads,external,900\nDEMO-SHOP,USD,SET-01,ADS-ALREADY-01,ads,already_in_settlement,350\nDEMO-SHOP,USD,SET-01-REFUND,GOODS-REFUND-01,goods,external,-500\nDEMO-SHOP,USD,SET-01-REFUND,ADS-REFUND-01,ads,external,0\nDEMO-SHOP,USD,SET-02,GOODS-02,goods,external,2300\nDEMO-SHOP,USD,SET-02,ADS-02,ads,already_in_settlement,600\nDEMO-SHOP,USD,SET-04,GOODS-04,goods,external,500\nDEMO-SHOP,USD,SET-04,ADS-04,ads,external,0\nDEMO-SHOP,GBP,SET-05,GOODS-05,goods,external,1700\nDEMO-SHOP,GBP,SET-05,ADS-05,ads,external,400\nDEMO-SHOP,USD,SET-06,GOODS-06,goods,external,1300\nDEMO-SHOP,USD,SET-404,GOODS-UNMATCHED,goods,external,108\n"
+    }
+  },
+  "expected": {
+    "videoSkuRows": [
+      {
+        "shop_id": "DEMO-SHOP",
+        "currency": "GBP",
+        "video_id": "DEMO-VIDEO-B",
+        "sku_id": "SKU-RED",
+        "paid_entries": 1,
+        "eligible_entries": 1,
+        "pending_entries": 0,
+        "failed_entries": 0,
+        "net_paid_minor": 4200,
+        "paid_under_review_minor": 0,
+        "eligible_net_paid_minor": 4200,
+        "contribution_minor": 2100,
+        "goods_external_minor": 1700,
+        "ads_external_minor": 400,
+        "pending_minor": 0,
+        "failed_minor": 0
+      },
+      {
+        "shop_id": "DEMO-SHOP",
+        "currency": "USD",
+        "video_id": "DEMO-VIDEO-A",
+        "sku_id": "SKU-BLUE",
+        "paid_entries": 2,
+        "eligible_entries": 2,
+        "pending_entries": 1,
+        "failed_entries": 0,
+        "net_paid_minor": 10000,
+        "paid_under_review_minor": 0,
+        "eligible_net_paid_minor": 10000,
+        "contribution_minor": 6100,
+        "goods_external_minor": 3000,
+        "ads_external_minor": 900,
+        "pending_minor": 8800,
+        "failed_minor": 0
+      },
+      {
+        "shop_id": "DEMO-SHOP",
+        "currency": "USD",
+        "video_id": "DEMO-VIDEO-B",
+        "sku_id": "SKU-RED",
+        "paid_entries": 2,
+        "eligible_entries": 1,
+        "pending_entries": 0,
+        "failed_entries": 0,
+        "net_paid_minor": 10300,
+        "paid_under_review_minor": 3800,
+        "eligible_net_paid_minor": 6500,
+        "contribution_minor": 4200,
+        "goods_external_minor": 2300,
+        "ads_external_minor": 0,
+        "pending_minor": 0,
+        "failed_minor": 0
+      }
+    ],
+    "shopCurrencyTotals": [
+      {
+        "shop_id": "DEMO-SHOP",
+        "currency": "GBP",
+        "paid_entries": 1,
+        "eligible_entries": 1,
+        "pending_entries": 0,
+        "failed_entries": 0,
+        "net_paid_minor": 4200,
+        "paid_under_review_minor": 0,
+        "eligible_net_paid_minor": 4200,
+        "contribution_minor": 2100,
+        "goods_external_minor": 1700,
+        "ads_external_minor": 400,
+        "pending_minor": 0,
+        "failed_minor": 0
+      },
+      {
+        "shop_id": "DEMO-SHOP",
+        "currency": "USD",
+        "paid_entries": 6,
+        "eligible_entries": 3,
+        "pending_entries": 1,
+        "failed_entries": 1,
+        "net_paid_minor": 21275,
+        "paid_under_review_minor": 4775,
+        "eligible_net_paid_minor": 16500,
+        "contribution_minor": 10300,
+        "goods_external_minor": 5300,
+        "ads_external_minor": 900,
+        "pending_minor": 8800,
+        "failed_minor": 1800
+      }
+    ],
+    "settlementTraceExcerpt": [
+      {
+        "entry_id": "SET-01",
+        "status": "paid",
+        "currency": "USD",
+        "net_minor": 12000,
+        "contribution_minor": 7600,
+        "review_reasons": []
+      },
+      {
+        "entry_id": "SET-01-REFUND",
+        "status": "paid",
+        "currency": "USD",
+        "net_minor": -2000,
+        "contribution_minor": -1500,
+        "review_reasons": []
+      },
+      {
+        "entry_id": "SET-02",
+        "status": "paid",
+        "currency": "USD",
+        "net_minor": 6500,
+        "contribution_minor": 4200,
+        "review_reasons": []
+      },
+      {
+        "entry_id": "SET-03",
+        "status": "pending",
+        "currency": "USD",
+        "net_minor": 8800,
+        "contribution_minor": null,
+        "review_reasons": [
+          "settlement_pending",
+          "goods_cost_unconfirmed",
+          "ads_cost_unconfirmed"
+        ]
+      },
+      {
+        "entry_id": "SET-04",
+        "status": "paid",
+        "currency": "USD",
+        "net_minor": 1700,
+        "contribution_minor": null,
+        "review_reasons": [
+          "ambiguous_video_match"
+        ]
+      },
+      {
+        "entry_id": "SET-05",
+        "status": "paid",
+        "currency": "GBP",
+        "net_minor": 4200,
+        "contribution_minor": 2100,
+        "review_reasons": []
+      },
+      {
+        "entry_id": "SET-06",
+        "status": "paid",
+        "currency": "USD",
+        "net_minor": 3800,
+        "contribution_minor": null,
+        "review_reasons": [
+          "ads_cost_unconfirmed"
+        ]
+      },
+      {
+        "entry_id": "SET-07",
+        "status": "failed",
+        "currency": "USD",
+        "net_minor": 1800,
+        "contribution_minor": null,
+        "review_reasons": [
+          "settlement_failed",
+          "no_video_match",
+          "goods_cost_unconfirmed",
+          "ads_cost_unconfirmed"
+        ]
+      },
+      {
+        "entry_id": "SET-SHOP-FEE",
+        "status": "paid",
+        "currency": "USD",
+        "net_minor": -725,
+        "contribution_minor": null,
+        "review_reasons": [
+          "missing_order_or_sku",
+          "goods_cost_unconfirmed",
+          "ads_cost_unconfirmed"
+        ]
+      }
+    ],
+    "reviewReasonCounts": {
+      "settlement_pending": 1,
+      "goods_cost_unconfirmed": 3,
+      "ads_cost_unconfirmed": 4,
+      "ambiguous_video_match": 1,
+      "settlement_failed": 1,
+      "no_video_match": 1,
+      "missing_order_or_sku": 1
+    }
+  }
+}

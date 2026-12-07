@@ -231,6 +231,11 @@
         "url": "https://howthtechnologyfactory.pro/assets/shoppable-video-margin-review/v012-audit-walkthrough.vtt",
         "mediaType": "text/vtt",
         "description": "Caption transcript of the recorded controlled demo. The video and SKU are fictional. The transcript is for evaluation and is not Actor input."
+      },
+      "readOnlyEvidence": {
+        "url": "https://howthtechnologyfactory.pro/assets/shoppable-video-margin-review/controlled-demo-evidence.json",
+        "mediaType": "application/json",
+        "description": "Exact fictional source CSVs and selected expected findings, with source hashes. Read without authorising or running the Actor."
       }
     },
     {
