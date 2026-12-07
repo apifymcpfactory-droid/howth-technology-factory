@@ -325,6 +325,11 @@
           "url": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html?htf_product=pdf-toolkit&htf_campaign=PDF-TOOLKIT-001&htf_post=agent-pdf-batch-cost-01#pdf-batch-cost",
           "mediaType": "text/html",
           "purpose": "Estimate nominal USD event charges using expected successful results and billable Actor start events. The calculator runs locally in the browser."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/contact.html?htf_enquiry=pdf-toolkit&htf_campaign=PDF-TOOLKIT-001&htf_product=pdf-toolkit&htf_post=agent-pdf-batch-enquiry-01",
+          "mediaType": "text/html",
+          "purpose": "Share this optional enquiry form with the buyer to discuss approximate PDF batch size, cadence and output checks. The buyer supplies and submits their own contact details. Leave out client names, document links and private files."
         }
       ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/pdf-toolkit/input-schema",
