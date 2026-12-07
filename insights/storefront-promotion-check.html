@@ -129,6 +129,29 @@
 <p>Keep the original page beside each observed price and stock status. Check the market, currency and applicable tax display before comparing amounts. For example, a store showing €24 and another showing €26 might be following two different plans. The question is whether each page matches the offer approved for its market.</p>
 <p>For a recurring check, <a href="/assets/storefront-catalog-review/01-hero.png">inspect the saved fictional Shopify report</a> and <a href="https://apify.com/apifmcpfactory/storefront-catalog-review/pricing?htf_post=insights-storefront-worksheet-pricing" data-campaign-id="HTF-20261206-STOREFRONT-DRIFT-001" data-post-id="insights-storefront-worksheet-pricing" data-shopfront="apify" data-product-id="storefront-catalog-review">see Apify pricing for a storefront review</a>. Run a live comparison only on stores you have permission to check.</p>
 <p>Use a three-case check to rehearse how the team handles a match, a discrepancy and an incomplete source. <a href="https://howthtechnology.hashnode.dev/three-outcomes-for-a-storefront-promotion-check" rel="noopener">Read the Hashnode test walkthrough</a>.</p>
+<section id="promotion-price-rehearsal" aria-labelledby="promotion-price-rehearsal-heading" class="insight-flow">
+<h2 id="promotion-price-rehearsal-heading">Decide whether a price needs rechecking</h2>
+<p>Try one fictional blue mug across two storefronts. Each storefront has its own approved price for the selected promotion window.</p>
+<fieldset>
+<legend>Choose the WooCommerce observation</legend>
+<div class="insight-buy">
+<label><input name="promotion-example" type="radio" value="local-price" checked> Approved local price</label>
+<label><input name="promotion-example" type="radio" value="price-drift"> Unexpected price</label>
+<label><input name="promotion-example" type="radio" value="capped-source"> Variant missing from a capped source</label>
+</div>
+</fieldset>
+<table>
+<caption>Fictional promotion evidence</caption>
+<thead><tr><th scope="col">Storefront</th><th scope="col">Approved price</th><th scope="col">Observed price</th><th scope="col">Action</th></tr></thead>
+<tbody>
+<tr><th scope="row">Shopify</th><td>€9.50</td><td>€9.50</td><td>Matches the plan</td></tr>
+<tr><th scope="row">WooCommerce</th><td data-promotion-plan>€12.00</td><td data-promotion-observation>€12.00</td><td data-promotion-action>Matches the local plan</td></tr>
+</tbody>
+</table>
+<p role="status" data-promotion-decision>Both observations match their local plans.</p>
+<noscript><p>The table shows the approved local price case. The other cases are described in <a href="#walk-through-two-observations">the walkthrough below</a>.</p></noscript>
+<p><a class="insight-button" href="https://apify.com/apifmcpfactory/storefront-catalog-review/pricing?htf_post=insights-storefront-rehearsal-price-01" data-shopfront="apify" data-product-id="storefront-catalog-review" data-campaign-id="HTF-20261206-STOREFRONT-DRIFT-001" data-post-id="insights-storefront-rehearsal-price-01">See pricing for an authorised storefront review</a></p>
+</section>
 <h2>Verify gaps at source</h2>
 <p>If a source caps the returned catalogue or cannot be read, treat an absent product as unverified. Open its original page before you change a promotion or raise a stock issue. In our separate hosted examples, the <a href="/assets/storefront-catalog-review/01-hero.png">fictional Shopify demo returned ten product rows</a> and the <a href="/assets/storefront-catalog-review/03-woocommerce.png">WooCommerce demo returned three rows and flagged the source as capped</a>.</p>
 <h2 id="start-with-the-question-a-buyer-would-ask">Start with the question a buyer would ask</h2>
@@ -164,5 +187,6 @@
 </main>
     <footer class="border-t border-borderc"><div class="max-w-5xl mx-auto px-6 py-10 text-sm text-faint">© <span data-year></span> Agentic Systems Studio | HTF</div></footer>
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script><script src="../assets/js/main.js"></script>
+    <script src="/assets/js/storefront-promotion-rehearsal.js" defer></script>
 </body>
 </html>
