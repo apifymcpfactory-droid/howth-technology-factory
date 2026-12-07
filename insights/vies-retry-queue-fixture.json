@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "scope": "Fictional workflow test of a VIES batch retry queue. These are normalized example events, with no VAT numbers or live registry results.",
+  "sourceGuidance": "https://europa.eu/youreurope/business/finance-and-tax/vat/check-vat-number-vies/index_en.htm",
+  "rounds": [
+    {
+      "name": "initial batch",
+      "attempts": [
+        {"requestId": "DEMO-A", "attempt": 1, "observedAt": "2026-10-12T09:00:00Z", "status": "valid", "identityFieldsReturned": false},
+        {"requestId": "DEMO-B", "attempt": 1, "observedAt": "2026-10-12T09:00:01Z", "status": "invalid"},
+        {"requestId": "DEMO-C", "attempt": 1, "observedAt": "2026-10-12T09:00:02Z", "status": "unavailable", "reason": "temporary source failure"}
+      ],
+      "expected": {
+        "counts": {"valid": 1, "invalid": 1, "unavailable": 1},
+        "retryRequestIds": ["DEMO-C"],
+        "retainedAttemptCount": 3
+      }
+    },
+    {
+      "name": "retry the unresolved request",
+      "attempts": [
+        {"requestId": "DEMO-C", "attempt": 2, "observedAt": "2026-10-12T09:05:02Z", "status": "valid", "identityFieldsReturned": false}
+      ],
+      "expected": {
+        "counts": {"valid": 2, "invalid": 1, "unavailable": 0},
+        "retryRequestIds": [],
+        "retainedAttemptCount": 4
+      }
+    }
+  ],
+  "acceptanceChecks": [
+    "Keep the positive response when optional identity fields are absent.",
+    "Retain the negative observation for its original input and request ID.",
+    "Retry only the request marked unavailable, using the same request ID and a new attempt number.",
+    "Keep the unavailable observation in the history after the later positive response."
+  ]
+}
