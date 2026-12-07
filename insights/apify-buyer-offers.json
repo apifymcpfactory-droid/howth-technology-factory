@@ -206,7 +206,7 @@
       "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fdomain-health-audit/versions/latest",
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
       "billingUnit": "Plan-dependent charges for each fully audited domain, the run start and a generated report. An optional deep DKIM scan can incur a separate charge.",
-      "evaluationNote": "Use the fictional worksheet to review what belongs in a handoff without starting a run. For a live trial, use only explicitly authorised domains, check the account-specific price and planned event quantities, and obtain approval for the maximum charge. Keep inconclusive lookups open. Published mail records do not verify message delivery.",
+      "evaluationNote": "Use the fictional worksheet to review what belongs in a handoff without starting a run. Review the budget examples on the evaluation page before selecting a cadence. For a live trial, use only explicitly authorised domains, confirm the account-specific price and planned events, and obtain approval for the maximum charge. Keep inconclusive lookups open. Published mail records do not verify message delivery.",
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/domain-health-audit/input-schema",
       "publicExample": {
         "url": "https://howthtechnologyfactory.pro/insights/domain-cutover-handoff-worksheet.csv",
