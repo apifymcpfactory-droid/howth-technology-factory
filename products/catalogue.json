@@ -200,6 +200,10 @@
       {
         "id": "magento-open-source",
         "name": "Magento Open Source"
+      },
+      {
+        "id": "stream-deck",
+        "name": "Stream Deck for Windows"
       }
     ]
   },
@@ -1711,12 +1715,19 @@
         "jira-cloud"
       ],
       "ai_agent_compatible": false,
-      "release_status": "submitted_for_review",
+      "release_status": "live",
       "reviews": [],
-      "shopfronts": [],
+      "shopfronts": [
+        {
+          "id": "jira",
+          "name": "Atlassian Marketplace",
+          "url": "https://marketplace.atlassian.com/apps/1548539245/projectkit-for-jira"
+        }
+      ],
       "searchTerms": "ProjectKit Jira Cloud Atlassian Forge project metadata typed fields templates admin delivery account release CSV",
-      "release_label": "Developed and in Review",
-      "release_note": "Atlassian started reviewing version 3.0.0 and requested a correction to the listing’s privacy policy link before completing its check."
+      "release_label": "Available for Purchase",
+      "release_note": "Available for Jira Cloud on Atlassian Marketplace. Atlassian shows current trial and subscription options.",
+      "status_verified": "2026-12-10"
     },
     {
       "id": "jobs-api-all-sources",
@@ -2501,18 +2512,24 @@
         "plugin-integration"
       ],
       "access": [
-        "future"
+        "stream-deck"
       ],
       "ai_agent_compatible": false,
-      "release_status": "submitted_for_review",
-      "release_label": "Developed and in Review",
+      "release_status": "live",
+      "release_label": "Available for Purchase",
       "reviews": [],
-      "shopfronts": [],
+      "shopfronts": [
+        {
+          "id": "elgato",
+          "name": "Elgato Marketplace",
+          "url": "https://marketplace.elgato.com/product/production-operations-suite-f6325983-69ae-41c3-81f4-3143749fa94a"
+        }
+      ],
       "image": "/assets/previews/production-operations/01-production-operations.png",
       "imageAlt": "Production Operations Suite: genuine Windows Stream Deck capture with external feature captions and a decorative silver monitor frame",
       "searchTerms": "Production Operations Suite OPS Elgato Stream Deck OBS Windows production checklist session notes timestamps incident resolution report JSON Markdown CSV local plugin",
-      "status_verified": "2026-12-03",
-      "release_note": "The requested demo was sent to Elgato. Version 0.1 is pending review."
+      "status_verified": "2026-12-10",
+      "release_note": "Version 0.1 is available on Elgato Marketplace for Stream Deck on Windows."
     },
     {
       "id": "receivables-workbench-zoho-books",
@@ -2563,14 +2580,14 @@
       "ai_agent_compatible": false,
       "release_status": "submitted_for_review",
       "release_label": "Developed and in Review",
-      "release_note": "Technical review passed. Adobe received the corrected marketing submission on 3 December 2026 and it is awaiting marketing review.",
+      "release_note": "Technical review passed. Adobe moved version 1.0.0 into marketing review on 10 December 2026. It is not yet available to buy.",
       "planned_pricing": "US$39 one-time",
       "reviews": [],
       "shopfronts": [],
       "image": "/assets/previews/tools/purchasing-workbench-magento.png",
       "imageAlt": "Magento test order showing five packs ordered, two received and three still due.",
       "searchTerms": "Adobe Commerce Marketplace Magento Open Source purchase orders purchasing receiving inventory source stock partial delivery supplier offers outstanding orders CSV receipts",
-      "status_verified": "2026-12-03"
+      "status_verified": "2026-12-10"
     },
     {
       "id": "questflow-narrative-studio",
@@ -2661,15 +2678,15 @@
         "future"
       ],
       "ai_agent_compatible": false,
-      "release_status": "submitted_for_review",
-      "release_label": "Developed and in Review",
-      "release_note": "Unity confirmed receipt of version 1.0.0 for review. Automatic publication after approval is selected.",
+      "release_status": "developed_not_submitted",
+      "release_label": "Developed but not submitted",
+      "release_note": "Unity declined the original submission on 9 December 2026. A revised version has not yet been submitted. The workbench is not available on the Unity Asset Store.",
       "reviews": [],
       "shopfronts": [],
       "image": "/assets/previews/tools/dialogue-quest-production-workbench-unity.png",
       "imageAlt": "Official workbench store artwork with two archivist slide mounts.",
       "searchTerms": "Unity dialogue quest narrative authoring localisation CSV translation checkpoint save branches Inspector Lantern Room",
-      "status_verified": "2026-11-19"
+      "status_verified": "2026-12-10"
     },
     {
       "id": "freshdesk-billing-reconciliation",
@@ -3920,5 +3937,5 @@
     "submitted_for_review": "Developed and in Review",
     "live": "Available for Purchase"
   },
-  "status_updated": "2026-11-11"
+  "status_updated": "2026-12-10"
 }
