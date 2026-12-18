@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="822" viewBox="0 0 880 822" role="img" aria-labelledby="title description">
+<title id="title">Who lit the lamps?</title><desc id="description">Keep a checkpoint. One route needs two lamps. The guide route goes straight to the ending. The ferry leaves on both routes. Check the last line after each choice.</desc>
+<rect x="0" y="0" width="880" height="822" rx="0" fill="white" stroke="none" stroke-width="3"/>
+<rect x="2" y="2" width="876" height="818" rx="20" fill="#f8f8f6" stroke="#151515" stroke-width="3"/>
+<text x="46" y="66" text-anchor="start" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-1" fill="#101010">HTF Agentic</text>
+<text x="835" y="66" text-anchor="end" font-family="Consolas,monospace" font-size="28" font-weight="600" letter-spacing="0" fill="#101010">UNREAL  /  QUEST TEST</text>
+<path d="M46 94H834" fill="none" stroke="#9b9b99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="165" text-anchor="start" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#101010">Who lit the lamps?</text>
+<g transform="translate(770 145)"><path d="M-47 -3H47L34 16H-35Z M-28 -4V-24H26V-4M-12 -24V-35H5V-24 M-17 -14H-13 M-3 -14H1M11 -14H15M-49 26Q-41 19 -32 26T-16 26T0 26T16 26T32 26T48 26" fill="none" stroke="#101010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x="244" y="214" width="392" height="77" rx="10" fill="#101010" stroke="none" stroke-width="3"/>
+<text x="440" y="265" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="0" fill="white">Keep a checkpoint</text>
+<path d="M440 291V322M233 357V322H647V357M223 345L233 357L243 345M637 345L647 357L657 345" fill="none" stroke="#101010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="366" width="374" height="207" rx="14" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="233" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-1" fill="#101010">Light the lamps</text>
+<text x="233" y="549" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="500" letter-spacing="0" fill="#101010">Wait for both.</text>
+<rect x="460" y="366" width="374" height="207" rx="14" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="647" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-1" fill="#101010">Guide the ferry</text>
+<text x="647" y="549" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="500" letter-spacing="0" fill="#101010">Go straight on.</text>
+<g transform="translate(192 478)"><path d="M-16 -24L-7 -35H7L16 -24Z M-13 -23L-9 5H9L13 -23 M0 6V31 M-8 31H8 M-24 -9H-33M24 -9H33 M-21 -23L-28 -29M21 -23L28 -29" fill="none" stroke="#101010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-10" r="5" fill="#101010"/>
+</g><g transform="translate(274 478)"><path d="M-16 -24L-7 -35H7L16 -24Z M-13 -23L-9 5H9L13 -23 M0 6V31 M-8 31H8 M-24 -9H-33M24 -9H33 M-21 -23L-28 -29M21 -23L28 -29" fill="none" stroke="#101010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0" cy="-10" r="5" fill="#101010"/>
+</g><g transform="translate(647 478)"><path d="M-47 -3H47L34 16H-35Z M-28 -4V-24H26V-4M-12 -24V-35H5V-24 M-17 -14H-13 M-3 -14H1M11 -14H15M-49 26Q-41 19 -32 26T-16 26T0 26T16 26T32 26T48 26" fill="none" stroke="#101010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g><path d="M233 573V614H647V573M440 614V646M430 634L440 646L450 634" fill="none" stroke="#101010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="656" width="788" height="76" rx="10" fill="#101010" stroke="none" stroke-width="3"/>
+<text x="440" y="706" text-anchor="middle" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="0" fill="white">The ferry leaves either way.</text>
+<text x="440" y="784" text-anchor="middle" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-1" fill="#101010">Does the last line fit both choices?</text>
+</svg>

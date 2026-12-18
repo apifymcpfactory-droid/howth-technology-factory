@@ -99,6 +99,42 @@
       "platform": "globalriskcommunity",
       "destination_name": "Legal entity matching exercise",
       "destination_url": "https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html"
+    },
+    {
+      "slug": "obs-note-x",
+      "campaign_id": "HTF-20261218-OBS-01",
+      "post_id": "obs-note-x",
+      "product_id": "production-operations-suite",
+      "platform": "x",
+      "destination_name": "Find the time in the recording",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/obs-recording-notes.html"
+    },
+    {
+      "slug": "obs-note-youtube",
+      "campaign_id": "HTF-20261218-OBS-01",
+      "post_id": "obs-note-youtube",
+      "product_id": "production-operations-suite",
+      "platform": "youtube",
+      "destination_name": "Find the time in the recording",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/obs-recording-notes.html"
+    },
+    {
+      "slug": "quest-choice-x",
+      "campaign_id": "HTF-20261218-QUEST-01",
+      "post_id": "quest-choice-x",
+      "product_id": "questflow-narrative-studio",
+      "platform": "x",
+      "destination_name": "Which part of the quest went wrong?",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/unreal-branching-quest-rehearsal.html"
+    },
+    {
+      "slug": "quest-choice-youtube",
+      "campaign_id": "HTF-20261218-QUEST-01",
+      "post_id": "quest-choice-youtube",
+      "product_id": "questflow-narrative-studio",
+      "platform": "youtube",
+      "destination_name": "Which part of the quest went wrong?",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/unreal-branching-quest-rehearsal.html"
     }
   ]
 }

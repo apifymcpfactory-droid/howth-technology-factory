@@ -121,6 +121,15 @@ document.addEventListener('DOMContentLoaded', () => {
         sendEvent('product_view', { ...pageParameters, product_id: productPageId });
     }
 
+    document.addEventListener('htf:obs-time-calculated', () => {
+        if (window.location.pathname !== '/insights/obs-recording-notes.html') return;
+        sendEvent('obs_time_calculated', {
+            ...pageParameters,
+            product_id: 'production-operations-suite',
+            campaign_id: eventAttribution.campaign_id || 'HTF-20261218-OBS-01',
+        });
+    }, { once: true });
+
     document.addEventListener('htf:registry-input-copied', () => {
         if (window.location.pathname !== '/insights/vendor-legal-entity-review.html') return;
         sendEvent('registry_input_copy', {

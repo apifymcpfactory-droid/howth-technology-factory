@@ -1,0 +1,13 @@
+[data-obs-clock] { border-radius: .65rem; background: var(--wash); padding: clamp(.85rem, 3vw, 1.6rem); margin-block: 1.35rem; }
+.clock-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: .85rem; }
+.clock-fields label, .clock-next { display: block; font-size: .95rem; line-height: 1.5; }
+.clock-fields label { font-weight: 600; }
+.clock-fields input { font: 1.1rem/1.5 ui-monospace, Consolas, monospace; color: var(--ink); background: var(--paper); display: block; margin-top: .25rem; padding: .5rem; border: 1px solid #888; border-radius: .3rem; width: 100%; }
+[data-obs-clock] input:focus-visible, [data-obs-clock] button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+[data-obs-clock] input[aria-invalid="true"] { border: 2px dashed; }
+.clock-next { margin-block: 1rem; }
+.clock-next input { height: 1rem; width: 1rem; accent-color: var(--ink); vertical-align: middle; }
+[data-obs-clock] button { background: var(--ink); color: var(--paper); border: 1px solid var(--ink); border-radius: .4rem; cursor: pointer; font: inherit; font-weight: 650; padding: .65rem 1rem; }
+[data-obs-clock] button:focus-visible { outline-color: var(--ink); }
+[data-obs-clock] button:hover { text-decoration: underline; }
+[data-obs-clock] output:not(:empty) { display: block; font-weight: 650; margin-top: .95rem; font-variant-numeric: tabular-nums; }

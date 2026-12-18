@@ -1,0 +1,7 @@
+Build,Decision,Route,Starting point,Expected task,Expected ending,What the player saw,Exact last line,What should change,Checked again
+,Harbour keeper,Light the lamps,Checkpoint,One lamp left after the first,Ferry leaves after both lamps,,,,
+,Harbour keeper,Guide the ferry,Same checkpoint,No lamp task,Ferry leaves without lighting lamps,,,,
+,Harbour keeper,Guide the ferry,Fresh play session,No lamp task,Ferry leaves without lighting lamps,,,,
+,,Route A,Checkpoint,,,,,,
+,,Route B,Same checkpoint,,,,,,
+,,Route B,Fresh play session,,,,,,

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="822" viewBox="0 0 880 822" role="img" aria-labelledby="title description">
+<title id="title">Where’s the second take?</title><desc id="description">Recording starts at 14:02:10. A note at 14:09:25 points to 00:07:15. With a one-minute pause before it, look around 00:06:15.</desc>
+<rect x="0" y="0" width="880" height="822" rx="0" fill="white" stroke="none" stroke-width="3"/>
+<defs><pattern id="pause" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="13" height="13" fill="#EEE"/><path d="M0 0V13" stroke="#828282" stroke-width="4"/></pattern></defs><rect x="2" y="2" width="876" height="818" rx="20" fill="#f8f8f6" stroke="#151515" stroke-width="3"/>
+<text x="46" y="66" text-anchor="start" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-1" fill="#101010">HTF Agentic</text>
+<text x="835" y="66" text-anchor="end" font-family="Consolas,monospace" font-size="28" font-weight="600" letter-spacing="0" fill="#101010">OBS  /  EDIT NOTES</text>
+<path d="M46 94H834" fill="none" stroke="#9b9b99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="165" text-anchor="start" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#101010">Where’s the second take?</text>
+<text x="46" y="246" text-anchor="start" font-family="Arial,sans-serif" font-size="33" font-weight="600" letter-spacing="0" fill="#101010">File starts</text>
+<text x="834" y="246" text-anchor="end" font-family="Arial,sans-serif" font-size="33" font-weight="600" letter-spacing="0" fill="#101010">Producer’s note</text>
+<text x="46" y="302" text-anchor="start" font-family="Consolas,monospace" font-size="47" font-weight="700" letter-spacing="0" fill="#101010">14:02:10</text>
+<text x="834" y="302" text-anchor="end" font-family="Consolas,monospace" font-size="47" font-weight="700" letter-spacing="0" fill="#101010">14:09:25</text>
+<path d="M54 342H826" fill="none" stroke="#101010" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="54" cy="342" r="8" fill="#101010"/>
+<circle cx="826" cy="342" r="8" fill="#101010"/>
+<path d="M160 332v20" fill="none" stroke="#101010" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M267 332v20" fill="none" stroke="#101010" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M373 332v20" fill="none" stroke="#101010" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480 332v20" fill="none" stroke="#101010" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M586 332v20" fill="none" stroke="#101010" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M693 332v20" fill="none" stroke="#101010" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M799 332v20" fill="none" stroke="#101010" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="424" text-anchor="start" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="0" fill="#101010">No pause</text>
+<text x="834" y="424" text-anchor="end" font-family="Consolas,monospace" font-size="45" font-weight="700" letter-spacing="0" fill="#101010">00:07:15</text>
+<rect x="46" y="449" width="788" height="68" rx="7" fill="#111" stroke="none" stroke-width="3"/>
+<path d="M54 475v16M64 474v18M74 477v12M84 473v20M94 467v32M104 461v44M114 458v50M124 458v50M134 463v40M144 471v24M154 475v16M164 467v32M174 462v42M184 460v46M194 462v42M204 467v32M214 473v20M224 477v12M234 477v12M244 477v12M254 474v18M264 470v26M274 468v30M284 468v30M294 472v22M304 476v14M314 468v30M324 461v44M334 456v54M344 456v54M354 460v46M364 466v34M374 475v16M384 473v20M394 468v30M404 467v32M414 469v28M424 473v20M434 476v14M444 477v12M454 477v12M464 474v18M474 468v30M484 463v40M494 461v44M504 461v44M514 466v34M524 474v18M534 472v22M544 464v38M554 459v48M564 458v50M574 460v46M584 466v34M594 472v22M604 477v12M614 474v18M624 475v16M634 477v12M644 474v18M654 472v22M664 472v22M674 475v16M684 474v18M694 467v32M704 461v44M714 457v52M724 457v52M734 461v44M744 468v30M754 477v12M764 470v26M774 465v36M784 463v40M794 465v36M804 469v28M814 474v18M824 477v12" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="603" text-anchor="start" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="0" fill="#101010">60 seconds on pause</text>
+<text x="834" y="603" text-anchor="end" font-family="Consolas,monospace" font-size="45" font-weight="700" letter-spacing="0" fill="#101010">00:06:15</text>
+<rect x="46" y="630" width="308" height="68" rx="7" fill="#111" stroke="none" stroke-width="3"/>
+<path d="M54 656v16M64 655v18M74 658v12M84 654v20M94 648v32M104 642v44M114 639v50M124 639v50M134 644v40M144 652v24M154 656v16M164 648v32M174 643v42M184 641v46M194 643v42M204 648v32M214 654v20M224 658v12M234 658v12M244 658v12M254 655v18M264 651v26M274 649v30M284 649v30M294 653v22M304 657v14M314 649v30M324 642v44M334 637v54M344 637v54" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="359" y="630" width="99" height="68" rx="5" fill="url(#pause)" stroke="#606060" stroke-width="3"/>
+<rect x="463" y="630" width="371" height="68" rx="7" fill="#111" stroke="none" stroke-width="3"/>
+<path d="M471 649v30M481 649v30M491 654v20M501 656v16M511 648v32M521 641v46M531 637v54M541 637v54M551 641v46M561 648v32M571 656v16M581 653v22M591 649v30M601 648v32M611 650v28M621 654v20M631 658v12M641 658v12M651 658v12M661 654v20M671 649v30M681 644v40M691 642v44M701 643v42M711 648v32M721 656v16M731 652v24M741 645v38M751 640v48M761 639v50M771 642v44M781 647v34M791 654v20M801 658v12M811 655v18M821 656v16" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="440" y="773" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="600" letter-spacing="-1" fill="#101010">That minute is missing from the file.</text>
+</svg>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Turn an OBS session note into a place to start looking in a recording. Try the free calculator and see what changes after a pause or restart.">
+  <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/obs-recording-notes.html">
+  <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
+  <link rel="stylesheet" href="/assets/css/worked-example.css">
+  <title>How to find a moment in an OBS recording from a clock time | HTF Agentic</title>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="HTF Agentic">
+  <meta property="og:title" content="How to find a moment in an OBS recording from a clock time">
+  <meta property="og:description" content="Turn an OBS session note into a place to start looking in a recording. Try the free calculator and see what changes after a pause or restart.">
+  <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/obs-recording-notes.html">
+  <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/insight-obs-recording-notes.png" />
+  <meta property="og:image:alt" content="Recording starts at 14:02:10. A note at 14:09:25 points to 00:07:15. With a one-minute pause before it, look around 00:06:15." />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/og/insight-obs-recording-notes.png" />
+  <meta name="twitter:image:alt" content="Recording starts at 14:02:10. A note at 14:09:25 points to 00:07:15. With a one-minute pause before it, look around 00:06:15." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to find a moment in an OBS recording from a clock time",
+  "description": "Turn an OBS session note into a place to start looking in a recording. Try the free calculator and see what changes after a pause or restart.",
+  "image": "https://howthtechnologyfactory.pro/assets/og/insight-obs-recording-notes.png",
+  "dateModified": "2026-12-18",
+  "datePublished": "2026-12-18",
+  "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/obs-recording-notes.html",
+  "author": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "isPartOf": {
+    "@id": "https://howthtechnologyfactory.pro/insights/#collection"
+  }
+}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6Z8NX31VS');
+  </script>
+  <script defer src="/assets/js/main.js" data-analytics-only></script>
+  <link rel="stylesheet" href="/assets/css/obs-clock.css">
+  <script defer src="/assets/js/obs-clock.js"></script>
+</head>
+<body>
+<a class="skip-to-content" href="#main">Skip to content</a>
+<div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>HTF Agentic</strong></a><nav aria-label="Main"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="kicker">Insights / Recording and editing</p>
+    <h1>How to find a moment in an OBS recording from a clock time</h1>
+    <p class="intro">Someone writes “use this take” beside 14:09:25. The video starts at zero. Here’s where to look, even if you stopped for a minute halfway through.</p>
+    <div class="exercise-actions"><a href="#obs-clock">Try the free time calculator</a><a href="https://marketplace.elgato.com/product/production-operations-suite-f6325983-69ae-41c3-81f4-3143749fa94a" data-shopfront="elgato" data-product-id="production-operations-suite" data-campaign-id="HTF-20261218-OBS-01" data-placement="guide-intro">See the Stream Deck plugin on Elgato</a></div>
+  </div></div>
+  <div class="wrap layout">
+    <article class="prose flow">
+      <section class="exercise" id="obs-clock" aria-labelledby="obs-clock-heading">
+        <h2 id="obs-clock-heading">Find the time in the recording</h2>
+<p>In this example, the file starts at 14:02:10. You want the second take, the one where the presenter picks up a blue cable.</p>
+<p>Use the same clock for both times. Enter the hour, minute and second the file started and the time you made the note. Add up the seconds you spent on pause before that note. If you started a new file, use its start time.</p>
+<div data-obs-clock role="group" aria-label="Recording position calculator" hidden>
+  <div class="clock-fields">
+    <label>File started<input id="file-start" value="14:02:10" type="text" autocomplete="off" spellcheck="false" aria-describedby="clock-result"></label>
+    <label>Time of note<input id="note-time" value="14:09:25" type="text" autocomplete="off" spellcheck="false" aria-describedby="clock-result"></label>
+    <label>Seconds on pause<input id="paused-time" value="0" inputmode="numeric" type="text" autocomplete="off" aria-describedby="clock-result"></label>
+  </div>
+  <label class="clock-next"><input id="next-day" type="checkbox"> The note was made the next day.</label>
+  <button type="button">Find the spot in the file</button>
+  <output id="clock-result" for="file-start note-time paused-time next-day" aria-live="polite"></output>
+</div>
+<noscript><p>Turn on JavaScript to use the calculator. You can also follow the example below on paper.</p></noscript>
+<p>From 14:02:10 to 14:09:25 is seven minutes and fifteen seconds. If you were on pause for a minute, take that minute off. Try putting 60 in the pause box. The sums happen here in your browser. You don’t have to send us the recording.</p>
+<p>Check a few seconds either side of the answer. If you pressed pause during the bit you wanted, you’ll need another take or another recording of it.</p>
+        <div class="exercise-actions"><a href="/assets/insights/obs-running-sheet.csv" download data-product-id="production-operations-suite" data-campaign-id="HTF-20261218-OBS-01" data-workflow-resource="csv" data-placement="guide-exercise">Get the blank running sheet (CSV)</a></div>
+        <p>If you use Stream Deck, <a href="/products/production-operations-suite.html">see how to log OBS session notes</a> with Production Operations Suite. It runs on Windows 10 or later with Stream Deck 7.1 or later and a local OBS WebSocket v5 connection.</p>
+      </section>
+      <figure>
+        <a href="/assets/insights/obs-recording-notes.svg"><img src="/assets/insights/obs-recording-notes.svg" width="880" height="822" alt="Recording starts at 14:02:10. A note at 14:09:25 points to 00:07:15. With a one-minute pause before it, look around 00:06:15."></a>
+        <figcaption>The shaded minute was spent on pause. It’s there on the clock and missing from the recording.</figcaption>
+      </figure>
+      <h2 id="which-clock-did-you-look-at">Which clock did you look at?</h2>
+      <p>The first question to ask the person who wrote the note is where the time came from. Did they look at the clock on the wall, the timer in OBS or the time shown on a player? Those numbers can look much the same. Each one answers a different question.</p>
+      <p>Imagine you’re recording a product demonstration. The crew starts checking the sound at two o’clock. You start recording at 14:02:10. The presenter gets through the first explanation, stops and asks for another go. At 14:09:25 the producer writes “Use this take, starts with the blue cable.”</p>
+      <p>If you open the file and type 14:09:25 into a player, you’re asking it to go more than fourteen hours into a recording that might only last twenty minutes. Try 00:07:15 instead. Then listen for the line about the cable. The words are worth keeping because the producer may have written the note a few seconds after the presenter started speaking.</p>
+      <p>Here’s what to give the editor.</p>
+      <blockquote><p>Demo, camera A, second take. Look around 00:07:15 in demo-01. The presenter picks up the blue cable and starts again. Keep the line about the socket. Leave out the first attempt.</p></blockquote>
+      <p>The editor knows which file to open, where to start looking and what distinguishes the take from the one before it. If the time is a few seconds out, the note still earns its keep.</p>
+      <h2 id="two-times-that-belong-on-the-same-line">Two times that belong on the same line</h2>
+      <p>Write down the time the file actually started and the reading for the moment you want to find. Take both from the same clock. A phone and a computer can disagree. A streaming preview on another device can also be behind the room. One clock takes one uncertainty out of the job.</p>
+      <p>For an uninterrupted recording, subtract the start time from the note. From 14:02:10 to 14:09:10 is seven minutes. Another fifteen seconds gets you to 14:09:25. So the first place to look is seven minutes and fifteen seconds into the original file.</p>
+      <p>If the start time is only known to the nearest minute, say so. “Around seven minutes, just after the camera moves to the workbench” is an honest note. Adding seconds you didn’t record gives somebody else a very precise place to waste their time.</p>
+      <p>A useful habit is to call out the file name as you start. Then do something you can hear or see on the recording. Say “demo one, socket check” or show a card with the take number. When you open the file, you have a second way to confirm you’re looking at the right one.</p>
+      <h2 id="the-pause-that-moves-every-later-note">The pause that moves every later note</h2>
+      <p>Now give the presenter a minute to find a replacement cable. Suppose you pause recording at 14:05:00 and resume at 14:06:00. The room clock keeps moving. That minute is missing from the file.</p>
+      <p>The take at 14:09:25 is still seven minutes and fifteen seconds after the start on the room clock. In the file, you’ll want to look near 00:06:15. Try the example above with sixty seconds in the pause box. Then change it back to zero. That one minute is enough to land on a different answer in an interview.</p>
+      <p>Only deduct pauses that happened before the moment you’re looking for. If you stopped for lunch after the demonstration, lunch has nothing to do with finding the cable. If the note was made during a pause, the moment itself may never have made it into the file.</p>
+      <p>What if nobody wrote down the length of the break? Look for something after it that you can identify from the notes and the recording. It might be the presenter saying “we’re back” or the first appearance of the next slide. Write down its time on the clock and its position in the file. Use that pair to work forwards as far as the next break.</p>
+      <h2 id="when-a-new-file-starts">When a new file starts</h2>
+      <p>A restart is a good reason to start a new page in the log. Give the next file a new name and write down a fresh start time. If you carry on counting from the first file, you can get an answer that looks perfectly reasonable and still points to the wrong clip.</p>
+      <p>Take a second example. The first file ends at 14:18:00. You fix a loose microphone lead. A new recording starts at 14:21:40. The guest repeats an answer at 14:23:05. Where would you send the editor?</p>
+      <blockquote><p>demo-02, about 00:01:25. Guest starts again with “the part we changed”. Use this answer for the close-up.</p></blockquote>
+      <p>You can check that one in your head. Twenty seconds brings you to 14:22:00. Another minute and five seconds brings you to the note. There’s no need to know how long the first file ran or how many attempts it took to sort out the microphone.</p>
+      <p>If there’s a second person in the room, ask them to open the two files and find the answer using only your note. Where they have to stop and ask you a question is usually the next thing to add to the sheet.</p>
+      <h2 id="what-to-put-on-a-stream-deck-button">What to put on a Stream Deck button</h2>
+      <p>Give each frequently used button a short label that means something to the person receiving the recording. “Marker 3” saves you a keystroke. “Clean take”, “Sound problem” and “Pick up here” tell the editor why you bothered.</p>
+      <p>There’s a limit to what a fixed button can tell somebody. If the guest has given three good answers, a row of three “Clean take” labels leaves a fair bit of listening to do. Add a few words that separate them. The name of a part, the first words of the answer or the item shown on screen will usually do.</p>
+      <p>Leave room for a correction. Imagine the producer marks the second take as the keeper. The presenter then notices a wrong figure and records it a third time. Keep both lines in the record and add “Use take three for the figure”. Deleting the earlier line can make the rest of the notes hard to follow, particularly if another person has already started the edit.</p>
+      <h2 id="check-the-recording-while-everyone-is-still-there">Check the recording while everyone is still there</h2>
+      <p>Before the guest leaves, play back a short piece of the recording. Listen to the person whose voice you need. A microphone can be unmuted and have its volume turned up while the wrong microphone is selected. If you’re relying on a separate audio track, check the track the editor is going to use.</p>
+      <p>Open the first and last files. Pick one early note and one late note. Find the moments and write down any difference between the estimate and what you actually saw. A similar gap in both places suggests checking the starting time. A gap that grows or appears after a break gives you a different place to look. Neither observation tells you the cause on its own.</p>
+      <p>Keep the original file names in the handover even if you have already made shorter clips. Once someone cuts forty seconds from the opening, every later position in that edit moves. If you make notes against a shorter copy, put its name and revision on the sheet.</p>
+      <h2 id="do-you-need-anything-more-than-the-sheet">Do you need anything more than the sheet?</h2>
+      <p>For a short interview with a single recording, the <a href="/assets/insights/obs-running-sheet.csv">blank running sheet</a> may be all you need. Keep it open beside the recording and fill in the file name, start time, clock note and a few words about what happened. When the job is finished, put the sheet in the same folder as the footage.</p>
+      <p>If you’re running the show as well, reaching for a keyboard every time somebody starts a new take can be awkward. We built <a href="/products/production-operations-suite.html">Production Operations Suite for Stream Deck</a> so a Windows operator can keep a running order, mark a moment and record a problem and its resolution from the desk.</p>
+      <p>Start the recording separately in OBS. Start Session opens the log. Add Marker records a time, label and optional note. The plugin leaves the footage alone. The calculator on this page is a separate aid for working out where to look.</p>
+      <p>When you’re finished, press Stop Session twice within five seconds and use Create Handoff before opening another session. The report includes a readable Markdown file, CSV rows and JSON. Keep the export with the source files and add your checked positions where the editor can see them.</p>
+      <p><a href="/assets/previews/production-operations/06-production-operations.png">See the sample report</a> for an example produced with simulated OBS and host responses. For the next step, <a href="/insights/#creative">compare two edits against the same brief</a>. Keep the original note. It’s often the quickest way to settle which take you meant.</p>
+      <div class="exercise-actions"><a href="https://marketplace.elgato.com/product/production-operations-suite-f6325983-69ae-41c3-81f4-3143749fa94a" data-shopfront="elgato" data-product-id="production-operations-suite" data-campaign-id="HTF-20261218-OBS-01" data-placement="guide-close">Check the price on Elgato Marketplace</a></div>
+    </article>
+    <aside class="aside" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="navlist">
+        <li><a href="#obs-clock">Find the time in the recording</a></li>
+        <li><a href="#which-clock-did-you-look-at">Which clock did you look at?</a></li>
+        <li><a href="#two-times-that-belong-on-the-same-line">Two times that belong on the same line</a></li>
+        <li><a href="#the-pause-that-moves-every-later-note">The pause that moves every later note</a></li>
+        <li><a href="#when-a-new-file-starts">When a new file starts</a></li>
+        <li><a href="#what-to-put-on-a-stream-deck-button">What to put on a Stream Deck button</a></li>
+        <li><a href="#check-the-recording-while-everyone-is-still-there">Check the recording while everyone is still there</a></li>
+        <li><a href="#do-you-need-anything-more-than-the-sheet">Do you need anything more than the sheet?</a></li>
+      </ul>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><a href="/insights/">More Insights</a> | HTF Agentic · <a href="https://howthtechnologyfactory.pro/">Howth Technology Factory</a></div></footer>
+</body>
+</html>

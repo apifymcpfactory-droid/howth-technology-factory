@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="A player skips a task and still gets thanked for doing it. Test the choice, the objective and the shared ending with a free branching quest worksheet.">
+  <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/unreal-branching-quest-rehearsal.html">
+  <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
+  <link rel="stylesheet" href="/assets/css/worked-example.css">
+  <title>How to test both paths through a branching quest in Unreal | HTF Agentic</title>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="HTF Agentic">
+  <meta property="og:title" content="How to test both paths through a branching quest in Unreal">
+  <meta property="og:description" content="A player skips a task and still gets thanked for doing it. Test the choice, the objective and the shared ending with a free branching quest worksheet.">
+  <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/unreal-branching-quest-rehearsal.html">
+  <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/insight-unreal-branching-quest-rehearsal.png" />
+  <meta property="og:image:alt" content="Keep a checkpoint. One route needs two lamps. The guide route goes straight to the ending. The ferry leaves on both routes. Check the last line after each choice." />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/og/insight-unreal-branching-quest-rehearsal.png" />
+  <meta name="twitter:image:alt" content="Keep a checkpoint. One route needs two lamps. The guide route goes straight to the ending. The ferry leaves on both routes. Check the last line after each choice." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to test both paths through a branching quest in Unreal",
+  "description": "A player skips a task and still gets thanked for doing it. Test the choice, the objective and the shared ending with a free branching quest worksheet.",
+  "image": "https://howthtechnologyfactory.pro/assets/og/insight-unreal-branching-quest-rehearsal.png",
+  "dateModified": "2026-12-18",
+  "datePublished": "2026-12-18",
+  "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/unreal-branching-quest-rehearsal.html",
+  "author": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HTF Agentic",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "isPartOf": {
+    "@id": "https://howthtechnologyfactory.pro/insights/#collection"
+  }
+}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6Z8NX31VS');
+  </script>
+  <script defer src="/assets/js/main.js" data-analytics-only></script>
+</head>
+<body>
+<a class="skip-to-content" href="#main">Skip to content</a>
+<div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>HTF Agentic</strong></a><nav aria-label="Main"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="kicker">Insights / Game development</p>
+    <h1>How to test both paths through a branching quest in Unreal</h1>
+    <p class="intro">A player takes a shortcut and gets thanked for a job they never did. How did both routes pass the test?</p>
+    <div class="exercise-actions"><a href="#two-routes">Try the two routes</a><a href="https://www.fab.com/listings/04af655a-71af-48da-bf06-f87c0d64514c" data-shopfront="fab" data-product-id="questflow-narrative-studio" data-campaign-id="HTF-20261218-QUEST-01" data-placement="guide-intro">See QuestFlow on Fab</a></div>
+  </div></div>
+  <div class="wrap layout">
+    <article class="prose flow">
+      <section class="exercise" id="two-routes" aria-labelledby="two-routes-heading">
+        <h2 id="two-routes-heading">Which part of the quest went wrong?</h2>
+<p>Imagine the ferry is ready to go. The keeper says, “Thanks for lighting both lamps.” You’re looking at the pier. The two lamps are out. You chose to guide the boat yourself.</p>
+<p>Here’s a quick check you can run before you change a word of dialogue. Say which of these moments would make you stop the test.</p>
+<ol>
+  <li>You choose to light the lamps. After the first lamp the ferry waits.</li>
+  <li>You choose to guide the ferry. The boat leaves straight away.</li>
+  <li>Whichever way you go, the keeper thanks you for lighting the lamps.</li>
+</ol>
+<details data-worked-example="keeper-line" data-product-id="questflow-narrative-studio" data-campaign-id="HTF-20261218-QUEST-01">
+  <summary>Which one would you flag?</summary>
+  <p>The third one. A player can reach the last line without touching a lamp. Keep the thank you on the route that earned it, or let the keeper say something both players can see is true.</p>
+  <p>Now play the shortcut first in a fresh session. That gives you a way to check if anything from the previous run changed what the keeper said.</p>
+</details>
+<p>The choice comes from our example quest. We’ve made up the keeper’s reply to show the problem. The sheet has room for what you actually hear, including the result of your fresh run.</p>
+        <div class="exercise-actions"><a href="/assets/insights/unreal-quest-route-test.csv" download data-product-id="questflow-narrative-studio" data-campaign-id="HTF-20261218-QUEST-01" data-workflow-resource="csv" data-placement="guide-exercise">Get the quest test sheet (CSV)</a></div>
+        <p>To try this in Unreal Engine 5.8 on 64-bit Windows, <a href="/products/questflow-narrative-studio.html">open the guide to QuestFlow Narrative Studio</a>. The plugin includes the ferry story. You can use the sheet with any story.</p>
+      </section>
+      <figure>
+        <a href="/assets/insights/unreal-branching-quest-rehearsal.svg"><img src="/assets/insights/unreal-branching-quest-rehearsal.svg" width="880" height="822" alt="Keep a checkpoint. One route needs two lamps. The guide route goes straight to the ending. The ferry leaves on both routes. Check the last line after each choice."></a>
+        <figcaption>The choice changes how you get the ferry away. Read the last line after each route and check it still makes sense.</figcaption>
+      </figure>
+      <h2 id="listen-to-the-last-line-first">Listen to the last line first</h2>
+      <p>Take a quest in which a ferry is waiting to leave the harbour. The player can light two lamps on the pier or guide the boat straight out. Both choices get the ferry away. Somebody writes a line for the keeper to say as it leaves.</p>
+      <blockquote><p>Thanks for lighting the lamps. I can see the channel now.</p></blockquote>
+      <p>Play the first route and the line makes sense. Take the shortcut and it sounds daft. The player hasn’t been near a lamp. If the test sheet asks only whether the ferry left, both testers can tick the box and go home.</p>
+      <p>You can try the same check in a spreadsheet, on paper or in a game you already have running.</p>
+      <p>Write down one thing the ending assumes the player has done. Put a finger on the line in your story that proves it. Now trace every way of getting to that ending. Can a player arrive without passing that line? If they can, you’ve got a very useful test before you’ve even opened the editor.</p>
+      <h2 id="give-the-player-two-clear-promises">Give the player two clear promises</h2>
+      <p>A button marked “Light the lamps” makes a promise. Choose it and the player expects to have something to do with the lamps. A button marked “Guide the ferry” makes a different promise. The easiest way to check both is to write one sentence for each choice in the player’s own words.</p>
+      <blockquote><p>I chose the lamps. I still have one left to light before the ferry can go.</p></blockquote>
+      <blockquote><p>I offered to guide the ferry. The keeper took me up on it and we left.</p></blockquote>
+      <p>Those two sentences tell you where to stop during the test. On the first route, pause after lighting one lamp. If the ferry has already left, the fault happened before the ending. On the second route, look at the task list just after choosing. If it asks you to light a lamp, the shortcut has picked up a job it shouldn’t have.</p>
+      <p>Watch the part of the screen the player uses. The story may be on the right step while the old instruction is still sitting in the corner. Write down what the player read and what happened when they followed it. A screenshot of the instruction beside the departing ferry makes the problem clear to someone who hasn’t played that route.</p>
+      <h2 id="start-both-runs-at-the-same-decision">Start both runs at the same decision</h2>
+      <p>Keep a checkpoint just before the two choices appear. Record the build you’re using and give the decision a recognisable name. “Keeper on the pier, after asking about the weather” is a better instruction to a colleague than “the second conversation”. There may be three more conversations by the end of the week.</p>
+      <p>On the first pass, choose the lamps. Watch the instruction appear. Light one, then go back to the keeper. What does the keeper say? What does the task list say? Can you walk straight on to the ending? Record the answers before you light the second lamp. If you play straight through, you pass the one place where you could have seen a mistake.</p>
+      <p>Now finish the route. Write down the last line and anything the player receives. Return to the decision and choose to guide the ferry. Make the same notes. Include a line for anything that should be absent, such as a reminder to find the second lamp.</p>
+      <p>There’s one more run worth doing. Start a fresh play session and take the shortcut first. If you hear different dialogue this time, you’ve found a difference between the two starting points. Check what the checkpoint restored and what the rest of the level remembered. A lamp actor in the level, the dialogue and the player’s inventory may each have their own way of keeping track.</p>
+      <h2 id="decide-who-should-fix-the-line">Decide who should fix the line</h2>
+      <p>Suppose the boat leaves at the right moment on both routes. The task list is clear. The keeper still thanks both players for lighting the lamps.</p>
+      <p>You have a writing decision to make. Does it matter that the keeper remembers how the player helped? If the next scene only needs the ferry to have left, a shared line could do the job.</p>
+      <blockquote><p>That’s us clear of the pier. You can see the lighthouse from here.</p></blockquote>
+      <p>Read it out loud after each choice. It works if the view and the timing support it. You’ve removed an assumption and kept the ending simple.</p>
+      <p>If the choice matters to the relationship with the keeper, keep the difference. Give the player who lit the lamps a line about the channel. Give the guide a line about steering past the rocks. Put those lines on the separate routes before they meet. Now you can give the shared scene a single job, getting the ferry out of the harbour.</p>
+      <p>There’s a third possibility. The dialogue is already different on paper, but both buttons take the player to the same reply. Changing the words won’t fix that. Follow the connection from each choice to the next part of the story. Record the first point where the game and the script disagree.</p>
+      <h2 id="keep-a-record-that-survives-a-rewrite">Keep a record that survives a rewrite</h2>
+      <p>The writer changes “Guide the ferry” to “I’ll take you out myself”. The following morning, a tester searches the sheet for the old wording and can’t find it on the screen. A small change to the dialogue has made the test harder to repeat.</p>
+      <p>Keep the words the player saw alongside a name that stays put. For example, call the choice “pier guide” in the sheet and copy its current wording into the next column. If your project already gives each choice an identifier, use that. The next tester can check the same choice even after the writer changes a line.</p>
+      <p>A useful note might read like this.</p>
+      <blockquote><p>Build 42, harbour decision, pier guide. Chose “I’ll take you out myself”. The ferry left straight away. The keeper thanked me for lighting two lamps. The task list stayed empty. Same result in a fresh session.</p></blockquote>
+      <p>That’s a fictional report. It gives the writer the offending line, the designer a route to follow and the person checking the fix a clear stopping point. <a href="/insights/reprocase-unreal-report.html">Here’s a longer example of an Unreal bug report someone else can replay</a>.</p>
+      <h2 id="try-the-included-ferry-story-in-unreal">Try the included ferry story in Unreal</h2>
+      <p><a href="/products/questflow-narrative-studio.html">QuestFlow Narrative Studio</a> is our Unreal Engine plugin for writing and trying out branching quests. The included ferry story gives you a decision, a two-step objective and a direct route. It’s a useful place to practise the check before touching your own dialogue.</p>
+      <p>Enable the plugin in a compatible project. Turn on Show Plugin Content in the Content Browser. Open the Examples folder and find the level called L_HarbourWatch. Set up one player, choose Play Standalone and start the level. Follow the harbour keeper’s opening lines until you reach the choice.</p>
+      <p>Keep a rehearsal checkpoint there. Choose “Light the lamps” and record the two objective events, stopping after the first to look at the progress. Go back to your checkpoint in the same play session. Choose “Guide the ferry” and see where you arrive. End play and open the story asset NS_HarbourWatch to follow the two connections in the graph.</p>
+      <p>The checkpoint lasts for that play session. If the question is whether somebody can close the game on Friday and continue on Saturday, you need a separate save and reload test. The <a href="/products/questflow-narrative-studio.html#preserve-an-existing-players-progress">product guide to preserving player progress</a> describes that work.</p>
+      <h2 id="hand-the-sheet-to-somebody-who-hasn-t-played-it">Hand the sheet to somebody who hasn’t played it</h2>
+      <p>Leave the expected result in the worksheet and clear the space for the result they actually see. Give them the build and the name of the decision. Let them choose the order. The first question they ask you will tell you something about the instructions you left out.</p>
+      <p>When they finish, compare the two lines for the ending. If the player who took the shortcut can hear the keeper thank them for something they never did, keep the exact words in the report. If the problem was a reminder still showing on screen, keep the reminder. They may look like the same fault in a quick note and need quite different fixes.</p>
+      <p>On the next build, play the route that was wrong first. Then play the other one. It would be a pity to fix the thank you on the shortcut and take it away from the one player who earned it.</p>
+      <div class="exercise-actions"><a href="https://www.fab.com/listings/04af655a-71af-48da-bf06-f87c0d64514c" data-shopfront="fab" data-product-id="questflow-narrative-studio" data-campaign-id="HTF-20261218-QUEST-01" data-placement="guide-close">Check licences and prices on Fab</a></div>
+    </article>
+    <aside class="aside" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="navlist">
+        <li><a href="#two-routes">Which part of the quest went wrong?</a></li>
+        <li><a href="#listen-to-the-last-line-first">Listen to the last line first</a></li>
+        <li><a href="#give-the-player-two-clear-promises">Give the player two clear promises</a></li>
+        <li><a href="#start-both-runs-at-the-same-decision">Start both runs at the same decision</a></li>
+        <li><a href="#decide-who-should-fix-the-line">Decide who should fix the line</a></li>
+        <li><a href="#keep-a-record-that-survives-a-rewrite">Keep a record that survives a rewrite</a></li>
+        <li><a href="#try-the-included-ferry-story-in-unreal">Try the included ferry story in Unreal</a></li>
+        <li><a href="#hand-the-sheet-to-somebody-who-hasn-t-played-it">Hand the sheet to somebody who hasn’t played it</a></li>
+      </ul>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><a href="/insights/">More Insights</a> | HTF Agentic · <a href="https://howthtechnologyfactory.pro/">Howth Technology Factory</a></div></footer>
+</body>
+</html>
