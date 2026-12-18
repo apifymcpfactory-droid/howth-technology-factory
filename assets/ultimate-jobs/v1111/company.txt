@@ -1,0 +1,29 @@
+Check a company file | The Ultimate Jobs App
+Howth Technology Factory · Example board  /  https://jobseveryhour.com/companies/attio/
+
+00:00  Check a company file
+Start on Board. This example compares 23 jobs with two saved board rows.
+
+00:04  Source checks
+You can also find Check a company file in Source checks.
+
+00:09  Find the file
+Choose a company. Open its file at most once an hour and save the JSON.
+
+00:14  Choose the saved file
+Choose today’s or yesterday’s file. Look for any missing rows or date warnings.
+
+00:20  Compare your board
+Include drafts in your export. These files stay in the browser.
+
+00:25  Review similar jobs
+Two matched. Three need a closer look. Save those separately.
+
+00:29  Filter the 18 drafts
+Type a title or place. Four of these drafts mention London.
+
+00:34  Keep the original links
+Check each job before publishing. Keep its Jobs Every Hour link.
+
+00:39  Save your draft file
+Download the four drafts. Your board stays unchanged until you import them.
