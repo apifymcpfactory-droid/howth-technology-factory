@@ -15,6 +15,7 @@ function runPage(pathname, {
   prior = {},
   referrer = '',
   ownedUrl = 'https://howthtechnologyfactory.pro/products/pdf-toolkit.html',
+  enquiryProduct,
   resourceUrl,
   resourceProductId,
   exampleUrl,
@@ -24,7 +25,7 @@ function runPage(pathname, {
   const store = new Map([['htf_campaign_attribution', JSON.stringify(prior)]]);
   const ownedLink = {
     href: ownedUrl,
-    dataset: {},
+    dataset: enquiryProduct ? { enquiryProduct, placement: 'guide-question', campaignId: 'guide' } : {},
     textContent: 'PDF Toolkit',
   };
   const shopfrontLink = {
@@ -309,3 +310,24 @@ assert.equal(opened[0].parameters.campaign_id, 'unity-test');
 assert.equal(opened[0].parameters.product_id, 'save-game-migration-unity');
 assert.equal(opened[0].parameters.example_id, 'two-slots');
 console.log('tracking runtime tests passed');
+
+// A question is an expression of interest. Only a form receipt can count as a submission.
+const questionProduct = 'confluence-reporting-workbench';
+const enquiryUrl = 'https://howthtechnologyfactory.pro/contact.html?htf_enquiry=' + questionProduct;
+for (const analyticsOnly of [true, false]) {
+  const enquiryPage = runPage('/insights/confluence-report-totals.html', {
+    analyticsOnly, ownedUrl: enquiryUrl, enquiryProduct: questionProduct,
+  });
+  const actions = enquiryPage.events.filter(e => e.eventName === 'product_enquiry_click');
+  assert.equal(actions.length, 1);
+  assert.equal(actions[0].parameters.placement, 'guide-question');
+  assert.equal(actions[0].parameters.product_id, questionProduct);
+  assert.equal(actions[0].parameters.post_id, 'HTF-STAGE1-BSKY-01');
+  assert.equal(actions[0].parameters.campaign_id, 'HTF-STAGE1');
+  assert.equal('link_url' in actions[0].parameters, false);
+  assert.equal(enquiryPage.events.some(e => e.eventName === 'contact_submit'), false);
+}
+for (const ownedUrl of [enquiryUrl.replace('howthtechnologyfactory.pro', 'example.com'), enquiryUrl + '-other']) {
+  const other = runPage('/insights/', { ownedUrl, enquiryProduct: questionProduct });
+  assert.equal(other.events.some(e => e.eventName === 'product_enquiry_click'), false);
+}

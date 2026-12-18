@@ -191,6 +191,17 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         const enquiryProduct = link.dataset.enquiryProduct;
+        if (enquiryProduct && url.origin === window.location.origin && url.pathname === '/contact.html' &&
+            url.searchParams.get('htf_enquiry') === enquiryProduct) {
+            sendEvent('product_enquiry_click', {
+                ...eventAttribution,
+                product_id: enquiryProduct,
+                campaign_id: eventAttribution.campaign_id || link.dataset.campaignId,
+                placement: link.dataset.placement,
+                page_path: window.location.pathname,
+            });
+            return;
+        }
         if (enquiryProduct && url.protocol === 'mailto:') {
             const pageLocation = new URL(window.location.pathname, window.location.origin);
             pageLocation.searchParams.set('htf_enquiry', enquiryProduct);

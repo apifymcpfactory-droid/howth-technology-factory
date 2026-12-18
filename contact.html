@@ -18,23 +18,23 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact HTF | Product Support and Marketplace Enquiries</title>
-    <meta name="description" content="Contact HTF about product support, marketplace software, partnerships or a professional workflow you need to improve." />
+    <title>Contact HTF Agentic | Product questions and support</title>
+    <meta name="description" content="Ask HTF Agentic about a product, supported formats, compatibility or a support issue." />
     <link rel="canonical" href="https://howthtechnologyfactory.pro/contact.html" />
     <meta name="robots" content="index, follow" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Agentic Systems Studio | HTF" />
-    <meta property="og:title" content="Contact | Agentic Systems Studio | HTF" />
-    <meta property="og:description" content="Get in touch with Agentic Systems Studio | HTF - questions, feedback, or a tool you'd like to see built." />
+    <meta property="og:site_name" content="HTF Agentic" />
+    <meta property="og:title" content="Contact | HTF Agentic" />
+    <meta property="og:description" content="Ask about a product, check whether it works with your setup or get help using it." />
     <meta property="og:url" content="https://howthtechnologyfactory.pro/contact.html" />
     <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/default.png" />
-    <meta property="og:image:alt" content="Agentic Systems Studio | HTF - focused tools for people and AI agents" />
+    <meta property="og:image:alt" content="HTF Agentic" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Contact | Agentic Systems Studio | HTF" />
-    <meta name="twitter:description" content="Get in touch with Agentic Systems Studio | HTF - questions, feedback, or a tool you'd like to see built." />
+    <meta name="twitter:title" content="Contact | HTF Agentic" />
+    <meta name="twitter:description" content="Ask about a product, check whether it works with your setup or get help using it." />
     <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/og/default.png" />
 
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -51,6 +51,22 @@
     />
     <link rel="stylesheet" href="/assets/css/utilities.css?v=20261111bw" />
 <link rel="stylesheet" href="assets/css/main.css?v=20261111bw" />
+    <style>
+      .product-question .question-intro {padding-block:clamp(1.45rem,3vw,2.4rem)}
+      .product-question .question-intro h1 {font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.04;text-wrap:balance;margin-bottom:.75rem}
+      .product-question .question-intro p {font-size:1.02rem;max-width:57ch;margin-inline:auto;line-height:1.55}
+      .product-question .question-form {padding-block:1.55rem 2.5rem}
+      .product-question .question-form form {padding:clamp(1rem,3vw,1.8rem)}
+      .question-form :is(textarea,input):focus-visible {outline:2px solid #111;outline-offset:3px}
+      .question-form label[for="consent"], .question-form form>p {font-size:.875rem;color:#414141}
+      .product-question a[data-product-back] {display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.2em}
+      @media(max-width:480px) {
+        .product-question .question-form {padding:1rem}
+        .product-question .question-intro {padding-inline:1rem}
+        .product-question .question-intro p {font-size:.965rem}
+        .product-question .question-form form>div+div {margin-top:1.1rem}
+      }
+    </style>
 </head>
 <body class="bg-bg text-text font-sans antialiased">
     <a href="#main" class="skip-link">Skip to content</a>
@@ -60,7 +76,7 @@
         <div class="max-w-8xl mx-auto px-6 h-16 flex items-center justify-between">
             <a href="/" class="flex items-center gap-2.5 group">
                 <span class="w-8 h-8 rounded-[9px] overflow-hidden shrink-0 ring-1 ring-borderc transition-all"><img src="/assets/favicon.png" width="32" height="32" class="block h-full w-full" alt="" /></span>
-                <span class="font-display font-semibold tracking-tight text-[13px] md:text-[15px] text-text">Agentic Systems Studio <span class="text-muted font-normal">| HTF</span></span>
+                <span class="font-display font-semibold tracking-tight text-[13px] md:text-[15px] text-text">HTF Agentic</span>
             </a>
             <nav class="hidden md:flex items-center gap-8">
                 <a href="/products/" class="text-sm text-muted hover:text-text transition-colors">Products</a>
@@ -87,28 +103,28 @@
     <main id="main">
         <section class="relative overflow-hidden border-b border-borderc">
             <div class="mesh opacity-50"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
-            <div class="relative z-10 max-w-3xl mx-auto px-6 pt-20 pb-16 md:pt-28 md:pb-20 text-center">
-                <div class="text-xs font-semibold tracking-wide text-gold uppercase mb-3" data-aos="fade-up">Get in touch</div>
+            <div class="question-intro relative z-10 max-w-3xl mx-auto px-6 pt-20 pb-16 md:pt-28 md:pb-20 text-center">
+                <div class="text-xs font-semibold tracking-wide text-gold uppercase mb-3" data-aos="fade-up" data-question-label>Get in touch</div>
                 <h1 class="font-display font-medium tracking-tight text-4xl md:text-6xl text-text mb-5" data-aos="fade-up" data-aos-delay="60">How can we help?</h1>
                 <p class="text-lg text-muted leading-relaxed" data-aos="fade-up" data-aos-delay="120">
-                    Ask about a product, request support, discuss a marketplace partnership or tell us about a professional workflow that needs better software.
+                    Ask a question before buying, get help with a product or tell us what you’re trying to do.
                 </p>
             </div>
         </section>
 
-        <section class="max-w-2xl mx-auto px-6 py-20 md:py-24">
+        <section class="question-form max-w-2xl mx-auto px-6 py-20 md:py-24">
             <div data-form-success class="hidden rounded-2xl border border-gold/30 bg-gold/5 p-10 text-center mb-8" role="status">
                 <i data-lucide="check-circle-2" class="w-8 h-8 text-gold mx-auto mb-4"></i>
                 <h2 class="font-display font-semibold text-xl mb-2">Message sent.</h2>
-                <p class="text-muted text-sm">Thanks for reaching out - we'll get back to you shortly.</p>
+                <p class="text-muted text-sm">Thanks. We’ll reply to the address you gave us.</p>
             </div>
 
-            <p class="mb-6 text-sm text-muted">You can also <a class="text-gold underline" href="mailto:apifymcpfactory@gmail.com?subject=HTF%20product%20enquiry" data-enquiry-email>email the studio</a> directly.</p>
+            <p class="mb-6 text-sm text-muted">Use the form or <a class="text-gold underline" href="mailto:apifymcpfactory@gmail.com?subject=HTF%20product%20enquiry" data-enquiry-email>email the studio</a> directly.</p>
             <div data-form-error class="hidden rounded-2xl border border-red-500/30 bg-red-500/5 p-6 text-center mb-8" role="alert">
                 <p class="text-sm text-text">We couldn't confirm delivery. If you haven't received a reply, <a class="text-gold underline" href="mailto:apifymcpfactory@gmail.com?subject=HTF%20product%20enquiry" data-enquiry-email>email the studio</a> directly.</p>
             </div>
 
-            <form data-contact-form action="https://formsubmit.co/ajax/218574ae20552abf49afc439a073b508" method="POST" class="rounded-2xl border border-borderc bg-surface p-8 md:p-10 space-y-6" data-aos="fade-up">
+            <form data-contact-form data-clarity-mask="true" action="https://formsubmit.co/ajax/218574ae20552abf49afc439a073b508" method="POST" class="rounded-2xl border border-borderc bg-surface p-8 md:p-10 space-y-6" data-aos="fade-up">
                 <input type="hidden" name="_subject" value="New enquiry from the HTF website" />
                 <input type="hidden" name="_captcha" value="false" />
                 <input type="hidden" name="_template" value="table" />
@@ -131,6 +147,12 @@
                     <textarea id="message" name="message" rows="5" required
                         class="w-full rounded-xl border border-borderc bg-surface2 px-4 py-3 text-text placeholder:text-faint focus:outline-none focus:ring-2 focus:ring-gold/40 focus:border-gold/40 transition-all resize-none"
                         placeholder="How can we help?"></textarea>
+                    <p id="save-game-migration-unity-question" hidden class="mt-2 text-sm text-muted">A short description will do. Please leave out save files, keys and source code.</p>
+                    <p id="legal-entity-identity-review-question" hidden class="mt-2 text-sm text-muted">Give a rough count and the type of identifier. Leave out names, account numbers and supplier documents.</p>
+                    <p id="production-operations-suite-question" hidden class="mt-2 text-sm text-muted">Include the Windows, OBS and Stream Deck software versions. Keep passwords, connection details and footage private.</p>
+                    <p id="questflow-narrative-studio-question" hidden class="mt-2 text-sm text-muted">Describe a made-up quest. Keep scripts, project files and any unreleased story details private.</p>
+                    <p id="confluence-reporting-workbench-question" hidden class="mt-2 text-sm text-muted">A few made-up column headings will do. Leave out private links, client names, real figures and page exports.</p>
+                    <p id="keyword-planner-export-review-question" hidden class="mt-2 text-sm text-muted">Use the column headings only. Leave out the file, search terms, client details, account numbers and spend.</p>
                     <p id="storefront-enquiry-guide" hidden class="mt-2 text-sm text-muted">Tell us how many storefronts you check, how often you compare them, and how you match variants. Leave out client names, order data and login details.</p>
                     <p id="sheets-enquiry-guide" hidden class="mt-2 text-sm text-muted">Tell us roughly how many rows arrive per batch, how often you update the sheet, and which SKU changes need approval. Leave out client names, workbook links and login details.</p>
                     <p id="shoppable-video-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share how often you reconcile settled orders, roughly how many rows you review, and which IDs link videos, orders and SKUs. Leave out client names, account details and financial files.</p>
@@ -155,8 +177,9 @@
                     class="w-full inline-flex items-center justify-center gap-2 bg-gold text-white font-medium px-6 py-3.5 rounded-full hover:brightness-105 transition-all disabled:opacity-60 disabled:cursor-not-allowed">
                     <span data-submit-label>Send message</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </button>
-                <p class="text-xs text-faint text-center">Sent securely via FormSubmit. No account or newsletter sign-up required.</p>
+                <p class="text-xs text-faint text-center">FormSubmit delivers your message. You don’t need an account.</p>
             </form>
+            <a data-product-back hidden class="mt-4 text-sm text-muted">Back to the product</a>
         </section>
     </main>
 
@@ -165,7 +188,7 @@
             <div>
                 <div class="flex items-center gap-2.5 mb-3">
                     <span class="w-7 h-7 rounded-[8px] overflow-hidden shrink-0 ring-1 ring-borderc"><img src="/assets/favicon.png" width="32" height="32" class="block h-full w-full" alt="" /></span>
-                    <span class="font-display font-semibold text-text text-[15px]">Agentic Systems Studio | HTF</span>
+                    <span class="font-display font-semibold text-text text-[15px]">HTF Agentic</span>
                 </div>
                 <p class="text-sm text-faint max-w-xs leading-relaxed">Focused tools for people and the AI agents working for them.</p>
             </div>
@@ -191,7 +214,7 @@
         <div class="border-t border-borderc">
             <div class="max-w-8xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-faint">
                 <span>© <span data-year>2026</span> Howth Technology Factory. All rights reserved.</span>
-                <span>Built for people and AI agents.</span>
+                <span>Dublin, Ireland</span>
             </div>
         </div>
     </footer>
@@ -199,6 +222,60 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
       const enquiryTopics = new Map([
+        ['save-game-migration-unity', {
+          product: "Save Game & Migration Workbench",
+          question: "Will it read your save format?",
+          intro: "Which version of Unity do you use? Tell us how you store progress and what needs to survive the update.",
+          example: "We use Unity … and store progress in …",
+          subject: "HTF Agentic | Save Game & Migration Workbench | Product question",
+          guide: 'save-game-migration-unity-question',
+          prompts: ["Unity version …", "Save format …", "What needs to survive the update …", "", "A short description will do. Please leave out save files, keys and source code."],
+        }],
+        ['legal-entity-identity-review', {
+          product: "Legal Entity Identity Review",
+          question: "Which identifiers can you check?",
+          intro: "Tell us which identifiers you have and how often the list changes. We can explain what the public records will let you check.",
+          example: "We check about … records each month. We have …",
+          subject: "HTF Agentic | Legal Entity Identity Review | Product question",
+          guide: 'legal-entity-identity-review-question',
+          prompts: ["ID type and approximate number of rows …", "How often the list changes …", "What needs a second look …", "", "Give a rough count and the type of identifier. Leave out names, account numbers and supplier documents."],
+        }],
+        ['production-operations-suite', {
+          product: "Production Operations Suite",
+          question: "Will it work with your OBS setup?",
+          intro: "Tell us which computer runs OBS, which one runs Stream Deck and what you want the button to do.",
+          example: "I run OBS and Stream Deck on …",
+          subject: "HTF Agentic | Production Operations Suite | Product question",
+          guide: 'production-operations-suite-question',
+          prompts: ["Operating system, OBS and Stream Deck versions …", "Which apps run on each computer …", "What the button needs to do …", "", "Include the Windows, OBS and Stream Deck software versions. Keep passwords, connection details and footage private."],
+        }],
+        ['questflow-narrative-studio', {
+          product: "QuestFlow Narrative Studio",
+          question: "Will it fit your Unreal project?",
+          intro: "Which version of Unreal Engine are you using? Tell us where the quest needs to connect to the rest of the game.",
+          example: "We use Unreal Engine … and need to …",
+          subject: "HTF Agentic | QuestFlow Narrative Studio | Product question",
+          guide: 'questflow-narrative-studio-question',
+          prompts: ["Engine version and platform …", "Where the quest needs to connect …", "A short made-up example …", "", "Describe a made-up quest. Keep scripts, project files and any unreleased story details private."],
+        }],
+        ['confluence-reporting-workbench', {
+          product: "Tables, Charts & Reporting Workbench",
+          question: "Can you build the report you need?",
+          intro: "Tell us where your figures come from, how you group the rows and which total you want to show in Confluence.",
+          example: "We have columns for … and need a total for each …",
+          subject: "HTF Agentic | Tables, Charts & Reporting Workbench | Product question",
+          guide: 'confluence-reporting-workbench-question',
+          prompts: ["Where the figures come from …", "Example column names …", "The result you want on the page …", "", "A few made-up column headings will do. Leave out private links, client names, real figures and page exports."],
+        }],
+        ['keyword-planner-export-review', {
+          product: "Keyword Planner Export Review",
+          question: "Will your export work?",
+          intro: "Tell us which report you downloaded and which columns you want to compare. We can check the format before you try it.",
+          example: "My export has columns for …",
+          subject: "HTF Agentic | Keyword Planner Export Review | Product question",
+          guide: 'keyword-planner-export-review-question',
+          prompts: ["Report name …", "Column headings …", "What you need to compare …", "", "Use the column headings only. Leave out the file, search terms, client details, account numbers and spend."],
+        }],
         ['storefront-catalog-review', {
           subject: 'HTF product enquiry: Storefront Catalog Review',
           guide: 'storefront-enquiry-guide',
@@ -257,6 +334,20 @@
         const subject = enquiry.subject;
         form.dataset.enquiryProduct = enquiryProduct;
 
+        // Only the known product entries above supply a title or a return URL.
+        if (enquiry.product) {
+          document.querySelector('main').classList.add('product-question');
+          document.querySelector('[data-question-label]').textContent = enquiry.product;
+          document.querySelector('.question-intro h1').textContent = enquiry.question;
+          document.querySelector('.question-intro p').textContent = enquiry.intro;
+          document.getElementById('message').placeholder = enquiry.example;
+          document.title = enquiry.product + ' | Ask HTF Agentic';
+          const back = document.querySelector('[data-product-back]');
+          back.href = '/products/' + enquiryProduct + '.html';
+          back.textContent = 'Back to ' + enquiry.product;
+          back.hidden = false;
+        }
+
         let body = '';
         if (enquiry.guide) {
           form.querySelector('[name="_subject"]').value = subject;
@@ -278,8 +369,8 @@
     "@type": "ContactPage",
     "@id": "https://howthtechnologyfactory.pro/contact.html#webpage",
     "url": "https://howthtechnologyfactory.pro/contact.html",
-    "name": "Contact Agentic Systems Studio | HTF",
-    "description": "Contact Agentic Systems Studio | HTF about its tools, partnerships or support.",
+    "name": "Contact HTF Agentic",
+    "description": "Contact HTF Agentic about its tools, partnerships or support.",
     "about": {
         "@id": "https://howthtechnologyfactory.pro/#organization"
     },

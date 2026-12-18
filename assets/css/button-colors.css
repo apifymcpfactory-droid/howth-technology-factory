@@ -108,6 +108,23 @@ a.purchase-link {
     text-decoration: none;
 }
 
+/* Keep a pre-purchase question secondary to the marketplace button. */
+.purchase-cta__links a.purchase-question {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #141414;
+    font-size: 1rem;
+    font-weight: 550;
+    text-decoration: underline;
+    text-underline-offset: .21em;
+}
+
+.purchase-cta__links a.purchase-question:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
 a.purchase-link:hover {
     text-decoration: underline;
     text-underline-offset: .15em;
