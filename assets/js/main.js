@@ -144,6 +144,15 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, { once: true });
 
+    document.addEventListener('htf:planner-table-copied', () => {
+        if (window.location.pathname !== '/insights/keyword-planner-export-bids.html') return;
+        sendEvent('planner_table_copy', {
+            ...pageParameters,
+            product_id: 'keyword-planner-export-review',
+            campaign_id: eventAttribution.campaign_id || 'HTF-20261218-KW-01',
+        });
+    });
+
     document.addEventListener('htf:registry-input-copied', () => {
         if (window.location.pathname !== '/insights/vendor-legal-entity-review.html') return;
         sendEvent('registry_input_copy', {

@@ -58,6 +58,7 @@
   <script defer src="/assets/js/main.js" data-analytics-only></script>
   <link rel="stylesheet" href="/assets/css/report-examples.css">
   <script defer src="/assets/js/report-examples.js"></script>
+  <script defer src="/assets/js/keyword-planner-sample.js"></script>
 </head>
 <body>
 <a class="skip-to-content" href="#main">Skip to content</a>
@@ -89,7 +90,39 @@
 <p>For the figures on the sheet, add €90 and €60. Divide that €150 by 100 clicks. You get €1.50 a click. Try changing the second group to 30 clicks without changing the cost. The average falls to €1.25.</p>
 <p>The sums stay in your browser. Use euro and cent without thousands separators. This calculator is a separate example. The <a href="/products/keyword-planner-export-review.html">Keyword Planner Export Review tool</a> keeps the bid figures from a file you supply.</p>
         <div class="exercise-actions"><a href="/assets/insights/keyword-cost-check.csv" download data-product-id="keyword-planner-export-review" data-campaign-id="HTF-20261218-KW-01" data-workflow-resource="csv" data-placement="guide-exercise">Download the two ad groups (CSV)</a></div>
-        <p>Use these two lines to check the arithmetic in your spreadsheet. The file is a small example of campaign results. For the Apify tool you’ll need a Keyword Planner export.</p>
+        <p>The two lines above are from the fictional campaign report. Keep this file for the sums. If you want to try the Apify tool, use the four keywords below.</p>
+        <section id="planner-file" aria-labelledby="planner-file-title">
+          <h3 id="planner-file-title">What goes into Keyword Planner Export Review?</h3>
+          <p>Look at the last two lines of the file. It gives you a zero for bench feet. For bench covers it gives you no figure at all. Fill that gap with a zero and you’ve put a number in the report that nobody gave you.</p>
+          <div class="worked-report">
+            <table>
+              <caption>Fictional example. Ireland, Google Search, November 2025 to October 2026. Currency EUR.</caption>
+              <thead><tr><th scope="col">Keyword</th><th scope="col">Monthly searches</th><th scope="col">High bid</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">workshop benches</th><td>120</td><td>€2.40</td></tr>
+                <tr><th scope="row">replacement bench vice</th><td>10 to 100</td><td>€1.30</td></tr>
+                <tr><th scope="row">bench feet</th><td>0</td><td>Blank</td></tr>
+                <tr><th scope="row">bench covers</th><td>Blank</td><td>Blank</td></tr>
+              </tbody>
+            </table>
+            <div class="exercise-actions">
+              <a href="/assets/insights/example-keyword-planner.csv" download data-product-id="keyword-planner-export-review" data-campaign-id="HTF-20261218-KW-01" data-workflow-resource="csv" data-placement="planner-sample">Download the four keywords (CSV)</a>
+              <button type="button" class="copy-input" data-copy-planner hidden>Copy the table</button>
+            </div>
+            <p class="copy-result" role="status" aria-live="polite"></p>
+          </div>
+          <p>The CSV has the full headings and both bid columns. You can use these made-up figures to test the format. Opening or copying the file is free.</p>
+          <details data-worked-example="planner-input-steps" data-product-id="keyword-planner-export-review" data-campaign-id="HTF-20261218-KW-01">
+            <summary>How to try these four rows on Apify</summary>
+            <p>Apify charges US$0.004 for a saved report. <a href="https://apify.com/apifmcpfactory/keyword-demand-evidence/input-schema" data-marketplace-example="apify" data-product-id="keyword-planner-export-review" data-campaign-id="HTF-20261218-KW-01" data-placement="planner-input-fields">See the four input fields on Apify</a> before you decide.</p>
+            <ol>
+              <li>Paste the CSV, including the first line, into <strong>Keyword Planner table</strong>.</li>
+              <li>For <strong>Settings used for the table</strong>, copy the caption above the four keywords. Enter <strong>EUR</strong> under <strong>Table currency</strong>.</li>
+              <li>Check you have permission to use the data. If you decide to run it, confirm that on Apify and set the maximum charge to US$0.004 for one report.</li>
+            </ol>
+            <p>Open the saved report. You should find 120, a range from 10 to 100, a zero and a missing value shown as <code>null</code>. The €2.40 belongs to the high bid for workshop benches. The €1.50 you worked out above stays in the campaign report.</p>
+          </details>
+        </section>
         <p class="exercise-question">Has the export come out with different column headings? <a href="/contact.html?htf_enquiry=keyword-planner-export-review" data-enquiry-product="keyword-planner-export-review" data-placement="guide-question" data-campaign-id="HTF-20261218-KW-01">Ask about your column headings</a>.</p>
       </section>
       <figure>

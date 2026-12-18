@@ -18,3 +18,13 @@
   .worked-report td,.worked-report th { padding-inline: .1rem; }
   .worked-report th small { font-size: .75rem; }
 }
+#planner-file { margin-top: 2rem; scroll-margin-top: 1.5rem; }
+#planner-file h3 { font-size: clamp(1.45rem, 3vw, 1.95rem); line-height: 1.14; letter-spacing: -.025em; text-wrap: balance; }
+#planner-file th[scope="row"] { font-weight: 550; }
+#planner-file th:first-child { width: 43%; }
+#planner-file .copy-result:empty { margin: 0; }
+#planner-file .copy-result:not(:empty) { line-height: 1.5; margin-bottom: 0; }
+#planner-file li { margin-block: .75rem; }
+#planner-file ol { padding-left: 1.4rem; }
+#planner-file .copy-input:not([hidden]) { display: inline-flex; }
+#planner-file code { font-size: 1em; }
