@@ -1,0 +1,26 @@
+Recover missing listings | The Ultimate Jobs App
+Howth Technology Factory · HTF example import  /  14 draft listings
+
+00:00  Check first
+This example board has 14 drafts. Review the paid date warning first.
+
+00:05  Choose new listings
+Select the listings you want. Here we’ll check all 14 together.
+
+00:09  Preview drafts
+Check the headings and source credit. Keep the import in draft mode.
+
+00:14  Save the file
+Download the CSV. Use your board’s own importer to load the drafts.
+
+00:19  Check import
+After import, export the board including drafts. Choose that file here.
+
+00:24  Spot an incomplete import
+We left two jobs out of this example. The app finds both on this device.
+
+00:29  Preview missing drafts
+The other 12 stay out. Check that the missing jobs really need importing.
+
+00:35  Download just two
+Use this small file after your checks. Nothing is posted automatically.

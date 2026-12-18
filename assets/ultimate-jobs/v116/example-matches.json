@@ -1,0 +1,14 @@
+{
+  "boardId": "boardId",
+  "Role": "title",
+  "Business": "employer",
+  "location": "location",
+  "Page": "url",
+  "paidUntil": "paidUntil",
+  "campaign": "campaign",
+  "closes": "closes",
+  "views": "views",
+  "clicks": "clicks",
+  "applications": "applications",
+  "metricsDate": "metricsDate"
+}
