@@ -81,6 +81,24 @@
       "platform": "youtube",
       "destination_name": "Legal entity matching exercise",
       "destination_url": "https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html"
+    },
+    {
+      "slug": "unity-save-test-hashnode",
+      "campaign_id": "HTF-20261218-UNITY-01",
+      "post_id": "unity-save-test-hashnode",
+      "product_id": "save-game-migration-unity",
+      "platform": "hashnode",
+      "destination_name": "Unity save migration test",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html"
+    },
+    {
+      "slug": "match-a-company-risk",
+      "campaign_id": "HTF-20261218-LEI-01",
+      "post_id": "match-a-company-risk",
+      "product_id": "legal-entity-identity-review",
+      "platform": "globalriskcommunity",
+      "destination_name": "Legal entity matching exercise",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html"
     }
   ]
 }

@@ -2,7 +2,7 @@
 .hero h1 { font-size: clamp(2.15rem, 5.2vw, 4.7rem); max-width: 20ch; line-height: 1.03; text-wrap: balance; }
 .hero .intro { max-width: 55ch; }
 .exercise-actions { display: flex; flex-wrap: wrap; align-items: stretch; gap: .75rem; margin-top: 1.35rem; }
-.exercise-actions a { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; padding: .8rem 1.15rem; line-height: 1.36; background: var(--paper); color: var(--ink); text-align: center; text-decoration: none; font-weight: 650; border: 1px solid var(--ink); border-radius: .45rem; }
+.exercise-actions a, .copy-input:not([hidden]) { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; padding: .8rem 1.15rem; line-height: 1.36; background: var(--paper); color: var(--ink); text-align: center; text-decoration: none; font-weight: 650; border: 1px solid var(--ink); border-radius: .45rem; }
 .exercise-actions a:first-child { color: var(--paper); background: var(--ink); }
 .exercise-actions a:hover, .exercise summary:hover { text-decoration: underline; text-underline-offset: .18em; }
 .exercise-actions a:focus-visible, .exercise summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
@@ -20,4 +20,13 @@
 @media (max-width:380px) {
   .top header { flex-wrap: wrap; gap: .4rem; padding-block: .55rem; }
   .top header nav { gap: .7rem; }
+}
+
+.exercise .run-example { margin-top: 1.5rem; }
+.copy-input { font: inherit; cursor: pointer; }
+.copy-input:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.copy-input:hover { text-decoration: underline; }
+.copy-result:not(:empty) { margin-top: .65rem; font-size: .92rem; }
+@media (max-width:780px) {
+  .copy-input { flex: 1 1 100%; font-size: .94rem; }
 }

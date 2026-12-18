@@ -121,6 +121,15 @@ document.addEventListener('DOMContentLoaded', () => {
         sendEvent('product_view', { ...pageParameters, product_id: productPageId });
     }
 
+    document.addEventListener('htf:registry-input-copied', () => {
+        if (window.location.pathname !== '/insights/vendor-legal-entity-review.html') return;
+        sendEvent('registry_input_copy', {
+            ...pageParameters,
+            product_id: 'legal-entity-identity-review',
+            campaign_id: eventAttribution.campaign_id || 'HTF-20261218-LEI-01',
+        });
+    });
+
     document.querySelectorAll('details[data-worked-example]').forEach((example) => {
         const recordOpen = () => {
             if (!example.open) return;
@@ -181,8 +190,12 @@ document.addEventListener('DOMContentLoaded', () => {
             post_id: link.dataset.postId || link.dataset.contentId || eventAttribution.post_id,
         };
 
-        // Count explicitly marked worksheet and example links independently of automatic download events.
-        if (link.dataset.workflowResource && url.origin === window.location.origin && (url.pathname.endsWith('.json') || (link.dataset.workflowResource === 'csv' && url.pathname.endsWith('.csv')))) {
+        // Only measure the explicit download types offered by our workflow guides.
+        const kind = link.dataset.workflowResource;
+        const resource = (kind === 'json' && url.pathname.endsWith('.json')) ||
+            (kind === 'csv' && url.pathname.endsWith('.csv')) ||
+            (kind === 'csharp' && url.pathname.endsWith('.cs.txt'));
+        if (resource && url.origin === window.location.origin) {
             sendEvent('workflow_resource_click', {
                 ...common,
                 link_url: link.href,
@@ -246,15 +259,12 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
 
-        if (
-            window.location.pathname.startsWith('/insights/') &&
-            url.origin === window.location.origin &&
-            /^\/products\/[^/]+\.html$/.test(url.pathname)
-        ) {
-            const destination = url.pathname.match(/^\/products\/([^/]+)\.html$/);
+        const productDestination = url.pathname.match(/^\/products\/([^/]+)\.html$/);
+        if (window.location.pathname.startsWith('/insights/') &&
+            url.origin === window.location.origin && productDestination) {
             sendEvent('insight_to_product_click', {
                 ...common,
-                product_id: destination?.[1] || link.dataset.productId || common.product_id,
+                product_id: productDestination[1],
             });
         }
     });

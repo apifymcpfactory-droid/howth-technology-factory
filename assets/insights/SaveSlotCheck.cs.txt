@@ -1,0 +1,49 @@
+// Two old save slots, one chest. A standalone illustration for HTF Agentic.
+// No Unity package, file access or player data required.
+// Compile with a C# compiler, then run SaveSlotCheck.exe.
+using System;
+
+public static class SaveSlotCheck
+{
+    // The old format omitted the field when the chest was unopened.
+    // null means omitted only in this example.
+    private static bool? ReadOldSave(char slot)
+    {
+        if (slot == 'A') return true;
+        if (slot == 'B') return null;
+        throw new ArgumentOutOfRangeException("slot");
+    }
+
+    private static int Check(string order, bool corrected)
+    {
+        bool claimed = false;
+        int failures = 0;
+        foreach (char slot in order)
+        {
+            bool? saved = ReadOldSave(slot);
+            if (corrected)
+                claimed = saved ?? false;
+            else if (saved.HasValue)
+                claimed = saved.Value; // Fault: an omitted field keeps the previous value.
+
+            bool canCollect = !claimed;
+            bool expected = slot == 'B';
+            bool ok = canCollect == expected;
+            if (!ok) failures++;
+            Console.WriteLine("{0} {1} slot {2}: {3} [{4}]",
+                corrected ? "Fixed" : "Fault", order, slot,
+                canCollect ? "available" : "empty", ok ? "PASS" : "FAIL");
+        }
+        return failures;
+    }
+
+    public static int Main()
+    {
+        int ab = Check("AB", false);
+        int ba = Check("BA", false);
+        int fixedAB = Check("AB", true);
+        int fixedBA = Check("BA", true);
+        // A successful demonstration detects the planted error once.
+        return ab == 1 && ba == 0 && fixedAB == 0 && fixedBA == 0 ? 0 : 1;
+    }
+}

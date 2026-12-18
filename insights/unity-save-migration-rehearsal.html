@@ -78,6 +78,14 @@
 <p>Now collect the reward in B, save and restart. Neither player should get another one. Record what you saw in each slot. A successful load on its own tells you very little.</p>
   </details>
   <div class="exercise-actions"><a href="/assets/insights/unity-save-test.csv" data-workflow-resource="csv" data-product-id="save-game-migration-unity" data-campaign-id="HTF-20261218-UNITY-01" data-placement="exercise-download" download>Download the test sheet (CSV)</a></div>
+  <details data-worked-example="unity-save-order-code" data-product-id="save-game-migration-unity" data-campaign-id="HTF-20261218-UNITY-01" class="run-example" id="csharp-slot-test">
+    <summary>Reproduce the error in C# without opening a project</summary>
+    <p>In this example the old writer left out the flag for an unopened chest. The reader reuses the previous slot’s value when a field is missing. Load A first and B inherits an empty chest.</p>
+    <p><a href="/assets/insights/SaveSlotCheck.cs.txt" data-workflow-resource="csharp" data-product-id="save-game-migration-unity" data-placement="sample-source" data-campaign-id="HTF-20261218-UNITY-01" download="SaveSlotCheck.cs">Download the C# source</a>. Save it as <code>SaveSlotCheck.cs</code> and compile it as a console application. With the Microsoft C# compiler on Windows, run <code>csc SaveSlotCheck.cs</code>, then <code>.\SaveSlotCheck.exe</code>.</p>
+    <pre aria-label="Two of the results from the example">Fault AB slot B: empty [FAIL]
+Fault BA slot B: available [PASS]</pre>
+    <p>The corrected reader sets the flag for every slot. Both orders pass. Use a default only if you know what an omitted field meant in the old format. This is a standalone illustration, separate from Unity and the Workbench.</p>
+  </details>
   <p>For projects using supported versioned saves, our Workbench lets you inspect the records and rehearse a change on a copy in the Unity Editor. You still play through the chest test in your own game.</p>
   <p><a href="https://howthtechnologyfactory.pro/products/save-game-migration-unity.html" data-placement="exercise-product" data-campaign-id="HTF-20261218-UNITY-01">See the Unity save migration and recovery tools</a> · <a href="/assets/previews/save-workbench-inspect-1920x1080.png">Open the Workbench inspector screenshot</a></p>
   <p class="exercise-buy"><a href="https://assetstore.unity.com/packages/tools/utilities/save-game-migration-workbench-htf-425526" data-shopfront="unity" data-product-id="save-game-migration-unity" data-campaign-id="HTF-20261218-UNITY-01" data-placement="exercise-store">Unity Asset Store · US$25 per seat</a></p>
