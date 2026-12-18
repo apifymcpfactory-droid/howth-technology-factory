@@ -7,6 +7,8 @@ const html = fs.readFileSync(new URL('../products/index.html', import.meta.url),
 const script = fs.readFileSync(new URL('../assets/js/catalogue.js', import.meta.url), 'utf8');
 const catalogue = JSON.parse(fs.readFileSync(new URL('../products/catalogue.json', import.meta.url), 'utf8'));
 
+const visibleIds = (page) => page.cards.filter((card) => !card.hidden).map((card) => card.dataset.productId);
+
 function cataloguePage(query = '') {
     const groups = [...html.matchAll(/<section data-platform-group="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)].map(([, platformGroup, markup]) => {
         const group = { dataset: { platformGroup } };
@@ -79,7 +81,6 @@ test('live products include the two published Figma plugins and the direct Figma
     const figma = catalogue.products.filter((product) => product.marketplace_publication === 'Published on Figma Community');
     assert.ok(figma.length > 0);
     const figmaIds = figma.map((product) => product.id);
-    const visibleIds = (page) => page.cards.filter((card) => !card.hidden).map((card) => card.dataset.productId);
     const live = cataloguePage('?status=published');
     const expected = catalogue.products.filter((product) => product.release_status === 'live' || product.marketplace_publication);
     assert.deepEqual([...new Set(visibleIds(live))].sort(), expected.map((product) => product.id).sort());
@@ -98,4 +99,17 @@ test('the Superhive filter opens the FlowDock edition at its own release status'
     assert.deepEqual(page.groups.filter((group) => !group.hidden).map((group) => group.dataset.platformGroup), ['superhive']);
     assert.ok(page.cards.some((card) => !card.hidden && card.dataset.productId === flowdock.id));
     assert.ok(html.includes(`href="${new URL(edition.url).pathname}"`));
+});
+
+test('purchase buttons open only products with a live marketplace offer', () => {
+    const home = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+    assert.ok(home.includes('href="/products/?status=live#catalogue-results"'));
+    assert.ok(html.includes('href="?status=live#catalogue-results"'));
+    const offered = catalogue.products.filter(p => p.release_status === 'live' && p.shopfronts.length);
+    const ids = offered.map(p => p.id);
+    assert.deepEqual([...new Set(visibleIds(cataloguePage('?status=live')))].sort(), ids.sort());
+    const routes = [...home.matchAll(/data-home-task="([^"]+)"/g)]
+        .map(m => m[1]).filter(x => !['guides', 'available'].includes(x));
+    assert.ok(routes.length > 0);
+    for (const id of routes) assert.ok(ids.includes(id), id + ' is not available');
 });

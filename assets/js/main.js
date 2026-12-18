@@ -190,6 +190,19 @@ document.addEventListener('DOMContentLoaded', () => {
             post_id: link.dataset.postId || link.dataset.contentId || eventAttribution.post_id,
         };
 
+        if (link.dataset.homeTask && url.origin === window.location.origin &&
+            ['/', '/index.html'].includes(window.location.pathname)) {
+            const task = link.dataset.homeTask;
+            sendEvent('home_task_click', {
+                ...common,
+                link_url: link.href,
+                task_id: task,
+                product_id: ['available', 'guides'].includes(task) ? undefined : task,
+                placement: 'home-intro',
+            });
+            return;
+        }
+
         // Only measure the explicit download types offered by our workflow guides.
         const kind = link.dataset.workflowResource;
         const resource = (kind === 'json' && url.pathname.endsWith('.json')) ||
