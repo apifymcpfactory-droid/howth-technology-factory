@@ -212,6 +212,17 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
+        if (link.dataset.guideLink && url.origin === window.location.origin &&
+            url.pathname.startsWith('/insights/')) {
+            sendEvent('guide_link_click', {
+                ...common,
+                product_id: link.dataset.guideLink,
+                link_url: link.href,
+                campaign_id: eventAttribution.campaign_id || link.dataset.campaignId,
+            });
+            return;
+        }
+
         // Only measure the explicit download types offered by our workflow guides.
         const kind = link.dataset.workflowResource;
         const resource = (kind === 'json' && url.pathname.endsWith('.json')) ||

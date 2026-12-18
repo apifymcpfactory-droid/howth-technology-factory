@@ -33,39 +33,7 @@
     <link rel="stylesheet" href="/assets/css/utilities.css?v=20261111bw" />
 <link rel="stylesheet" href="../assets/css/main.css?v=20261111bw" />
 <meta property="article:published_time" content="2026-12-06" />
-<style>
-.insight-wrap{width:min(100% - 3rem,70rem);margin-inline:auto}
-.insight-kicker{color:#e8c77d;font-size:.875rem;letter-spacing:.03em}
-.insight-intro{max-width:49rem;color:#c5c6ce;font-size:1.12rem;line-height:1.65}
-.insight-navigation{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.4rem}
-.insight-navigation a,.insight-related a{display:inline-block;padding:.45rem .75rem;border:1px solid #444649;border-radius:.5rem;color:#f2d89d}
-.insight-library{padding-block:3rem 4rem}
-.insight-group{padding:clamp(1.05rem,3vw,2rem);margin-block:0 1.15rem;border:1px solid #34373d;border-radius:.9rem;background:#17191e;scroll-margin-top:6rem}
-.insight-group h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2}
-.insight-group p{color:#c5c6ce;line-height:1.6;margin-block:.6rem 0}
-.insight-related,.insight-buy{display:flex;flex-wrap:wrap;gap:.55rem .85rem;margin-block:1rem}
-.insight-button{display:inline-flex;align-items:center;padding:.5rem .75rem;border-radius:.45rem;background:#e8c77d;color:#18140a;font-weight:650}
-.insight-store,.source-link{display:inline-flex;align-items:center;color:#f2d89d;text-decoration:underline;text-underline-offset:.2em}
-.insight-group details{border-top:1px solid #3b3e45;margin-top:1.25rem;padding-top:.85rem}
-.insight-group summary{cursor:pointer;color:#f2d89d;font-weight:650}
-.insight-source-list{list-style:none;padding:0;margin:0}
-.insight-source-list li{border-bottom:1px solid #34373d;padding:.93rem 0}
-.insight-source-list li:last-child{border-bottom:0}
-.insight-source-list h3{font-size:1rem;line-height:1.4}
-.insight-source-list p{margin-block:.22rem}
-.insight-source-list a{font-size:.875rem}
-.insight-article{max-width:52rem;margin:auto;padding-block:2rem 4rem}
-.insight-article p,.insight-article li{color:#c5c6ce;line-height:1.75;margin-block:1rem}
-.insight-article h2{font-size:clamp(1.25rem,3vw,1.65rem);margin-top:2rem;line-height:1.3}
-.insight-article table{border-collapse:collapse;line-height:1.5;margin:1.2rem 0}
-.insight-article caption{text-align:left;font-weight:650;margin-bottom:.6rem}
-.insight-article th,.insight-article td{padding:.55rem .7rem;border:1px solid #50525a;overflow-wrap:anywhere}
-.insight-article a:not(.insight-button){color:#f2d89d;text-decoration:underline;text-underline-offset:.2em}
-.insight-flow{margin:1.4rem 0;padding:1rem;border:1px solid #50525a;border-radius:.65rem}
-.insight-flow ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.9rem;padding:0;list-style-position:inside;margin-top:.7rem}
-.insight-flow li{margin:0;padding:.6rem;border-left:2px solid #e8c77d}
-@media(max-width:480px){.insight-wrap{width:calc(100% - 2rem)}.insight-buy a{width:100%;min-height:44px}}
-</style>
+<link rel="stylesheet" href="/assets/css/insights-library.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,15 +64,15 @@
 }
 </script>
 </head>
-<body class="bg-bg text-white font-sans antialiased">
+<body class="bg-bg text-text font-sans antialiased">
     <a href="#main" class="skip-link">Skip to content</a>
     <header data-site-header class="sticky top-0 z-50 header-blur border-b border-borderc">
         <div class="max-w-8xl mx-auto px-6 h-16 flex items-center justify-between">
             <a href="/" class="font-display font-semibold">HTF Agentic</a>
             <nav class="hidden md:flex items-center gap-8 text-sm">
-                <a href="/products/" class="text-muted hover:text-white">Products</a>
+                <a href="/products/" class="text-muted hover:text-text">Products</a>
                 <a href="/insights/" aria-current="page" class="text-gold">Insights</a>
-                <a href="/about.html" class="text-muted hover:text-white">About</a>
+                <a href="/about.html" class="text-muted hover:text-text">About</a>
                 <a href="/contact.html" class="bg-gold text-white px-4 py-2 rounded-full font-medium">Get in touch</a>
             </nav>
             <button data-nav-toggle aria-expanded="false" aria-label="Toggle menu" class="md:hidden p-2">Menu</button>

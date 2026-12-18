@@ -5,14 +5,14 @@
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
     <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Design VIES validation as a state machine</title>
-    <meta name="description" content="A practical workflow for EU VAT validation: distinguish valid, invalid and temporarily unavailable responses, then preserve the evidence and context each decision needs." />
+    <title>VIES service unavailable? How to handle a VAT number check | HTF Agentic</title>
+    <meta name="description" content="Keep a failed lookup separate from an invalid VAT number. Find out what to record, when to try VIES again and how to keep track of the rest of the batch." />
     <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html" />
     <meta name="twitter:image:alt" content="VIES workflow diagram showing valid, invalid and unavailable results with their follow-up.">
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="article" /><meta property="og:site_name" content="HTF Agentic">
-    <meta property="og:title" content="Design VIES validation as a state machine" />
-    <meta property="og:description" content="A VIES lookup is not a boolean business decision. Model valid, invalid and unavailable separately." />
+    <meta property="og:title" content="VIES service unavailable? How to handle a VAT number check" />
+    <meta property="og:description" content="Keep a failed lookup separate from an invalid VAT number. Find out what to record, when to try VIES again and how to keep track of the rest of the batch." />
     <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html" />
     <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/vies-review-queue.png">
     <meta property="og:image:type" content="image/png">
@@ -20,30 +20,33 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="VIES workflow diagram showing valid, invalid and unavailable results with their follow-up.">
     <meta property="article:published_time" content="2026-07-26T12:00:00+01:00" />
-    <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Design VIES validation as a state machine" />
-    <meta name="twitter:description" content="A practical three-state model for reliable EU VAT validation." />
+    <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="VIES service unavailable? How to handle a VAT number check" />
+    <meta name="twitter:description" content="Keep a failed lookup separate from an invalid VAT number. Find out what to record, when to try VIES again and how to keep track of the rest of the batch." />
     <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/og/vies-review-queue.png">
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/css/utilities.css?v=20261111bw" />
 <link rel="stylesheet" href="../assets/css/main.css?v=20261111bw" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Design VIES validation as a state machine","description":"A practical three-state model for reliable EU VAT validation workflows.","datePublished":"2026-07-26","dateModified":"2026-07-26","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html","image":"https://howthtechnologyfactory.pro/assets/insights/vies-validation-state-machine.svg","author":{"@type":"Organization","name":"HTF Agentic","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"HTF Agentic","url":"https://howthtechnologyfactory.pro/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"VIES service unavailable? How to handle a VAT number check","description":"Keep a failed lookup separate from an invalid VAT number. Find out what to record, when to try VIES again and how to keep track of the rest of the batch.","datePublished":"2026-07-26","dateModified":"2026-12-18","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html","image":"https://howthtechnologyfactory.pro/assets/insights/vies-validation-state-machine.svg","author":{"@type":"Organization","name":"HTF Agentic","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"HTF Agentic","url":"https://howthtechnologyfactory.pro/"}}</script>
+    <link rel="stylesheet" href="/assets/css/insights-library.css">
 </head>
-<body class="bg-bg text-white font-sans antialiased">
+<body class="bg-bg text-text font-sans antialiased">
 <a href="#main" class="skip-link">Skip to content</a>
 <header data-site-header class="sticky top-0 z-50 header-blur border-b border-borderc"><div class="max-w-8xl mx-auto px-6 h-16 flex items-center justify-between">
 <a href="/" class="font-display font-semibold">HTF Agentic</a>
-<nav class="hidden md:flex items-center gap-8 text-sm"><a href="/products/" class="text-muted hover:text-white">Products</a><a href="/insights/" class="text-gold">Insights</a><a href="/about.html" class="text-muted hover:text-white">About</a><a href="/contact.html" class="bg-gold text-white px-4 py-2 rounded-full font-medium">Get in touch</a></nav>
+<nav class="hidden md:flex items-center gap-8 text-sm"><a href="/products/" class="text-muted hover:text-text">Products</a><a href="/insights/" class="text-gold">Insights</a><a href="/about.html" class="text-muted hover:text-text">About</a><a href="/contact.html" class="bg-gold text-white px-4 py-2 rounded-full font-medium">Get in touch</a></nav>
 <button data-nav-toggle aria-expanded="false" aria-label="Toggle menu" class="md:hidden p-2">Menu</button></div>
 <div data-mobile-nav class="hidden md:hidden flex-col border-t border-borderc bg-bg/95"><a href="/products/" class="px-6 py-3 text-muted">Products</a><a href="/insights/" class="px-6 py-3 text-gold">Insights</a><a href="/about.html" class="px-6 py-3 text-muted">About</a><a href="/contact.html" class="px-6 py-3 text-gold">Get in touch</a></div></header>
 <main id="main">
 <article>
 <header class="max-w-4xl mx-auto px-6 pt-16 md:pt-24 pb-10">
 <a href="/insights/" class="text-sm text-gold">← Insights</a>
-<p class="text-sm text-faint mt-8 mb-4"><time datetime="2026-07-26">26 July 2026</time> · VAT operations · 10 min read</p>
-<h1 class="font-display text-4xl md:text-6xl leading-tight tracking-tight mb-7">Design VIES validation as a state machine</h1>
-<p class="text-xl text-muted leading-relaxed">A VAT number check can return valid, invalid or no reliable answer right now. Collapsing those outcomes into one boolean is how a temporary service problem becomes a customer rejection.</p>
+<p class="text-sm text-faint mt-8 mb-4"><time datetime="2026-07-26">26 July 2026</time> · Updated <time datetime="2026-12-18">18 December 2026</time> · VAT operations</p>
+<h1 class="font-display text-4xl md:text-6xl leading-tight tracking-tight mb-7">VIES service unavailable? How to handle a VAT number check</h1>
+<p class="text-xl text-muted leading-relaxed">You check ten VAT numbers. Nine come back and one times out. What do you put beside the tenth customer?</p>
+<p class="text-muted leading-relaxed mt-4">Leave the result open. Record when you tried, keep the error and check that number again later. You can carry on reviewing the other nine.</p>
+<p class="mt-5 flex flex-wrap gap-4"><a class="text-gold underline" href="#vies-service-unavailable">What to do next</a><a class="text-gold underline" href="#work-through-a-mixed-validation-queue">Try a sample batch</a><a class="text-gold underline" href="/products/eu-vat-validator.html" data-product-id="eu-vat-validator" data-campaign-id="HTF-20260726-EUVATVAL-001" data-placement="guide-intro">See how the EU VAT Validator handles a batch</a></p>
 </header>
 <figure class="max-w-5xl mx-auto px-6 mb-14"><a href="/assets/insights/vies-validation-state-machine.svg"><img src="/assets/insights/vies-validation-state-machine.svg" width="1200" height="630" alt="VIES validation workflow with valid, invalid and temporarily unavailable outcomes and a distinct operational action for each" class="rounded-2xl border border-borderc w-full" /></a><figcaption class="text-sm text-faint mt-3">Model the operational result, not just the transport response. <a href="/assets/insights/vies-validation-state-machine.svg">Open full-size diagram</a></figcaption></figure>
 <div class="insight-prose max-w-3xl mx-auto px-6 pb-20">
@@ -53,18 +56,22 @@
 <figure class="insight-flow"><a href="/assets/insights/vies-review-queue.svg"><img src="/assets/insights/vies-review-queue.svg" width="1040" height="512" alt="Log one request ID with the submitted value. Record a valid or invalid response, or keep an unavailable check open for review or retry. Preserve every attempt." style="display:block;width:100%;height:auto"></a><figcaption>Valid, invalid and unavailable each have an explicit next operational action. <a href="/assets/insights/vies-review-queue.svg">Open full-size diagram</a></figcaption></figure>
 <h2>What “valid” establishes</h2>
 <p>A valid VIES response means the number is registered for cross-border EU trade at the time of the check. It is useful evidence, but it does not decide the complete VAT treatment of a transaction. Place of supply, what is being sold, the parties’ roles and other facts can still change the answer.</p>
-<p>Keep the normalized VAT number, response status, timestamp and any reference returned for the request. When the requesting business’s VAT number is supplied, a service may also return a consultation number. Treat that as part of the validation record, not as a substitute for tax advice.</p>
+<p>Keep the VAT number as submitted, response status, timestamp and any reference returned for the request. When the requesting business’s VAT number is supplied, a service may also return a consultation number. Treat that as part of the validation record, not as a substitute for tax advice.</p>
 
 <h2>What “invalid” does not necessarily mean</h2>
-<p>An invalid response can mean the number does not exist, is not activated for intra-EU transactions, or has not completed registration. The right workflow action is usually to pause, show the normalized value that was checked, and ask the customer or supplier to correct it or provide other evidence.</p>
-<p>Do not silently strip a country prefix or keep changing the value until something passes. Normalization should be deterministic and visible.</p>
+<p>An invalid response can mean the number does not exist, is not activated for intra-EU transactions, or has not completed registration. The right workflow action is usually to pause, show the exact value that was checked, and ask the customer or supplier to correct it or provide other evidence.</p>
+<p>Do not silently strip a country prefix or keep changing the value until something passes. Show the original entry and the value you sent.</p>
 
 <h2 id="vies-service-unavailable">What to do when VIES says the service is unavailable</h2>
-<p>National systems are sometimes unavailable. A timeout, retry exhaustion or upstream service error is not evidence that the VAT number is invalid. Record an error state, retry with a bounded delay, and give operations a path to resume the check later.</p>
+<p>Keep the number exactly as you sent it. Record the time, the error message and who will pick it up. A timeout leaves the question open. It gives you no grounds to mark the number invalid.</p>
+<p>For a national database outage, the <a href="https://europa.eu/youreurope/business/finance-and-tax/vat/check-vat-number-vies/index_en.htm">European Commission suggests waiting a few minutes or trying later in the day</a>. When you try again, keep both attempts. If the second one is still unanswered, give it to the person responsible for unresolved checks.</p>
+<p>Here’s a note you can use in a handover.</p>
+<blockquote><p>Customer 10. Checked at 09:00. VIES returned a service error. The VAT number is still unconfirmed. Accounts will check it again at 09:30 and keep both replies.</p></blockquote>
+<p>The times are an example. Use a time someone on your team can cover. If the error says a required field is missing, fix that first. Waiting won’t fill it in for you.</p>
 <p>This separation is especially important in batches. One unavailable national service should not erase valid results for other rows, and it should not turn the whole batch into a misleading pass/fail result.</p>
 
 <h2>Put the state transition before the tax decision</h2>
-<p>A useful workflow separates the technical lookup from the business decision that follows it. The lookup answers a narrow question: what did VIES return for this normalized identifier at this time? The business workflow then decides whether to continue, pause for correction or wait for a dependable answer.</p>
+<p>A useful workflow separates the technical lookup from the business decision that follows it. The lookup answers a narrow question: what did VIES return for this normalised identifier at this time? The business workflow then decides whether to continue, pause for correction or wait for a dependable answer.</p>
 <p>That separation prevents transport details from leaking into customer treatment. A network timeout should not trigger the same customer message as a confirmed invalid response. Equally, a valid response should not silently approve a transaction whose place-of-supply or customer-status facts still need review.</p>
 <p>Model the transition explicitly. A new record begins as <code>pending</code>. A completed lookup moves it to <code>valid</code> or <code>invalid</code>. A retryable technical failure moves it to <code>unavailable</code>, with a next-attempt time and the last error retained. Operations can then filter unresolved work without editing the original result.</p>
 
@@ -74,7 +81,7 @@
 <p>Not every error is retryable. A malformed country prefix or structurally invalid identifier should be handled before contacting VIES. Authentication, configuration and schema errors should surface to the operator. Only temporary upstream and transport conditions belong in the unavailable path.</p>
 
 <h2>Keep an evidence record that can be explained later</h2>
-<p>The useful record is not simply “VAT valid: yes”. It should show the normalized identifier sent, when the request was made, which result state was produced, and which optional fields were returned. If a requester VAT number was supplied and a consultation number was returned, retain it with that same check.</p>
+<p>The useful record is not simply “VAT valid: yes”. It should show the exact identifier sent, when the request was made, which result state was produced, and which optional fields were returned. If a requester VAT number was supplied and a consultation number was returned, retain it with that same check.</p>
 <p>Do not overwrite an earlier result when a later retry succeeds. Keep the attempts as a short event history so an operator can explain why a transaction was paused and when it became eligible to continue. This is particularly valuable when the customer corrected the identifier between attempts.</p>
 <p>Retention should follow the organisation’s evidence and privacy policy. Business names and addresses may be personal or commercially sensitive data. Store only what the workflow needs, restrict access, and apply the same deletion schedule used for the surrounding transaction record.</p>
 
@@ -101,7 +108,7 @@
 <ol>
 <li>A valid number with name and address returned.</li>
 <li>A valid number where the national source omits name or address.</li>
-<li>An invalid number that stays invalid after deterministic normalization.</li>
+<li>An invalid number that stays invalid after the same formatting checks.</li>
 <li>A temporary national-service failure that becomes <code>unavailable</code>, never <code>invalid</code>.</li>
 <li>A mixed batch that preserves the individual result and timestamp for every input.</li>
 </ol>
@@ -125,7 +132,7 @@
 </ul>
 
 <aside class="rounded-2xl border border-borderc bg-surface p-6 md:p-8 mt-12">
-<h2 class="font-display text-2xl mt-0">An implementation to inspect</h2>
+<h2 class="font-display text-2xl mt-0">Check a batch with EU VAT Validator</h2>
 <p>HTF Agentic’s <a data-product-url="/products/eu-vat-validator.html" href="/products/eu-vat-validator.html?htf_post=HTF-20260726-EUVATVAL-001-WEBSITE-01" data-campaign-id="HTF-20260726-EUVATVAL-001" data-content-id="HTF-20260726-EUVATVAL-001-WEBSITE-01">EU VAT Validator overview</a> documents the input and result contract. The exact shopfronts are the <a data-shopfront="apify" data-product-id="eu-vat-validator" href="https://apify.com/apifmcpfactory/eu-vat-validator?utm_source=website&amp;utm_medium=insight&amp;utm_campaign=htf-20260726-euvatval-001&amp;utm_content=htf-20260726-euvatval-001-website-01&amp;htf_product=eu-vat-validator&amp;htf_campaign=HTF-20260726-EUVATVAL-001&amp;htf_platform=website&amp;htf_post=HTF-20260726-EUVATVAL-001-WEBSITE-01" rel="noopener">Apify Actor</a> and the <a data-shopfront="mcpize" data-product-id="eu-vat-validator" href="https://mcpize.com/mcp/eu-vat-validator-mcp?utm_source=website&amp;utm_medium=insight&amp;utm_campaign=htf-20260726-euvatval-001&amp;utm_content=htf-20260726-euvatval-001-website-01&amp;htf_product=eu-vat-validator&amp;htf_campaign=HTF-20260726-EUVATVAL-001&amp;htf_platform=website&amp;htf_post=HTF-20260726-EUVATVAL-001-WEBSITE-01" rel="noopener">MCPize server</a>. Compare their current pricing and limits directly before use.</p>
 </aside>
 </div><nav class="mt-10 border-t border-borderc pt-6" aria-label="Related insights"><a class="text-gold underline" href="/insights/#vat">Browse VAT validation workflow notes</a></nav>
