@@ -1,0 +1,69 @@
+:root {
+  color-scheme: light;
+  --line: #d7d7d7;
+  --grey: #454545;
+  --ink: #0a0a0a;
+  font: 100%/1.53 Inter, Arial, sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column }
+header, footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .6rem 1.2rem;
+  font-size: .9rem;
+  width: min(100% - 2.5rem, 69rem);
+  margin: 0 auto;
+}
+header { padding: .8rem 0; border-bottom: 1px solid var(--line) }
+.brand, h1 { font-family: "Space Grotesk", Inter, Arial, sans-serif }
+.brand { gap: .62rem; font-size: 1.05rem; font-weight: 700; letter-spacing: -.025em; text-decoration: none }
+.brand img { border-radius: .5rem; border: 1px solid var(--line) }
+header a, footer a { display: inline-flex; min-height: 44px; align-items: center }
+footer { margin-top: auto; border-top: 1px solid var(--line); padding: .8rem 0 1.4rem; color: var(--grey); font-size: .82rem }
+footer span { margin-left: auto }
+main { width: min(100% - 2.5rem, 36rem); margin: clamp(1.7rem, 5vh, 3.8rem) auto 2.9rem }
+a, button { color: inherit; text-decoration-line: underline; text-underline-offset: .21em }
+a:hover, button:hover { text-decoration-thickness: .14em }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px }
+p { margin: 0 }
+.eyebrow { font-size: .72rem; line-height: 1.3; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--grey) }
+h1 { margin: .55rem 0 .7rem; font-size: clamp(2rem, 6vw, 2.85rem); line-height: 1.07; letter-spacing: -.05em; font-weight: 600 }
+h1:focus { outline: none }
+.lead { color: var(--grey); line-height: 1.5; font-size: 1.05rem; max-width: 32rem }
+.choice { margin: 1.45rem 0 0 }
+label[for="actor"] { display: block; font-size: .9rem; font-weight: 600; margin-bottom: .42rem }
+select {
+  display: block; width: 100%; max-width: 100%; min-width: 0;
+  min-height: 3.25rem; padding: 0 .85rem;
+  border-radius: .65rem; border: 1px solid #777; background: white; font: inherit;
+  color: var(--ink); text-overflow: ellipsis;
+}
+#detail:not(:empty) { font-size: .95rem; margin: 0 0 .76rem; border-left: 2px solid #222; padding-left: .85rem; color: var(--ink); font-weight: 500 }
+.skip { font-size: .9rem; padding: 1.05rem 0; margin-bottom: 1.05rem; border-bottom: 1px solid var(--line) }
+button { border: 0; font: inherit; color: inherit; padding: .28rem 0; background: transparent; cursor: pointer; font-weight: 600 }
+.confirm { display: flex; align-items: flex-start; line-height: 1.55; gap: .76rem; font-size: .95rem; cursor: pointer }
+input[type=checkbox] { width: 1.32rem; height: 1.32rem; margin: .09rem 0 0; flex: none; accent-color: #111; cursor: pointer }
+#instruction, .small { color: var(--grey); font-size: .82rem; margin-top: .8rem }
+#ready { margin-top: 1.05rem; font-size: .95rem }
+.open {
+  display: inline-flex; justify-content: center; align-items: center;
+  width: 100%; min-height: 3.22rem; gap: .75rem; background: var(--ink); color: white; padding: .75rem;
+  margin-top: 1rem; text-decoration: none; border-radius: 2rem; font-weight: 600; text-align: center;
+}
+.open:focus-visible { outline-color: #111 }
+.open:hover { background: #353535 }
+aside { padding-top: 1.2rem; font-size: .92rem; margin-top: 1.45rem; border-top: 1px solid var(--line) }
+[hidden] { display: none !important }
+@media (max-width: 30rem) {
+  header { padding: .55rem 0 }
+  main { margin-top: 1.55rem }
+  .lead { font-size: .98rem }
+  .choice { margin-top: 1.1rem }
+  .skip { padding: .9rem 0; margin-bottom: .9rem }
+  footer span { margin: 0 }
+}
