@@ -130,6 +130,20 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, { once: true });
 
+    document.addEventListener('htf:report-example-completed', () => {
+        const reports = {
+            '/insights/confluence-report-totals.html': ['confluence-reporting-workbench', 'HTF-20261218-CONF-01'],
+            '/insights/keyword-planner-export-bids.html': ['keyword-planner-export-review', 'HTF-20261218-KW-01'],
+        };
+        const report = reports[window.location.pathname];
+        if (!report) return;
+        sendEvent('report_example_complete', {
+            ...pageParameters,
+            product_id: report[0],
+            campaign_id: eventAttribution.campaign_id || report[1],
+        });
+    }, { once: true });
+
     document.addEventListener('htf:registry-input-copied', () => {
         if (window.location.pathname !== '/insights/vendor-legal-entity-review.html') return;
         sendEvent('registry_input_copy', {

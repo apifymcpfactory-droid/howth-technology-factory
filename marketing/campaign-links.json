@@ -135,6 +135,42 @@
       "platform": "youtube",
       "destination_name": "Which part of the quest went wrong?",
       "destination_url": "https://howthtechnologyfactory.pro/insights/unreal-branching-quest-rehearsal.html"
+    },
+    {
+      "slug": "report-totals-x",
+      "campaign_id": "HTF-20261218-CONF-01",
+      "post_id": "report-totals-x",
+      "product_id": "confluence-reporting-workbench",
+      "platform": "x",
+      "destination_name": "What changes when you filter the list?",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/confluence-report-totals.html"
+    },
+    {
+      "slug": "report-totals-youtube",
+      "campaign_id": "HTF-20261218-CONF-01",
+      "post_id": "report-totals-youtube",
+      "product_id": "confluence-reporting-workbench",
+      "platform": "youtube",
+      "destination_name": "What changes when you filter the list?",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/confluence-report-totals.html"
+    },
+    {
+      "slug": "keyword-cost-x",
+      "campaign_id": "HTF-20261218-KW-01",
+      "post_id": "keyword-cost-x",
+      "product_id": "keyword-planner-export-review",
+      "platform": "x",
+      "destination_name": "Which figure goes into the report?",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/keyword-planner-export-bids.html"
+    },
+    {
+      "slug": "keyword-cost-youtube",
+      "campaign_id": "HTF-20261218-KW-01",
+      "post_id": "keyword-cost-youtube",
+      "product_id": "keyword-planner-export-review",
+      "platform": "youtube",
+      "destination_name": "Which figure goes into the report?",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/keyword-planner-export-bids.html"
     }
   ]
 }

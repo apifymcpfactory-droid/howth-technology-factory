@@ -1,0 +1,20 @@
+.worked-report { margin: 1.4rem 0; border-top: 2px solid #111; border-bottom: 2px solid #111; padding-block: 1.1rem; }
+.worked-report table { width: 100%; margin-block: 1rem; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: clamp(.85rem, 3.8vw, 1rem); line-height: 1.4; }
+.worked-report caption { text-align: left; padding-bottom: .6rem; font-size: .9rem; color: #484848; }
+.worked-report td,.worked-report th { text-align: right; padding: .58rem .23rem; border-bottom: 1px solid #ccc; }
+.worked-report th[scope="row"],.worked-report th:first-child { text-align: left; }
+.worked-report th small { display: block; color: #444; font-size: .82rem; font-weight: 400; }
+.worked-report tfoot { font-weight: 700; border-top: 2px solid #111; }
+.scope-buttons:not([hidden]) { display: flex; flex-wrap: wrap; gap: .45rem; }
+.worked-report button { border-radius: .4rem; border: 1px solid var(--ink); background: white; color: var(--ink); font: inherit; font-size: clamp(.87rem, 3.7vw, 1rem); padding: .6rem clamp(.52rem, 2vw, .95rem); font-weight: 650; cursor: pointer; min-height: 44px; }
+.worked-report button[aria-pressed="true"],.worked-report [data-calc] { color: white; background: var(--ink); }
+.worked-report button:hover { text-decoration: underline; }
+.worked-report :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.worked-report input { width: 90%; min-width: 0; max-width: 9.5rem; border-radius: .3rem; padding: .5rem .3rem; text-align: right; font: inherit; font-size: 1rem; color: var(--ink); border: 1px solid #777; }
+.worked-report input[aria-invalid="true"] { border: 2px dashed #111; }
+.worked-report output:not(:empty) { display: block; padding: .8rem 1rem; margin-top: .9rem; font-weight: 700; background: var(--wash); }
+[data-click-test] table { table-layout: fixed; }
+@media(max-width:360px) {
+  .worked-report td,.worked-report th { padding-inline: .1rem; }
+  .worked-report th small { font-size: .75rem; }
+}

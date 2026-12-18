@@ -1,0 +1,7 @@
+ID,Team,Workstream,Planned,Actual,Variance,Status,Due
+D-101,Platform,Identity,8000,6500,-1500,On track,2026-11-13
+D-102,Platform,APIs,12000,13200,1200,At risk,2026-11-20
+D-103,Operations,Migration,6000,5400,-600,On track,2026-11-16
+D-104,Operations,Training,3000,3300,300,Review,2026-11-23
+D-105,Product,Research,7000,6700,-300,On track,2026-11-18
+D-106,Product,Launch,9000,10800,1800,At risk,2026-11-27

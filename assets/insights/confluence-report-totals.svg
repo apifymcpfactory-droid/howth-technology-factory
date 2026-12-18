@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="822" viewBox="0 0 880 822" role="img" aria-labelledby="title description">
+<title id="title">Which total is right?</title><desc id="description">Two at-risk jobs come to €3,000 over plan. The other four are €2,100 under between them. The six jobs together come to €900 over plan.</desc>
+<rect x="0" y="0" width="880" height="822" rx="0" fill="white" stroke="none" stroke-width="3"/>
+<rect x="2" y="2" width="876" height="818" rx="20" fill="#f8f8f6" stroke="#151515" stroke-width="3"/>
+<text x="46" y="66" text-anchor="start" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-1" fill="#101010">HTF Agentic</text>
+<text x="835" y="66" text-anchor="end" font-family="Consolas,monospace" font-size="26" font-weight="600" letter-spacing="0" fill="#101010">CONFLUENCE  /  REPORTS</text>
+<path d="M46 94H834" fill="none" stroke="#9b9b99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="164" text-anchor="start" font-family="Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-2" fill="#101010">Which total is right?</text>
+<text x="46" y="222" text-anchor="start" font-family="Arial,sans-serif" font-size="32" font-weight="500" letter-spacing="0" fill="#101010">Six jobs in a fictional budget report</text>
+<path d="M440 266V638" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="294" text-anchor="start" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1" fill="#101010">Two jobs at risk</text>
+<text x="835" y="294" text-anchor="end" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-1" fill="#101010">€3,000 over</text>
+<rect x="440" y="317" width="375" height="50" rx="3" fill="#111" stroke="#111" stroke-width="3"/>
+<text x="45" y="423" text-anchor="start" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1" fill="#101010">The other four</text>
+<text x="835" y="423" text-anchor="end" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-1" fill="#101010">€2,100 under</text>
+<rect x="178" y="446" width="262" height="50" rx="3" fill="#ccc" stroke="#111" stroke-width="3"/>
+<path d="M184 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M238 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M274 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M328 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M364 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 490l22 -38" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45" y="552" text-anchor="start" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1" fill="#101010">All six jobs</text>
+<text x="835" y="552" text-anchor="end" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-1" fill="#101010">€900 over</text>
+<rect x="440" y="575" width="112" height="50" rx="3" fill="#111" stroke="#111" stroke-width="3"/>
+<path d="M43 659H837" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="440" y="730" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-2" fill="#101010">€3,000 − €2,100 = €900</text>
+<text x="440" y="783" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="600" letter-spacing="-1" fill="#101010">Write the row count beside the total.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="822" viewBox="0 0 880 822" role="img" aria-labelledby="title description">
+<title id="title">What did a click cost?</title><desc id="description">A Keyword Planner estimate of €2.40 stays in the plan. Two ad groups cost €150 for 100 clicks altogether, giving an average cost per click of €1.50.</desc>
+<rect x="0" y="0" width="880" height="822" rx="0" fill="white" stroke="none" stroke-width="3"/>
+<rect x="2" y="2" width="876" height="818" rx="20" fill="#f8f8f6" stroke="#151515" stroke-width="3"/>
+<text x="46" y="66" text-anchor="start" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-1" fill="#101010">HTF Agentic</text>
+<text x="835" y="66" text-anchor="end" font-family="Consolas,monospace" font-size="27" font-weight="600" letter-spacing="0" fill="#101010">GOOGLE ADS  /  COSTS</text>
+<path d="M46 94H834" fill="none" stroke="#9b9b99" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="46" y="161" text-anchor="start" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-2" fill="#101010">What did a click cost?</text>
+<text x="46" y="218" text-anchor="start" font-family="Arial,sans-serif" font-size="32" font-weight="500" letter-spacing="0" fill="#101010">Fictional figures from two ad groups</text>
+<rect x="43" y="258" width="792" height="90" rx="10" fill="white" stroke="#111" stroke-width="3"/>
+<text x="67" y="315" text-anchor="start" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-1" fill="#101010">Keyword Planner high bid</text>
+<text x="815" y="316" text-anchor="end" font-family="Arial,sans-serif" font-size="43" font-weight="700" letter-spacing="0" fill="#101010">€2.40</text>
+<text x="46" y="416" text-anchor="start" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="-1" fill="#101010">Campaign report</text>
+<rect x="46" y="445" width="370" height="125" rx="10" fill="white" stroke="#111" stroke-width="3"/>
+<text x="231" y="501" text-anchor="middle" font-family="Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0" fill="#101010">€90</text>
+<text x="231" y="549" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="500" letter-spacing="0" fill="#101010">90 clicks</text>
+<rect x="462" y="445" width="370" height="125" rx="10" fill="white" stroke="#111" stroke-width="3"/>
+<text x="647" y="501" text-anchor="middle" font-family="Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0" fill="#101010">€60</text>
+<text x="647" y="549" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="500" letter-spacing="0" fill="#101010">10 clicks</text>
+<path d="M231 570V599H647V570M439 599V631M429 620L439 631L449 620" fill="none" stroke="#101010" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="45" y="642" width="790" height="94" rx="10" fill="#101010" stroke="none" stroke-width="3"/>
+<text x="440" y="705" text-anchor="middle" font-family="Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="-1" fill="white">€150 ÷ 100 = €1.50 per click</text>
+<text x="440" y="788" text-anchor="middle" font-family="Arial,sans-serif" font-size="33" font-weight="600" letter-spacing="-1" fill="#101010">Use the total cost and the total clicks.</text>
+</svg>
