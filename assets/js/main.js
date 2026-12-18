@@ -121,6 +121,21 @@ document.addEventListener('DOMContentLoaded', () => {
         sendEvent('product_view', { ...pageParameters, product_id: productPageId });
     }
 
+    document.querySelectorAll('details[data-worked-example]').forEach((example) => {
+        const recordOpen = () => {
+            if (!example.open) return;
+            sendEvent('worked_example_open', {
+                ...pageParameters,
+                product_id: example.dataset.productId,
+                campaign_id: eventAttribution.campaign_id || example.dataset.campaignId,
+                post_id: eventAttribution.post_id || example.dataset.workedExample,
+                example_id: example.dataset.workedExample,
+            });
+            example.removeEventListener('toggle', recordOpen);
+        };
+        example.addEventListener('toggle', recordOpen);
+    });
+
     document.querySelectorAll('video[data-product-video]').forEach((video) => {
         video.addEventListener('playing', () => {
             sendEvent('product_video_start', {
@@ -158,14 +173,16 @@ document.addEventListener('DOMContentLoaded', () => {
         const common = {
             ...eventAttribution,
             link_url: htfAnalyticsOnly ? url.href : appendAttribution(url).href,
+            placement: link.dataset.placement,
+            source_post_id: eventAttribution.post_id,
             link_text: (link.textContent || '').trim().slice(0, 100),
             page_path: window.location.pathname,
             campaign_id: link.dataset.campaignId || eventAttribution.campaign_id,
             post_id: link.dataset.postId || link.dataset.contentId || eventAttribution.post_id,
         };
 
-        // Enhanced Measurement covers CSV downloads but omits JSON links.
-        if (link.dataset.workflowResource && url.origin === window.location.origin && url.pathname.endsWith('.json')) {
+        // Count explicitly marked worksheet and example links independently of automatic download events.
+        if (link.dataset.workflowResource && url.origin === window.location.origin && (url.pathname.endsWith('.json') || (link.dataset.workflowResource === 'csv' && url.pathname.endsWith('.csv')))) {
             sendEvent('workflow_resource_click', {
                 ...common,
                 link_url: link.href,
@@ -232,9 +249,13 @@ document.addEventListener('DOMContentLoaded', () => {
         if (
             window.location.pathname.startsWith('/insights/') &&
             url.origin === window.location.origin &&
-            url.pathname.startsWith('/products/')
+            /^\/products\/[^/]+\.html$/.test(url.pathname)
         ) {
-            sendEvent('insight_to_product_click', common);
+            const destination = url.pathname.match(/^\/products\/([^/]+)\.html$/);
+            sendEvent('insight_to_product_click', {
+                ...common,
+                product_id: destination?.[1] || link.dataset.productId || common.product_id,
+            });
         }
     });
 

@@ -57,6 +57,11 @@ function runPage(pathname, {
       playVideo = callback;
     },
   };
+  const example = {
+    dataset: { workedExample: 'two-slots', productId: 'save-game-migration-unity', campaignId: 'unity-test' },
+    addEventListener(name, callback) { this[name] = callback; },
+    removeEventListener(name, callback) { if (this[name] === callback) delete this[name]; },
+  };
   const document = {
     referrer,
     currentScript: { hasAttribute: (name) => analyticsOnly && name === 'data-analytics-only' },
@@ -67,6 +72,7 @@ function runPage(pathname, {
     },
     querySelector() { return null; },
     querySelectorAll(selector) {
+      if (selector === 'details[data-worked-example]') return [example];
       if (selector === 'a[href]') return [ownedLink];
       return selector === 'video[data-product-video]' && pathname.includes('creative-cut-comparison') ? [video] : [];
     },
@@ -100,6 +106,7 @@ function runPage(pathname, {
     callback({ target: { closest: () => reviewLink } });
     callback({ target: { closest: () => demoLink } });
     callback({ target: { closest: () => supportLink } });
+    callback({ target: { closest: () => ownedLink } });
     if (exampleUrl) {
       callback({ target: { closest: () => ({
         href: exampleUrl,
@@ -113,7 +120,7 @@ function runPage(pathname, {
       }) } });
     }
   }
-  return { events, ownedLink, shopfrontLink, reviewLink, playVideo, stored: JSON.parse(store.get('htf_campaign_attribution')) };
+  return { events, example, ownedLink, shopfrontLink, reviewLink, playVideo, stored: JSON.parse(store.get('htf_campaign_attribution')) };
 }
 
 const insight = runPage('/insights/pdf-automation-boundaries.html');
@@ -283,4 +290,22 @@ const videoStarts = walkthrough.events.filter(({ eventName }) => eventName === '
 assert.equal(videoStarts.length, 1);
 assert.equal(videoStarts[0].parameters.product_id, 'creative-cut-comparison');
 
+const untaggedArticle = runPage('/insights/unity-save-migration-rehearsal.html', {
+  analyticsOnly: true,
+  search: '',
+  ownedUrl: 'https://howthtechnologyfactory.pro/products/save-game-migration-unity.html#features',
+});
+const nextProduct = untaggedArticle.events.find(event => event.eventName === 'insight_to_product_click');
+assert.equal(nextProduct.parameters.product_id, 'save-game-migration-unity');
+
+assert.equal(untaggedArticle.events.filter(({eventName}) => eventName === 'insight_to_product_click').length, 1);
+untaggedArticle.example.toggle();
+untaggedArticle.example.open = true;
+untaggedArticle.example.toggle();
+assert.equal(untaggedArticle.example.toggle, undefined);
+const opened = untaggedArticle.events.filter(({eventName}) => eventName === 'worked_example_open');
+assert.equal(opened.length, 1);
+assert.equal(opened[0].parameters.campaign_id, 'unity-test');
+assert.equal(opened[0].parameters.product_id, 'save-game-migration-unity');
+assert.equal(opened[0].parameters.example_id, 'two-slots');
 console.log('tracking runtime tests passed');

@@ -1,0 +1,5 @@
+Run,Use fresh copies of old saves,Slot,Checkpoint,Already claimed,Expected on first load,Action,Expected after save and restart,Observed,Build,Pass or fail
+1,A then B,A,Harbour,Yes,No second reward,Try to collect again,No second reward,,,
+1,A then B,B,Harbour,No,Reward available,Collect once,No second reward,,,
+2,B then A,B,Harbour,No,Reward available,Collect once,No second reward,,,
+2,B then A,A,Harbour,Yes,No second reward,Try to collect again,No second reward,,,

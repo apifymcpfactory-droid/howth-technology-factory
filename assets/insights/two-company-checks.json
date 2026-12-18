@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "lei": "549300WCLFVEBTBNRF76",
+      "legalName": "MICROSOFT IRELAND OPERATIONS LIMITED",
+      "country": "IE"
+    },
+    {
+      "lei": "INR2EJN1ERAN0W5ZP974",
+      "legalName": "MICROSOFT CORPORATION",
+      "country": "US"
+    }
+  ]
+}

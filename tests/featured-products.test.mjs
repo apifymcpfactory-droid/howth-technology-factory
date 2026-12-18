@@ -78,3 +78,19 @@ test('carousel accepts 50 real entries and rejects a 51st or duplicate product',
 test('unknown products cannot create orphan promotions and copy is escaped',()=>{assert.throws(()=>validateFeatured({products:[{...config.products[0],id:'not-in-catalogue'}]},catalogue),/Unknown/);const p={...config.products[0],intro:'<script>alert(1)</script>'};assert.match(renderFeatured({products:[p]},catalogue),/&lt;script&gt;/);});
 
 test('generated product grids preserve literal dollar prices',()=>{for(const page of ['../index.html','../products/index.html']){const html=fs.readFileSync(new URL(page,import.meta.url),'utf8');for(const product of catalogue.products.filter(p=>/\$\d/.test(p.summary)))assert.ok(html.includes(product.summary.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')),product.id+' price summary must remain intact');}});
+
+test('featured store actions match live catalogue destinations and identify the product', () => {
+  for (const compact of [false, true]) {
+    const html = renderFeatured(config, catalogue, compact);
+    for (const item of config.products.filter(item => item.marketplace)) {
+      const product = catalogue.products.find(product => product.id === item.id);
+      const store = product.shopfronts.find(store => store.url === item.marketplace.url);
+      if (product.release_status !== 'live' || !store) {
+        assert.ok(!html.includes(item.marketplace.url), item.id);
+        continue;
+      }
+      const placement = compact ? 'catalogue-feature' : 'home-feature';
+      assert.ok(html.includes(`data-shopfront="${store.id}" data-product-id="${item.id}" data-placement="${placement}" href="${store.url}"`), item.id);
+    }
+  }
+});

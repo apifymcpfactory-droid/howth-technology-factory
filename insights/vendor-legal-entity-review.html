@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
-  <meta name="description" content="Compare a supplier quote with the original Global LEI Index record and route possible matches, mismatches and missing records for review.">
+  <meta name="description" content="Match the legal name, country and LEI on a customer or supplier document. Compare two real company records and decide which one belongs on the order.">
   <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html">
   <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
-  <title>Check which legal entity is on a supplier quote | HTF Agentic</title>
+  <link rel="stylesheet" href="/assets/css/worked-example.css">
+  <title>How to match a legal entity to the right customer record | HTF Agentic</title>
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="HTF Agentic">
-  <meta property="og:title" content="Check which legal entity is on a supplier quote">
-  <meta property="og:description" content="Compare a supplier quote with the original Global LEI Index record and route possible matches, mismatches and missing records for review.">
+  <meta property="og:title" content="How to match a legal entity to the right customer record">
+  <meta property="og:description" content="Match the legal name, country and LEI on a customer or supplier document. Compare two real company records and decide which one belongs on the order.">
   <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html">
   <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/insight-vendor-legal-entity-review.png" />
   <meta property="og:image:alt" content="Compare the entity named on the quote. Read the terms: Copy the legal name and jurisdiction. Open LEI source: Check the original name, ID and status. Clear candidate: Retain the matching source record. Different entity: Ask for the exact contracting identity. No match: Route to another suitable source. Record the next action before sending the review." />
@@ -27,8 +28,9 @@
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Check which legal entity is on a supplier quote",
-  "description": "Compare a supplier quote with the original Global LEI Index record and route possible matches, mismatches and missing records for review.",
+  "headline": "How to match a legal entity to the right customer record",
+  "description": "Match the legal name, country and LEI on a customer or supplier document. Compare two real company records and decide which one belongs on the order.",
+  "dateModified": "2026-12-18",
   "datePublished": "2026-12-07",
   "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html",
   "author": {
@@ -59,12 +61,29 @@
 <div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>HTF Agentic</strong></a><nav aria-label="Main"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
 <main id="main">
   <div class="hero"><div class="wrap">
-    <p class="kicker">Insights / Workflow guide</p>
-    <h1>Check which legal entity is on a supplier quote</h1>
-    <p class="intro">Compare a supplier quote with the original Global LEI Index record and route possible matches, mismatches and missing records for review.</p>
+    <p class="kicker">Insights / Company records</p>
+    <h1>How to match a legal entity to the right customer record</h1>
+    <p class="intro">A customer file says “Microsoft”. Two company records come back and both identifiers are valid. Which record belongs on the order?</p>
+    <div class="exercise-actions"><a href="#match-two-companies">Compare the two records</a><a href="https://apify.com/apifmcpfactory/legal-entity-identity-review" data-shopfront="apify" data-product-id="legal-entity-identity-review" data-campaign-id="HTF-20261218-LEI-01" data-placement="guide-intro">Open on Apify · US$0.01 per completed review</a></div>
   </div></div>
   <div class="wrap layout">
     <article class="prose flow">
+      <section class="exercise" id="match-two-companies" aria-labelledby="match-two-companies-heading">
+  <h2 id="match-two-companies-heading">Which company is selling you the software?</h2>
+  <p>Find the full legal name and country of the party you need to record. For a customer, read the buyer field on the signed order. For a supplier, read the seller field. If all you have is a brand, leave the match open.</p>
+<p>Try it with the <a href="https://www.microsoft.com/en-ie/store/b/imprint">Microsoft Store Ireland imprint</a>. Which of these records would you attach to the seller field?</p>
+<dl class="spec"><div><dt>A · Ireland</dt><dd>Microsoft Ireland Operations Limited</dd></div><div><dt>B · United States</dt><dd>Microsoft Corporation</dd></div></dl>
+  <details data-worked-example="match-a-company-answer" data-product-id="legal-entity-identity-review" data-campaign-id="HTF-20261218-LEI-01">
+    <summary>Check the answer against the source</summary>
+    <p>Choose A for the seller on this imprint. B is named as the manufacturer. Both have a Legal Entity Identifier (LEI). Even a perfect match on B would put the wrong company in the seller field.</p>
+<p><a href="#verify-the-entity-named-by-the-store">Open the two public LEI records below</a>. Keep the document that establishes the role alongside the registry record that establishes the name. If your order names a different seller, follow your order.</p>
+  </details>
+  <div class="exercise-actions"><a href="/assets/insights/two-company-checks.json" data-workflow-resource="json" data-product-id="legal-entity-identity-review" data-campaign-id="HTF-20261218-LEI-01" data-placement="exercise-download" download>Download both company checks (JSON)</a></div>
+  <p>For repeat checks, paste the downloaded file into the JSON input for Legal Entity Identity Review on Apify. Compare the returned names and countries. You decide which role belongs on the order.</p>
+  <p><a href="https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html#public-registry-example" data-placement="exercise-product" data-campaign-id="HTF-20261218-LEI-01">See a sample legal entity review</a> · <a href="/assets/legal-entity-identity-review/02-first-result.png">Open a separate GLEIF sample report</a></p>
+  <p class="exercise-buy"><a href="https://apify.com/apifmcpfactory/legal-entity-identity-review" data-shopfront="apify" data-product-id="legal-entity-identity-review" data-campaign-id="HTF-20261218-LEI-01" data-placement="exercise-store">Open on Apify · US$0.01 per completed review</a></p>
+  <p class="meta">A saved report with a conclusive result costs US$0.01, including a confirmed no-match. Storage after the run may cost extra. You can compare the public records above for free.</p>
+</section>
 <p>A quote arrives on a brand’s stationery. Its signature names the local sales team, but its payment details and contracting name refer to another company in the group. Before handing the file over, establish which entity the quote actually names. That sounds like a small clerical check until four similar records come back and somebody chooses the first one.</p>
 <p>Start with the exact legal name and country on the document you were asked to review. Where the supplier provides a Legal Entity Identifier, use that as another way to locate the source record. Keep the quote text and the registry observation separate. The reviewer can then see what agrees, what remains unexplained and which party needs to reply.</p>
 <figure class="insight-flow"><a href="/assets/insights/vendor-legal-entity-review.svg"><img src="/assets/insights/vendor-legal-entity-review.svg" width="1040" height="580" alt="Compare the entity named on the quote. Read the terms: Copy the legal name and jurisdiction. Open LEI source: Check the original name, ID and status. Clear candidate: Retain the matching source record. Different entity: Ask for the exact contracting identity. No match: Route to another suitable source. Record the next action before sending the review." style="display:block;width:100%;height:auto"></a><figcaption>Record the next action before sending the review. <a href="/assets/insights/vendor-legal-entity-review.svg">Open the full-size diagram</a></figcaption></figure>
@@ -87,7 +106,7 @@
   <li><a href="https://api.gleif.org/api/v1/lei-records/549300WCLFVEBTBNRF76">Microsoft Ireland Operations Limited</a> has LEI <code>549300WCLFVEBTBNRF76</code> and legal-address country <code>IE</code>.</li>
   <li><a href="https://api.gleif.org/api/v1/lei-records/INR2EJN1ERAN0W5ZP974">Microsoft Corporation</a> has LEI <code>INR2EJN1ERAN0W5ZP974</code> and legal-address country <code>US</code>.</li>
 </ul>
-<p>Both registrations were listed as issued on 7 December 2026. These are direct public registry observations. Use your own purchasing document to determine which record to review. If the name and LEI disagree, keep the mismatch open and ask for the identifier of the entity named on the order.</p>
+<p>Both registrations were listed as issued on 18 December 2026. These are direct public registry observations. Use your own purchasing document to determine which record to review. If the name and LEI disagree, keep the mismatch open and ask for the identifier of the entity named on the order.</p>
 <p><a href="https://apify.com/apifmcpfactory/legal-entity-identity-review/pricing?htf_post=insights-vendor-lei-two-entities-price-01" data-shopfront="apify" data-product-id="legal-entity-identity-review" data-campaign-id="HTF-20261206-LEI-AGENT-001" data-post-id="insights-vendor-lei-two-entities-price-01">Check pricing for a recurring batch review</a>.</p>
 <h2 id="keep-possible-matches-visible">Keep possible matches visible</h2>
 <p>A review report is easier to use if it distinguishes a clean candidate, an ambiguous set and a mismatch that needs an answer. “Check supplier” leaves the next person to rediscover the question. “Two same-name candidates, confirm jurisdiction in the signed quote” gives them a precise action. Put the candidate links with that note.</p>
@@ -108,7 +127,8 @@
 </article>
     <aside class="aside" aria-label="On this page">
       <h2>On this page</h2>
-      <ul class="navlist"><li><a href="#find-the-part-of-the-document-that-names-the-supplier">Find the part of the document that names the supplier</a></li><li><a href="#read-the-source-record-as-an-observation">Read the source record as an observation</a></li><li><a href="#walk-through-a-fictional-quote">Walk through a fictional quote</a></li><li><a href="#verify-the-entity-named-by-the-store">Verify the entity named by the store</a></li><li><a href="#keep-possible-matches-visible">Keep possible matches visible</a></li><li><a href="#keep-adjacent-checks-with-their-owners">Keep adjacent checks with their owners</a></li><li><a href="#pass-the-question-between-teams-without-losing-it">Pass the question between teams without losing it</a></li><li><a href="#test-one-decision-before-reviewing-a-list">Test one decision before reviewing a list</a></li></ul>
+      <ul class="navlist">
+        <li><a href="#match-two-companies">Compare the two records</a></li><li><a href="#find-the-part-of-the-document-that-names-the-supplier">Find the part of the document that names the supplier</a></li><li><a href="#read-the-source-record-as-an-observation">Read the source record as an observation</a></li><li><a href="#walk-through-a-fictional-quote">Walk through a fictional quote</a></li><li><a href="#verify-the-entity-named-by-the-store">Verify the entity named by the store</a></li><li><a href="#keep-possible-matches-visible">Keep possible matches visible</a></li><li><a href="#keep-adjacent-checks-with-their-owners">Keep adjacent checks with their owners</a></li><li><a href="#pass-the-question-between-teams-without-losing-it">Pass the question between teams without losing it</a></li><li><a href="#test-one-decision-before-reviewing-a-list">Test one decision before reviewing a list</a></li></ul>
     </aside>
   </div>
 </main>

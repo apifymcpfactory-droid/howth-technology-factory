@@ -27,6 +27,60 @@
       "platform": "reddit",
       "destination_name": "VIES state-machine guide",
       "destination_url": "https://howthtechnologyfactory.pro/insights/vies-validation-state-machine.html"
+    },
+    {
+      "slug": "unity-save-test-x",
+      "campaign_id": "HTF-20261218-UNITY-01",
+      "post_id": "unity-save-test-x",
+      "product_id": "save-game-migration-unity",
+      "platform": "x",
+      "destination_name": "Unity save migration test",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html"
+    },
+    {
+      "slug": "unity-save-test-linkedin",
+      "campaign_id": "HTF-20261218-UNITY-01",
+      "post_id": "unity-save-test-linkedin",
+      "product_id": "save-game-migration-unity",
+      "platform": "linkedin",
+      "destination_name": "Unity save migration test",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html"
+    },
+    {
+      "slug": "unity-save-test-youtube",
+      "campaign_id": "HTF-20261218-UNITY-01",
+      "post_id": "unity-save-test-youtube",
+      "product_id": "save-game-migration-unity",
+      "platform": "youtube",
+      "destination_name": "Unity save migration test",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html"
+    },
+    {
+      "slug": "match-a-company-x",
+      "campaign_id": "HTF-20261218-LEI-01",
+      "post_id": "match-a-company-x",
+      "product_id": "legal-entity-identity-review",
+      "platform": "x",
+      "destination_name": "Legal entity matching exercise",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html"
+    },
+    {
+      "slug": "match-a-company-linkedin",
+      "campaign_id": "HTF-20261218-LEI-01",
+      "post_id": "match-a-company-linkedin",
+      "product_id": "legal-entity-identity-review",
+      "platform": "linkedin",
+      "destination_name": "Legal entity matching exercise",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html"
+    },
+    {
+      "slug": "match-a-company-youtube",
+      "campaign_id": "HTF-20261218-LEI-01",
+      "post_id": "match-a-company-youtube",
+      "product_id": "legal-entity-identity-review",
+      "platform": "youtube",
+      "destination_name": "Legal entity matching exercise",
+      "destination_url": "https://howthtechnologyfactory.pro/insights/vendor-legal-entity-review.html"
     }
   ]
 }

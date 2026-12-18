@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
-  <meta name="description" content="A practical Unity save migration rehearsal that protects the original save, checks gameplay and proves recovery before a release.">
+  <meta name="description" content="Use two old saves to catch a duplicated reward. Download the Unity test sheet, reverse the load order and rehearse recovery on copies.">
   <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html">
   <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
-  <title>How to rehearse a Unity save migration before release | HTF Agentic</title>
+  <link rel="stylesheet" href="/assets/css/worked-example.css">
+  <title>How to test a Unity save migration before release | HTF Agentic</title>
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="HTF Agentic">
-  <meta property="og:title" content="How to rehearse a Unity save migration before release">
-  <meta property="og:description" content="A practical Unity save migration rehearsal that protects the original save, checks gameplay and proves recovery before a release.">
+  <meta property="og:title" content="How to test a Unity save migration before release">
+  <meta property="og:description" content="Use two old saves to catch a duplicated reward. Download the Unity test sheet, reverse the load order and rehearse recovery on copies.">
   <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html">
   <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/insight-unity-save-migration-rehearsal-approval.png" />
   <meta property="og:image:alt" content="Inspect the original save, rehearse on a copy and verify gameplay. Stop on failure or a changed source. Otherwise commit a new generation and test recovery." />
@@ -27,8 +28,9 @@
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "How to rehearse a Unity save migration before release",
-  "description": "A practical Unity save migration rehearsal that protects the original save, checks gameplay and proves recovery before a release.",
+  "headline": "How to test a Unity save migration before release",
+  "description": "Use two old saves to catch a duplicated reward. Download the Unity test sheet, reverse the load order and rehearse recovery on copies.",
+  "dateModified": "2026-12-18",
   "datePublished": "2026-12-06",
   "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/unity-save-migration-rehearsal.html",
   "author": {
@@ -56,15 +58,31 @@
 </head>
 <body>
 <a class="skip-to-content" href="#main">Skip to content</a>
-<div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>HTF Agentic</strong></a><nav aria-label="Pilot"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
+<div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>HTF Agentic</strong></a><nav aria-label="Main"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
 <main id="main">
   <div class="hero"><div class="wrap">
     <p class="kicker">Insights / Unity development</p>
-    <h1>How to rehearse a Unity save migration before release</h1>
-    <p class="intro">Run the change on a copy, check what the player can actually do after loading, and prove that an older save still opens if the update goes wrong.</p>
+    <h1>How to test a Unity save migration before release</h1>
+    <p class="intro">Your new build loads the right checkpoint. A player walks up to the chest and collects the same reward twice. Would your save test catch it?</p>
+    <div class="exercise-actions"><a href="#two-save-test">Try the two-save test</a><a href="https://assetstore.unity.com/packages/tools/utilities/save-game-migration-workbench-htf-425526" data-shopfront="unity" data-product-id="save-game-migration-unity" data-campaign-id="HTF-20261218-UNITY-01" data-placement="guide-intro">Unity Asset Store · US$25 per seat</a></div>
   </div></div>
   <div class="wrap layout">
     <article class="prose flow">
+      <section class="exercise" id="two-save-test" aria-labelledby="two-save-test-heading">
+  <h2 id="two-save-test-heading">Which player can still open the chest?</h2>
+  <p>Make two saves in the old build, a few seconds apart. Keep the originals and run this exercise on copies. Both players are at the harbour.</p>
+<dl class="spec"><div><dt>Slot A · Chest opened</dt><dd>The reward is in the bag. The chest must stay empty.</dd></div><div><dt>Slot B · Chest untouched</dt><dd>The player can collect the reward once.</dd></div></dl>
+  <details data-worked-example="unity-save-test-answer" data-product-id="save-game-migration-unity" data-campaign-id="HTF-20261218-UNITY-01">
+    <summary>Check both saves in reverse order</summary>
+    <p>Load A, then B, without quitting the game. If B inherits an empty chest, quit and try B first with fresh copies. If the reward comes back, check for state that survives a change of slot before you rewrite the migration.</p>
+<p>Now collect the reward in B, save and restart. Neither player should get another one. Record what you saw in each slot. A successful load on its own tells you very little.</p>
+  </details>
+  <div class="exercise-actions"><a href="/assets/insights/unity-save-test.csv" data-workflow-resource="csv" data-product-id="save-game-migration-unity" data-campaign-id="HTF-20261218-UNITY-01" data-placement="exercise-download" download>Download the test sheet (CSV)</a></div>
+  <p>For projects using supported versioned saves, our Workbench lets you inspect the records and rehearse a change on a copy in the Unity Editor. You still play through the chest test in your own game.</p>
+  <p><a href="https://howthtechnologyfactory.pro/products/save-game-migration-unity.html" data-placement="exercise-product" data-campaign-id="HTF-20261218-UNITY-01">See the Unity save migration and recovery tools</a> · <a href="/assets/previews/save-workbench-inspect-1920x1080.png">Open the Workbench inspector screenshot</a></p>
+  <p class="exercise-buy"><a href="https://assetstore.unity.com/packages/tools/utilities/save-game-migration-workbench-htf-425526" data-shopfront="unity" data-product-id="save-game-migration-unity" data-campaign-id="HTF-20261218-UNITY-01" data-placement="exercise-store">Unity Asset Store · US$25 per seat</a></p>
+  <p class="meta">Check compatibility, the current price and any tax at checkout.</p>
+</section>
       <section id="contract">
         <h2>Start with a save the new build didn’t make</h2>
         <p>Loading a save made by today’s build is a useful smoke test. An update creates a different problem. It has to read a save written by the old build, and the player expects to pick up where they left off. If you have renamed a checkpoint field, moved an inventory record, or changed the meaning of a quest flag, the file can open cleanly and still put the player in the wrong place.</p>
@@ -121,6 +139,7 @@
     <aside class="aside" aria-label="On this page">
       <h2>On this page</h2>
       <ul class="navlist">
+        <li><a href="#two-save-test">Try the two-save test</a></li>
         <li><a href="#contract">Choose an old save</a></li><li><a href="#fixture">Write the contract</a></li><li><a href="#rehearse">Rehearse and compare</a></li><li><a href="#play">Load in a fresh session</a></li><li><a href="#recovery">Test recovery</a></li><li><a href="#checklist">Release checklist</a></li>
       </ul>
     </aside>
