@@ -1,0 +1,29 @@
+Plan a paid booking | The Ultimate Jobs App
+Howth Technology Factory · HTF example board  /  Illustrative terms
+
+00:00  Start in Publisher
+Choose Set up a rule to prepare a new search for a paid booking.
+
+00:06  Fill booked places
+Select Fill booked places. Use the dates and slot count you agreed with your customer.
+
+00:11  Choose the employer
+Enter the employer name as it appears in the listings.
+
+00:16  Pick the number
+Reserve two places until the end of January. Make one of them featured.
+
+00:21  Add another rule
+Add a minimum to keep related jobs available across several employers.
+
+00:26  Set a minimum
+Ask for seven nursing jobs in Dublin. A matching paid job counts towards the seven.
+
+00:32  Check your limits
+Set your run and monthly limits. Stay on Review first while you test.
+
+00:37  Reuse in Apify
+Choose Create input. Keep any existing board data, filters and imports you need.
+
+00:42  Save the settings
+Paste the settings into Apify’s JSON input. Save the task for your next run.

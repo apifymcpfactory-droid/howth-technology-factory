@@ -1,0 +1,26 @@
+Follow a list of employers | The Ultimate Jobs App
+Howth Technology Factory · Apify source directory  /  Example plan
+
+00:00  Choose employers
+In the source directory, select Direct employer boards to build a repeat search.
+
+00:06  Choose a market
+Choose Ireland. Country labels come from earlier listings. Each new run checks for matches.
+
+00:11  Add the names
+Follow the matching employers. This creates a plan you can review before running.
+
+00:16  Size the batch
+Choose ten names per run. Larger groups take fewer runs and may hit source limits.
+
+00:21  Check the fees
+Set a result limit. Check the maximum new-job fee for a full cycle through the list.
+
+00:27  Keep your place
+Leave rotation on. After the last batch, the next run starts again with the first names.
+
+00:32  Review first
+Save the plan and paste it into Apify’s JSON input. Use a separate saved board name.
+
+00:38  Set up repeats
+Switch to Search in Apify and set a monthly limit. Review one run before scheduling more.

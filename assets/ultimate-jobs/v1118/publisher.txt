@@ -1,0 +1,32 @@
+Run a job board | The Ultimate Jobs App
+Howth Technology Factory · HTF example board  /  Sample jobs and figures
+
+00:00  Publisher
+Open Publisher after your Apify run. This example board has six new selections to review.
+
+00:06  Booked places
+One paid job closed. Its replacement keeps the hospital’s two places filled.
+
+00:11  Coverage
+One existing job and six selections meet the minimum of seven nursing jobs in Dublin.
+
+00:16  Campaign health
+Review your own views, clicks and applications before the booking ends.
+
+00:22  Take action
+Check the suggested fix for each advert. Keep the monthly figures for renewal.
+
+00:27  Prepare an issue
+Open Content calendar. This example has six dated posts and a newsletter.
+
+00:32  Review the copy
+Check the titles, dates and links. The app uses fixed templates and sends nothing.
+
+00:38  Social calendar
+Download the calendar for your own channels. Review the posts before scheduling.
+
+00:43  Closed vacancy
+Remove the old application button and active job markup on your site.
+
+00:48  Give readers a next step
+Check the three suggested alternatives. Copy the replacement HTML for your page.

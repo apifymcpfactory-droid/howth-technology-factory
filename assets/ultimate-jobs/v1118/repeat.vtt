@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.040
+In the source directory, select Direct employer boards to build a repeat search.
+
+00:00:06.040 --> 00:00:11.720
+Choose Ireland. Country labels come from earlier listings. Each new run checks for matches.
+
+00:00:11.720 --> 00:00:16.800
+Follow the matching employers. This creates a plan you can review before running.
+
+00:00:16.800 --> 00:00:21.960
+Choose ten names per run. Larger groups take fewer runs and may hit source limits.
+
+00:00:21.960 --> 00:00:27.600
+Set a result limit. Check the maximum new-job fee for a full cycle through the list.
+
+00:00:27.600 --> 00:00:32.880
+Leave rotation on. After the last batch, the next run starts again with the first names.
+
+00:00:32.880 --> 00:00:38.360
+Save the plan and paste it into Apify’s JSON input. Use a separate saved board name.
+
+00:00:38.360 --> 00:00:44.560
+Switch to Search in Apify and set a monthly limit. Review one run before scheduling more.

@@ -1,0 +1,29 @@
+Find employers | The Ultimate Jobs App
+Howth Technology Factory · Apify source directory  /  Example search
+
+00:00  Find employers
+Run Browse sources on Apify. Download the directory and open it in your browser.
+
+00:05  Follow an employer
+Type the first letters of a name. The directory suggests employers from earlier listings.
+
+00:11  Check the name
+Choose Follow. Leave source codes empty to let the app find that employer.
+
+00:16  Try a hospital board
+Clear the example. Choose Hospitals and health services for a ready-made search.
+
+00:21  Narrow the search
+Enter nurse. Include local title equivalents to look for related titles in other languages.
+
+00:27  Limit the cost
+Set ten results. Check the maximum new-job fee before starting the search.
+
+00:32  Check first
+Choose Search plan only to review the setup without requesting vacancies.
+
+00:37  Review the settings
+Open the settings to check the sources and filters that Apify will receive.
+
+00:43  Return to Apify
+Copy the input to Apify’s JSON view. Once you are happy with the plan, choose Matching jobs.
