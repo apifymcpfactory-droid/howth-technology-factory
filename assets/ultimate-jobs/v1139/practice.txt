@@ -1,35 +1,43 @@
-Try a practice board | The Ultimate Jobs App
+Try to break a practice board | The Ultimate Jobs App
 Howth Technology Factory
-A simulation with fictional jobs run on Apify.
+A 90-day simulation with fictional jobs and example fees, run on Apify. No live board was affected.
 
-00:00  Try a practice board
-What happens to your job board if a website goes down? Let’s try it, with ninety days of sample jobs.
+Chapters
+00:00  Three things go wrong
+00:21  Can we keep the booking?
+00:38  When the money runs out
 
-00:09  Try a 90-day example
-In Apify, choose the ninety-day example. Run it, then open My board under Output.
+Three things go wrong
+00:00  Let’s break a job board.
+Let’s break a job board. Close a paid advert early. Unplug the source. And spend the entire budget.
 
-00:15  A full board
-Select day one. We’ve got twelve jobs, and a hospital has paid for two places.
+00:07  You can try this safely
+On Apify, choose Try a ninety-day example. Start the run, then open My board in Output. These are sample jobs. There’s no job fee.
 
-00:21  A paid job closes
-On day five, a paid job closes. Another vacancy from the same employer fills the spot.
+00:16  Day 1  /  We’re open
+Pick day one. Twelve jobs, two paid places. Keep an eye on those two.
 
-00:28  A source goes offline
-Now look at day six. The source is offline. The board keeps all twelve jobs and marks them for a fresh check.
+Can we keep the booking?
+00:21  Day 5  /  One closes early
+Day five. A paid job closes. Watch the line below. Another job from that employer takes its place.
 
-00:35  The source comes back
-By day nine, the source is back, and all twelve jobs have been checked again.
+00:28  Day 6  /  The site goes down
+Now the source goes down. Would you pull all twelve jobs? The app keeps them, and marks them as waiting.
 
-00:40  The monthly limit
-Here’s the interesting bit. We’ve hit the monthly limit. New searches stop, but a job with a confirmed closing date still comes off.
+00:34  Day 9  /  Back online
+Jump to day nine. We’re back. Every job has been checked again.
 
-00:49  Filling a gap
-The new month begins. On day thirty-two, the board fills that empty place.
+When the money runs out
+00:38  Day 21  /  At the limit
+Day twenty-one. We’ve hit the limit. The search stops, but a job with a confirmed end date still comes off. Eleven left.
 
-00:54  The last check
-On day ninety, both paid places are filled, and nothing’s waiting for a check.
+00:46  Day 32  /  A new month
+New month. Fresh budget. Jump to day thirty-two. That empty place is filled.
 
-01:00  Try your own search
-That was a simulation. When you’re ready, choose Preview my jobs to try a real search. Check the fees before you run it.
+00:51  Day 90  /  Check the score
+Last day. All twelve checked, both paid places filled. Pick any day to see exactly what happened.
+
+00:58  Your turn
+Ready to use your own search? Choose Preview my jobs and check the fees before you start.
 
 Original music by Howth Technology Factory. Studio-generated narration.

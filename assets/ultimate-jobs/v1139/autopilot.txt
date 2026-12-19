@@ -1,38 +1,43 @@
-Set up your board | The Ultimate Jobs App
+Set up your board once | The Ultimate Jobs App
 Howth Technology Factory
-Example settings and actual results from a private Apify run.
+Real nursing vacancies from a private Apify test. Scheduling steps are instructions. No website or active schedule was changed.
 
-00:00  Set up your board
-Say you run a job board for nurses in Dublin. Let’s set it up to check for jobs every morning.
+Chapters
+00:00  Five Dublin jobs
+00:25  Check the results
+00:42  Connect and schedule
 
-00:09  Preview my jobs
-In The Ultimate Jobs App on Apify, choose Preview my jobs.
+Five Dublin jobs
+00:00  Five jobs. Three checks.
+Five jobs. Three checks. Do the same jobs cost you three times? Let’s try it.
 
-00:13  Pick the right city
-Type nurse. Then enter Dublin, Ireland, so you get the right city.
+00:06  Start with a preview
+Open The Ultimate Jobs App on Apify. Choose Preview my jobs.
 
-00:18  Choose your limits
-Let’s start small. Five jobs, with a monthly limit of three dollars for new job fees. Apify costs are separate.
+00:10  Which Dublin?
+We want nurses in Dublin. Which Dublin? Good catch. Type nurse, then Dublin, Ireland.
 
-00:26  Choose a file type
-Pick a format your website can read. We’ll use XML.
+00:16  Try these five answers
+Aim for five jobs. Set a monthly job fee limit of three US dollars. Choose the format your board reads. Ours takes XML.
 
-00:31  Open My board
-Run the preview. When it’s ready, go to Output and open My board.
+Check the results
+00:25  Go to Output and open My board
+Start the preview. In Output, open My board. Check the employer, location and closing date. Choose View job to see the original advert.
 
-00:36  Check the matches
-Here you can see who’s hiring, where the job is, and when applications close. Choose View job to see the original advert.
+00:34  Keep your saved board ID
+Happy with those five? Go back to Input. Choose Keep my board updated. Use the same saved board ID, and start it once.
 
-00:44  Keep my board updated
-Happy with the results? Go back to Apify. Choose Keep my board updated, and run it once with the same board name.
+Connect and schedule
+00:42  Connect your importer
+Copy the private address into your website’s importer. Put your Apify token in its secure settings. Your importer needs to support a private connection.
 
-00:51  Connect my board
-Copy the private feed address into your website’s importer. Put your access token in its secure settings, never in the link.
+00:52  Set the alarm
+Now choose Save as a new task. In Apify Schedules, add that task, pick a time, and switch the schedule on.
 
-01:00  Set a time
-Now choose Save as a new task. In Schedules, select that task, pick a time, and switch it on.
+00:59  And the answer?
+So, did those five jobs cost us three times? No. We checked them twice more on Apify. Both times, the extra job fee was zero.
 
-01:06  The next check
-Here’s our second check. All five jobs are still there. Nothing new came in, so there’s no new job fee.
+01:07  Start small
+Try it with the one search you’re tired of running by hand.
 
 Original music by Howth Technology Factory. Studio-generated narration.

@@ -1,73 +1,97 @@
 WEBVTT
 
 1
-00:00:02.660 --> 00:00:06.219
-What happens to your job board if a website goes down?
+00:00:00.940 --> 00:00:02.615
+Let’s break a job board.
 
 2
-00:00:06.219 --> 00:00:09.435
-Let’s try it, with ninety days of sample jobs.
+00:00:02.615 --> 00:00:04.289
+Close a paid advert early.
 
 3
-00:00:09.900 --> 00:00:12.364
-In Apify, choose the ninety-day example.
+00:00:04.289 --> 00:00:06.920
+Unplug the source. And spend the entire budget.
 
 4
-00:00:12.364 --> 00:00:15.694
-Run it, then open My board under Output.
+00:00:07.720 --> 00:00:10.172
+On Apify, choose Try a ninety-day example.
 
 5
-00:00:16.060 --> 00:00:21.427
-Select day one. We’ve got twelve jobs, and a hospital has paid for two places.
+00:00:10.172 --> 00:00:13.229
+Start the run, then open My board in Output.
 
 6
-00:00:21.860 --> 00:00:24.569
-On day five, a paid job closes.
+00:00:13.229 --> 00:00:15.983
+These are sample jobs. There’s no job fee.
 
 7
-00:00:24.569 --> 00:00:28.016
-Another vacancy from the same employer fills the spot.
+00:00:16.220 --> 00:00:18.687
+Pick day one. Twelve jobs, two paid places.
 
 8
-00:00:28.340 --> 00:00:31.118
-Now look at day six. The source is offline.
+00:00:18.687 --> 00:00:20.621
+Keep an eye on those two.
 
 9
-00:00:31.118 --> 00:00:35.200
-The board keeps all twelve jobs and marks them for a fresh check.
+00:00:21.760 --> 00:00:23.803
+Day five. A paid job closes.
 
 10
-00:00:35.660 --> 00:00:40.387
-By day nine, the source is back, and all twelve jobs have been checked again.
+00:00:23.803 --> 00:00:27.740
+Watch the line below. Another job from that employer takes its place.
 
 11
-00:00:40.860 --> 00:00:42.360
-Here’s the interesting bit.
+00:00:28.560 --> 00:00:30.000
+Now the source goes down.
 
 12
-00:00:42.360 --> 00:00:44.173
-We’ve hit the monthly limit.
+00:00:30.000 --> 00:00:31.687
+Would you pull all twelve jobs?
 
 13
-00:00:44.173 --> 00:00:49.064
-New searches stop, but a job with a confirmed closing date still comes off.
+00:00:31.687 --> 00:00:34.284
+The app keeps them, and marks them as waiting.
 
 14
-00:00:49.540 --> 00:00:54.672
-The new month begins. On day thirty-two, the board fills that empty place.
+00:00:34.580 --> 00:00:36.405
+Jump to day nine. We’re back.
 
 15
-00:00:55.060 --> 00:01:00.128
-On day ninety, both paid places are filled, and nothing’s waiting for a check.
+00:00:36.405 --> 00:00:38.320
+Every job has been checked again.
 
 16
-00:01:00.620 --> 00:01:02.009
-That was a simulation.
+00:00:39.480 --> 00:00:41.378
+Day twenty-one. We’ve hit the limit.
 
 17
-00:01:02.009 --> 00:01:05.800
-When you’re ready, choose Preview my jobs to try a real search.
+00:00:41.378 --> 00:00:45.591
+The search stops, but a job with a confirmed end date still comes off.
 
 18
-00:01:05.800 --> 00:01:08.227
-Check the fees before you run it.
+00:00:45.591 --> 00:00:46.463
+Eleven left.
+
+19
+00:00:46.780 --> 00:00:48.247
+New month. Fresh budget.
+
+20
+00:00:48.247 --> 00:00:51.331
+Jump to day thirty-two. That empty place is filled.
+
+21
+00:00:52.320 --> 00:00:55.365
+Last day. All twelve checked, both paid places filled.
+
+22
+00:00:55.365 --> 00:00:58.108
+Pick any day to see exactly what happened.
+
+23
+00:00:58.920 --> 00:01:00.722
+Ready to use your own search?
+
+24
+00:01:00.722 --> 00:01:03.940
+Choose Preview my jobs and check the fees before you start.

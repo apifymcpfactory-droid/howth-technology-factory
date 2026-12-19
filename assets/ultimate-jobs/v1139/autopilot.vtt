@@ -1,81 +1,105 @@
 WEBVTT
 
 1
-00:00:02.660 --> 00:00:05.664
-Say you run a job board for nurses in Dublin.
+00:00:01.170 --> 00:00:02.471
+Five jobs. Three checks.
 
 2
-00:00:05.664 --> 00:00:08.838
-Let’s set it up to check for jobs every morning.
+00:00:02.471 --> 00:00:04.857
+Do the same jobs cost you three times?
 
 3
-00:00:09.299 --> 00:00:13.643
-In The Ultimate Jobs App on Apify, choose Preview my jobs.
+00:00:04.857 --> 00:00:05.977
+Let’s try it.
 
 4
-00:00:14.020 --> 00:00:18.534
-Type nurse. Then enter Dublin, Ireland, so you get the right city.
+00:00:06.140 --> 00:00:08.664
+Open The Ultimate Jobs App on Apify.
 
 5
-00:00:18.980 --> 00:00:24.737
-Let’s start small. Five jobs, with a monthly limit of three dollars for new job fees.
+00:00:08.664 --> 00:00:10.307
+Choose Preview my jobs.
 
 6
-00:00:24.737 --> 00:00:26.523
-Apify costs are separate.
+00:00:11.000 --> 00:00:12.740
+We want nurses in Dublin.
 
 7
-00:00:26.860 --> 00:00:29.494
-Pick a format your website can read.
+00:00:12.740 --> 00:00:14.180
+Which Dublin? Good catch.
 
 8
-00:00:29.494 --> 00:00:30.947
-We’ll use XML.
+00:00:14.180 --> 00:00:16.191
+Type nurse, then Dublin, Ireland.
 
 9
-00:00:31.420 --> 00:00:35.763
-Run the preview. When it’s ready, go to Output and open My board.
+00:00:16.540 --> 00:00:21.178
+Aim for five jobs. Set a monthly job fee limit of three US dollars.
 
 10
-00:00:36.260 --> 00:00:41.115
-Here you can see who’s hiring, where the job is, and when applications close.
+00:00:21.178 --> 00:00:23.309
+Choose the format your board reads.
 
 11
-00:00:41.115 --> 00:00:44.059
-Choose View job to see the original advert.
+00:00:23.309 --> 00:00:24.589
+Ours takes XML.
 
 12
-00:00:44.500 --> 00:00:47.018
-Happy with the results? Go back to Apify.
+00:00:25.720 --> 00:00:28.730
+Start the preview. In Output, open My board.
 
 13
-00:00:47.018 --> 00:00:51.510
-Choose Keep my board updated, and run it once with the same board name.
+00:00:28.730 --> 00:00:31.409
+Check the employer, location and closing date.
 
 14
-00:00:51.900 --> 00:00:55.174
-Copy the private feed address into your website’s importer.
+00:00:31.409 --> 00:00:34.409
+Choose View job to see the original advert.
 
 15
-00:00:55.174 --> 00:00:59.720
-Put your access token in its secure settings, never in the link.
+00:00:34.700 --> 00:00:37.126
+Happy with those five? Go back to Input.
 
 16
-00:01:00.220 --> 00:01:02.384
-Now choose Save as a new task.
+00:00:37.126 --> 00:00:38.725
+Choose Keep my board updated.
 
 17
-00:01:02.384 --> 00:01:06.355
-In Schedules, select that task, pick a time, and switch it on.
+00:00:38.725 --> 00:00:41.875
+Use the same saved board ID, and start it once.
 
 18
-00:01:06.820 --> 00:01:08.185
-Here’s our second check.
+00:00:43.000 --> 00:00:45.980
+Copy the private address into your website’s importer.
 
 19
-00:01:08.185 --> 00:01:10.119
-All five jobs are still there.
+00:00:45.980 --> 00:00:48.960
+Put your Apify token in its secure settings.
 
 20
-00:01:10.119 --> 00:01:13.446
-Nothing new came in, so there’s no new job fee.
+00:00:48.960 --> 00:00:52.031
+Your importer needs to support a private connection.
+
+21
+00:00:52.340 --> 00:00:54.380
+Now choose Save as a new task.
+
+22
+00:00:54.380 --> 00:00:58.576
+In Apify Schedules, add that task, pick a time, and switch the schedule on.
+
+23
+00:00:59.560 --> 00:01:02.408
+So, did those five jobs cost us three times?
+
+24
+00:01:02.408 --> 00:01:04.889
+No. We checked them twice more on Apify.
+
+25
+00:01:04.889 --> 00:01:07.545
+Both times, the extra job fee was zero.
+
+26
+00:01:08.360 --> 00:01:11.439
+Try it with the one search you’re tired of running by hand.

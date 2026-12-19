@@ -1,0 +1,77 @@
+What would you do with Friday? | The Ultimate Jobs App
+Howth Technology Factory
+An illustrative job board story, including a dramatised example call. Product results come from private Apify tests. The sample bookings, campaign metrics and staff time figures are illustrative. No saving is guaranteed.
+
+Chapters
+00:00  The early closure
+00:32  The morning round
+01:21  The work after the search
+01:48  What is an hour worth?
+
+The early closure
+00:00  One of our jobs just closed.
+Hi, one of our nursing jobs has just closed. Any chance you could swap it for another one today?
+
+00:06  Before you call back
+What if you had the replacement ready before you even called back?
+
+00:10  The Ultimate Jobs App
+This is The Ultimate Jobs App on Apify. Let’s see what you could get off your desk by Friday.
+
+00:16  The promise you made
+Our example hospital paid for two places. Tell the app what you sold. When a job closes, it can pick another eligible vacancy for that hospital.
+
+00:25  A better last click
+And the nurse with the old link? Give her a page with three similar openings. She’s still looking, even if that job’s gone.
+
+The morning round
+00:32  How many tabs?
+Now for the morning round. In one real check, a hundred sources answered. Imagine opening all those tabs yourself.
+
+00:40  60 made the cut
+Sixty new jobs made the cut. The app held back five hundred and sixty-two others for review. Those cost nothing in job fees.
+
+00:48  What if a site goes quiet?
+Look at the forty marked as waiting. If a check falls short, you can keep the last good listings without mistaking them for freshly checked jobs.
+
+00:56  One search, on repeat
+Save the search as an Apify task. Set a schedule and connect your private feed once. Your own importer takes it from there.
+
+01:04  Would you pay twice?
+We ran this Dublin search, then checked the same five jobs twice more. Extra job fees for those five? Zero.
+
+01:11  Set a limit
+Set a monthly job budget. A thousand chargeable new jobs cost ninety US cents, including the cost of running this Actor. Your Apify plan is separate.
+
+The work after the search
+01:21  Friday’s blank page
+Friday. Your newsletter is due. Here’s the first draft, with the pay where it’s published, plus six social posts. You choose what goes out.
+
+01:30  295 views. No applications.
+And that hospital? Two hundred and ninety-five views, thirteen clicks, no applications. Bring in your own figures and you can spot a problem before the renewal call.
+
+01:39  Two went missing
+One last snag. You sent fourteen drafts to your board. Only twelve arrived. Give the app the list that landed, and it picks out the two to retry.
+
+What is an hour worth?
+01:48  Do the sums for your board.
+So, what could that be worth? Try this with your own times.
+
+01:52  The morning round
+Suppose you spend a minute checking each of a hundred sites, every weekday. If you could review exceptions in twenty minutes, you’d get six hours and forty minutes back.
+
+02:02  Writing the newsletter
+Say you spend twenty minutes editing drafts instead of an hour writing. That’s another forty minutes.
+
+02:08  Employer reports
+Cut ten employer reports from six minutes each to two, and there’s forty more.
+
+02:12  What would you do with Friday?
+Eight hours. At thirty dollars an hour, that’s two hundred and forty dollars of staff time. Your results will vary. Take off setup and running costs.
+
+02:22  One role. One place.
+Start with one role in one place. Open The Ultimate Jobs App on Apify, and choose Preview my jobs. Which task would you take off your list first?
+
+Example only. Checking 100 sources at one minute each, less 20 minutes for exceptions, saves 80 minutes per weekday, or 400 minutes in a five-day week. Editing the newsletter in 20 minutes instead of 60 and preparing 10 employer reports in two minutes each instead of six would add 80 minutes. That would be 8 hours, worth $240 at $30 per hour before setup and ongoing costs. Staff hours released are not guaranteed cash savings.
+
+Original music by Howth Technology Factory. Studio-generated narration.
