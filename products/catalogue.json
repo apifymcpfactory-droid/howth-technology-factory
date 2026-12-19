@@ -1731,8 +1731,8 @@
     },
     {
       "id": "jobs-api-all-sources",
-      "name": "Jobs API: All Sources",
-      "summary": "Bring public vacancies from seven hiring platforms into one clean feed, so you can search, compare and monitor roles without maintaining a separate integration for each source.",
+      "name": "The Ultimate Jobs App",
+      "summary": "Keep your job board full. Find jobs on employer sites and public feeds, spot early closures and refresh your website with private XML, CSV or JSON.",
       "url": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html",
       "problems": [
         "hiring-market-intelligence"
@@ -1761,7 +1761,7 @@
           "sourceUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
           "ratingCount": 0,
           "reviewCount": 0,
-          "lastVerified": "2026-10-30",
+          "lastVerified": "2026-12-19",
           "verificationStatus": "verified_no_reviews"
         }
       ],
@@ -1772,7 +1772,7 @@
           "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources"
         }
       ],
-      "searchTerms": "Jobs API: All Sources jobs careers feed API MCP Apify structured data monitoring"
+      "searchTerms": "The Ultimate Jobs App Jobs API All Sources job board owners hiring careers employer websites feeds ATS XML CSV JSON monitoring API MCP Apify vacancies sponsored adverts newsletter"
     },
     {
       "id": "accenture-jobs-api",

@@ -179,7 +179,7 @@
 - Confluence Reporting Workbench | HTF: https://howthtechnologyfactory.pro/products/confluence-reporting-workbench.html. Available for Purchase for Confluence Cloud. Marketplace listing and free trial: https://marketplace.atlassian.com/apps/1124997353/tables-charts-reporting-workbench-htf.
 
 ## Apify inventory reconciliation
-- [Jobs API: All Sources](https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html) Status: Available for Purchase.
+- [The Ultimate Jobs App](https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html) Status: Available for Purchase.
 - [Accenture Jobs API + Report](https://howthtechnologyfactory.pro/products/accenture-jobs-api.html) Status: Available for Purchase.
 - [Walmart Jobs API + Report](https://howthtechnologyfactory.pro/products/walmart-jobs-api.html) Status: Available for Purchase.
 - [UPS Jobs API + Report](https://howthtechnologyfactory.pro/products/ups-jobs-api.html) Status: Available for Purchase.
