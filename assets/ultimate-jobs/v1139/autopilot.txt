@@ -1,0 +1,29 @@
+Set up My board | The Ultimate Jobs App
+Howth Technology Factory · HTF example board  /  Sample jobs and figures
+
+00:00  Preview my jobs
+Choose a role, place, job count, monthly limit and file type in Apify.
+
+00:05  Open My board
+Run Keep my board updated. Open My board in Output to see your feed.
+
+00:11  Estimate the fee
+Try 500 new jobs. The monthly limit covers job fees. Apify costs are separate.
+
+00:16  Check your week
+See how many jobs arrived, how many closed and what you spent.
+
+00:21  Check bookings
+Choose Paid places. This hospital booked two places, including one featured job.
+
+00:27  See what needs work
+One advert has no clear location. The other has a general link. Both stay out.
+
+00:33  Check the file
+Download the file to check it before you connect your website.
+
+00:38  Connect my board
+Give your importer the private feed address. Keep its access token secret.
+
+00:44  Set a time
+Save the setup as an Apify task. Add it to a schedule and turn it on.

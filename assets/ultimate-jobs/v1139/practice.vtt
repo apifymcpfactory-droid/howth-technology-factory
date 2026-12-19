@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.640
+Run the example in Apify. Open My board to try 90 days of fictional jobs.
+
+00:00:05.640 --> 00:00:10.840
+Select day 1. This board starts with 12 jobs, including two paid places.
+
+00:00:10.840 --> 00:00:15.960
+A paid job closes. A new job from the same employer fills its place.
+
+00:00:15.960 --> 00:00:21.600
+A source goes offline. The board keeps all 12 jobs and marks them for a check.
+
+00:00:21.600 --> 00:00:26.400
+The source is back. All 12 jobs have been checked again.
+
+00:00:26.400 --> 00:00:31.800
+The monthly job fee limit stops new searches. Closed jobs still come off.
+
+00:00:31.800 --> 00:00:36.760
+A new month begins. The board can fill its empty place again.
+
+00:00:36.760 --> 00:00:41.960
+See the final check. Both paid places are filled and no jobs are waiting.
+
+00:00:41.960 --> 00:00:52.000
+Choose Preview my jobs in Apify. A live preview can incur job and platform fees.
