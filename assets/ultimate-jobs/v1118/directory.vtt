@@ -1,28 +1,65 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.680
-Run Browse sources on Apify. Download the directory and open it in your browser.
+1
+00:00:02.660 --> 00:00:04.297
+You know the employer’s name.
 
-00:00:05.680 --> 00:00:11.320
-Type the first letters of a name. The directory suggests employers from earlier listings.
+2
+00:00:04.297 --> 00:00:07.515
+You don’t need to know which hiring system they use.
 
-00:00:11.320 --> 00:00:16.400
-Choose Follow. Leave source codes empty to let the app find that employer.
+3
+00:00:07.980 --> 00:00:10.252
+In Apify, run Browse sources.
 
-00:00:16.400 --> 00:00:21.920
-Clear the example. Choose Hospitals and health services for a ready-made search.
+4
+00:00:10.252 --> 00:00:14.072
+Download the directory and open it in your browser.
 
-00:00:21.920 --> 00:00:27.360
-Enter nurse. Include local title equivalents to look for related titles in other languages.
+5
+00:00:14.459 --> 00:00:16.376
+Type the first few letters.
 
-00:00:27.360 --> 00:00:32.560
-Set ten results. Check the maximum new-job fee before starting the search.
+6
+00:00:16.376 --> 00:00:19.123
+You’ll see employer names from earlier listings.
 
-00:00:32.560 --> 00:00:37.480
-Choose Search plan only to review the setup without requesting vacancies.
+7
+00:00:19.580 --> 00:00:24.648
+Choose Follow. Leave source codes empty and the app will look for that employer.
 
-00:00:37.480 --> 00:00:43.000
-Open the settings to check the sources and filters that Apify will receive.
+8
+00:00:24.980 --> 00:00:29.963
+For a wider search, clear the example and choose Hospitals and health services.
 
-00:00:43.000 --> 00:00:48.600
-Copy the input to Apify’s JSON view. Once you are happy with the plan, choose Matching jobs.
+9
+00:00:30.420 --> 00:00:36.022
+Type nurse. Turn on local titles to include related words in other languages.
+
+10
+00:00:36.500 --> 00:00:38.616
+Set the limit to ten jobs.
+
+11
+00:00:38.616 --> 00:00:41.525
+Check the maximum job fee before you start.
+
+12
+00:00:41.980 --> 00:00:43.776
+Choose Search plan only.
+
+13
+00:00:43.776 --> 00:00:47.240
+You can check the settings without collecting vacancies.
+
+14
+00:00:47.660 --> 00:00:51.662
+Review the sources and filters that Apify will receive.
+
+15
+00:00:52.180 --> 00:00:55.254
+Copy the input into the JSON view in Apify.
+
+16
+00:00:55.254 --> 00:00:58.592
+When you’re happy with the plan, choose Matching jobs.

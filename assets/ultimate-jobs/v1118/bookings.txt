@@ -1,29 +1,35 @@
 Plan a paid booking | The Ultimate Jobs App
-Howth Technology Factory · HTF example board  /  Illustrative terms
+Howth Technology Factory
+HTF example board  /  Illustrative terms
 
-00:00  Start in Publisher
-Choose Set up a rule to prepare a new search for a paid booking.
+00:00  Plan a paid booking
+Let’s give a hospital two paid places, and make one of those jobs stand out.
 
-00:06  Fill booked places
-Select Fill booked places. Use the dates and slot count you agreed with your customer.
+00:07  Start in Publisher
+Open Publisher. Choose Set up a rule to prepare a search for this booking.
 
-00:11  Choose the employer
-Enter the employer name as it appears in the listings.
+00:13  Fill booked places
+Select Fill booked places. Use the dates and number of places you agreed.
 
-00:16  Pick the number
-Reserve two places until the end of January. Make one of them featured.
+00:18  Choose the employer
+Enter the employer’s name exactly as it appears in the listings.
 
-00:21  Add another rule
-Add a minimum to keep related jobs available across several employers.
+00:23  Pick the number
+Here we’ll book two places until the end of January, and feature one of them.
 
-00:26  Set a minimum
+00:28  Add another rule
+Add a minimum for related jobs from different employers.
+
+00:32  Set a minimum
 Ask for seven nursing jobs in Dublin. A matching paid job counts towards the seven.
 
-00:32  Check your limits
-Set your run and monthly limits. Stay on Review first while you test.
+00:39  Check your limits
+Set the limits for each run and for the month. Choose Review first while you test.
 
-00:37  Reuse in Apify
-Choose Create input. Keep any existing board data, filters and imports you need.
+00:44  Reuse in Apify
+Choose Create input. Keep any existing filters, imports and board details you need.
 
-00:42  Save the settings
-Paste the settings into Apify’s JSON input. Save the task for your next run.
+00:50  Save the settings
+Paste the settings into the JSON view in Apify. Save the task so you can use it again.
+
+Original music by Howth Technology Factory. Studio-generated narration.

@@ -1,28 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.760
-Start on Board. This example compares 23 jobs with two saved board rows.
+1
+00:00:02.660 --> 00:00:05.488
+You’ve got a file of vacancies from one company.
 
-00:00:04.760 --> 00:00:09.160
-You can also find Check a company file in Source checks.
+2
+00:00:05.488 --> 00:00:08.198
+Which of them are already on your board?
 
-00:00:09.160 --> 00:00:14.880
-Choose a company. Open its file at most once an hour and save the JSON.
+3
+00:00:08.660 --> 00:00:13.280
+Start on Board. We’ll compare twenty-three jobs with two saved listings.
 
-00:00:14.880 --> 00:00:20.120
-Choose today’s or yesterday’s file. Look for any missing rows or date warnings.
+4
+00:00:13.660 --> 00:00:17.576
+You can also open Check a company file from Source checks.
 
-00:00:20.120 --> 00:00:25.040
-Include drafts in your export. These files stay in the browser.
+5
+00:00:18.020 --> 00:00:23.259
+Choose a company. Open its file at most once an hour, and save the JSON.
 
-00:00:25.040 --> 00:00:29.760
-Two matched. Three need a closer look. Save those separately.
+6
+00:00:23.580 --> 00:00:25.660
+Use today’s or yesterday’s file.
 
-00:00:29.760 --> 00:00:34.760
-Type a title or place. Four of these drafts mention London.
+7
+00:00:25.660 --> 00:00:28.627
+Look for missing rows and date warnings.
 
-00:00:34.760 --> 00:00:39.760
-Check each job before publishing. Keep its Jobs Every Hour link.
+8
+00:00:29.100 --> 00:00:31.314
+Include drafts in your board export.
 
-00:00:39.760 --> 00:00:45.400
-Download the four drafts. Your board stays unchanged until you import them.
+9
+00:00:31.314 --> 00:00:33.699
+Both files stay in your browser.
+
+10
+00:00:34.180 --> 00:00:37.016
+Two jobs matched. Three need a closer look.
+
+11
+00:00:37.016 --> 00:00:39.056
+You can save those separately.
+
+12
+00:00:39.500 --> 00:00:43.246
+Now try a place. Four of the drafts mention London.
+
+13
+00:00:43.660 --> 00:00:47.448
+Check each advert and keep its Jobs Every Hour link.
+
+14
+00:00:47.940 --> 00:00:49.414
+Download those four drafts.
+
+15
+00:00:49.414 --> 00:00:52.902
+Your board stays as it is until you import them.

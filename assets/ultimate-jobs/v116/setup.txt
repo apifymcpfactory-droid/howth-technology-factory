@@ -1,23 +1,29 @@
-Match your board columns | The Ultimate Jobs App
-Howth Technology Factory · HTF sample headings  /  Teaching Vacancies
+Match your columns | The Ultimate Jobs App
+Howth Technology Factory
+HTF sample headings  /  Teaching Vacancies
 
-00:00  Find vacancies
-Choose Teaching Vacancies, search for Teacher and set the limit to 12.
+00:00  Match your columns
+Your board might call it a business. The job listing calls it an employer. Here’s how to match the two.
 
-00:05  Open Board
-In Output, open the app. Board separates draft listings from review items.
+00:09  Find vacancies
+Choose Teaching Vacancies, search for teacher, and ask for twelve results.
 
-00:09  Match my columns
-Use your own headings. You can also download a blank template.
+00:14  Open Board
+Open the app in Output. Choose Board to see drafts and jobs that need a closer look.
 
-00:14  Select a file
-Choose a CSV or JSON export. Only the headings are shown here.
+00:20  Match my columns
+Choose Match my columns. You can also download a blank template here.
 
-00:18  Choose the fields
-Match Business to Employer and Page to Listing link.
+00:25  Select a file
+Select a CSV or JSON file. At this point, you’ll only see the column headings.
 
-00:23  Save matches
-Keep the settings for your next export. The file stays in this browser.
+00:32  Choose the fields
+Match Business to Employer. Then match Page to Listing link.
 
-00:28  Use on Apify
-Paste the settings into Custom column matches and add your board export.
+00:36  Save matches
+Save those choices for the next export. The file stays in your browser.
+
+00:42  Use on Apify
+In Apify, paste the settings into Custom column matches. Add your board export, and you’re ready to check it.
+
+Original music by Howth Technology Factory. Studio-generated narration.

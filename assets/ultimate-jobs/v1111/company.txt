@@ -1,29 +1,35 @@
 Check a company file | The Ultimate Jobs App
-Howth Technology Factory · Example board  /  https://jobseveryhour.com/companies/attio/
+Howth Technology Factory
+Example board  /  https://jobseveryhour.com/companies/attio/
 
 00:00  Check a company file
-Start on Board. This example compares 23 jobs with two saved board rows.
+You’ve got a file of vacancies from one company. Which of them are already on your board?
 
-00:04  Source checks
-You can also find Check a company file in Source checks.
+00:08  Check a company file
+Start on Board. We’ll compare twenty-three jobs with two saved listings.
 
-00:09  Find the file
-Choose a company. Open its file at most once an hour and save the JSON.
+00:13  Source checks
+You can also open Check a company file from Source checks.
 
-00:14  Choose the saved file
-Choose today’s or yesterday’s file. Look for any missing rows or date warnings.
+00:17  Find the file
+Choose a company. Open its file at most once an hour, and save the JSON.
 
-00:20  Compare your board
-Include drafts in your export. These files stay in the browser.
+00:23  Choose the saved file
+Use today’s or yesterday’s file. Look for missing rows and date warnings.
 
-00:25  Review similar jobs
-Two matched. Three need a closer look. Save those separately.
+00:29  Compare your board
+Include drafts in your board export. Both files stay in your browser.
 
-00:29  Filter the 18 drafts
-Type a title or place. Four of these drafts mention London.
+00:34  Review similar jobs
+Two jobs matched. Three need a closer look. You can save those separately.
 
-00:34  Keep the original links
-Check each job before publishing. Keep its Jobs Every Hour link.
+00:39  Filter the 18 drafts
+Now try a place. Four of the drafts mention London.
 
-00:39  Save your draft file
-Download the four drafts. Your board stays unchanged until you import them.
+00:43  Keep the original links
+Check each advert and keep its Jobs Every Hour link.
+
+00:47  Save your draft file
+Download those four drafts. Your board stays as it is until you import them.
+
+Original music by Howth Technology Factory. Studio-generated narration.

@@ -1,25 +1,57 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.680
-This Apify search returned 12 teacher vacancies. Start in Output.
+1
+00:00:02.660 --> 00:00:06.857
+If a job hasn’t changed since yesterday, should you pay for it again?
 
-00:00:04.680 --> 00:00:09.680
-See the source, limits and fee. All 12 were eligible new listings.
+2
+00:00:06.857 --> 00:00:09.051
+Let’s try the same search twice.
 
-00:00:09.680 --> 00:00:14.600
-Keep the same account and saved board to recognise earlier listings.
+3
+00:00:09.500 --> 00:00:12.236
+The first search found twelve teaching jobs.
 
-00:00:14.600 --> 00:00:20.280
-Here 12 eligible jobs would cost at most $0.0108. Check the lower Apify cap too.
+4
+00:00:12.236 --> 00:00:14.440
+Open the results in Output.
 
-00:00:20.280 --> 00:00:25.000
-Choose Plan without fetching to check settings without collecting vacancies.
+5
+00:00:14.820 --> 00:00:17.102
+In Source checks, you’ll see the fee.
 
-00:00:25.000 --> 00:00:30.000
-Turn Plan off. Leave New and changed only on. Download the input.
+6
+00:00:17.102 --> 00:00:18.907
+All twelve jobs were new.
 
-00:00:30.000 --> 00:00:35.120
-Paste the saved settings into Input → JSON. Check your budget, then start.
+7
+00:00:19.340 --> 00:00:23.726
+Stay in the same Apify account, and use the same saved board.
 
-00:00:35.120 --> 00:00:44.800
-All 12 jobs were unchanged. Apify recorded no additional job fees.
+8
+00:00:24.060 --> 00:00:28.318
+Check the fee limit here, and the maximum cost in Apify too.
+
+9
+00:00:28.780 --> 00:00:33.763
+Use Plan without fetching to check the settings before you collect any jobs.
+
+10
+00:00:34.260 --> 00:00:39.627
+Now turn off Plan. Leave New and changed only on, and download the settings.
+
+11
+00:00:40.100 --> 00:00:42.817
+Paste them into the JSON view in Apify.
+
+12
+00:00:42.817 --> 00:00:45.488
+Check your budget, then start the run.
+
+13
+00:00:45.900 --> 00:00:47.819
+All twelve jobs were unchanged.
+
+14
+00:00:47.819 --> 00:00:50.669
+This time, the job fee was zero.

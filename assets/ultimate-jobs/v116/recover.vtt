@@ -1,25 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.040
-This example board has 14 drafts. Review the paid date warning first.
+1
+00:00:02.660 --> 00:00:04.785
+Fourteen jobs went into a file.
 
-00:00:05.040 --> 00:00:09.400
-Select the listings you want. Here we’ll check all 14 together.
+2
+00:00:04.785 --> 00:00:06.598
+Only twelve reached the board.
 
-00:00:09.400 --> 00:00:14.160
-Check the headings and source credit. Keep the import in draft mode.
+3
+00:00:06.598 --> 00:00:08.582
+Let’s find the missing two.
 
-00:00:14.160 --> 00:00:19.280
-Download the CSV. Use your board’s own importer to load the drafts.
+4
+00:00:09.060 --> 00:00:12.742
+First, there’s a warning about the dates on a paid advert.
 
-00:00:19.280 --> 00:00:24.440
-After import, export the board including drafts. Choose that file here.
+5
+00:00:12.742 --> 00:00:14.982
+Check that before going any further.
 
-00:00:24.440 --> 00:00:29.920
-We left two jobs out of this example. The app finds both on this device.
+6
+00:00:15.379 --> 00:00:17.208
+Choose the listings you want.
 
-00:00:29.920 --> 00:00:35.240
-The other 12 stay out. Check that the missing jobs really need importing.
+7
+00:00:17.208 --> 00:00:18.891
+We’ll use all fourteen.
 
-00:00:35.240 --> 00:00:40.000
-Use this small file after your checks. Nothing is posted automatically.
+8
+00:00:19.340 --> 00:00:22.189
+Check the column names and the source credit.
+
+9
+00:00:22.189 --> 00:00:24.238
+Keep these jobs as drafts.
+
+10
+00:00:24.580 --> 00:00:28.560
+Download the CSV and import it into your job board.
+
+11
+00:00:29.020 --> 00:00:31.693
+Next, export your board, including drafts.
+
+12
+00:00:31.693 --> 00:00:33.598
+Choose that file here.
+
+13
+00:00:34.100 --> 00:00:36.598
+The app checks both files on this device.
+
+14
+00:00:36.598 --> 00:00:38.699
+There are our two missing jobs.
+
+15
+00:00:39.140 --> 00:00:40.762
+The other twelve stay out.
+
+16
+00:00:40.762 --> 00:00:43.952
+Make sure both missing jobs still need to go in.
+
+17
+00:00:44.340 --> 00:00:45.773
+Download the smaller file.
+
+18
+00:00:45.773 --> 00:00:49.259
+You decide when to import it, and when to publish.

@@ -1,31 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.080
-Open Publisher after your Apify run. This example board has six new selections to review.
+1
+00:00:02.660 --> 00:00:06.122
+A hospital has paid for two places on your board.
 
-00:00:06.080 --> 00:00:11.160
-One paid job closed. Its replacement keeps the hospital’s two places filled.
+2
+00:00:06.122 --> 00:00:07.661
+One vacancy closes early.
 
-00:00:11.160 --> 00:00:16.880
-One existing job and six selections meet the minimum of seven nursing jobs in Dublin.
+3
+00:00:07.661 --> 00:00:09.691
+What happens to that booking?
 
-00:00:16.880 --> 00:00:22.000
-Review your own views, clicks and applications before the booking ends.
+4
+00:00:10.139 --> 00:00:12.479
+Open Publisher after your Apify run.
 
-00:00:22.000 --> 00:00:27.400
-Check the suggested fix for each advert. Keep the monthly figures for renewal.
+5
+00:00:12.479 --> 00:00:15.678
+Here we have six new jobs to review.
 
-00:00:27.400 --> 00:00:32.640
-Open Content calendar. This example has six dated posts and a newsletter.
+6
+00:00:16.060 --> 00:00:20.830
+One of them replaces the closed job, keeping both paid places filled.
 
-00:00:32.640 --> 00:00:38.240
-Check the titles, dates and links. The app uses fixed templates and sends nothing.
+7
+00:00:21.260 --> 00:00:26.606
+One existing job, plus six new ones, gives us seven nursing jobs in Dublin.
 
-00:00:38.240 --> 00:00:43.320
-Download the calendar for your own channels. Review the posts before scheduling.
+8
+00:00:26.940 --> 00:00:31.155
+Check views, clicks and applications while there’s still time to act.
 
-00:00:43.320 --> 00:00:48.160
-Remove the old application button and active job markup on your site.
+9
+00:00:31.620 --> 00:00:34.335
+Look at the suggested fix for each advert.
 
-00:00:48.160 --> 00:00:59.840
-Check the three suggested alternatives. Copy the replacement HTML for your page.
+10
+00:00:34.335 --> 00:00:36.603
+Keep the monthly figures for renewal.
+
+11
+00:00:37.100 --> 00:00:39.014
+Now open Content calendar.
+
+12
+00:00:39.014 --> 00:00:42.296
+Here’s a newsletter and six dated posts.
+
+13
+00:00:42.740 --> 00:00:45.125
+Review the titles, dates and links.
+
+14
+00:00:45.125 --> 00:00:47.915
+The app uses templates and sends nothing.
+
+15
+00:00:48.300 --> 00:00:51.896
+Download the calendar. You choose which posts to schedule.
+
+16
+00:00:52.380 --> 00:00:58.238
+When a job closes, remove the old apply button and the active job markup from your site.
+
+17
+00:00:58.700 --> 00:01:00.974
+Check the three suggested alternatives.
+
+18
+00:01:00.974 --> 00:01:05.496
+If they fit, copy the replacement HTML for your page.

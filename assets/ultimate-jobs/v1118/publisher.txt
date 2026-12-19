@@ -1,32 +1,38 @@
 Run a job board | The Ultimate Jobs App
-Howth Technology Factory · HTF example board  /  Sample jobs and figures
+Howth Technology Factory
+HTF example board  /  Sample jobs and figures
 
-00:00  Publisher
-Open Publisher after your Apify run. This example board has six new selections to review.
+00:00  Run a job board
+A hospital has paid for two places on your board. One vacancy closes early. What happens to that booking?
 
-00:06  Booked places
-One paid job closed. Its replacement keeps the hospital’s two places filled.
+00:10  Publisher
+Open Publisher after your Apify run. Here we have six new jobs to review.
 
-00:11  Coverage
-One existing job and six selections meet the minimum of seven nursing jobs in Dublin.
+00:15  Booked places
+One of them replaces the closed job, keeping both paid places filled.
 
-00:16  Campaign health
-Review your own views, clicks and applications before the booking ends.
+00:21  Coverage
+One existing job, plus six new ones, gives us seven nursing jobs in Dublin.
 
-00:22  Take action
-Check the suggested fix for each advert. Keep the monthly figures for renewal.
+00:26  Campaign health
+Check views, clicks and applications while there’s still time to act.
 
-00:27  Prepare an issue
-Open Content calendar. This example has six dated posts and a newsletter.
+00:31  Take action
+Look at the suggested fix for each advert. Keep the monthly figures for renewal.
 
-00:32  Review the copy
-Check the titles, dates and links. The app uses fixed templates and sends nothing.
+00:37  Prepare an issue
+Now open Content calendar. Here’s a newsletter and six dated posts.
 
-00:38  Social calendar
-Download the calendar for your own channels. Review the posts before scheduling.
+00:42  Review the copy
+Review the titles, dates and links. The app uses templates and sends nothing.
 
-00:43  Closed vacancy
-Remove the old application button and active job markup on your site.
+00:48  Social calendar
+Download the calendar. You choose which posts to schedule.
 
-00:48  Give readers a next step
-Check the three suggested alternatives. Copy the replacement HTML for your page.
+00:52  Closed vacancy
+When a job closes, remove the old apply button and the active job markup from your site.
+
+00:58  Give readers a next step
+Check the three suggested alternatives. If they fit, copy the replacement HTML for your page.
+
+Original music by Howth Technology Factory. Studio-generated narration.

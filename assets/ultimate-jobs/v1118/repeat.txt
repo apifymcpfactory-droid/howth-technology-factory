@@ -1,26 +1,32 @@
-Follow a list of employers | The Ultimate Jobs App
-Howth Technology Factory · Apify source directory  /  Example plan
+Follow employers | The Ultimate Jobs App
+Howth Technology Factory
+Apify source directory  /  Example plan
 
-00:00  Choose employers
-In the source directory, select Direct employer boards to build a repeat search.
+00:00  Follow employers
+If your list is too long to check in one go, let the app work through it in groups.
 
-00:06  Choose a market
-Choose Ireland. Country labels come from earlier listings. Each new run checks for matches.
+00:07  Choose employers
+Open the source directory. Select Direct employer boards.
 
-00:11  Add the names
-Follow the matching employers. This creates a plan you can review before running.
+00:12  Choose a market
+Choose Ireland. Country labels come from earlier listings. Each run checks for matches.
 
-00:16  Size the batch
-Choose ten names per run. Larger groups take fewer runs and may hit source limits.
+00:18  Add the names
+Follow the employers that fit. You can review the plan before you start.
 
-00:21  Check the fees
-Set a result limit. Check the maximum new-job fee for a full cycle through the list.
+00:23  Size the batch
+We’ll check ten names at a time. Larger groups take fewer runs, but can hit source limits.
 
-00:27  Keep your place
-Leave rotation on. After the last batch, the next run starts again with the first names.
+00:29  Check the fees
+Set a result limit. Check the maximum job fee for one pass through the list.
 
-00:32  Review first
-Save the plan and paste it into Apify’s JSON input. Use a separate saved board name.
+00:35  Keep your place
+Leave rotation on. After the last group, the app goes back to the beginning.
 
-00:38  Set up repeats
-Switch to Search in Apify and set a monthly limit. Review one run before scheduling more.
+00:40  Review first
+Paste the plan into the JSON view in Apify. Give it a separate saved board name.
+
+00:46  Set up repeats
+Choose Search and set a monthly limit. Check the first results before you add a schedule.
+
+Original music by Howth Technology Factory. Studio-generated narration.

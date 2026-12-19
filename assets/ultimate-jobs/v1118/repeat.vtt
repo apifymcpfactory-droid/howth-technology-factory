@@ -1,25 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.040
-In the source directory, select Direct employer boards to build a repeat search.
+1
+00:00:02.660 --> 00:00:07.536
+If your list is too long to check in one go, let the app work through it in groups.
 
-00:00:06.040 --> 00:00:11.720
-Choose Ireland. Country labels come from earlier listings. Each new run checks for matches.
+2
+00:00:07.980 --> 00:00:10.056
+Open the source directory.
 
-00:00:11.720 --> 00:00:16.800
-Follow the matching employers. This creates a plan you can review before running.
+3
+00:00:10.056 --> 00:00:12.302
+Select Direct employer boards.
 
-00:00:16.800 --> 00:00:21.960
-Choose ten names per run. Larger groups take fewer runs and may hit source limits.
+4
+00:00:12.700 --> 00:00:15.999
+Choose Ireland. Country labels come from earlier listings.
 
-00:00:21.960 --> 00:00:27.600
-Set a result limit. Check the maximum new-job fee for a full cycle through the list.
+5
+00:00:15.999 --> 00:00:18.344
+Each run checks for matches.
 
-00:00:27.600 --> 00:00:32.880
-Leave rotation on. After the last batch, the next run starts again with the first names.
+6
+00:00:18.780 --> 00:00:20.505
+Follow the employers that fit.
 
-00:00:32.880 --> 00:00:38.360
-Save the plan and paste it into Apify’s JSON input. Use a separate saved board name.
+7
+00:00:20.505 --> 00:00:23.294
+You can review the plan before you start.
 
-00:00:38.360 --> 00:00:44.560
-Switch to Search in Apify and set a monthly limit. Review one run before scheduling more.
+8
+00:00:23.620 --> 00:00:25.976
+We’ll check ten names at a time.
+
+9
+00:00:25.976 --> 00:00:29.499
+Larger groups take fewer runs, but can hit source limits.
+
+10
+00:00:29.980 --> 00:00:34.792
+Set a result limit. Check the maximum job fee for one pass through the list.
+
+11
+00:00:35.300 --> 00:00:40.368
+Leave rotation on. After the last group, the app goes back to the beginning.
+
+12
+00:00:40.820 --> 00:00:43.773
+Paste the plan into the JSON view in Apify.
+
+13
+00:00:43.773 --> 00:00:46.294
+Give it a separate saved board name.
+
+14
+00:00:46.700 --> 00:00:49.088
+Choose Search and set a monthly limit.
+
+15
+00:00:49.088 --> 00:00:52.259
+Check the first results before you add a schedule.

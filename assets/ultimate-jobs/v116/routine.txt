@@ -1,26 +1,32 @@
-Repeat a job search | The Ultimate Jobs App
-Howth Technology Factory · Teaching Vacancies  /  Two Apify runs
+Repeat a search | The Ultimate Jobs App
+Howth Technology Factory
+Teaching Vacancies  /  Two Apify runs
 
-00:00  A school jobs board
-This Apify search returned 12 teacher vacancies. Start in Output.
+00:00  Repeat a search
+If a job hasn’t changed since yesterday, should you pay for it again? Let’s try the same search twice.
 
-00:04  Source checks
-See the source, limits and fee. All 12 were eligible new listings.
+00:09  A school jobs board
+The first search found twelve teaching jobs. Open the results in Output.
 
-00:09  Repeat search
-Keep the same account and saved board to recognise earlier listings.
+00:14  Source checks
+In Source checks, you’ll see the fee. All twelve jobs were new.
 
-00:14  Set a ceiling
-Here 12 eligible jobs would cost at most $0.0108. Check the lower Apify cap too.
+00:19  Repeat search
+Stay in the same Apify account, and use the same saved board.
 
-00:20  Check the plan
-Choose Plan without fetching to check settings without collecting vacancies.
+00:23  Set a ceiling
+Check the fee limit here, and the maximum cost in Apify too.
 
-00:25  Save repeat settings
-Turn Plan off. Leave New and changed only on. Download the input.
+00:28  Check the plan
+Use Plan without fetching to check the settings before you collect any jobs.
 
-00:30  Run again on Apify
-Paste the saved settings into Input → JSON. Check your budget, then start.
+00:34  Save repeat settings
+Now turn off Plan. Leave New and changed only on, and download the settings.
 
-00:35  Actual repeat run
-All 12 jobs were unchanged. Apify recorded no additional job fees.
+00:40  Run again on Apify
+Paste them into the JSON view in Apify. Check your budget, then start the run.
+
+00:45  Actual repeat run
+All twelve jobs were unchanged. This time, the job fee was zero.
+
+Original music by Howth Technology Factory. Studio-generated narration.

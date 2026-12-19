@@ -1,23 +1,29 @@
 Protect paid adverts | The Ultimate Jobs App
-Howth Technology Factory · Example advertiser  /  HTF sample figures
+Howth Technology Factory
+Example advertiser  /  HTF sample figures
 
-00:00  Check a paid advert
-Include the closing date and the paid end date in your board export.
+00:00  Protect paid adverts
+An employer has paid for another week. Their vacancy closes today. Here’s how to spot that early.
 
-00:04  Find the clash
-This example job closes a week before the paid placement ends.
+00:09  Check a paid advert
+Include two dates in your board export. When the job closes, and when the paid booking ends.
 
-00:09  Keep a checklist
-Download the flagged rows and agree the dates with the advertiser.
+00:15  Find the clash
+Here they’re a week apart. That’s the gap to check.
 
-00:13  Advertisers
-See paid placements separately from employers you could approach.
+00:19  Keep a checklist
+Save the flagged rows and agree the dates with your advertiser.
 
-00:18  Prepare a report
-The report uses only the figures you supplied. Missing results stay unknown.
+00:24  Advertisers
+In Advertisers, paid customers appear separately from other employers.
 
-00:23  Review before sharing
-Check the dates and numbers, then save the text. No message is sent.
+00:29  Prepare a report
+The report uses the figures you supplied. Missing figures stay unknown.
 
-00:28  Plan the next search
-Use your own search totals to spot roles your readers struggle to find.
+00:34  Review before sharing
+Check the dates and numbers, then save the text. The app doesn’t send it.
+
+00:39  Plan the next search
+You can also use your search totals to see which jobs your readers are struggling to find.
+
+Original music by Howth Technology Factory. Studio-generated narration.

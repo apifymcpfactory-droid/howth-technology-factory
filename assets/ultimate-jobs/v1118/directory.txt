@@ -1,29 +1,35 @@
 Find employers | The Ultimate Jobs App
-Howth Technology Factory · Apify source directory  /  Example search
+Howth Technology Factory
+Apify source directory  /  Example search
 
 00:00  Find employers
-Run Browse sources on Apify. Download the directory and open it in your browser.
+You know the employer’s name. You don’t need to know which hiring system they use.
 
-00:05  Follow an employer
-Type the first letters of a name. The directory suggests employers from earlier listings.
+00:07  Find employers
+In Apify, run Browse sources. Download the directory and open it in your browser.
 
-00:11  Check the name
-Choose Follow. Leave source codes empty to let the app find that employer.
+00:14  Follow an employer
+Type the first few letters. You’ll see employer names from earlier listings.
 
-00:16  Try a hospital board
-Clear the example. Choose Hospitals and health services for a ready-made search.
+00:19  Check the name
+Choose Follow. Leave source codes empty and the app will look for that employer.
 
-00:21  Narrow the search
-Enter nurse. Include local title equivalents to look for related titles in other languages.
+00:24  Try a hospital board
+For a wider search, clear the example and choose Hospitals and health services.
 
-00:27  Limit the cost
-Set ten results. Check the maximum new-job fee before starting the search.
+00:30  Narrow the search
+Type nurse. Turn on local titles to include related words in other languages.
 
-00:32  Check first
-Choose Search plan only to review the setup without requesting vacancies.
+00:36  Limit the cost
+Set the limit to ten jobs. Check the maximum job fee before you start.
 
-00:37  Review the settings
-Open the settings to check the sources and filters that Apify will receive.
+00:41  Check first
+Choose Search plan only. You can check the settings without collecting vacancies.
 
-00:43  Return to Apify
-Copy the input to Apify’s JSON view. Once you are happy with the plan, choose Matching jobs.
+00:47  Review the settings
+Review the sources and filters that Apify will receive.
+
+00:52  Return to Apify
+Copy the input into the JSON view in Apify. When you’re happy with the plan, choose Matching jobs.
+
+Original music by Howth Technology Factory. Studio-generated narration.
