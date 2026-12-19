@@ -1,29 +1,38 @@
-Set up My board | The Ultimate Jobs App
-Howth Technology Factory · HTF example board  /  Sample jobs and figures
+Set up your board | The Ultimate Jobs App
+Howth Technology Factory
+Example settings and actual results from a private Apify run.
 
-00:00  Preview my jobs
-Choose a role, place, job count, monthly limit and file type in Apify.
+00:00  Set up your board
+Say you run a job board for nurses in Dublin. Let’s set it up to check for jobs every morning.
 
-00:05  Open My board
-Run Keep my board updated. Open My board in Output to see your feed.
+00:09  Preview my jobs
+In The Ultimate Jobs App on Apify, choose Preview my jobs.
 
-00:11  Estimate the fee
-Try 500 new jobs. The monthly limit covers job fees. Apify costs are separate.
+00:13  Pick the right city
+Type nurse. Then enter Dublin, Ireland, so you get the right city.
 
-00:16  Check your week
-See how many jobs arrived, how many closed and what you spent.
+00:18  Choose your limits
+Let’s start small. Five jobs, with a monthly limit of three dollars for new job fees. Apify costs are separate.
 
-00:21  Check bookings
-Choose Paid places. This hospital booked two places, including one featured job.
+00:26  Choose a file type
+Pick a format your website can read. We’ll use XML.
 
-00:27  See what needs work
-One advert has no clear location. The other has a general link. Both stay out.
+00:31  Open My board
+Run the preview. When it’s ready, go to Output and open My board.
 
-00:33  Check the file
-Download the file to check it before you connect your website.
+00:36  Check the matches
+Here you can see who’s hiring, where the job is, and when applications close. Choose View job to see the original advert.
 
-00:38  Connect my board
-Give your importer the private feed address. Keep its access token secret.
+00:44  Keep my board updated
+Happy with the results? Go back to Apify. Choose Keep my board updated, and run it once with the same board name.
 
-00:44  Set a time
-Save the setup as an Apify task. Add it to a schedule and turn it on.
+00:51  Connect my board
+Copy the private feed address into your website’s importer. Put your access token in its secure settings, never in the link.
+
+01:00  Set a time
+Now choose Save as a new task. In Schedules, select that task, pick a time, and switch it on.
+
+01:06  The next check
+Here’s our second check. All five jobs are still there. Nothing new came in, so there’s no new job fee.
+
+Original music by Howth Technology Factory. Studio-generated narration.

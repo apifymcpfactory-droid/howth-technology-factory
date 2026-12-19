@@ -1,28 +1,81 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.640
-Choose a role, place, job count, monthly limit and file type in Apify.
+1
+00:00:02.660 --> 00:00:05.664
+Say you run a job board for nurses in Dublin.
 
-00:00:05.640 --> 00:00:11.040
-Run Keep my board updated. Open My board in Output to see your feed.
+2
+00:00:05.664 --> 00:00:08.838
+Let’s set it up to check for jobs every morning.
 
-00:00:11.040 --> 00:00:16.760
-Try 500 new jobs. The monthly limit covers job fees. Apify costs are separate.
+3
+00:00:09.299 --> 00:00:13.643
+In The Ultimate Jobs App on Apify, choose Preview my jobs.
 
-00:00:16.760 --> 00:00:21.680
-See how many jobs arrived, how many closed and what you spent.
+4
+00:00:14.020 --> 00:00:18.534
+Type nurse. Then enter Dublin, Ireland, so you get the right city.
 
-00:00:21.680 --> 00:00:27.360
-Choose Paid places. This hospital booked two places, including one featured job.
+5
+00:00:18.980 --> 00:00:24.737
+Let’s start small. Five jobs, with a monthly limit of three dollars for new job fees.
 
-00:00:27.360 --> 00:00:33.200
-One advert has no clear location. The other has a general link. Both stay out.
+6
+00:00:24.737 --> 00:00:26.523
+Apify costs are separate.
 
-00:00:33.200 --> 00:00:38.320
-Download the file to check it before you connect your website.
+7
+00:00:26.860 --> 00:00:29.494
+Pick a format your website can read.
 
-00:00:38.320 --> 00:00:44.000
-Give your importer the private feed address. Keep its access token secret.
+8
+00:00:29.494 --> 00:00:30.947
+We’ll use XML.
 
-00:00:44.000 --> 00:00:56.040
-Save the setup as an Apify task. Add it to a schedule and turn it on.
+9
+00:00:31.420 --> 00:00:35.763
+Run the preview. When it’s ready, go to Output and open My board.
+
+10
+00:00:36.260 --> 00:00:41.115
+Here you can see who’s hiring, where the job is, and when applications close.
+
+11
+00:00:41.115 --> 00:00:44.059
+Choose View job to see the original advert.
+
+12
+00:00:44.500 --> 00:00:47.018
+Happy with the results? Go back to Apify.
+
+13
+00:00:47.018 --> 00:00:51.510
+Choose Keep my board updated, and run it once with the same board name.
+
+14
+00:00:51.900 --> 00:00:55.174
+Copy the private feed address into your website’s importer.
+
+15
+00:00:55.174 --> 00:00:59.720
+Put your access token in its secure settings, never in the link.
+
+16
+00:01:00.220 --> 00:01:02.384
+Now choose Save as a new task.
+
+17
+00:01:02.384 --> 00:01:06.355
+In Schedules, select that task, pick a time, and switch it on.
+
+18
+00:01:06.820 --> 00:01:08.185
+Here’s our second check.
+
+19
+00:01:08.185 --> 00:01:10.119
+All five jobs are still there.
+
+20
+00:01:10.119 --> 00:01:13.446
+Nothing new came in, so there’s no new job fee.

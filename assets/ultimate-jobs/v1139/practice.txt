@@ -1,29 +1,35 @@
 Try a practice board | The Ultimate Jobs App
-Howth Technology Factory · Apify example  /  90 simulated days
+Howth Technology Factory
+A simulation with fictional jobs run on Apify.
 
-00:00  Try an example
-Run the example in Apify. Open My board to try 90 days of fictional jobs.
+00:00  Try a practice board
+What happens to your job board if a website goes down? Let’s try it, with ninety days of sample jobs.
 
-00:05  Pick a day
-Select day 1. This board starts with 12 jobs, including two paid places.
+00:09  Try a 90-day example
+In Apify, choose the ninety-day example. Run it, then open My board under Output.
 
-00:10  Day 5
-A paid job closes. A new job from the same employer fills its place.
+00:15  A full board
+Select day one. We’ve got twelve jobs, and a hospital has paid for two places.
 
-00:15  Day 6
-A source goes offline. The board keeps all 12 jobs and marks them for a check.
+00:21  A paid job closes
+On day five, a paid job closes. Another vacancy from the same employer fills the spot.
 
-00:21  Day 9
-The source is back. All 12 jobs have been checked again.
+00:28  A source goes offline
+Now look at day six. The source is offline. The board keeps all twelve jobs and marks them for a fresh check.
 
-00:26  Day 21
-The monthly job fee limit stops new searches. Closed jobs still come off.
+00:35  The source comes back
+By day nine, the source is back, and all twelve jobs have been checked again.
 
-00:31  Day 32
-A new month begins. The board can fill its empty place again.
+00:40  The monthly limit
+Here’s the interesting bit. We’ve hit the monthly limit. New searches stop, but a job with a confirmed closing date still comes off.
 
-00:36  Day 90
-See the final check. Both paid places are filled and no jobs are waiting.
+00:49  Filling a gap
+The new month begins. On day thirty-two, the board fills that empty place.
 
-00:41  Try a real search
-Choose Preview my jobs in Apify. A live preview can incur job and platform fees.
+00:54  The last check
+On day ninety, both paid places are filled, and nothing’s waiting for a check.
+
+01:00  Try your own search
+That was a simulation. When you’re ready, choose Preview my jobs to try a real search. Check the fees before you run it.
+
+Original music by Howth Technology Factory. Studio-generated narration.

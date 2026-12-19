@@ -1,28 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.640
-Run the example in Apify. Open My board to try 90 days of fictional jobs.
+1
+00:00:02.660 --> 00:00:06.219
+What happens to your job board if a website goes down?
 
-00:00:05.640 --> 00:00:10.840
-Select day 1. This board starts with 12 jobs, including two paid places.
+2
+00:00:06.219 --> 00:00:09.435
+Let’s try it, with ninety days of sample jobs.
 
-00:00:10.840 --> 00:00:15.960
-A paid job closes. A new job from the same employer fills its place.
+3
+00:00:09.900 --> 00:00:12.364
+In Apify, choose the ninety-day example.
 
-00:00:15.960 --> 00:00:21.600
-A source goes offline. The board keeps all 12 jobs and marks them for a check.
+4
+00:00:12.364 --> 00:00:15.694
+Run it, then open My board under Output.
 
-00:00:21.600 --> 00:00:26.400
-The source is back. All 12 jobs have been checked again.
+5
+00:00:16.060 --> 00:00:21.427
+Select day one. We’ve got twelve jobs, and a hospital has paid for two places.
 
-00:00:26.400 --> 00:00:31.800
-The monthly job fee limit stops new searches. Closed jobs still come off.
+6
+00:00:21.860 --> 00:00:24.569
+On day five, a paid job closes.
 
-00:00:31.800 --> 00:00:36.760
-A new month begins. The board can fill its empty place again.
+7
+00:00:24.569 --> 00:00:28.016
+Another vacancy from the same employer fills the spot.
 
-00:00:36.760 --> 00:00:41.960
-See the final check. Both paid places are filled and no jobs are waiting.
+8
+00:00:28.340 --> 00:00:31.118
+Now look at day six. The source is offline.
 
-00:00:41.960 --> 00:00:52.000
-Choose Preview my jobs in Apify. A live preview can incur job and platform fees.
+9
+00:00:31.118 --> 00:00:35.200
+The board keeps all twelve jobs and marks them for a fresh check.
+
+10
+00:00:35.660 --> 00:00:40.387
+By day nine, the source is back, and all twelve jobs have been checked again.
+
+11
+00:00:40.860 --> 00:00:42.360
+Here’s the interesting bit.
+
+12
+00:00:42.360 --> 00:00:44.173
+We’ve hit the monthly limit.
+
+13
+00:00:44.173 --> 00:00:49.064
+New searches stop, but a job with a confirmed closing date still comes off.
+
+14
+00:00:49.540 --> 00:00:54.672
+The new month begins. On day thirty-two, the board fills that empty place.
+
+15
+00:00:55.060 --> 00:01:00.128
+On day ninety, both paid places are filled, and nothing’s waiting for a check.
+
+16
+00:01:00.620 --> 00:01:02.009
+That was a simulation.
+
+17
+00:01:02.009 --> 00:01:05.800
+When you’re ready, choose Preview my jobs to try a real search.
+
+18
+00:01:05.800 --> 00:01:08.227
+Check the fees before you run it.
