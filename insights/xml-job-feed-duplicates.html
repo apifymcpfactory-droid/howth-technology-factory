@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Two imports leave three adverts. One hides a real vacancy. Try two XML files and see how matching by job ID keeps the right jobs on your board.">
+  <link rel="canonical" href="https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html">
+  <link rel="stylesheet" href="/assets/css/unity-save-migration-rehearsal.css">
+  <link rel="stylesheet" href="/assets/css/xml-job-feed-duplicates.css">
+  <title>How to import an XML job feed without duplicate listings | HTF</title>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Howth Technology Factory">
+  <meta property="og:title" content="How to import an XML job feed without duplicate listings">
+  <meta property="og:description" content="Two imports leave three adverts. One hides a real vacancy. Try two XML files and see how matching by job ID keeps the right jobs on your board.">
+  <meta property="og:url" content="https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html">
+  <meta property="og:image" content="https://howthtechnologyfactory.pro/assets/og/insight-xml-job-feed-duplicates.png">
+  <meta property="og:image:alt" content="Fictional school job feed. Friday and Monday have different titles for A41. A42 and A43 both say Music Teacher. Matching by job ID keeps all three vacancies.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/og/insight-xml-job-feed-duplicates.png">
+  <meta name="twitter:image:alt" content="Fictional school job feed. Friday and Monday have different titles for A41. A42 and A43 both say Music Teacher. Matching by job ID keeps all three vacancies.">
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to import an XML job feed without duplicate listings",
+  "description": "Two imports leave three adverts. One hides a real vacancy. Try two XML files and see how matching by job ID keeps the right jobs on your board.",
+  "image": "https://howthtechnologyfactory.pro/assets/og/insight-xml-job-feed-duplicates.png",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html",
+  "author": {
+    "@type": "Organization",
+    "name": "Howth Technology Factory",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Howth Technology Factory",
+    "url": "https://howthtechnologyfactory.pro/"
+  },
+  "isPartOf": {
+    "@id": "https://howthtechnologyfactory.pro/insights/#collection"
+  }
+}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6Z8NX31VS');
+  </script>
+  <script defer src="/assets/js/main.js" data-analytics-only></script>
+  <script defer src="/assets/js/xml-job-feed-duplicates.js"></script>
+</head>
+<body>
+<a class="skip-to-content" href="#main">Skip to content</a>
+<div class="top"><header><a href="https://howthtechnologyfactory.pro/"><img class="brand-mark" src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt=""><strong>Howth Technology Factory</strong></a><nav aria-label="Main"><a href="https://howthtechnologyfactory.pro/insights/">Insights</a><a href="/products/">Products</a></nav></header></div>
+<main id="main">
+  <div class="hero"><div class="wrap">
+    <p class="kicker">Insights / Job boards</p>
+    <h1>How to import an XML job feed without duplicate listings</h1>
+    <p class="intro">Your feed has three jobs. Your board has three adverts. One job is still missing. Change one setting and see why.</p>
+    <div class="actions"><a href="#compare">Try the two imports</a><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/preview-nursing-jobs-in-dublin" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-intro" data-marketplace-example="apify">Preview up to 5 jobs on Apify</a></div>
+  </div></div>
+  <div class="wrap layout">
+    <article class="prose flow">
+<p>On Friday a school sends you two vacancies. On Monday it sends you three. Your job board shows three adverts, so you tick off the morning import. Then a teacher rings. She saw a full-time music post last week and now she can only find the part-time one. Has she missed the deadline?</p>
+<p>The full-time job is still open. Your importer has put the part-time details over the top of it. You also have two copies of a classroom job because the school changed its title over the weekend. One extra advert and one lost vacancy cancel each other out. The count looks perfect.</p>
+
+<section class="test" id="compare" aria-labelledby="test-heading" data-match="title">
+  <p class="eyebrow">Fictional school vacancies</p>
+  <h2 id="test-heading">Which job disappeared?</h2>
+  <p>Friday’s assistant post has a new title on Monday. The school also adds a second music job. Try both ways of matching the adverts.</p>
+  <fieldset hidden>
+    <legend>Match each job by</legend>
+    <div class="choices">
+      <label><input name="match" type="radio" value="title" checked>Job title</label>
+      <label><input name="match" type="radio" value="jobId">Job ID</label>
+      <label><input type="checkbox" name="reverse">Reverse Monday’s rows</label>
+    </div>
+  </fieldset>
+  <div aria-live="polite" aria-atomic="true">
+    <div class="answer"><strong data-change>A41 appears twice. A42 is missing.</strong><p data-note>The old assistant title stayed up. The full-time teaching post was overwritten.</p></div>
+    <p data-total>3 adverts · 2 different job IDs</p>
+    <ol class="jobs" data-rows>
+      <li class="old"><b>A41</b><strong>Classroom Assistant</strong><span>Full-time</span><em>Old title</em></li>
+      <li><b>A41</b><strong>Learning Support Assistant</strong><span>Full-time</span><em>Current</em></li>
+      <li><b>A43</b><strong>Music Teacher</strong><span>Part-time</span><em>Current</em></li>
+    </ol>
+  </div>
+  <noscript><p>Matching by job ID instead leaves A41 under its new title and keeps both A42 and A43. You can compare the files below.</p></noscript>
+  <p class="hint">This exercise adds a new row when there is no match and replaces a matching row. It keeps older rows. Your importer may use different rules.</p>
+  <details><summary>Read the two XML files</summary>
+    <h3>Friday · 2 jobs</h3><pre data-file>&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!-- Fictional records for a private matching exercise only. --&gt;
+&lt;placements kind=&quot;example&quot; expireMissing=&quot;false&quot;&gt;
+  &lt;job&gt;
+    &lt;jobId&gt;A41&lt;/jobId&gt;
+    &lt;title&gt;Classroom Assistant&lt;/title&gt;
+    &lt;employment&gt;Full-time&lt;/employment&gt;
+  &lt;/job&gt;
+  &lt;job&gt;
+    &lt;jobId&gt;A42&lt;/jobId&gt;
+    &lt;title&gt;Music Teacher&lt;/title&gt;
+    &lt;employment&gt;Full-time&lt;/employment&gt;
+  &lt;/job&gt;
+&lt;/placements&gt;
+</pre>
+    <h3>Monday · 3 jobs</h3><pre data-file>&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!-- Fictional records for a private matching exercise only. --&gt;
+&lt;placements kind=&quot;example&quot; expireMissing=&quot;false&quot;&gt;
+  &lt;job&gt;
+    &lt;jobId&gt;A41&lt;/jobId&gt;
+    &lt;title&gt;Learning Support Assistant&lt;/title&gt;
+    &lt;employment&gt;Full-time&lt;/employment&gt;
+  &lt;/job&gt;
+  &lt;job&gt;
+    &lt;jobId&gt;A42&lt;/jobId&gt;
+    &lt;title&gt;Music Teacher&lt;/title&gt;
+    &lt;employment&gt;Full-time&lt;/employment&gt;
+  &lt;/job&gt;
+  &lt;job&gt;
+    &lt;jobId&gt;A43&lt;/jobId&gt;
+    &lt;title&gt;Music Teacher&lt;/title&gt;
+    &lt;employment&gt;Part-time&lt;/employment&gt;
+  &lt;/job&gt;
+&lt;/placements&gt;
+</pre>
+  </details>
+</section>
+
+<h2 id="second-file">What changed over the weekend?</h2>
+<p>Imagine you run the local schools board. The school gives each vacancy a number and keeps it until the post is filled. A41 goes up on Friday as <strong>Classroom Assistant</strong>. The head asks for a small correction. The name on the contract is <strong>Learning Support Assistant</strong>. On Monday, the school sends the corrected title under A41. Nobody has approved a second appointment.</p>
+<p>Meanwhile, the music department has two posts to fill. A42 is a full-time Music Teacher. A43 is a part-time Music Teacher. Both have the same title, school and location. The school wants separate applications. A teacher looking for two days a week needs to land on A43.</p>
+<figure><a href="/assets/og/insight-xml-job-feed-duplicates.png"><img loading="lazy" src="/assets/og/insight-xml-job-feed-duplicates.png" width="1200" height="630" alt="Fictional school job feed. Friday and Monday have different titles for A41. A42 and A43 both say Music Teacher. Matching by job ID keeps all three vacancies."></a><figcaption>Read across each job number to follow the same vacancy. <a href="/assets/og/insight-xml-job-feed-duplicates.png">Open the full-size diagram</a>.</figcaption></figure>
+<p>Now picture your importer asking a simple question about each line of Monday’s file. “Have I seen this before?” The field you choose decides what counts as a match. If it looks at titles, Learning Support Assistant is new. When it reaches the second Music Teacher, it finds that title on the board already and writes the part-time hours over it.</p>
+<p>Choose the job ID instead. A41 gets its new title. A42 keeps its full-time hours. A43 gets its own page. You can answer the teacher’s question and give her the right link.</p>
+
+<h2 id="choose-the-id">Where to find the job ID in XML</h2>
+<p>Open a small copy of the feed in a text editor. Find the first block for a single job. Your file may use different names for these fields. Here is the part of Monday’s first record that matters for this test.</p>
+<pre aria-label="Illustrative job record">&lt;job&gt;
+  &lt;jobId&gt;A41&lt;/jobId&gt;
+  &lt;title&gt;Learning Support Assistant&lt;/title&gt;
+  &lt;employment&gt;Full-time&lt;/employment&gt;
+&lt;/job&gt;</pre>
+<p>Find Friday’s version of the same role. The value inside <code>jobId</code> should still be A41. Then compare the two music posts in Monday’s file. They need different numbers. Those two checks tell you more about the field than its name ever will.</p>
+<p>Look at the part of your import screen that decides whether to add a job or update an existing one. <a href="https://help.jboard.io/en/article/how-to-set-up-xml-importer-bybid/">JBoard calls this the external identifier</a>. <a href="https://support.jobboard.io/docs/setting-up-3rd-party-xml-job-imports">JobBoard.io lists a Reference ID</a> among its XML fields. Check your own importer’s instructions. A reference can appear on the advert without doing any of the matching. The two examples show where to look. They don’t establish that a particular feed plugs straight into either service.</p>
+<p>If each school numbers its own vacancies, two schools could both send A41. Keep a separate list of numbers for each supplier or combine the school’s permanent code with its vacancy number. Save the original number too. You’ll want it when the school calls. Keep leading zeroes if the employer uses them.</p>
+
+<h2 id="try-it">Try the same file twice</h2>
+<p>Use a private test board or a draft import with email alerts turned off. Start empty. Leave automatic removal off for this exercise so you can see exactly what each update does. The two short XML files below are fictional. They contain just enough to try the matching rule. They have no live application links or closing dates.</p>
+<div class="files"><a href="/insights/job-feed-friday.xml" download>Download Friday XML</a><a href="/insights/job-feed-monday.xml" download>Download Monday XML</a></div>
+<ol>
+<li><strong>Load Friday.</strong> Look for two adverts. Write down the page address or internal record number your board assigns to A41 and A42.</li>
+<li><strong>Load Monday.</strong> Find the new title on the original A41 page. Search for Music Teacher. Open both results and check the number and hours on each one.</li>
+<li><strong>Load Monday again.</strong> Expect the same three records with the same page addresses. If your importer reports how many it created, you want zero on this last pass. Some tools count a record as updated even when the words stayed the same.</li>
+</ol>
+<p>If your software needs a company, a location or an application link before it will accept a row, use these changes in a copy of your own test data. Keep it private. Running a test on a public board can put made-up vacancies in a real reader’s inbox.</p>
+<p>One more useful check takes a minute. Read Monday’s rows in reverse order. A rule that keeps whichever music post comes last now loses the other one. If the order of the file decides which teacher gets an application link, leave the schedule off.</p>
+
+<h2 id="second-source">When two feeds carry the same job</h2>
+<p>The school may also send A42 to a regional jobs service. That service might call it 8817. Keeping each supplier’s numbers separate protects two different jobs that happen to share a number. It also leaves you with two records to check when the same job arrives by two routes.</p>
+<p>Start with the employer’s own advert. Follow both application links and compare the vacancy reference on the final page. If both lead to the school’s A42, keep one public advert and record both sources against it. If both links open a general careers page, you still need evidence. Ask the school or hold the second advert for review. A matching title and town would have merged the two music posts in this example.</p>
+<p>Decide who owns each field before the next import. The school can correct the hours. Your team decides whether a paid listing stays at the top. Keep the booking and your own edits on the board’s existing record so a fresh copy from a second feed can’t quietly replace them.</p>
+
+<h2 id="on-apify">Check a real feed on Apify</h2>
+<p>We built <a href="/products/jobs-api-all-sources.html#board-examples" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-product">The Ultimate Jobs App</a> for people who run job boards. To see the files, open <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/preview-nursing-jobs-in-dublin" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-first-run" data-marketplace-example="apify">the Dublin preview on Apify</a>. The example uses a small search for nursing jobs in Dublin. Review the settings before you start. It checks up to five jobs for at most $0.0045 in job fees. Starting it uses your Apify credits. It won’t publish to your website.</p>
+<p>Open <strong>My board</strong> in the results. Compare a job with its original advert. In the XML feed, look for <code>jobId</code>. That identifies a job. The <strong>Saved board ID</strong> in your settings tells the app which board to remember. Every job on the board shares that setting. If you matched on that value, every job would overwrite the previous one.</p>
+<p>In our Dublin test on 19 December 2026 the first run returned five jobs. The next check kept those five in the feed and charged $0 in new job fees. Vacancies change. Your second check might find additional jobs. Check the IDs in your own importer too. A clean file can still produce duplicate pages if you map the wrong field.</p>
+<p>Before you switch on a daily import, pick one job that changed and one pair that look alike. Save the three page addresses. Tomorrow, check that the corrected advert is still where you left it and that both jobs in the pair are still there. That’s a better morning check than counting to three.</p>
+<p class="more"><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-close" data-shopfront="apify">View The Ultimate Jobs App on Apify</a></p>
+
+    </article>
+    <aside class="aside" aria-labelledby="guide-sections">
+      <h2 id="guide-sections">On this page</h2>
+      <ul>
+        <li><a href="#compare">Which job disappeared?</a></li>
+        <li><a href="#second-file">What changed over the weekend?</a></li>
+        <li><a href="#choose-the-id">Where to find the job ID in XML</a></li>
+        <li><a href="#try-it">Try the same file twice</a></li>
+        <li><a href="#second-source">When two feeds carry the same job</a></li>
+        <li><a href="#on-apify">Check a real feed on Apify</a></li>
+      </ul>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><a href="/insights/">More Insights</a> · <a href="/">Howth Technology Factory</a></div></footer>
+</body>
+</html>

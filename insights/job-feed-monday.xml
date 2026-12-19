@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fictional records for a private matching exercise only. -->
+<placements kind="example" expireMissing="false">
+  <job>
+    <jobId>A41</jobId>
+    <title>Learning Support Assistant</title>
+    <employment>Full-time</employment>
+  </job>
+  <job>
+    <jobId>A42</jobId>
+    <title>Music Teacher</title>
+    <employment>Full-time</employment>
+  </job>
+  <job>
+    <jobId>A43</jobId>
+    <title>Music Teacher</title>
+    <employment>Part-time</employment>
+  </job>
+</placements>

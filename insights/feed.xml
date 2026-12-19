@@ -6,6 +6,13 @@
     <description>Practical workflows and examples for software buyers and operators.</description>
     <atom:link href="https://howthtechnologyfactory.pro/insights/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How to import an XML job feed without duplicate listings</title>
+      <link>https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-20261219-jobs-feed-01&amp;utm_content=rss-job-feed-id-01&amp;htf_campaign=HTF-20261219-JOBS-FEED-01&amp;htf_product=jobs-api-all-sources&amp;htf_post=rss-job-feed-id-01#compare</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html</guid>
+      <pubDate>Sat, 19 Dec 2026 13:46:16 GMT</pubDate>
+      <description>Two imports leave three adverts. One hides a real vacancy. Try two XML files and see how matching by job ID keeps the right jobs on your board.</description>
+    </item>
+    <item>
       <title>How a €2.40 bid and a €1.50 cost per click end up in the same report</title>
       <link>https://howthtechnologyfactory.pro/insights/keyword-planner-export-bids.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-20261218-kw-01&amp;utm_content=rss-keyword-cost-01&amp;htf_campaign=HTF-20261218-KW-01&amp;htf_product=keyword-planner-export-review&amp;htf_post=rss-keyword-cost-01#which-cost</link>
       <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/keyword-planner-export-bids.html</guid>
