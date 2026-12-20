@@ -34,5 +34,3 @@ When a job closes, remove the old apply button and the active job markup from yo
 
 00:58  Give readers a next step
 Check the three suggested alternatives. If they fit, copy the replacement HTML for your page.
-
-Original music by Howth Technology Factory. Studio-generated narration.

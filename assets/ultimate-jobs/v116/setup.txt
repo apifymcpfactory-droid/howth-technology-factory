@@ -25,5 +25,3 @@ Save those choices for the next export. The file stays in your browser.
 
 00:42  Use on Apify
 In Apify, paste the settings into Custom column matches. Add your board export, and you’re ready to check it.
-
-Original music by Howth Technology Factory. Studio-generated narration.

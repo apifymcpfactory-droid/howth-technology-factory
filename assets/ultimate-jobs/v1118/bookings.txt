@@ -31,5 +31,3 @@ Choose Create input. Keep any existing filters, imports and board details you ne
 
 00:50  Save the settings
 Paste the settings into the JSON view in Apify. Save the task so you can use it again.
-
-Original music by Howth Technology Factory. Studio-generated narration.

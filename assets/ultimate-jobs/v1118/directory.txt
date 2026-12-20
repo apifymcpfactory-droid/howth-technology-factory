@@ -31,5 +31,3 @@ Review the sources and filters that Apify will receive.
 
 00:52  Return to Apify
 Copy the input into the JSON view in Apify. When you’re happy with the plan, choose Matching jobs.
-
-Original music by Howth Technology Factory. Studio-generated narration.

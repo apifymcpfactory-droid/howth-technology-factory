@@ -73,5 +73,3 @@ Eight hours. At thirty dollars an hour, that’s two hundred and forty dollars o
 Start with one role in one place. Open The Ultimate Jobs App on Apify, and choose Preview my jobs. Which task would you take off your list first?
 
 Example only. Checking 100 sources at one minute each, less 20 minutes for exceptions, saves 80 minutes per weekday, or 400 minutes in a five-day week. Editing the newsletter in 20 minutes instead of 60 and preparing 10 employer reports in two minutes each instead of six would add 80 minutes. That would be 8 hours, worth $240 at $30 per hour before setup and ongoing costs. Staff hours released are not guaranteed cash savings.
-
-Original music by Howth Technology Factory. Studio-generated narration.

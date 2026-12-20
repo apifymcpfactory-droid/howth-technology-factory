@@ -28,5 +28,3 @@ Paste them into the JSON view in Apify. Check your budget, then start the run.
 
 00:45  Actual repeat run
 All twelve jobs were unchanged. This time, the job fee was zero.
-
-Original music by Howth Technology Factory. Studio-generated narration.

@@ -28,5 +28,3 @@ Paste the plan into the JSON view in Apify. Give it a separate saved board name.
 
 00:46  Set up repeats
 Choose Search and set a monthly limit. Check the first results before you add a schedule.
-
-Original music by Howth Technology Factory. Studio-generated narration.
