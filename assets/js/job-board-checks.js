@@ -1,0 +1,56 @@
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const number = n => n.toLocaleString('en-IE');
+  const unit = (n, singular, plural) => number(n) + ' ' + (n === 1 ? singular : plural);
+  function check(id) {
+    const field = byId(id);
+    const valid = field.value !== '' && field.validity.valid && Number.isInteger(field.valueAsNumber);
+    if (!valid) field.setAttribute('aria-invalid', 'true');
+    else field.removeAttribute('aria-invalid');
+    return valid ? field.valueAsNumber : null;
+  }
+  function show(id, headline, action) {
+    byId(id + 'Value').textContent = headline;
+    byId(id + 'Action').textContent = action;
+  }
+  function booking() {
+    const days = check('paidDays'), open = check('closedOn');
+    const invalid = days === null || open === null;
+    const left = days - open;
+    byId('paidBar').style.width = (invalid ? 0 : Math.max(0, left) * 100 / days) + '%';
+    if (invalid) return show('paid', 'Check the days', 'Use whole days. Enter 1 to 365 paid days and 0 to 365 days open.');
+    if (left > 0) return show('paid', unit(left, 'day', 'days') + ' left', 'Ring the hospital. Check the booking terms and ask if they’d like to use the remaining time for the physio job.');
+    if (left === 0) return show('paid', 'No unused days', 'The job was open for the full booking. Ask how the hire went when you next speak.');
+    show('paid', unit(-left, 'day', 'days') + ' over', 'The job ran beyond the paid booking. Check the dates and any agreed extension before you invoice.');
+  }
+  function demand() {
+    const searches = check('searches'), jobs = check('listings');
+    if (searches === null || jobs === null) return show('demand', 'Check the figures', 'Use whole numbers. Enter 0 to 9,999,999 searches and 0 to 5,000 jobs.');
+    if (!searches) return show('demand', 'No searches recorded', 'Check the dates and search terms before you decide whether to approach employers.');
+    const headline = unit(searches, 'search', 'searches') + '. ' + (jobs ? unit(jobs, 'job', 'jobs') : 'No jobs') + '.';
+    show('demand', headline, jobs ? 'Look through the matching jobs. Check the dates and location before you send an alert. A search doesn’t tell you if anyone applied.' : 'Check the search also finds “chef”. If the board is still empty, try Cork hotels and restaurants before the next alert goes out.');
+  }
+  function replay() {
+    if (document.querySelector('input[name="how"]:checked').value === 'match') {
+      show('repeat', '5,000 jobs', 'All 500 IDs already exist. The feed stays at 5,000. This is what happened in our test.');
+    } else {
+      show('repeat', '500 duplicate rows', 'Adding every row would give you 5,500 rows for 5,000 jobs. This is an example of a faulty import, outside the app.');
+    }
+  }
+  for (const [id, update] of Object.entries({paid:booking, demand, repeat:replay})) {
+    const section = byId(id);
+    section.addEventListener('input', update);
+    section.querySelector('button[data-reset]')?.addEventListener('click', () => {
+      section.querySelectorAll('input[type="number"]').forEach(input => {input.value = input.defaultValue;});
+      update();
+    });
+    update();
+  }
+  const jump = () => document.querySelectorAll('nav a').forEach(a => {
+    if (a.hash === location.hash) a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  });
+  window.addEventListener('hashchange', jump);
+  jump();
+})();

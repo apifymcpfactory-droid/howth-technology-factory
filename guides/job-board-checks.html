@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ultimate Jobs App | Three checks for job board owners</title>
+<meta name="description" content="Try a paid ad that closes early, 55 searches with no jobs and a repeat import of 500 jobs. Use these examples before you connect a live job feed.">
+<link rel="canonical" href="https://howthtechnologyfactory.pro/guides/job-board-checks.html">
+<meta property="og:url" content="https://howthtechnologyfactory.pro/guides/job-board-checks.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Howth Technology Factory">
+<meta property="og:title" content="The Ultimate Jobs App | Three checks for job board owners">
+<meta property="og:description" content="Try a paid ad that closes early, 55 searches with no jobs and a repeat import of 500 jobs. Use these examples before you connect a live job feed.">
+<meta property="og:image" content="https://howthtechnologyfactory.pro/assets/ultimate-jobs/v116/jobs-04-paid.png">
+<meta property="og:image:alt" content="A sample paid job with more time left on the booking">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/job-board-checks.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://howthtechnologyfactory.pro/guides/job-board-checks.html","name":"The Ultimate Jobs App | Three checks for job board owners","description":"Try a paid ad that closes early, 55 searches with no jobs and a repeat import of 500 jobs. Use these examples before you connect a live job feed.","inLanguage":"en-IE","publisher":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"about":{"@type":"SoftwareApplication","name":"The Ultimate Jobs App","url":"https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html","applicationCategory":"BusinessApplication","operatingSystem":"Apify"},"hasPart":[{"@type":"WebPageElement","name":"Paid job advert dates","url":"https://howthtechnologyfactory.pro/guides/job-board-checks.html#paid"},{"@type":"WebPageElement","name":"Searches without matching jobs","url":"https://howthtechnologyfactory.pro/guides/job-board-checks.html#demand"},{"@type":"WebPageElement","name":"Duplicate jobs after a repeated import","url":"https://howthtechnologyfactory.pro/guides/job-board-checks.html#repeat"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6Z8NX31VS');
+  </script>
+<script defer src="/assets/js/main.js" data-analytics-only></script>
+<script defer src="/assets/js/job-board-checks.js"></script>
+</head>
+<body>
+<a class="skip" href="#paid">Skip to the examples</a>
+<header><div class="wrap bar">
+<a class="brand" href="/products/jobs-api-all-sources.html"><img src="/assets/insights/htf-agentic-mark.png" width="38" height="38" alt="Howth Technology Factory"><span>The Ultimate Jobs App</span></a>
+<a class="open" href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-product-id="jobs-api-all-sources" data-shopfront="apify">Open on Apify <span aria-hidden="true">↗</span></a></div></header>
+<main>
+<div class="intro"><div class="wrap">
+<p class="flag">For job board owners</p>
+<h1>What would you catch before the phone rings?</h1>
+<p>Three quick checks for the person who runs the board. Change a number and see what you’d do next. No sign-in or live job search.</p>
+<nav aria-label="Choose a check"><a href="#paid">01 &nbsp; Paid adverts</a><a href="#demand">02 &nbsp; Missing jobs</a><a href="#repeat">03 &nbsp; Repeat imports</a></nav>
+</div></div>
+<div class="wrap examples">
+<section id="paid" aria-labelledby="hospital">
+<div class="lead">
+<p class="num">01 &nbsp; / &nbsp; Paid adverts</p>
+<h2 id="hospital">They paid for 30 days. The job went in two.</h2>
+<p>A hospital fills its nursing post on day two. It still needs a physio. How much time is left on the booking?</p>
+<p class="proof">The Ultimate Jobs App checks the closing date against the paid end date you supply. It flags the gap and leaves the advert alone.</p>
+<a class="detail" href="/assets/ultimate-jobs/v116/jobs-04-paid.png">See a real warning on a sample board <span aria-hidden="true">↗</span></a>
+</div>
+<div class="calc"><h3>Check the booking</h3>
+<label for="paidDays">Days paid for</label><input id="paidDays" type="number" inputmode="numeric" min="1" max="365" step="1" value="30">
+<label for="closedOn">Days the job was open</label><input id="closedOn" type="number" inputmode="numeric" min="0" max="365" step="1" value="2">
+<div class="result" aria-live="polite" aria-atomic="true"><strong id="paidValue">28 days left</strong><div class="track" aria-hidden="true"><span id="paidBar"></span></div>
+<p id="paidAction">Ring the hospital. Check the booking terms and ask if they’d like to use the remaining days for the physio job.</p></div>
+<button type="button" data-reset="paid">Reset example</button></div>
+</section>
+<section id="demand" aria-labelledby="roles">
+<div class="lead">
+<p class="num">02 &nbsp; / &nbsp; Searches without jobs</p>
+<h2 id="roles">55 searches for a cook. Not a sausage.</h2>
+<p>Yesterday your readers searched for cook jobs in Cork. Before ringing another employer, see if there’s anything for those readers to apply for.</p>
+<p class="proof">Supply anonymous search totals by role and place. The app compares them with vacancies. A search count can include the same person twice.</p>
+<a class="detail" href="/assets/ultimate-jobs/v116/jobs-07-demand.png">See a sample demand report <span aria-hidden="true">↗</span></a>
+</div>
+<div class="calc"><h3>Spot a gap on the board</h3>
+<label for="searches">Searches for cook jobs</label><input id="searches" type="number" inputmode="numeric" value="55" min="0" max="9999999" step="1">
+<label for="listings">Matching jobs on the board</label><input id="listings" type="number" inputmode="numeric" value="0" min="0" max="5000" step="1">
+<div class="result" aria-live="polite" aria-atomic="true"><strong id="demandValue">55 searches. No jobs.</strong>
+<p id="demandAction">Check the search also finds “chef”. If the board is still empty, try Cork hotels and restaurants before the next alert goes out.</p></div>
+<button type="button" data-reset="demand">Reset example</button></div>
+</section>
+<section id="repeat" aria-labelledby="import">
+<div class="lead">
+<p class="num">03 &nbsp; / &nbsp; Duplicate jobs</p>
+<h2 id="import">Someone sent the first 500 jobs again.</h2>
+<p>We put ten batches of 500 sample jobs onto one saved board on Apify. Then we ran the first batch again. The feed still held 5,000 distinct jobs.</p>
+<p class="proof">Use an unchanged file in this example. In a live feed, a change to the reference, employer or web address can affect the match. Check the actual IDs as well as the count.</p>
+<a class="detail" href="/products/jobs-api-all-sources.html#board-scale">See all eleven test runs <span aria-hidden="true">↗</span></a>
+</div>
+<div class="calc"><h3>Replay the import</h3>
+<fieldset><legend>What should the importer do?</legend>
+<label class="choice"><input type="radio" name="how" value="match" checked>Match existing job IDs</label>
+<label class="choice"><input type="radio" name="how" value="append">Add every row as a new advert</label>
+</fieldset>
+<div class="result" aria-live="polite" aria-atomic="true"><strong id="repeatValue">5,000 jobs</strong>
+<p id="repeatAction">All 500 IDs already exist. The feed stays at 5,000. This is what happened in our test.</p></div>
+<a class="detail" href="/insights/xml-job-feed-duplicates.html#compare">Try it with two small XML files <span aria-hidden="true">↗</span></a></div>
+</section>
+<aside><p class="flag">Try the full app</p><h2>Run a practice board first.</h2>
+<p>Use 90 days of fictional jobs on Apify to see the reports. The practice data is free and stays the same on every run. Live searches need a paid Apify plan.</p>
+<div class="start"><a class="open" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/input" data-product-id="jobs-api-all-sources" data-shopfront="apify">Open the app on Apify <span aria-hidden="true">↗</span></a><a href="/guides/ultimate-jobs-app.html#cost">Work out the job fees</a></div></aside>
+<p class="small">These are worked examples. Changing numbers here won’t contact an employer, run the app or change a listing. The hospital and Cork stories are fictional.</p>
+</div>
+</main><footer><div class="wrap bar"><span>Howth Technology Factory</span><a href="/products/jobs-api-all-sources.html">The Ultimate Jobs App</a><a href="/guides/ultimate-jobs-app.html">Owner’s guide</a><a href="/privacy.html">Privacy</a></div></footer>
+</body></html>
