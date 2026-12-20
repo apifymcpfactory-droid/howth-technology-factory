@@ -1,0 +1,1013 @@
+WEBVTT
+
+1
+00:00:01.170 --> 00:00:03.755
+If you run a job board, here’s a little test.
+
+2
+00:00:03.755 --> 00:00:06.361
+How many tabs did you have to open this morning?
+
+3
+00:00:07.160 --> 00:00:09.258
+Let’s run a nursing board in Dublin.
+
+4
+00:00:09.258 --> 00:00:11.437
+By Friday we’ll have jobs to publish,
+
+5
+00:00:11.437 --> 00:00:14.783
+an answer for a hospital, and a newsletter ready to edit.
+
+6
+00:00:15.480 --> 00:00:19.738
+Watch for two things. A hospital has plenty of clicks, but no applications.
+
+7
+00:00:19.738 --> 00:00:21.791
+And two of our drafts disappear.
+
+8
+00:00:21.791 --> 00:00:23.935
+Both problems are easy to miss.
+
+9
+00:00:24.541 --> 00:00:26.927
+Choose the free practice board to explore.
+
+10
+00:00:26.927 --> 00:00:31.331
+For live jobs, use a paid Apify plan and select Preview my jobs.
+
+11
+00:00:32.060 --> 00:00:34.006
+Type nurse. Enter Dublin, Ireland.
+
+12
+00:00:34.006 --> 00:00:38.728
+Aim for five jobs. Allow three US dollars a month for new job fees.
+
+13
+00:00:38.728 --> 00:00:40.898
+Pick the file your website reads.
+
+14
+00:00:40.898 --> 00:00:42.200
+We chose XML.
+
+15
+00:00:42.960 --> 00:00:46.609
+Leave out the country, and the app can stop to ask which Dublin.
+
+16
+00:00:46.609 --> 00:00:49.495
+Much easier than cleaning the wrong jobs off your board.
+
+17
+00:00:49.860 --> 00:00:52.662
+Start the preview. In Output, open My board.
+
+18
+00:00:52.662 --> 00:00:54.141
+We found five jobs.
+
+19
+00:00:54.141 --> 00:00:58.357
+Pick one and check the location, pay where available, and original link.
+
+20
+00:00:58.660 --> 00:01:02.484
+The job fee for all five came to less than half a US cent.
+
+21
+00:01:02.484 --> 00:01:04.500
+A preview returns up to ten jobs.
+
+22
+00:01:04.500 --> 00:01:06.347
+It has no separate start fee.
+
+23
+00:01:07.480 --> 00:01:09.683
+Can I follow a particular hospital?
+
+24
+00:01:09.683 --> 00:01:12.073
+What about schools, or government jobs?
+
+25
+00:01:13.080 --> 00:01:15.905
+Yes. Choose Build a search, then open My board in Output.
+
+26
+00:01:15.905 --> 00:01:18.889
+Pick a source group, the type of work, and the place.
+
+27
+00:01:22.961 --> 00:01:25.257
+For a list of employers, choose Worldwide.
+
+28
+00:01:25.257 --> 00:01:28.493
+Paste the names under Employers to follow, one per line.
+
+29
+00:01:30.520 --> 00:01:33.558
+Apify matches the names when you run a live search.
+
+30
+00:01:33.558 --> 00:01:35.752
+You’ll see the source on each job.
+
+31
+00:01:35.752 --> 00:01:38.036
+A familiar name doesn’t guarantee an opening.
+
+32
+00:01:40.980 --> 00:01:44.201
+For example, try British health service vacancies,
+
+33
+00:01:44.201 --> 00:01:47.307
+American federal roles, or Danish defence jobs.
+
+34
+00:01:47.307 --> 00:01:51.653
+For service roles, read the original entry requirements before publishing.
+
+35
+00:01:51.900 --> 00:01:54.756
+Choose exact source codes for a worldwide search.
+
+36
+00:01:54.756 --> 00:01:58.359
+For a smaller mix, select several feeds by their IDs.
+
+37
+00:01:58.359 --> 00:02:02.701
+In Belgium, you can narrow the public feed to one original supplier.
+
+38
+00:02:03.060 --> 00:02:06.073
+Here’s a list of five hundred and two employers.
+
+39
+00:02:06.073 --> 00:02:09.794
+At ten names per run, allow fifty-one runs for a cycle.
+
+40
+00:02:09.794 --> 00:02:12.283
+Check the estimated maximum before you commit.
+
+41
+00:02:12.620 --> 00:02:15.327
+Board updates work through long lists in batches.
+
+42
+00:02:15.327 --> 00:02:18.342
+They can revisit active sources and explore new ones.
+
+43
+00:02:18.342 --> 00:02:22.461
+The default is eighty sources, with room for a hundred per update.
+
+44
+00:02:23.260 --> 00:02:24.864
+Check the jobs you received.
+
+45
+00:02:24.864 --> 00:02:27.933
+If a name is missing, check the filters and spelling.
+
+46
+00:02:27.933 --> 00:02:30.456
+A quiet day doesn’t mean the job closed.
+
+47
+00:02:31.780 --> 00:02:33.886
+Have a LinkedIn or Indeed search?
+
+48
+00:02:33.886 --> 00:02:36.922
+Paste its public search link to reuse supported filters.
+
+49
+00:02:36.922 --> 00:02:39.648
+This does not fetch jobs from either site.
+
+50
+00:02:39.648 --> 00:02:42.773
+You can also import results you’re allowed to use.
+
+51
+00:02:43.920 --> 00:02:47.314
+Imagine searching only for the English word nurse in Spain.
+
+52
+00:02:47.314 --> 00:02:49.137
+Turn on local job titles.
+
+53
+00:02:49.137 --> 00:02:52.217
+The list includes the Spanish equivalent and many more.
+
+54
+00:02:52.217 --> 00:02:54.444
+Check those terms before you run.
+
+55
+00:02:54.980 --> 00:02:57.154
+A language filter narrows the listings.
+
+56
+00:02:57.154 --> 00:03:00.704
+To keep the search tight, match an exact title phrase.
+
+57
+00:03:00.704 --> 00:03:02.974
+Add words every job must include,
+
+58
+00:03:02.974 --> 00:03:06.613
+leave out unwanted phrases, and skip employers you already cover.
+
+59
+00:03:06.940 --> 00:03:09.491
+Choose remote, hybrid or on site.
+
+60
+00:03:09.491 --> 00:03:13.479
+For remote work, add the country people can work from.
+
+61
+00:03:13.479 --> 00:03:17.359
+Filter by contract or explicit wording about sponsorship and experience.
+
+62
+00:03:17.359 --> 00:03:19.533
+Confirm eligibility with the employer.
+
+63
+00:03:19.900 --> 00:03:22.946
+Find adverts with pay, or the ones missing it.
+
+64
+00:03:22.946 --> 00:03:25.901
+Set one currency and pay period before a minimum.
+
+65
+00:03:25.901 --> 00:03:29.549
+An hourly rate and an annual salary belong in different searches.
+
+66
+00:03:29.940 --> 00:03:31.933
+Set the age of the adverts.
+
+67
+00:03:31.933 --> 00:03:34.777
+Order by match, date, deadline, pay or employer.
+
+68
+00:03:34.777 --> 00:03:37.063
+A quick scan checks a smaller sample.
+
+69
+00:03:37.063 --> 00:03:39.440
+A deeper search can read more pages.
+
+70
+00:03:39.780 --> 00:03:43.329
+Choose job links only if readers need a direct route.
+
+71
+00:03:43.329 --> 00:03:47.207
+For US federal jobs you can require a public hiring path.
+
+72
+00:03:47.207 --> 00:03:52.160
+Ask for extra checks on up to twelve supported pages or active job IDs.
+
+73
+00:03:53.080 --> 00:03:56.761
+Open My board to see why some jobs stayed out of the feed.
+
+74
+00:03:56.761 --> 00:03:58.575
+Review totals are grouped by reason.
+
+75
+00:03:58.575 --> 00:04:01.279
+There’s no job fee for ads we hold back.
+
+76
+00:04:03.520 --> 00:04:05.849
+Our clients send us vacancies in a spreadsheet.
+
+77
+00:04:05.849 --> 00:04:07.473
+Can we use those too?
+
+78
+00:04:08.255 --> 00:04:11.886
+Yes. Choose General feeds and paste the file under Your vacancies.
+
+79
+00:04:11.886 --> 00:04:16.838
+Each new job you buy covers three new rows from your files or publishing rules.
+
+80
+00:04:17.980 --> 00:04:20.174
+Open Board and choose Match columns.
+
+81
+00:04:20.174 --> 00:04:22.465
+In this example, Business means employer.
+
+82
+00:04:22.465 --> 00:04:24.337
+Check the suggestions before saving.
+
+83
+00:04:24.337 --> 00:04:27.267
+Keep the same mapping for your next file.
+
+84
+00:04:27.620 --> 00:04:32.250
+You can bring in up to five Apify job datasets you have permission to reuse.
+
+85
+00:04:32.250 --> 00:04:36.971
+Together they can contain fifteen hundred rows and up to one and a half megabytes.
+
+86
+00:04:37.539 --> 00:04:41.118
+Include your existing board as a file or a finished dataset.
+
+87
+00:04:41.118 --> 00:04:43.483
+Keep drafts and paid adverts in it.
+
+88
+00:04:43.483 --> 00:04:47.850
+If too few jobs qualify, your feed stays unchanged and there’s no charge.
+
+89
+00:04:49.120 --> 00:04:52.206
+See the conflict? The paid date and the source disagree.
+
+90
+00:04:52.206 --> 00:04:54.721
+Flag paid or protected rows in your file.
+
+91
+00:04:54.721 --> 00:04:56.664
+They stay out of proposed edits.
+
+92
+00:04:56.664 --> 00:04:58.983
+Look at the advert before you act.
+
+93
+00:04:59.340 --> 00:05:01.240
+Open Changes for the differences.
+
+94
+00:05:01.240 --> 00:05:05.434
+The proposed edits file also includes the changes that would reverse them.
+
+95
+00:05:05.434 --> 00:05:07.752
+Your site stays under your control.
+
+96
+00:05:08.880 --> 00:05:13.635
+It’s Monday morning. A hospital has paid for two places until the end of December,
+
+97
+00:05:13.635 --> 00:05:15.053
+including one featured spot.
+
+98
+00:05:15.053 --> 00:05:17.356
+One of the vacancies has just closed.
+
+99
+00:05:17.356 --> 00:05:18.273
+What now?
+
+100
+00:05:18.660 --> 00:05:22.158
+Enter the employer, dates, number of places and any featured ones.
+
+101
+00:05:22.158 --> 00:05:24.640
+Set an application goal if you agreed one.
+
+102
+00:05:24.640 --> 00:05:27.776
+Give the campaign the same name in your board export.
+
+103
+00:05:28.140 --> 00:05:30.521
+There. One job’s already on the board.
+
+104
+00:05:30.521 --> 00:05:34.122
+The app has picked a suitable replacement from the same hospital.
+
+105
+00:05:34.122 --> 00:05:35.677
+Review it before publishing.
+
+106
+00:05:35.940 --> 00:05:38.871
+Now ask for at least seven nursing jobs in Dublin.
+
+107
+00:05:38.871 --> 00:05:40.445
+There’s one on the board.
+
+108
+00:05:40.445 --> 00:05:42.562
+Here are six to fill the gap.
+
+109
+00:05:42.562 --> 00:05:45.312
+A custom minimum takes over from your overall target.
+
+110
+00:05:45.660 --> 00:05:47.374
+Cap free listings per company.
+
+111
+00:05:47.374 --> 00:05:52.634
+Keep Only fill open slots and gaps switched on to limit delivery to what you can use.
+
+112
+00:05:52.634 --> 00:05:54.733
+See shortages in the coverage file.
+
+113
+00:05:55.100 --> 00:05:56.645
+Start with placement suggestions.
+
+114
+00:05:56.645 --> 00:05:59.897
+When you trust the rules, choose a private feed.
+
+115
+00:05:59.897 --> 00:06:01.764
+It carries the selected placements.
+
+116
+00:06:01.764 --> 00:06:04.365
+Your website still decides what goes live.
+
+117
+00:06:04.660 --> 00:06:09.210
+In a real test, Walmart and Mayo Clinic jobs came through daily files.
+
+118
+00:06:09.210 --> 00:06:11.727
+Accenture came straight from its hiring page.
+
+119
+00:06:11.727 --> 00:06:14.011
+All six sample placements were covered.
+
+120
+00:06:15.160 --> 00:06:17.090
+Hang on. I had fourteen drafts.
+
+121
+00:06:17.090 --> 00:06:18.736
+My website only shows twelve.
+
+122
+00:06:18.736 --> 00:06:20.756
+What happened to the other two?
+
+123
+00:06:21.060 --> 00:06:22.984
+Start with the draft file.
+
+124
+00:06:22.984 --> 00:06:27.994
+Use your own headings or choose a layout for WordPress with WP Job Manager,
+
+125
+00:06:27.994 --> 00:06:32.331
+Job Boardly or JBoard. The XML preview is for checking your mapping.
+
+126
+00:06:32.860 --> 00:06:36.457
+Export the rows that actually landed, including unpublished ones.
+
+127
+00:06:36.457 --> 00:06:39.341
+In the original review, choose Check import.
+
+128
+00:06:39.341 --> 00:06:43.277
+The comparison runs in your browser without another Apify run.
+
+129
+00:06:44.080 --> 00:06:45.982
+Here are the missing two.
+
+130
+00:06:45.982 --> 00:06:47.555
+Investigate uncertain matches first.
+
+131
+00:06:47.555 --> 00:06:51.620
+Download only the missing rows, import those drafts, then check again.
+
+132
+00:06:51.620 --> 00:06:53.850
+A match tells you it arrived.
+
+133
+00:06:53.850 --> 00:06:55.841
+Check your site for publication.
+
+134
+00:06:57.000 --> 00:07:01.377
+Back to the hospital. Two hundred and ninety-five views and thirteen clicks.
+
+135
+00:07:01.377 --> 00:07:03.360
+Sounds promising. How many applications?
+
+136
+00:07:03.360 --> 00:07:05.433
+None. The target was fifteen.
+
+137
+00:07:06.100 --> 00:07:10.302
+Add your own views, clicks, applications and the date you measured them.
+
+138
+00:07:10.302 --> 00:07:14.097
+Include your board name, a stable row reference and the campaign.
+
+139
+00:07:14.097 --> 00:07:16.005
+Check the suggested actions together.
+
+140
+00:07:16.340 --> 00:07:17.846
+Copy the employer’s report.
+
+141
+00:07:17.846 --> 00:07:21.548
+Use monthly snapshots and the renewal file to prepare your call.
+
+142
+00:07:21.548 --> 00:07:23.994
+These figures come from the board owner.
+
+143
+00:07:23.994 --> 00:07:25.904
+The app doesn’t track applicants.
+
+144
+00:07:26.140 --> 00:07:27.057
+Where next?
+
+145
+00:07:27.057 --> 00:07:31.677
+Here, readers searched a hundred and twenty times for staff nurses in Dublin.
+
+146
+00:07:31.677 --> 00:07:32.923
+Supply anonymous totals.
+
+147
+00:07:32.923 --> 00:07:35.896
+Groups with fewer than five searches are ignored.
+
+148
+00:07:36.260 --> 00:07:38.590
+Look at employers with relevant vacancies.
+
+149
+00:07:38.590 --> 00:07:41.606
+Exclude current advertisers and anyone you shouldn’t contact.
+
+150
+00:07:41.606 --> 00:07:44.964
+The private prospect list gives you a starting point.
+
+151
+00:07:44.964 --> 00:07:46.699
+No messages go out.
+
+152
+00:07:47.840 --> 00:07:49.686
+It’s Friday. The newsletter is due.
+
+153
+00:07:49.686 --> 00:07:52.076
+Where do you start? Open the Publisher tab.
+
+154
+00:07:52.076 --> 00:07:54.012
+The first draft is already there.
+
+155
+00:07:54.300 --> 00:07:56.722
+It uses templates, with facts from the jobs.
+
+156
+00:07:56.722 --> 00:08:01.709
+Pick a daily issue, a weekly plan with up to seven posts, or turn the calendar off.
+
+157
+00:08:02.060 --> 00:08:04.969
+Here we have six posts, an employer spotlight,
+
+158
+00:08:04.969 --> 00:08:07.073
+local roundups and published pay highlights.
+
+159
+00:08:07.073 --> 00:08:09.270
+Check the figures, links and credits.
+
+160
+00:08:09.270 --> 00:08:11.773
+You decide what to send or schedule.
+
+161
+00:08:12.060 --> 00:08:14.366
+Use audience rules for targeted alerts.
+
+162
+00:08:14.366 --> 00:08:15.994
+Never enter subscriber details.
+
+163
+00:08:15.994 --> 00:08:19.657
+Choose a language for the headings and calls to action.
+
+164
+00:08:19.657 --> 00:08:22.392
+The original job wording stays as supplied.
+
+165
+00:08:22.940 --> 00:08:25.476
+What about readers who click an old link?
+
+166
+00:08:25.476 --> 00:08:27.723
+Copy a closed job page with alternatives.
+
+167
+00:08:27.723 --> 00:08:32.077
+Remove the old apply button and active job markup when you update your site.
+
+168
+00:08:33.200 --> 00:08:35.233
+Take a closer look in Jobs.
+
+169
+00:08:35.233 --> 00:08:37.953
+Filter the results, read a listing and open
+
+170
+00:08:37.953 --> 00:08:40.673
+the employer’s original advert to confirm the terms.
+
+171
+00:08:41.060 --> 00:08:43.844
+Save interesting jobs and compare up to three.
+
+172
+00:08:43.844 --> 00:08:46.723
+Check the pay, work pattern and location together.
+
+173
+00:08:46.723 --> 00:08:51.179
+It’s a quick way to see whether similar titles hide very different jobs.
+
+174
+00:08:51.540 --> 00:08:53.112
+Add the skills that matter.
+
+175
+00:08:53.112 --> 00:08:56.310
+The app shows words it found and things to ask about.
+
+176
+00:08:56.310 --> 00:08:59.056
+A missing word in a short description is inconclusive.
+
+177
+00:08:59.420 --> 00:09:03.150
+Keep notes, track applications and export deadlines to your calendar.
+
+178
+00:09:03.150 --> 00:09:05.099
+Download your progress before closing.
+
+179
+00:09:05.099 --> 00:09:07.811
+The app never applies for a job.
+
+180
+00:09:08.060 --> 00:09:10.312
+Open Insights for a wider view.
+
+181
+00:09:10.312 --> 00:09:13.424
+Share an appropriate job brief, export the spreadsheet,
+
+182
+00:09:13.424 --> 00:09:16.007
+or download your interactive review for later.
+
+183
+00:09:16.007 --> 00:09:19.011
+Keep private board details out of public files.
+
+184
+00:09:20.160 --> 00:09:23.494
+I don’t want to come in every morning and do this all over again.
+
+185
+00:09:23.494 --> 00:09:25.116
+Can it run while I’m away?
+
+186
+00:09:25.460 --> 00:09:30.892
+Yes. Choose Keep my board updated and start it once, using the same saved board ID.
+
+187
+00:09:30.892 --> 00:09:33.369
+That’s how the app remembers these jobs.
+
+188
+00:09:33.369 --> 00:09:35.301
+Give separate boards different IDs.
+
+189
+00:09:35.580 --> 00:09:37.843
+If the search changes, check both versions.
+
+190
+00:09:37.843 --> 00:09:41.307
+Go back, use another board, or enter the change code to
+
+191
+00:09:41.307 --> 00:09:44.973
+keep the current jobs and fill future gaps from the new search.
+
+192
+00:09:45.340 --> 00:09:48.603
+Limit the number of results and job fees per run.
+
+193
+00:09:48.603 --> 00:09:50.959
+Set a monthly job fee limit too.
+
+194
+00:09:50.959 --> 00:09:53.920
+A thousand eligible new jobs cost ninety US cents.
+
+195
+00:09:53.920 --> 00:09:55.672
+That includes running this Actor.
+
+196
+00:09:55.672 --> 00:09:58.723
+Your Apify plan and any other tools are separate.
+
+197
+00:09:59.480 --> 00:10:01.739
+At the limit, new searches pause.
+
+198
+00:10:01.739 --> 00:10:03.680
+Here, two jobs stay saved.
+
+199
+00:10:03.680 --> 00:10:05.207
+Confirmed deadlines still apply.
+
+200
+00:10:05.207 --> 00:10:07.052
+The limit covers job fees.
+
+201
+00:10:07.052 --> 00:10:10.260
+Apify’s own spending limit can stop a run earlier.
+
+202
+00:10:10.780 --> 00:10:13.644
+In My board, copy the private feed address.
+
+203
+00:10:13.644 --> 00:10:16.413
+Your importer needs an Apify account with access.
+
+204
+00:10:16.413 --> 00:10:18.962
+Store its token securely, outside the link.
+
+205
+00:10:18.962 --> 00:10:22.136
+A public link reader needs a private connection first.
+
+206
+00:10:22.460 --> 00:10:26.351
+XML for your website, CSV for a spreadsheet, JSON for software.
+
+207
+00:10:26.351 --> 00:10:31.085
+You can use all three from the same search without a second job fee.
+
+208
+00:10:31.460 --> 00:10:33.251
+Choose Save as a new task.
+
+209
+00:10:33.251 --> 00:10:36.782
+In Apify Schedules, select it, set a time and switch it on.
+
+210
+00:10:36.782 --> 00:10:39.100
+The timing in the app is a suggestion.
+
+211
+00:10:39.100 --> 00:10:40.981
+The Apify schedule starts the runs.
+
+212
+00:10:41.800 --> 00:10:44.299
+Here’s our repeat test. Same five jobs.
+
+213
+00:10:44.299 --> 00:10:45.837
+Zero additional job fees.
+
+214
+00:10:45.837 --> 00:10:49.715
+Open the seven-day report to see what happened across your checks,
+
+215
+00:10:49.715 --> 00:10:51.343
+and what needs attention.
+
+216
+00:10:52.480 --> 00:10:55.632
+Before you leave it running, try the ninety-day example.
+
+217
+00:10:55.632 --> 00:10:59.626
+It uses fictional jobs. On day five a paid job closes early.
+
+218
+00:10:59.626 --> 00:11:02.151
+Select the day to see the replacement.
+
+219
+00:11:02.880 --> 00:11:06.244
+Day six. The source goes down, so all twelve are waiting.
+
+220
+00:11:06.244 --> 00:11:09.609
+On day twenty-one there’s no budget, and one job has ended.
+
+221
+00:11:09.609 --> 00:11:12.145
+Next month there’s room to fill the gap.
+
+222
+00:11:12.811 --> 00:11:15.079
+If a run stops, check its receipt.
+
+223
+00:11:15.079 --> 00:11:19.587
+If you were charged and the files are missing, choose Resurrect on that same run.
+
+224
+00:11:19.587 --> 00:11:22.141
+This checks your payment before restoring the jobs.
+
+225
+00:11:23.020 --> 00:11:26.592
+We also built a five thousand job test board in batches.
+
+226
+00:11:26.592 --> 00:11:30.164
+One update handles up to five hundred new or changed jobs.
+
+227
+00:11:30.164 --> 00:11:33.523
+Watch how many are waiting before you promise fresh coverage.
+
+228
+00:11:34.680 --> 00:11:36.798
+Saved history is the easy option.
+
+229
+00:11:36.798 --> 00:11:39.632
+For a portable search, download the signed checkpoint.
+
+230
+00:11:39.632 --> 00:11:41.750
+Supply it with the next run.
+
+231
+00:11:41.750 --> 00:11:45.204
+Choose changes only if you want to skip unchanged rows.
+
+232
+00:11:45.540 --> 00:11:48.499
+Send the same settings through the Apify API.
+
+233
+00:11:48.499 --> 00:11:52.130
+Read the returned job dataset or the full JSON file.
+
+234
+00:11:52.130 --> 00:11:56.960
+Use the news feed for changes, or the review XML to inspect listings.
+
+235
+00:11:57.260 --> 00:11:59.979
+For automatic imports, read the status file.
+
+236
+00:11:59.979 --> 00:12:03.269
+Verify that the chosen feed matches its file fingerprint.
+
+237
+00:12:03.269 --> 00:12:05.652
+If those differ, wait and retry.
+
+238
+00:12:05.652 --> 00:12:08.360
+Match jobs by their stable job ID.
+
+239
+00:12:08.900 --> 00:12:13.542
+Keep waiting jobs. Use confirmed deadlines and the stop showing list for endings.
+
+240
+00:12:13.542 --> 00:12:16.502
+Never delete just because a row is missing.
+
+241
+00:12:16.502 --> 00:12:19.552
+Your integration can also send the new alerts.
+
+242
+00:12:19.900 --> 00:12:23.235
+After an interruption, check the last good feed and the receipt.
+
+243
+00:12:23.235 --> 00:12:26.487
+Allow up to four minutes for a saved board to unlock.
+
+244
+00:12:26.487 --> 00:12:29.912
+If the fee is uncertain, stop retries and ask for help.
+
+245
+00:12:30.300 --> 00:12:35.090
+Tell Howth Technology Factory the run ID, source and what you expected.
+
+246
+00:12:35.090 --> 00:12:39.971
+Keep access tokens, board files and personal information out of public issues.
+
+247
+00:12:41.120 --> 00:12:43.664
+So, the hospital has a replacement to review.
+
+248
+00:12:43.664 --> 00:12:45.844
+You know which two drafts to retry.
+
+249
+00:12:45.844 --> 00:12:48.025
+And Friday’s newsletter is ready to edit.
+
+250
+00:12:48.025 --> 00:12:50.855
+That’s a good moment to close a few tabs.
+
+251
+00:12:51.680 --> 00:12:53.691
+Start with the search you repeat most.
+
+252
+00:12:53.691 --> 00:12:55.444
+Pick one role and one place.
+
+253
+00:12:55.444 --> 00:12:58.833
+Preview the first five jobs before you put it on a schedule.

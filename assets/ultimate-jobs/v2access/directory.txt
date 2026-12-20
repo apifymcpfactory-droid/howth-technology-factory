@@ -1,0 +1,31 @@
+Build your search | The Ultimate Jobs App
+Howth Technology Factory
+Search settings from the app. The 90-day practice board is fictional.
+
+Chapters
+00:00  Build your search
+
+Build your search
+00:00  A hospital job. Where to begin?
+Your readers want hospital jobs in Dublin. Which feed would you start with? Let’s build that search.
+
+00:07  Which jobs belong here?
+Yes. Choose Build a search, then open My board in Output. Pick a source group, the type of work, and the place.
+
+00:13  Worldwide Healthcare
+For a mix of employers, pick Worldwide and the healthcare field. To focus on one feed, choose from the starter list.
+
+00:21  Dublin, Ireland
+Use the city and the country together. For job titles, try nurse or midwife. Separate them with a vertical bar.
+
+00:28  Review the settings first
+Choose Copy settings. In Apify, open the JSON view and paste your settings. Pause here to check the board name and budget.
+
+00:37  10 jobs $0.009 maximum
+A live preview on a paid Apify plan returns up to ten jobs for less than a cent in job fees.
+
+00:44  Read the source
+Apify matches the names when you run a live search. You’ll see the source on each job. A familiar name doesn’t guarantee an opening.
+
+00:52  90 days of practice
+Want to practise first? Choose the free ninety-day example. Try a day when a source goes down, then see how the board recovers.

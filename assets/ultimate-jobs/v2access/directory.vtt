@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.970 --> 00:00:03.209
+Your readers want hospital jobs in Dublin.
+
+2
+00:00:03.209 --> 00:00:05.162
+Which feed would you start with?
+
+3
+00:00:05.162 --> 00:00:06.630
+Let’s build that search.
+
+4
+00:00:07.469 --> 00:00:10.294
+Yes. Choose Build a search, then open My board in Output.
+
+5
+00:00:10.294 --> 00:00:13.279
+Pick a source group, the type of work, and the place.
+
+6
+00:00:14.109 --> 00:00:17.515
+For a mix of employers, pick Worldwide and the healthcare field.
+
+7
+00:00:17.515 --> 00:00:20.729
+To focus on one feed, choose from the starter list.
+
+8
+00:00:21.549 --> 00:00:23.866
+Use the city and the country together.
+
+9
+00:00:23.866 --> 00:00:26.273
+For job titles, try nurse or midwife.
+
+10
+00:00:26.273 --> 00:00:28.383
+Separate them with a vertical bar.
+
+11
+00:00:29.229 --> 00:00:33.698
+Choose Copy settings. In Apify, open the JSON view and paste your settings.
+
+12
+00:00:33.698 --> 00:00:36.895
+Pause here to check the board name and budget.
+
+13
+00:00:37.709 --> 00:00:40.636
+A live preview on a paid Apify plan returns up
+
+14
+00:00:40.636 --> 00:00:43.924
+to ten jobs for less than a cent in job fees.
+
+15
+00:00:44.749 --> 00:00:47.787
+Apify matches the names when you run a live search.
+
+16
+00:00:47.787 --> 00:00:49.981
+You’ll see the source on each job.
+
+17
+00:00:49.981 --> 00:00:52.265
+A familiar name doesn’t guarantee an opening.
+
+18
+00:00:53.109 --> 00:00:55.923
+Want to practise first? Choose the free ninety-day example.
+
+19
+00:00:55.923 --> 00:01:00.348
+Try a day when a source goes down, then see how the board recovers.

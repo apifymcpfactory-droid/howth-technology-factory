@@ -1,0 +1,28 @@
+Follow employers | The Ultimate Jobs App
+Howth Technology Factory
+Fictional employer names and a worked example of repeat checks.
+
+Chapters
+00:00  Follow employers
+
+Follow employers
+00:00  5,000 names. One saved task.
+Five thousand employers, and no time to visit each website. Here’s how to work through the list in batches.
+
+00:07  One name per line
+For a list of employers, choose Worldwide. Paste the names under Employers to follow, one per line.
+
+00:12  More than 50 names?
+For more than fifty names, leave exact sources blank. Choose Keep my board updated and enter a monthly spending limit.
+
+00:20  502 names 51 checks
+Here’s a list of five hundred and two employers. At ten names per run, allow fifty-one runs for a cycle. Check the estimated maximum before you commit.
+
+00:29  Keep your place
+Board updates work through long lists in batches. They can revisit active sources and explore new ones. The default is eighty sources, with room for a hundred per update.
+
+00:39  Who had jobs in this batch?
+Open Source checks after a live run. Employer results shows which names returned jobs. Names to check helps you follow up the rest.
+
+00:47  Set a schedule in Apify
+Save the task and choose your schedule in Apify. Live jobs need a paid plan. You can try the fictional practice board for free.

@@ -1,0 +1,28 @@
+Include your own jobs | The Ultimate Jobs App
+Howth Technology Factory
+The job fees use a worked example. The comparison shows a sample job board.
+
+Chapters
+00:00  Include your own jobs
+
+Include your own jobs
+00:00  They sent you a spreadsheet.
+A client just sent you a spreadsheet. How can you add their jobs without duplicating listings you already have?
+
+00:07  Keep the original link
+Start with a file you have permission to use. Include the job title, employer, location and original job link.
+
+00:14  Include your file
+On a paid Apify plan, choose Find jobs once and General feeds. Paste your file under Your vacancies.
+
+00:21  100 paid jobs 300 new rows
+For example, a hundred paid jobs cost nine US cents. Those jobs cover three hundred new rows across your files and publishing rules.
+
+00:30  Keep paid ads in place
+Include your existing board as a file or a finished dataset. Keep drafts and paid adverts in it. If too few jobs qualify, your feed stays unchanged and there’s no charge.
+
+00:40  Why was it held back?
+Open My board to see why some jobs stayed out of the feed. Review totals are grouped by reason. There’s no job fee for ads we hold back.
+
+00:49  Same rows? Same board ID.
+Review the drafts before you import them. Keep the same board ID to work with those covered rows again without another fee.

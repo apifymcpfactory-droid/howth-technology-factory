@@ -1,0 +1,268 @@
+The job board owner’s complete guide | The Ultimate Jobs App
+Howth Technology Factory
+Private Apify runs, fictional example questions, sample board records and a 90-day simulation. Each example is identified on screen. Capabilities and availability vary by source.
+
+Chapters
+00:00  A morning on a nursing board
+01:06  Find employers around the world
+02:43  Get the right jobs
+04:03  Bring your own listings
+05:08  Protect paid adverts and fill gaps
+06:14  Solve the mystery of the missing two
+06:56  A renewal call worth making
+07:47  Publish a week of useful content
+08:32  Inspect a job and keep a shortlist
+09:19  Set up repeat checks and limits
+10:51  Test a bad day before it happens
+11:34  Connect an app or agent
+12:40  Your first check
+
+A morning on a nursing board
+00:00  How many tabs?
+If you run a job board, here’s a little test. How many tabs did you have to open this morning?
+
+00:06  The Ultimate Jobs App
+Let’s run a nursing board in Dublin. By Friday we’ll have jobs to publish, an answer for a hospital, and a newsletter ready to edit.
+
+00:14  The bits worth watching
+Watch for two things. A hospital has plenty of clicks, but no applications. And two of our drafts disappear. Both problems are easy to miss.
+
+00:24  Choose an option
+Choose the free practice board to explore. For live jobs, use a paid Apify plan and select Preview my jobs.
+
+00:32  Five answers
+Type nurse. Enter Dublin, Ireland. Aim for five jobs. Allow three US dollars a month for new job fees. Pick the file your website reads. We chose XML.
+
+00:42  Which Dublin did you mean?
+Leave out the country, and the app can stop to ask which Dublin. Much easier than cleaning the wrong jobs off your board.
+
+00:49  Go to Output and open My board
+Start the preview. In Output, open My board. We found five jobs. Pick one and check the location, pay where available, and original link.
+
+00:58  What did that cost?
+The job fee for all five came to less than half a US cent. A preview returns up to ten jobs. It has no separate start fee.
+
+Find employers around the world
+01:06  Who can we follow?
+Can I follow a particular hospital? What about schools, or government jobs?
+
+01:12  Which jobs belong here?
+Yes. Choose Build a search, then open My board in Output. Pick a source group, the type of work, and the place.
+
+01:22  One name per line
+For a list of employers, choose Worldwide. Paste the names under Employers to follow, one per line.
+
+01:29  Read the source
+Apify matches the names when you run a live search. You’ll see the source on each job. A familiar name doesn’t guarantee an opening.
+
+01:40  Three searches to try
+For example, try British health service vacancies, American federal roles, or Danish defence jobs. For service roles, read the original entry requirements before publishing.
+
+01:51  Choose where to look
+Choose exact source codes for a worldwide search. For a smaller mix, select several feeds by their IDs. In Belgium, you can narrow the public feed to one original supplier.
+
+02:03  502 names 51 checks
+Here’s a list of five hundred and two employers. At ten names per run, allow fifty-one runs for a cycle. Check the estimated maximum before you commit.
+
+02:12  Keep your place
+Board updates work through long lists in batches. They can revisit active sources and explore new ones. The default is eighty sources, with room for a hundred per update.
+
+02:22  Check the delivery
+Check the jobs you received. If a name is missing, check the filters and spelling. A quiet day doesn’t mean the job closed.
+
+02:31  Reuse search filters
+Have a LinkedIn or Indeed search? Paste its public search link to reuse supported filters. This does not fetch jobs from either site. You can also import results you’re allowed to use.
+
+Get the right jobs
+02:43  Try a local job title
+Imagine searching only for the English word nurse in Spain. Turn on local job titles. The list includes the Spanish equivalent and many more. Check those terms before you run.
+
+02:54  Choose what counts
+A language filter narrows the listings. To keep the search tight, match an exact title phrase. Add words every job must include, leave out unwanted phrases, and skip employers you already cover.
+
+03:06  Remote from where?
+Choose remote, hybrid or on site. For remote work, add the country people can work from. Filter by contract or explicit wording about sponsorship and experience. Confirm eligibility with the employer.
+
+03:19  A salary you can compare
+Find adverts with pay, or the ones missing it. Set one currency and pay period before a minimum. An hourly rate and an annual salary belong in different searches.
+
+03:29  Which jobs come first?
+Set the age of the adverts. Order by match, date, deadline, pay or employer. A quick scan checks a smaller sample. A deeper search can read more pages.
+
+03:39  Follow the application route
+Choose job links only if readers need a direct route. For US federal jobs you can require a public hiring path. Ask for extra checks on up to twelve supported pages or active job IDs.
+
+03:52  Why was it held back?
+Open My board to see why some jobs stayed out of the feed. Review totals are grouped by reason. There’s no job fee for ads we hold back.
+
+Bring your own listings
+04:03  What about my own jobs?
+Our clients send us vacancies in a spreadsheet. Can we use those too?
+
+04:07  One paid job Three new rows
+Yes. Choose General feeds and paste the file under Your vacancies. Each new job you buy covers three new rows from your files or publishing rules.
+
+04:17  Make your headings work
+Open Board and choose Match columns. In this example, Business means employer. Check the suggestions before saving. Keep the same mapping for your next file.
+
+04:27  Already using other Actors?
+You can bring in up to five Apify job datasets you have permission to reuse. Together they can contain fifteen hundred rows and up to one and a half megabytes.
+
+04:37  Keep paid ads in place
+Include your existing board as a file or a finished dataset. Keep drafts and paid adverts in it. If too few jobs qualify, your feed stays unchanged and there’s no charge.
+
+04:48  Protect the work you’ve sold
+See the conflict? The paid date and the source disagree. Flag paid or protected rows in your file. They stay out of proposed edits. Look at the advert before you act.
+
+04:59  Keep a way back
+Open Changes for the differences. The proposed edits file also includes the changes that would reverse them. Your site stays under your control.
+
+Protect paid adverts and fill gaps
+05:08  The hospital calls
+It’s Monday morning. A hospital has paid for two places until the end of December, including one featured spot. One of the vacancies has just closed. What now?
+
+05:18  Tell the app what you sold
+Enter the employer, dates, number of places and any featured ones. Set an application goal if you agreed one. Give the campaign the same name in your board export.
+
+05:28  Find the replacement
+There. One job’s already on the board. The app has picked a suitable replacement from the same hospital. Review it before publishing.
+
+05:35  Keep seven nursing jobs in Dublin
+Now ask for at least seven nursing jobs in Dublin. There’s one on the board. Here are six to fill the gap. A custom minimum takes over from your overall target.
+
+05:45  Leave room for smaller employers
+Cap free listings per company. Keep Only fill open slots and gaps switched on to limit delivery to what you can use. See shortages in the coverage file.
+
+05:55  Review the choices or keep a feed
+Start with placement suggestions. When you trust the rules, choose a private feed. It carries the selected placements. Your website still decides what goes live.
+
+06:04  A real vacancy check
+In a real test, Walmart and Mayo Clinic jobs came through daily files. Accenture came straight from its hiring page. All six sample placements were covered.
+
+Solve the mystery of the missing two
+06:14  Where did the other two go?
+Hang on. I had fourteen drafts. My website only shows twelve. What happened to the other two?
+
+06:21  Pick the right draft layout
+Start with the draft file. Use your own headings or choose a layout for WordPress with WP Job Manager, Job Boardly or JBoard. The XML preview is for checking your mapping.
+
+06:32  Get a list of what arrived
+Export the rows that actually landed, including unpublished ones. In the original review, choose Check import. The comparison runs in your browser without another Apify run.
+
+06:43  Retry just these two
+Here are the missing two. Investigate uncertain matches first. Download only the missing rows, import those drafts, then check again. A match tells you it arrived. Check your site for publication.
+
+A renewal call worth making
+06:56  Would you renew this advert?
+Back to the hospital. Two hundred and ninety-five views and thirteen clicks. Sounds promising. How many applications? None. The target was fifteen.
+
+07:06  Plan the conversation
+Add your own views, clicks, applications and the date you measured them. Include your board name, a stable row reference and the campaign. Check the suggested actions together.
+
+07:16  Take the evidence with you
+Copy the employer’s report. Use monthly snapshots and the renewal file to prepare your call. These figures come from the board owner. The app doesn’t track applicants.
+
+07:26  Listen to your readers
+Where next? Here, readers searched a hundred and twenty times for staff nurses in Dublin. Supply anonymous totals. Groups with fewer than five searches are ignored.
+
+07:36  Find employers to approach
+Look at employers with relevant vacancies. Exclude current advertisers and anyone you shouldn’t contact. The private prospect list gives you a starting point. No messages go out.
+
+Publish a week of useful content
+07:47  Friday’s blank page
+It’s Friday. The newsletter is due. Where do you start? Open the Publisher tab. The first draft is already there.
+
+07:54  How did it write that?
+It uses templates, with facts from the jobs. Pick a daily issue, a weekly plan with up to seven posts, or turn the calendar off.
+
+08:02  An employer worth noticing
+Here we have six posts, an employer spotlight, local roundups and published pay highlights. Check the figures, links and credits. You decide what to send or schedule.
+
+08:12  Write for different audiences
+Use audience rules for targeted alerts. Never enter subscriber details. Choose a language for the headings and calls to action. The original job wording stays as supplied.
+
+08:22  The old link still has a job
+What about readers who click an old link? Copy a closed job page with alternatives. Remove the old apply button and active job markup when you update your site.
+
+Inspect a job and keep a shortlist
+08:32  Look through a reader’s eyes
+Take a closer look in Jobs. Filter the results, read a listing and open the employer’s original advert to confirm the terms.
+
+08:41  Which job would you choose?
+Save interesting jobs and compare up to three. Check the pay, work pattern and location together. It’s a quick way to see whether similar titles hide very different jobs.
+
+08:51  Know what to ask
+Add the skills that matter. The app shows words it found and things to ask about. A missing word in a short description is inconclusive.
+
+08:59  Keep your place
+Keep notes, track applications and export deadlines to your calendar. Download your progress before closing. The app never applies for a job.
+
+09:08  Hand the work over
+Open Insights for a wider view. Share an appropriate job brief, export the spreadsheet, or download your interactive review for later. Keep private board details out of public files.
+
+Set up repeat checks and limits
+09:19  Can it run while I’m away?
+I don’t want to come in every morning and do this all over again. Can it run while I’m away?
+
+09:25  Keep your saved board ID
+Yes. Choose Keep my board updated and start it once, using the same saved board ID. That’s how the app remembers these jobs. Give separate boards different IDs.
+
+09:35  What if the search changes?
+If the search changes, check both versions. Go back, use another board, or enter the change code to keep the current jobs and fill future gaps from the new search.
+
+09:45  Three limits to know
+Limit the number of results and job fees per run. Set a monthly job fee limit too. A thousand eligible new jobs cost ninety US cents. That includes running this Actor. Your Apify plan and any other tools are separate.
+
+09:58  At the monthly limit
+At the limit, new searches pause. Here, two jobs stay saved. Confirmed deadlines still apply. The limit covers job fees. Apify’s own spending limit can stop a run earlier.
+
+10:10  Connect your website
+In My board, copy the private feed address. Your importer needs an Apify account with access. Store its token securely, outside the link. A public link reader needs a private connection first.
+
+10:22  One search, three formats
+XML for your website, CSV for a spreadsheet, JSON for software. You can use all three from the same search without a second job fee.
+
+10:31  Set the alarm in Apify
+Choose Save as a new task. In Apify Schedules, select it, set a time and switch it on. The timing in the app is a suggestion. The Apify schedule starts the runs.
+
+10:41  What happened on the next run?
+Here’s our repeat test. Same five jobs. Zero additional job fees. Open the seven-day report to see what happened across your checks, and what needs attention.
+
+Test a bad day before it happens
+10:51  Let’s break the board
+Before you leave it running, try the ninety-day example. It uses fictional jobs. On day five a paid job closes early. Select the day to see the replacement.
+
+11:02  An outage, then a limit
+Day six. The source goes down, so all twelve are waiting. On day twenty-one there’s no budget, and one job has ended. Next month there’s room to fill the gap.
+
+11:12  If a run stops
+If a run stops, check its receipt. If you were charged and the files are missing, choose Resurrect on that same run. This checks your payment before restoring the jobs.
+
+11:22  What happens at 5,000?
+We also built a five thousand job test board in batches. One update handles up to five hundred new or changed jobs. Watch how many are waiting before you promise fresh coverage.
+
+Connect an app or agent
+11:34  Choose what to remember
+Saved history is the easy option. For a portable search, download the signed checkpoint. Supply it with the next run. Choose changes only if you want to skip unchanged rows.
+
+11:45  For a developer or an agent
+Send the same settings through the Apify API. Read the returned job dataset or the full JSON file. Use the news feed for changes, or the review XML to inspect listings.
+
+11:57  Keep the last good copy
+For automatic imports, read the status file. Verify that the chosen feed matches its file fingerprint. If those differ, wait and retry. Match jobs by their stable job ID.
+
+12:08  Missing doesn’t mean closed
+Keep waiting jobs. Use confirmed deadlines and the stop showing list for endings. Never delete just because a row is missing. Your integration can also send the new alerts.
+
+12:19  If a run stops
+After an interruption, check the last good feed and the receipt. Allow up to four minutes for a saved board to unlock. If the fee is uncertain, stop retries and ask for help.
+
+12:30  Help without sharing private data
+Tell Howth Technology Factory the run ID, source and what you expected. Keep access tokens, board files and personal information out of public issues.
+
+Your first check
+12:40  One booking, two missing drafts
+So, the hospital has a replacement to review. You know which two drafts to retry. And Friday’s newsletter is ready to edit. That’s a good moment to close a few tabs.
+
+12:51  Choose Preview my jobs
+Start with the search you repeat most. Pick one role and one place. Preview the first five jobs before you put it on a schedule.
