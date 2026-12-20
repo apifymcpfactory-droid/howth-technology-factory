@@ -27,7 +27,10 @@ try{
   filtered=indexed.filter(([row,text])=>(!market.value||market.value===row[3])&&words.every(word=>text.includes(word)));
   count=0;list.replaceChildren();add();
  }
- query.value=(new URLSearchParams(location.search).get('q')||'').slice(0,120);
+ const params=new URLSearchParams(location.search);
+ query.value=(params.get('q')||'').slice(0,120);
+ const chosen=(params.get('market')||'').toUpperCase();
+ if(chosen && Array.from(market.options).some(option=>option.value===chosen))market.value=chosen;
  more.addEventListener('click',add);form.addEventListener('input',filter);
  form.addEventListener('submit',e=>{e.preventDefault();filter()});
  form.addEventListener('reset',()=>setTimeout(filter,0));filter();
