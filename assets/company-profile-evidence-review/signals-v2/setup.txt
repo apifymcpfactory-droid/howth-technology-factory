@@ -1,0 +1,35 @@
+The Ultimate Sales Signals App
+Find an open bid
+Howth Technology Factory
+
+Recorded with Apify reports from 20 December 2026. Company account IDs and exclusion flags are studio examples. Odoo 19 runs in an isolated test installation. No outreach was sent.
+
+[00:00] Find your first account
+Here’s how to use The Ultimate Sales Signals App to find software opportunities with enough time left to respond.
+
+[00:07] Set the buying window
+On Apify, choose Find sales signals. Enter software. Pick published requests from buyers, then select title only, including related terms.
+
+[00:16] Allow time to respond
+Set seven days as your minimum. For this search we looked back ninety days. You can narrow the results by country or city.
+
+[00:24] Open the review desk
+Run the search, then open the review desk from Output. Start with the deadline, the named organisation and the original source.
+
+[00:31] Check the date type
+A response date is different from a contract end. Always confirm the local closing time, any amendments and your eligibility in the original notice.
+
+[00:41] Filter the results
+Use the filters to find a company, isolate records marked for review, or see only response dates. They filter the rows in this report.
+
+[00:50] Measure demand
+Open the organisation counts for seven and thirty days. These totals look beyond the first page. Several notices can describe the same organisation.
+
+[01:00] Check the search
+Open Source checks. A dated extract can miss later changes. If a source is limited or unavailable, try that source alone over a shorter period.
+
+[01:09] Skip unchanged signals
+For the next run, download the history file. Paste its array into Signals already seen. Keep the same filters to spot a changed filing or the next results.
+
+[01:19] Know when to stop
+Here’s the same Irish search after all eleven entries were seen. Nothing changed, so the report charge was zero.

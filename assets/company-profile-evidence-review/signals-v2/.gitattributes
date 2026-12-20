@@ -1,0 +1,5 @@
+*.csv -text
+*.txt -text
+*.vtt -text
+*.mp4 binary
+*.zip binary

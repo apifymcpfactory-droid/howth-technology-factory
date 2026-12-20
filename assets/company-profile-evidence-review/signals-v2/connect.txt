@@ -1,0 +1,47 @@
+The Ultimate Sales Signals App
+CRM and marketing updates
+Howth Technology Factory
+
+Recorded with Apify reports from 20 December 2026. Company account IDs and exclusion flags are studio examples. Odoo 19 runs in an isolated test installation. No outreach was sent.
+
+[00:00] Match accounts privately
+The Ultimate Sales Signals App lets you match up to ten thousand company accounts locally. Begin with a report that has no uploaded accounts.
+
+[00:08] Keep IDs as text
+Save the comparison file, open it on your computer and download the template. Use text for both identifiers, especially if a number begins with zero.
+
+[00:18] Check exclusions
+Choose your company file. These are studio sample IDs and exclusion settings. Mark an account as suppressed if you’re unsure whether you can use it.
+
+[00:27] Separate the holds
+A company name alone needs a second check. A hold stays out of outreach. This record also matches the country and registry number.
+
+[00:36] Review before saving
+Download the account review file. You can also use the sales queue and campaign checklist without connecting an account.
+
+[00:43] Start the local tool
+Download and unzip the connection tool from the studio guide. From that folder, use Node to run the command shown here. Open the local address it prints.
+
+[00:52] Choose a destination
+Choose the review file and your destination. We’re using an isolated Odoo installation. Your own system needs a dedicated, empty review field.
+
+[01:01] Keep access private
+Check the host and field names, then enter your credential locally. Never paste a key into the Apify input, your account file or a support request.
+
+[01:11] Stop an unsafe update
+This sample record has a hold. The tool blocks the save. A mismatched account or an occupied review field will also stop the update.
+
+[01:19] Read the proposed note
+Here’s an eligible account. Check the exact company, destination, evidence and text. Make sure a field change won’t trigger an unwanted workflow.
+
+[01:29] Approve one field
+Confirm the change. The tool checks the record again, saves the field and reads back the result. Download the receipt for your records.
+
+[01:37] Avoid duplicate updates
+When the same review is already present, the connector shows that it’s saved. It makes no second update.
+
+[01:44] Check marketing separately
+This is a separate test record in Odoo Email Marketing. We verified one review field. The connector never asks to subscribe anyone or send a campaign.
+
+[01:53] Know what’s verified
+We tested both Odoo routes in an isolated installation. Nine other routes use simulated responses in our tests. Try your own provider with a sandbox record first.

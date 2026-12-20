@@ -1,0 +1,114 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.310
+The Ultimate Sales Signals App lets you match up to ten
+thousand company accounts locally.
+
+00:00:05.310 --> 00:00:08.400
+Begin with a report that has no uploaded accounts.
+
+00:00:08.520 --> 00:00:13.620
+Save the comparison file, open it on your computer and
+download the template.
+
+00:00:13.620 --> 00:00:18.360
+Use text for both identifiers, especially if a number
+begins with zero.
+
+00:00:18.480 --> 00:00:23.330
+Choose your company file. These are studio sample IDs and
+exclusion settings.
+
+00:00:23.330 --> 00:00:27.480
+Mark an account as suppressed if you’re unsure whether you
+can use it.
+
+00:00:27.600 --> 00:00:30.360
+A company name alone needs a second check.
+
+00:00:30.360 --> 00:00:36.040
+A hold stays out of outreach. This record also matches the
+country and registry number.
+
+00:00:36.160 --> 00:00:41.540
+Download the account review file. You can also use the
+sales queue and campaign checklist without
+
+00:00:41.540 --> 00:00:43.000
+connecting an account.
+
+00:00:43.120 --> 00:00:46.700
+Download and unzip the connection tool from the studio
+guide.
+
+00:00:46.700 --> 00:00:50.280
+From that folder, use Node to run the command shown here.
+
+00:00:50.280 --> 00:00:52.360
+Open the local address it prints.
+
+00:00:52.480 --> 00:00:55.370
+Choose the review file and your destination.
+
+00:00:55.370 --> 00:00:58.140
+We’re using an isolated Odoo installation.
+
+00:00:58.140 --> 00:01:01.840
+Your own system needs a dedicated, empty review field.
+
+00:01:01.960 --> 00:01:06.310
+Check the host and field names, then enter your credential
+locally.
+
+00:01:06.310 --> 00:01:08.740
+Never paste a key into the Apify input,
+
+00:01:08.740 --> 00:01:11.280
+your account file or a support request.
+
+00:01:11.400 --> 00:01:15.220
+This sample record has a hold. The tool blocks the save.
+
+00:01:15.220 --> 00:01:19.760
+A mismatched account or an occupied review field will also
+stop the update.
+
+00:01:19.880 --> 00:01:23.290
+Here’s an eligible account. Check the exact company,
+
+00:01:23.290 --> 00:01:29.240
+destination, evidence and text. Make sure a field change
+won’t trigger an unwanted workflow.
+
+00:01:29.360 --> 00:01:32.730
+Confirm the change. The tool checks the record again,
+
+00:01:32.730 --> 00:01:35.290
+saves the field and reads back the result.
+
+00:01:35.290 --> 00:01:37.640
+Download the receipt for your records.
+
+00:01:37.760 --> 00:01:40.080
+When the same review is already present,
+
+00:01:40.080 --> 00:01:44.040
+the connector shows that it’s saved. It makes no second
+update.
+
+00:01:44.160 --> 00:01:47.670
+This is a separate test record in Odoo Email Marketing.
+
+00:01:47.670 --> 00:01:53.760
+We verified one review field. The connector never asks to
+subscribe anyone or send a campaign.
+
+00:01:53.880 --> 00:01:57.490
+We tested both Odoo routes in an isolated installation.
+
+00:01:57.490 --> 00:02:01.090
+Nine other routes use simulated responses in our tests.
+
+00:02:01.090 --> 00:02:04.400
+Try your own provider with a sandbox record first.
+

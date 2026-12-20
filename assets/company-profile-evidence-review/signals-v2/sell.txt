@@ -1,0 +1,38 @@
+The Ultimate Sales Signals App
+A project worth checking
+Howth Technology Factory
+
+Recorded with Apify reports from 20 December 2026. Company account IDs and exclusion flags are studio examples. Odoo 19 runs in an isolated test installation. No outreach was sent.
+
+[00:00] Who needs a loading dock?
+You sell loading equipment. Which company is worth a call this week? The Ultimate Sales Signals App gives your sales team a place to start.
+
+[00:08] A reason to look closer
+Here are eleven real planning signals from Ireland. One mentions loading docks. Let’s see whether it deserves a place in your pipeline.
+
+[00:16] Find the right project
+Type “loading” in the report. You can see the company named at the site, the application date, and what to check next.
+
+[00:23] Check the buyer’s role
+The application is evidence of a project. Before you make contact, find out who specifies the equipment and whether an order has already been placed.
+
+[00:32] Respect the hold
+Now look at a second company. Our example account list says to hold it. That instruction stays visible, even when the project looks promising.
+
+[00:41] Give the rep context
+The first company matches by name, country and registry number. Your colleague can see exactly why it deserves attention, with a link back to the filing.
+
+[00:50] Save one verified note
+Here’s the result in our Odoo test installation. We approved a single review field and read it back. Nobody was added to a campaign.
+
+[00:58] Prefer open bids?
+If you need a bid this month, switch to response dates. Leave your team at least seven days to prepare, then confirm the closing time with the buyer.
+
+[01:07] See your market first
+The report also counts organisations across the whole search. Compare the past week with the past month before committing time to a territory.
+
+[01:16] Pay for a result
+One cent buys a report of up to twenty five new or changed signals. Empty results are free. Bring back your history to skip unchanged events.
+
+[01:25] Try one territory
+Start with one product and one market on Apify. Open the first record and decide what your team needs to verify.

@@ -1,0 +1,158 @@
+The Ultimate Sales Signals App
+Complete walkthrough
+Howth Technology Factory
+
+Recorded with Apify reports from 20 December 2026. Company account IDs and exclusion flags are studio examples. Odoo 19 runs in an isolated test installation. No outreach was sent.
+
+[00:00] Who needs a loading dock?
+You sell loading equipment. Which company is worth a call this week? The Ultimate Sales Signals App gives your sales team a place to start.
+
+[00:08] A reason to look closer
+Here are eleven real planning signals from Ireland. One mentions loading docks. Let’s see whether it deserves a place in your pipeline.
+
+[00:16] Find the right project
+Type “loading” in the report. You can see the company named at the site, the application date, and what to check next.
+
+[00:23] Check the buyer’s role
+The application is evidence of a project. Before you make contact, find out who specifies the equipment and whether an order has already been placed.
+
+[00:32] Respect the hold
+Now look at a second company. Our example account list says to hold it. That instruction stays visible, even when the project looks promising.
+
+[00:41] Give the rep context
+The first company matches by name, country and registry number. Your colleague can see exactly why it deserves attention, with a link back to the filing.
+
+[00:50] Save one verified note
+Here’s the result in our Odoo test installation. We approved a single review field and read it back. Nobody was added to a campaign.
+
+[00:58] Prefer open bids?
+If you need a bid this month, switch to response dates. Leave your team at least seven days to prepare, then confirm the closing time with the buyer.
+
+[01:07] See your market first
+The report also counts organisations across the whole search. Compare the past week with the past month before committing time to a territory.
+
+[01:16] Pay for a result
+One cent buys a report of up to twenty five new or changed signals. Empty results are free. Bring back your history to skip unchanged events.
+
+[01:25] Try one territory
+Start with one product and one market on Apify. Open the first record and decide what your team needs to verify.
+
+[01:32] Find your first account
+Here’s how to use The Ultimate Sales Signals App to find software opportunities with enough time left to respond.
+
+[01:40] Set the buying window
+On Apify, choose Find sales signals. Enter software. Pick published requests from buyers, then select title only, including related terms.
+
+[01:49] Allow time to respond
+Set seven days as your minimum. For this search we looked back ninety days. You can narrow the results by country or city.
+
+[01:57] Open the review desk
+Run the search, then open the review desk from Output. Start with the deadline, the named organisation and the original source.
+
+[02:04] Check the date type
+A response date is different from a contract end. Always confirm the local closing time, any amendments and your eligibility in the original notice.
+
+[02:14] Filter the results
+Use the filters to find a company, isolate records marked for review, or see only response dates. They filter the rows in this report.
+
+[02:23] Measure demand
+Open the organisation counts for seven and thirty days. These totals look beyond the first page. Several notices can describe the same organisation.
+
+[02:33] Check the search
+Open Source checks. A dated extract can miss later changes. If a source is limited or unavailable, try that source alone over a shorter period.
+
+[02:42] Skip unchanged signals
+For the next run, download the history file. Paste its array into Signals already seen. Keep the same filters to spot a changed filing or the next results.
+
+[02:52] Know when to stop
+Here’s the same Irish search after all eleven entries were seen. Nothing changed, so the report charge was zero.
+
+[02:59] Go beyond open bids
+Sometimes the strongest clue comes before a bid, or after an award. Here’s how to use the other searches and decide what belongs on a watch list.
+
+[03:08] Find a new location
+Choose a single register to study a sector. Here are corporate providers with registered care locations in England. A registration may reflect a change of operator.
+
+[03:18] Look outside your market
+A French site filing can reveal a planned building project. Try local terms alongside English ones. Related terms help in some sectors, but they don’t translate every title.
+
+[03:29] Plan for a renewal
+This earlier purchase includes a contract end date. Treat it as a reminder to look for an extension or a new competition. It isn’t a request for bids.
+
+[03:39] Choose the signal
+Use the focus menu to switch between buying plans, funding, company registrations, financial filings and changes of identity. Check the named organisation’s role each time.
+
+[03:51] Use precise filters
+For tighter results, use literal titles and exclude unwanted terms. Product phrases work as alternatives. Use two letter country codes, and leave the market blank to search more widely.
+
+[04:02] Read related activity
+Before acting on a company, look for related records. Review any conflicts and holds with the account owner. A public event cannot tell you who has permission to contact someone.
+
+[04:13] Understand the dates
+Some searches combine dated history with a check for newer publications. Other searches use extracts only. You can see the dates, publishers and reuse terms in Source checks.
+
+[04:23] Keep Colombia separate
+The Colombian public purchasing register has a separate search and share alike terms. Keep customer data out of it and preserve the licence and credit when sharing adaptations.
+
+[04:35] Keep the deadline
+When there are eligible dates, save the calendar file. The entries are reminders. Check the buyer’s site for the exact time, time zone and response procedure.
+
+[04:44] Pick an account layout
+Choose a layout for HubSpot, Salesforce, Dynamics, Pipedrive or Zoho. Check the mapped record ID and back up the original fields before importing anything.
+
+[04:54] Route work to people
+You can send the review queue to your existing workflow. The included n eight n example separates reviews, checks and holds. Add your own dataset ID and secure credential in that system.
+
+[05:06] Review exclusions
+Keep the holds file with your marketing team. It flags accounts for review. It does not change subscription settings, revoke consent or replace your own exclusion list.
+
+[05:16] Use the API
+For an existing integration, use the same search settings as JSON. Read the dataset for individual signals. The output summary gives source checks and counts for the wider search.
+
+[05:27] Check an existing profile
+For a separate company check, select profile mode. Use one to four public references. Compare the returned identity and website before trusting the match. A report with a match costs a fifth of a cent.
+
+[05:39] Make the next decision
+Start with one territory, verify one source and agree on the next step with the account owner. For help, share a redacted example in the Apify Issues tab.
+
+[05:49] Match accounts privately
+The Ultimate Sales Signals App lets you match up to ten thousand company accounts locally. Begin with a report that has no uploaded accounts.
+
+[05:58] Keep IDs as text
+Save the comparison file, open it on your computer and download the template. Use text for both identifiers, especially if a number begins with zero.
+
+[06:08] Check exclusions
+Choose your company file. These are studio sample IDs and exclusion settings. Mark an account as suppressed if you’re unsure whether you can use it.
+
+[06:17] Separate the holds
+A company name alone needs a second check. A hold stays out of outreach. This record also matches the country and registry number.
+
+[06:25] Review before saving
+Download the account review file. You can also use the sales queue and campaign checklist without connecting an account.
+
+[06:32] Start the local tool
+Download and unzip the connection tool from the studio guide. From that folder, use Node to run the command shown here. Open the local address it prints.
+
+[06:42] Choose a destination
+Choose the review file and your destination. We’re using an isolated Odoo installation. Your own system needs a dedicated, empty review field.
+
+[06:51] Keep access private
+Check the host and field names, then enter your credential locally. Never paste a key into the Apify input, your account file or a support request.
+
+[07:01] Stop an unsafe update
+This sample record has a hold. The tool blocks the save. A mismatched account or an occupied review field will also stop the update.
+
+[07:09] Read the proposed note
+Here’s an eligible account. Check the exact company, destination, evidence and text. Make sure a field change won’t trigger an unwanted workflow.
+
+[07:19] Approve one field
+Confirm the change. The tool checks the record again, saves the field and reads back the result. Download the receipt for your records.
+
+[07:27] Avoid duplicate updates
+When the same review is already present, the connector shows that it’s saved. It makes no second update.
+
+[07:33] Check marketing separately
+This is a separate test record in Odoo Email Marketing. We verified one review field. The connector never asks to subscribe anyone or send a campaign.
+
+[07:43] Know what’s verified
+We tested both Odoo routes in an isolated installation. Nine other routes use simulated responses in our tests. Try your own provider with a sandbox record first.
