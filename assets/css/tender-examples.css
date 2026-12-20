@@ -1,0 +1,8 @@
+.utstory{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);align-items:start;gap:clamp(1rem,5vw,2.4rem);margin-block:2rem;padding-block:2rem;border-block:1px solid #525578}
+.ut .utstory video{display:block;width:100%;max-width:16rem;border-radius:1rem;background:#19142f;margin:0 auto;aspect-ratio:9/16}
+.utstory h3,.utcost{font-size:clamp(1.25rem,3vw,1.58rem);line-height:1.26;font-weight:650}
+.ut .utstory h3{margin:0}.ut details summary{color:#36318d;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;line-height:1.5}.ut summary:focus-visible{outline:3px solid #41308f;outline-offset:3px}
+.ut .utex dt{font-weight:640;margin:1.25rem 0 .36rem}.ut .utex dd{margin:0}.ut #fee-planner,.ut #examples{scroll-margin-top:7rem}
+.ut #ut-price-heading{margin-top:0}.utinputs{display:flex;flex-wrap:wrap;gap:1rem}.utinputs input{margin-top:.4rem;border:1px solid #8889a6}
+.utcost{display:block;padding:1.25rem 0 .25rem;color:#ffd69a}
+@media(max-width:600px){.utstory{grid-template-columns:1fr}.ut .utstory video{max-width:13rem}}
