@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<review completeFeed="false" expireMissing="false">
+<job><id>C01</id><title>Cook</title><company>Example Quay Hotel</company><location>Cork, Ireland</location><description>Fictional example. Weekday breakfast service. Full-time. Do not publish.
+
+Original job: https://example.invalid/job/C01
+
+Howth Technology Factory. Fictional data for mapping only.</description><apply_link>https://example.invalid/apply/C01</apply_link><url>https://example.invalid/job/C01</url><expiration_date>2030-01-31</expiration_date><source>Sample hotel</source><credit>Howth Technology Factory. Fictional data for mapping only.</credit></job>
+<job><id>C02</id><title>Cook</title><company>Example Quay Hotel</company><location>Cork, Ireland</location><description>Fictional example. Weekend lunch service. Part-time. Do not publish.
+
+Original job: https://example.invalid/job/C02
+
+Howth Technology Factory. Fictional data for mapping only.</description><apply_link>https://example.invalid/apply/C02</apply_link><url>https://example.invalid/job/C02</url><expiration_date>2030-01-31</expiration_date><source>Sample hotel</source><credit>Howth Technology Factory. Fictional data for mapping only.</credit></job>
+<job><id>C03</id><title>Receptionist</title><company>Example Quay Hotel</company><location>Cork, Ireland</location><description>Fictional example. Check in hotel guests. Full-time. Do not publish.
+
+Original job: https://example.invalid/job/C03
+
+Howth Technology Factory. Fictional data for mapping only.</description><apply_link>https://example.invalid/apply/C03</apply_link><url>https://example.invalid/job/C03</url><source>Sample hotel</source><credit>Howth Technology Factory. Fictional data for mapping only.</credit></job>
+</review>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ultimate Jobs App | Job board import templates for CSV and XML</title>
+<meta name="description" content="Download sample files for WP Job Manager, Job Boardly and JBoard. See why two cook jobs must stay separate and why a third job can be left out.">
+<link rel="canonical" href="https://howthtechnologyfactory.pro/guides/job-board-import-templates.html">
+<meta property="og:url" content="https://howthtechnologyfactory.pro/guides/job-board-import-templates.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Howth Technology Factory">
+<meta property="og:title" content="The Ultimate Jobs App | Job board import templates for CSV and XML">
+<meta property="og:description" content="Download sample files for WP Job Manager, Job Boardly and JBoard. See why two cook jobs must stay separate and why a third job can be left out.">
+<meta property="og:image" content="https://howthtechnologyfactory.pro/assets/ultimate-jobs/v1143/story.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/job-board-checks.css">
+<link rel="stylesheet" href="/assets/css/board-drafts.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "The Ultimate Jobs App | Job board import templates for CSV and XML", "url": "https://howthtechnologyfactory.pro/guides/job-board-import-templates.html", "description": "Download sample files for WP Job Manager, Job Boardly and JBoard. See why two cook jobs must stay separate and why a third job can be left out.", "inLanguage": "en-IE", "publisher": {"@type": "Organization", "name": "Howth Technology Factory", "url": "https://howthtechnologyfactory.pro/"}, "hasPart": [{"@type": "DigitalDocument", "name": "WP Job Manager sample CSV", "url": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/examples/wp-job-manager.csv", "encodingFormat": "text/csv"}, {"@type": "DigitalDocument", "name": "Job Boardly sample CSV", "url": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/examples/job-boardly.csv", "encodingFormat": "text/csv"}, {"@type": "DigitalDocument", "name": "JBoard sample XML", "url": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/examples/jboard.xml", "encodingFormat": "application/xml"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6Z8NX31VS');
+  </script>
+<script defer src="/assets/js/main.js" data-analytics-only></script>
+</head>
+<body>
+<a class="skip" href="#wordpress">Skip to the sample files</a>
+<header><div class="wrap bar">
+<a class="brand" href="/products/jobs-api-all-sources.html"><img src="/assets/insights/htf-agentic-mark.png" width="38" height="38" alt="Howth Technology Factory"><span>The Ultimate Jobs App</span></a>
+<a class="open" href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-product-id="jobs-api-all-sources" data-shopfront="apify">Open on Apify <span aria-hidden="true">↗</span></a></div></header>
+<main>
+<div class="intro"><div class="wrap"><p class="flag">Free sample files for job board owners</p>
+<h1>Four jobs in. How many reach your board?</h1>
+<p>A hotel in Cork sends you two cook jobs, a receptionist role with no end date and a porter job that’s already closed. Download the file for your site and see which rows made it through.</p>
+<nav aria-label="Choose a format"><a href="#wordpress">WordPress · CSV</a><a href="#job-boardly">Job Boardly · CSV</a><a href="#jboard">JBoard · XML</a></nav>
+</div></div>
+<div class="wrap examples">
+<div class="warning"><b>Keep these off your live board.</b> We used the app’s export code with four fictional jobs, dated 1 January 2030 for this exercise. The application links deliberately go nowhere. These files show the fields you get. Nothing connects to your site.</div>
+<section id="wordpress" aria-labelledby="wordpress-title"><div class="lead">
+<p class="num">01 &nbsp; / &nbsp; WP Job Manager · CSV</p>
+<h2 id="wordpress-title">Keep both cooks on WordPress.</h2><p>Both vacancies say Cook. One covers breakfast during the week. The other covers weekend lunches. If you match jobs by title alone, one can overwrite the other.</p>
+<p>Start with drafts on a test site. Map <code>post_title</code> to the title, <code>_company_name</code> to the employer and <code>_application</code> to the application link. Keep <code>post_status</code> set to <b>draft</b>.</p><p class="proof">Using WP All Import? Use <code>_htf_id</code> as the unique identifier in the same import. Keep removal of missing records off. See the <a href="https://wpjobmanager.com/add-ons/wp-all-import-integration/">WP Job Manager add-on</a> and <a href="https://www.wpallimport.com/documentation/define-unique-identifier-correctly/">how matching works</a>.</p></div>
+<div class="calc"><h3>WP Job Manager · 3 of 4 jobs</h3><ul><li><span><b>Cook</b><small>Full-time</small></span><span class="state">In file</span></li><li><span><b>Cook</b><small>Part-time</small></span><span class="state">In file</span></li><li><span><b>Receptionist</b><small>No end date</small></span><span class="state">In file</span></li><li><span><b>Porter</b><small>Already closed</small></span><span class="state omit">Left out</span></li></ul>
+<a class="open" href="/assets/ultimate-jobs/examples/wp-job-manager.csv" download>Download WP Job Manager CSV <span aria-hidden="true">↓</span></a>
+<p class="proof">Fictional jobs · For checking fields only</p>
+<a class="detail" href="mailto:shane@howthtechnologyfactory.pro?subject=The%20Ultimate%20Jobs%20App%20with%20WP%20Job%20Manager&amp;body=Hi%20Shane%2C%0D%0A%0D%0AI%20run%20a%20job%20board%20for%20_____.%20I%20use%20WP%20Job%20Manager.%20Can%20you%20help%20me%20choose%20the%20right%20export%20and%20settings%3F">Ask Shane about WP Job Manager</a></div></section><section id="job-boardly" aria-labelledby="job-boardly-title"><div class="lead">
+<p class="num">02 &nbsp; / &nbsp; Job Boardly · CSV</p>
+<h2 id="job-boardly-title">Why did the receptionist disappear?</h2><p>The hotel left out the closing date for the receptionist. The app needs an end date to work out how many days to advertise the job on Job Boardly. The two cooks each have 30 days.</p>
+<p>The file has one <code>fulltime</code> and one <code>parttime</code> job. Both have a <code>post state</code> of <b>draft</b>. Check the two different application links before you publish real jobs.</p><p class="proof">Get an end date from the employer before exporting the receptionist again. Check <a href="https://help.jobboardly.com/en/articles/9948180-import-a-csv-file">Job Boardly’s CSV requirements</a> for your own file.</p></div>
+<div class="calc"><h3>Job Boardly · 2 of 4 jobs</h3><ul><li><span><b>Cook</b><small>Full-time</small></span><span class="state">In file</span></li><li><span><b>Cook</b><small>Part-time</small></span><span class="state">In file</span></li><li><span><b>Receptionist</b><small>No end date</small></span><span class="state omit">Left out</span></li><li><span><b>Porter</b><small>Already closed</small></span><span class="state omit">Left out</span></li></ul>
+<a class="open" href="/assets/ultimate-jobs/examples/job-boardly.csv" download>Download Job Boardly CSV <span aria-hidden="true">↓</span></a>
+<p class="proof">Fictional jobs · For checking fields only</p>
+<a class="detail" href="mailto:shane@howthtechnologyfactory.pro?subject=The%20Ultimate%20Jobs%20App%20with%20Job%20Boardly&amp;body=Hi%20Shane%2C%0D%0A%0D%0AI%20run%20a%20job%20board%20for%20_____.%20I%20use%20Job%20Boardly.%20Can%20you%20help%20me%20choose%20the%20right%20export%20and%20settings%3F">Ask Shane about Job Boardly</a></div></section><section id="jboard" aria-labelledby="jboard-title"><div class="lead">
+<p class="num">03 &nbsp; / &nbsp; JBoard · XML</p>
+<h2 id="jboard-title">Check three jobs in the XML.</h2><p>Open the file in a text editor. Each job sits inside a <code>job</code> element. Look for the two different IDs and application links on the cook vacancies. The receptionist is present without an expiry date.</p>
+<p>Use this file to compare fields only. It’s a partial selection. Never use a missing row here to close a job on your site.</p><p class="proof">JBoard’s <a href="https://help.jboard.io/en/article/why-xml-jobs-importer-did-not-import-any-jobs-1qn5ru2/">XML importer requires a publicly accessible feed</a>. The app’s live feed is private. Keep it private. Check the <a href="https://help.jboard.io/en/article/how-to-set-up-xml-importer-bybid/">JBoard import guide</a> before planning any connection.</p></div>
+<div class="calc"><h3>JBoard · 3 of 4 jobs</h3><ul><li><span><b>Cook</b><small>Full-time</small></span><span class="state">In file</span></li><li><span><b>Cook</b><small>Part-time</small></span><span class="state">In file</span></li><li><span><b>Receptionist</b><small>No end date</small></span><span class="state">In file</span></li><li><span><b>Porter</b><small>Already closed</small></span><span class="state omit">Left out</span></li></ul>
+<a class="open" href="/assets/ultimate-jobs/examples/jboard.xml" download>Download JBoard XML <span aria-hidden="true">↓</span></a>
+<p class="proof">Fictional jobs · For checking fields only</p>
+<a class="detail" href="mailto:shane@howthtechnologyfactory.pro?subject=The%20Ultimate%20Jobs%20App%20with%20JBoard&amp;body=Hi%20Shane%2C%0D%0A%0D%0AI%20run%20a%20job%20board%20for%20_____.%20I%20use%20JBoard.%20Can%20you%20help%20me%20choose%20the%20right%20export%20and%20settings%3F">Ask Shane about JBoard</a></div></section>
+<aside><p class="flag">The Ultimate Jobs App on Apify</p><h2>Ready to use your own vacancies?</h2>
+<p>Choose your sources and set a spending limit. A saved board can hold up to 5,000 jobs, with up to 500 new or changed jobs per update. You’ll need a paid Apify plan for live work. Job fees are $0.90 per 1,000 new jobs on the same board.</p>
+<div class="start"><a class="open" data-product-id="jobs-api-all-sources" data-shopfront="apify" href="https://apify.com/apifmcpfactory/jobs-api-all-sources">Set up my board on Apify <span aria-hidden="true">↗</span></a><a data-product-id="jobs-api-all-sources" data-marketplace-example="apify" data-shopfront="apify" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo">Try the free nursing board demo</a></div></aside>
+<p class="small">We checked the files and the rows above. We haven’t imported them into your software. Your importer may need extra fields, a paid add-on or a separate plan. <a href="/products/jobs-api-all-sources.html#board-scale">See our 5,000-job test</a> or <a href="/guides/ultimate-jobs-app.html#cost">work out your job fees</a>.</p>
+</div></main><footer><div class="wrap bar"><span>Howth Technology Factory</span><a href="/products/jobs-api-all-sources.html">The Ultimate Jobs App</a><a href="/guides/ultimate-jobs-app.html">Owner’s guide</a><a href="/privacy.html">Privacy</a></div></footer>
+</body></html>
