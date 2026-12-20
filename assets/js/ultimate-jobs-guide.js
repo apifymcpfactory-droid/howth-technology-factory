@@ -22,6 +22,57 @@
     note.textContent = count === 0 ? 'No new jobs means no new job fees on this board.' :
       'You need at least ' + (runs === 1 ? 'one update' : display(runs) + ' updates') + ' for ' + display(count) + (count === 1 ? ' new job.' : ' new jobs.');
   }
+  // This is a fixed example for one saved board. Never send inputs to a service.
+  function showMonth() {
+    const field = by('fresh-per-day');
+    if (!field) return;
+    const daily = field.valueAsNumber;
+    const valid = /^\d{1,3}$/.test(field.value) && daily >= 0 && daily <= 500 && Number.isInteger(daily);
+    field.setAttribute('aria-invalid', String(!valid));
+    by('daily-error').hidden = valid;
+    by('daily-result').hidden = !valid;
+    by('day-hint').hidden = !valid;
+    for (const button of by('daily-controls').querySelectorAll('[data-fresh]')) {
+      button.setAttribute('aria-pressed', String(valid && daily === Number(button.dataset.fresh)));
+    }
+    if (!valid) return;
+    const jobs = n => display(n) + (n === 1 ? ' new job' : ' new jobs');
+    const repeats = 500 - daily;
+    const billable = Math.min(daily * 30, 5000);
+    const afterCap = daily * 30 - billable;
+    const fullDays = daily ? Math.floor(billable / daily) : 30;
+    const partial = billable - fullDays * daily;
+    by('day-split').textContent = jobs(daily) + ' and ' + display(repeats) + (repeats === 1 ? ' repeat' : ' repeats') + ' each morning.';
+    by('fee-for-month').textContent = fee(billable);
+    by('month-total').textContent = !daily ? 'The board recognises every advert. No new job fees.' :
+      jobs(billable) + ' at $0.90 per 1,000.';
+    let limitText;
+    if (!afterCap) {
+      limitText = 'All 30 days fit. You would have ' + fee(5000 - billable) + ' left of your $4.50 limit.';
+    } else {
+      const stop = partial ? jobs(partial) + (partial === 1 ? ' fits on day ' : ' fit on day ') + (fullDays + 1) + ' before the limit stops new additions.' :
+        'New additions stop after day ' + fullDays + '.';
+      limitText = stop + ' To cover all ' + jobs(daily * 30) + ', you would need ' + fee(daily * 30) + ' in job fees. Set your limit before the month starts.';
+    }
+    by('month-limit').textContent = limitText;
+    const strip = by('day-strip');
+    strip.replaceChildren();
+    for (let i = 0; i < 30; i++) {
+      const day = document.createElement('i');
+      if (i >= fullDays) day.className = i === fullDays && partial ? 'partial' : 'stopped';
+      strip.appendChild(day);
+    }
+    strip.hidden = false;
+  }
+  if (by('fresh-per-day')) {
+    const field = by('fresh-per-day');
+    field.addEventListener('input', showMonth);
+    for (const preset of by('daily-controls').querySelectorAll('[data-fresh]')) {
+      preset.addEventListener('click', () => {field.value = preset.dataset.fresh; showMonth()});
+    }
+    by('daily-controls').hidden = false;
+    showMonth();
+  }
   number.addEventListener('input', calculate);
   for (const b of buttons) b.addEventListener('click', () => {number.value = b.dataset.amount;calculate()});
   by('choices').hidden = false;

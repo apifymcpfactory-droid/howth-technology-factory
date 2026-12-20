@@ -141,3 +141,30 @@ footer{border-top:1px solid var(--rule)}
 }
 @media(max-width:360px){.fees{padding:16px}.brand{font-size:.94rem}.apify{padding:10px}.start{gap:13px}#choices span{display:none}}
 @media print{.start,header,.lookup,#guide-nav,.answer-foot,.copy,.closing,footer,#choices{display:none}.navigate,.hero{display:block}.intro,.answer pre{background:#fff;color:#111}.welcome .flag,.welcome p:not(.flag){color:#253447}.fees{box-shadow:none;padding:0;margin-top:18px}details[open]{break-inside:avoid}a{text-decoration:none}.subject{margin-top:1.2em}}
+/* Thirty daily imports on an existing board. */
+.fees .daily-more{display:block;width:fit-content}
+.daily-card{background:#edf3fc;border:1px solid #c8d7ef;border-radius:20px;padding:clamp(16px,3vw,30px);color:var(--ink);font-variant-numeric:tabular-nums}
+.daily-card .daily-tag{font-size:.77rem;line-height:1.38;color:#2c4e82;font-weight:750;letter-spacing:.065em;text-transform:uppercase}
+.daily-card h3{margin:.5rem 0 1rem;font-size:clamp(1.13rem,2vw,1.36rem);letter-spacing:-.02em;line-height:1.26}
+.daily-adjust,.daily-picks,.monthly-total{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+#fresh-per-day{width:7.25rem;font-size:1.18rem;line-height:1.3;font-weight:700;padding:10px 12px}
+.daily-picks{gap:7px}
+.daily-picks button{line-height:1.25;min-height:44px;min-width:44px;padding:8px 12px;border-color:#94a9c8}
+.daily-picks button[aria-pressed=true]{color:white;background:#193a95;border-color:#193a95}
+.daily-picks button:hover{border-color:var(--ink)}
+#day-hint,#daily-error{font-size:.91rem;line-height:1.4;margin-top:.62rem;color:#374d6d}
+#daily-error{font-weight:700;color:#9e2509}
+#day-split{margin:1rem 0 .58rem;font-weight:640}
+.monthly-total{background:#0b1c38;color:#f5f8fe;justify-content:space-between;border-radius:14px;padding:19px 22px;gap:12px 30px}
+.monthly-total>div{flex:1 0 auto;min-width:0}
+.monthly-total p{color:#e1eaff;flex:1.5 1 11rem;line-height:1.42;max-width:32ch}
+.monthly-total span{font-size:.88rem;font-weight:600;line-height:1.36;display:block;margin-top:6px}
+#fee-for-month{display:block;font-size:clamp(2rem,4vw,2.52rem);font-weight:720;letter-spacing:-.04em;line-height:1.1;color:#ffca81}
+.days-panel{margin-top:1.15rem}
+#day-strip{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:4px;margin:.68rem 0}
+#day-strip i{height:20px;border-radius:3px;background:#224897}
+#day-strip .partial{background:repeating-linear-gradient(130deg,#a95600,#a95600 3px,#ffe7bf 3px,#ffe7bf 6px)}
+#day-strip .stopped{background:transparent;border:1px dashed #65788e}
+#month-limit{margin-top:8px;line-height:1.47}
+@media(max-width:570px){#day-strip{grid-template-columns:repeat(15,minmax(0,1fr))}.daily-adjust{align-items:flex-start;flex-direction:column}.daily-picks button{padding:8px}.monthly-total{padding:16px;flex-direction:column;align-items:start}.monthly-total p{flex:1 1 auto}.daily-card{border-radius:14px}}
+@media(prefers-reduced-motion:no-preference){#day-strip i{transition:background-color .18s ease}}

@@ -54,6 +54,7 @@
 <div id="choices" hidden><span>Try</span><button type="button" data-amount="0">0</button><button type="button" data-amount="200">200</button><button type="button" data-amount="500">500</button><button type="button" data-amount="5000">5,000</button></div>
 <p id="fee-units">You need at least one update for 200 new jobs.</p>
 <p id="fee-note">Enter 0 to 5,000 new jobs. Each update can return up to 500 new or changed jobs. Live searches need a paid Apify plan. The plan costs extra.</p>
+<a class="more daily-more" href="#daily-cost">What if I update every day?</a>
 <a class="more" href="#charges">What counts as a new job?</a>
 <noscript><p>The example above shows the fee for 200 new jobs. Enable JavaScript to try another number.</p></noscript>
 </section>
@@ -62,6 +63,7 @@
 <nav id="guide-nav" aria-label="Guide topics">
 <p>On this page</p>
 <a href="#cost">Job fee calculator</a>
+<a href="#daily-cost">30-day budget</a>
 <a href="#start">Start here</a><a href="#fees">Prices and limits</a><a href="#sources">Find jobs</a><a href="#credits">Source credits</a><a href="#imports">Imports and updates</a><a href="#adverts">Paid adverts</a><a href="#videos">Videos</a><a href="#connect">Connections and API</a><a href="#questions">Questions</a><a href="#support">Support</a>
 </nav>
 <div class="topics">
@@ -137,7 +139,36 @@
 <li><strong>500 eligible jobs</strong> cost $0.45, the maximum new-job fee for a run. At the same rate, 1,000 distinct eligible jobs across runs cost $0.90.</li>
 </ul>
 <p><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/pricing" data-product-id="jobs-api-all-sources" data-shopfront="apify">Check the current price on Apify</a></p>
-<div class="answer-foot"><a href="#charges">Link to this answer</a><a href="#find">Back to topics ↑</a></div></div></details><details id="allowance" data-terms="file limit own import my company files paid rules"><summary>How many of my own rows can I include?</summary><div class="answer"><p><strong>What is included?</strong> Each paid job in a live board search covers three new rows across your own files and publishing rules, plus up to one additional research result within your result limit. Keep the same board ID to reuse the covered rows. If the run finds too few eligible jobs to cover your new rows, it stops without charging or changing your feed.</p>
+<div class="answer-foot"><a href="#charges">Link to this answer</a><a href="#find">Back to topics ↑</a></div></div></details><details id="daily-cost" data-terms="daily cost month monthly calculator repeat duplicate fees 30 updates cap allowance 500 backfill">
+<summary>Do I pay for the same job every morning?</summary>
+<div class="answer">
+<p><strong>No, if you keep the same board ID and its saved history.</strong> Say 500 adverts arrive each morning. If your board recognises 480 of them, only the 20 new jobs that make it through count towards the job fee.</p>
+<div class="daily-card" id="daily-card">
+<p class="daily-tag">The Ultimate Jobs App · 30-day example</p>
+<h3><label for="fresh-per-day">How many of the 500 are new each day?</label></h3>
+<div id="daily-controls" hidden>
+<div class="daily-adjust"><input id="fresh-per-day" aria-describedby="day-hint daily-error" type="number" step="1" min="0" max="500" inputmode="numeric" value="20" autocomplete="off"><div class="daily-picks" aria-label="Example daily counts" role="group">
+<button type="button" data-fresh="0">0</button><button type="button" data-fresh="20">20</button><button type="button" data-fresh="200">200</button><button type="button" data-fresh="500">500</button>
+</div></div>
+<p id="day-hint">Try 0 to see what happens if every advert is a repeat.</p>
+<p id="daily-error" role="alert" hidden>Enter a whole number from 0 to 500.</p>
+</div>
+<noscript><p>This example uses 20 new vacancies a day. Enable JavaScript to change the number.</p></noscript>
+<div id="daily-result" aria-live="polite" aria-atomic="true">
+<p id="day-split">20 new jobs and 480 repeats each morning.</p>
+<div class="monthly-total"><div><strong id="fee-for-month">$0.54</strong><span>30-day job fees · $4.50 limit</span></div>
+<p id="month-total">600 new jobs at $0.90 per 1,000.</p></div>
+<div class="days-panel"><p class="daily-tag">Daily updates · 30 days</p>
+<div id="day-strip" aria-hidden="true" hidden></div>
+<p id="month-limit">All 30 days fit. You would have $3.96 left of your $4.50 limit.</p></div>
+</div>
+</div>
+<p>We assumed one update a day, enough room as jobs close, and a fresh monthly allowance. One board can hold up to 5,000 listings at a time. Your actual job fee depends on what gets through your filters. The paid Apify plan costs extra.</p>
+<p>On a new board, count the <a href="#cost">first import</a> separately. Start a new board ID or clear the history and the same vacancy can count again. The original Jobs API charges by returned row.</p>
+<p><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/build-an-xml-job-feed-for-5000-listings" data-product-id="jobs-api-all-sources" data-shopfront="apify">See the setup with a $4.50 monthly limit on Apify ↗</a></p>
+<div class="answer-foot"><a href="#daily-cost">Link to this answer</a><a href="#find">Back to topics ↑</a></div>
+</div></details>
+<details id="allowance" data-terms="file limit own import my company files paid rules"><summary>How many of my own rows can I include?</summary><div class="answer"><p><strong>What is included?</strong> Each paid job in a live board search covers three new rows across your own files and publishing rules, plus up to one additional research result within your result limit. Keep the same board ID to reuse the covered rows. If the run finds too few eligible jobs to cover your new rows, it stops without charging or changing your feed.</p>
 <p>You pay no extra job fee for recognised updates, existing matches or duplicates. Review-only results, portal references and recruitment notices can accompany paid results. To include them, combine those sources with a feed that supplies eligible new jobs. Held-back ads are grouped by reason. Only previously purchased listings can show individual details there.</p>
 <div class="answer-foot"><a href="#allowance">Link to this answer</a><a href="#find">Back to topics ↑</a></div></div></details><details id="budget" data-terms="price fees budget automatic 5000"><summary>Can I put a limit on a run or a month?</summary><div class="answer"><p><strong>Set a limit.</strong> The lower of your Apify run cap, Actor budget and remaining saved-board allowance applies. A result limit also bounds the number of paid events. Choose <strong>Check my search and budget only</strong> or set the Actor budget to zero to inspect without fetching jobs. A plan checks settings only. It cannot predict live availability.</p>
 <ul>
