@@ -1,0 +1,149 @@
+# The Ultimate Sales Signals App
+
+## Connect a CRM or marketing system
+
+Save one internal review against an existing record. You decide what to save after seeing the proposed text. Howth Technology Factory does not receive your account credentials.
+
+**Test status**  
+Odoo CRM and Odoo Email Marketing passed read, save, read-back, repeat and blocked-record checks on an isolated Odoo 19 installation. The public tool uses hosted Odoo workspaces. Self-hosted routes are outside the public command. Tests of the nine other destinations used simulated provider responses. They do not prove compatibility with your tenant, plan, authorisation or custom fields. Use a disposable sandbox record first. You can use the CSV files without granting any connection.
+
+## 1. Prepare one safe account
+
+1. Ask your administrator for a sandbox account with API access. Turn off all workflow, notification, scoring, sync and campaign triggers on the review field. A provider can run other actions when a field changes. Check account-level exclusions and the consent rules of your own systems.
+2. Create the fields listed under your provider below. Use plain text for the company registry ID, preserving leading zeros, and an uppercase two-letter country code such as IE. Use the actual registered company name. Use an exclusion flag that starts as held. Set it to false, no or 0 only after an explicit check. Leave the dedicated review field empty. Allow 5,000 characters for long text. Mailchimp uses a shorter reference. Check field capacity before writing. Retain the report for the full evidence and credits.
+3. Export and store the original record securely. Grant a restricted credential only the read and update access required for that record and the necessary fields. Use your provider’s official instructions. API access may require a qualifying subscription. Avoid sending any access key to Apify, a support thread or the studio.
+4. For a private comparison, run a standard search without uploading accounts. In Output, save CRM-MATCH.html and open the saved copy in a current desktop browser. It accepts a UTF-8 company CSV of up to 10,000 rows and 4 MB. Use the in-page template. Column order is crmId, company, country, companyId, suppressed. Use TRUE for any unresolved exclusion. A FALSE value is a recorded review decision, never permission to contact someone.
+5. The crmId is the account ID in your destination. The companyId is the public company register number on the signal. Never swap the two. A marketing destination may use a separate existing profile ID, entered during preview. Do not put an email, name of a person or key into the comparison.
+6. Download ACCOUNT-REVIEW.json. Alternatively, supply up to 1,000 company accounts to the hosted search and download this file from Output. The export only proposes a single eligible event per account that matches by name, country and company ID. It pauses for incomplete sources. A report without eligible proposals still has useful review queues. Use CRM.csv, HOLDS.csv and CAMPAIGN-REVIEW.csv to investigate. Do not bypass these checks by editing a proposal.
+
+## 2. Open the tool locally
+
+Use a supported Node.js 24 installation on the computer where you want to review the records. Extract the ZIP, open a terminal in its folder and run the following command.
+
+```sh
+node "The Ultimate Sales Signals App.mjs"
+```
+
+Open the http://127.0.0.1 address printed by that terminal in a browser on the same computer. A different local port is chosen each time. The tool has no npm dependencies, background schedule or studio endpoint. Only open proposal files you created from your own run. The file is validated locally but is not digitally signed. Check the original source manually.
+
+## 3. Preview and approve
+
+1. Select the file and proposed account. Choose the destination. Enter the workspace host only where requested, with no protocol, path or credentials. Verify the host against the provider account page. Never use a host suggested by a signal or a third party.
+2. Enter the credential privately and choose **Check existing record**. The tool sends a read request to the selected provider. It checks the destination record ID, company name, registry number, country, hold field and other supported restrictions.
+3. Inspect the destination, field, proposed text and credited source. There is a two-minute approval window. Confirm the checkbox and choose **Save and verify one field**. The tool checks the record again before writing, then reads it back. There is no bulk update, new record, subscription or campaign request.
+4. Save the verification receipt in your private account file. It contains an ID and signal reference. Protect it like the report. An identical review is skipped. Different existing text blocks the update.
+5. Select **Clear** and press Ctrl+C in the terminal. Close the tab. Remove any saved files separately. Revoke a temporary credential through the provider. The tool does not store passwords, tokens or local account history on disk.
+
+## If a check fails
+
+- **No proposal** — Use one relevant source, remove conflicting accounts, check exclusions and verify registry IDs. Some signals name a project location or carry only a company name. These require manual review.
+- **Access denied** — Confirm the account, host, API entitlement, field permissions, scopes and token expiry. Test reads in a sandbox before changing permissions.
+- **Record changed or preview expired** — Reopen the destination and preview again. Never remove an exclusion to force a write.
+- **Save unconfirmed** — Check the destination and field history before doing anything else. A timeout can follow a successful write. The tool never retries a write automatically. Provider-side conditional updates are used where supported. Other providers may accept another edit in the interval between a check and a save. Avoid simultaneous editing.
+- **Wrong note saved** — Use your provider’s history and backup. Restore only that review field after verifying that nobody has edited it since. A local receipt cannot undo an external workflow.
+- **No API connection available** — Keep using the CSV review queue and manual field mapping. n8n is an optional manual routing example. It does not write to customer systems.
+
+## Destination setup
+
+### Odoo CRM
+
+Use your hosted database name and matching database.odoo.com host. Use an Odoo 19 API key for JSON-2. Grant read access to res.country and read and write access to the selected res.partner company and fields. Inactive records and non-company records cannot be updated.
+
+- Company ID
+- Odoo 19 API key
+- x_signal_registry, x_signal_hold, x_signal_review. Uses the company country.
+- [Provider instructions](https://www.odoo.com/documentation/19.0/developer/reference/external_api.html)
+
+### Odoo Email Marketing
+
+Use the hosted Odoo 19 database name, host and JSON-2 API key. Grant read access to res.country and relevant mailing.subscription records. Grant read and update access to the existing mailing.contact and mapped fields. Company name, country, opt-out and blacklist information must be available. The tool does not add subscriptions.
+
+- Existing mailing contact ID
+- Odoo 19 API key
+- x_signal_registry, x_signal_hold, x_signal_review. Uses the company name and country.
+- [Provider instructions](https://www.odoo.com/documentation/19.0/developer/reference/external_api.html)
+
+### HubSpot
+
+Use a company ID from the same HubSpot workspace. Grant company read and write scopes. Use internal property names. Do not select contacts.
+
+- Company Record ID
+- HubSpot private app token or OAuth access token
+- htf_registry_id, htf_country, htf_hold, htf_signal_review
+- [Provider instructions](https://developers.hubspot.com/docs/api-reference/legacy/crm/objects/companies/guide)
+
+### Salesforce
+
+Use an 18-character Account ID starting with 001. Use the My Domain API host, for example your-domain.my.salesforce.com. Grant Account read and edit access, API permission and field access, including LastModifiedDate. The connector uses REST v62.0.
+
+- Account ID (18 characters)
+- OAuth access token
+- HTF_Registry_ID__c, HTF_Country__c, HTF_Hold__c, HTF_Signal_Review__c
+- [Provider instructions](https://developer.salesforce.com/docs/platform/api-rest/guide/resources-sobject-retrieve-patch.html)
+
+### Microsoft Dynamics 365 Sales
+
+Use the account GUID without braces and your Dataverse organisation host, for example your-org.crm4.dynamics.com. This route needs an active Account table record, Web API v9.2, correct publisher prefix htf and row version support.
+
+- Account GUID
+- Dataverse OAuth access token
+- htf_registryid, htf_country, htf_hold, htf_signalreview
+- [Provider instructions](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/update-delete-entities-using-web-api)
+
+### Pipedrive
+
+Use the organisation ID and your company.pipedrive.com host. Supply four unique 40-character custom field keys separated by commas in the order shown. Use organisation read and update access. This route uses API v2.
+
+- Organisation ID
+- OAuth access token
+- Four field keys in order. Registry ID, country, hold, signal review.
+- [Provider instructions](https://developers.pipedrive.com/docs/api/v1/Organizations)
+
+### Zoho CRM
+
+Use the numeric Accounts record ID, or a zcrm_ prefix in the original proposal. Use your regional Zoho API host, for example www.zohoapis.eu. Grant Accounts read and update scopes. Confirm field API names and Modified_Time. Uses v8.
+
+- Accounts record ID
+- Zoho OAuth access token
+- HTF_Registry_ID, HTF_Country, HTF_Hold, HTF_Signal_Review
+- [Provider instructions](https://www.zoho.com/crm/developer/docs/api/v8/update-records.html)
+
+### Brevo
+
+Use an existing 24-character hexadecimal Brevo company ID and company attributes. Check company read and update permissions. This route does not use contact or email campaign endpoints.
+
+- Brevo company ID
+- API key
+- htf_registry_id, htf_country, htf_hold, htf_signal_review
+- [Provider instructions](https://developers.brevo.com/reference/update-a-company)
+
+### ActiveCampaign
+
+Use the account ID and API host displayed in your account, such as your-account.api-us1.com. Enter four distinct numeric custom field IDs separated by commas in the order shown. Confirm that the account endpoint returns the custom field values.
+
+- Account ID
+- API token
+- Four numeric custom field IDs in order. Registry ID, country, hold, signal review.
+- [Provider instructions](https://developers.activecampaign.com/reference/update-an-account-new)
+
+### Mailchimp
+
+Use the data-centre host for the key, for example us12.api.mailchimp.com, the audience ID, and the existing 32-character member hash from your administrator. Use a subscribed member only. HTFCO and HTFREG hold company name and registry number, HTFCC the country, HTFHOLD the exclusion and HTFSIG the short review. Do not enter an email address. A subscribed status is insufficient to establish the lawful scope of a campaign.
+
+- Existing member hash from your audience
+- Marketing API key
+- HTFCO, HTFREG, HTFCC, HTFHOLD, HTFSIG
+- [Provider instructions](https://mailchimp.com/developer/marketing/api/lists/members/update-member/)
+
+### Klaviyo
+
+Use an existing profile ID and private key with profile read and write access plus subscription read access. Verify the email marketing status, list suppressions, workspace policies and explicit permission. This route requires the subscribed status and readable consent fields. Uses the 2026-10-15 API revision.
+
+- Existing profile ID
+- Private API key
+- HTF_Company, HTF_Registry_ID, HTF_Country, HTF_Hold, HTF_Signal_Review
+- [Provider instructions](https://developers.klaviyo.com/en/reference/update_profile)
+
+## Help
+
+Open the [Apify listing](https://apify.com/apifmcpfactory/company-profile-evidence-review) and use Issues. Include the provider, operation and redacted message. Keep all identifiers, records, credentials, private URLs and export files out of the issue. This independent tool is by Howth Technology Factory.
