@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ultimate Jobs App | What happens when a job feed fails?</title>
+<meta name="description" content="Step through 90 days on a fictional nursing board. See how a job feed outage, a closing date and a monthly limit affect the jobs a board owner can keep.">
+<link rel="canonical" href="https://howthtechnologyfactory.pro/guides/job-board-feed-outage.html">
+<meta property="og:url" content="https://howthtechnologyfactory.pro/guides/job-board-feed-outage.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Howth Technology Factory">
+<meta property="og:title" content="The Ultimate Jobs App | What happens when a job feed fails?">
+<meta property="og:description" content="Step through 90 days on a fictional nursing board. See how a job feed outage, a closing date and a monthly limit affect the jobs a board owner can keep.">
+<meta property="og:image" content="https://howthtechnologyfactory.pro/assets/ultimate-jobs/examples/nursing-board-budget.png">
+<meta property="og:image:alt" content="The Ultimate Jobs App. A fictional example showing a paid replacement on day 5, a failed feed on day 6 and the budget limit on day 18.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/job-board-checks.css">
+<link rel="stylesheet" href="/assets/css/board-replay.css">
+<script defer src="/assets/js/board-replay.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "The Ultimate Jobs App | What happens when a job feed fails?", "description": "Step through 90 days on a fictional nursing board. See how a job feed outage, a closing date and a monthly limit affect the jobs a board owner can keep.", "url": "https://howthtechnologyfactory.pro/guides/job-board-feed-outage.html", "inLanguage": "en-IE", "publisher": {"@type": "Organization", "name": "Howth Technology Factory", "url": "https://howthtechnologyfactory.pro/"}, "about": {"@type": "SoftwareApplication", "name": "The Ultimate Jobs App", "url": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L6Z8NX31VS');
+  </script>
+<script defer src="/assets/js/main.js" data-analytics-only></script>
+</head>
+<body>
+<a class="skip" href="#start">Skip to the example</a>
+<header><div class="wrap bar">
+<a class="brand" href="/products/jobs-api-all-sources.html"><img src="/assets/insights/htf-agentic-mark.png" width="38" height="38" alt="Howth Technology Factory"><span>The Ultimate Jobs App</span></a>
+<a class="open" href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-post-id="uja-replay-header" data-product-id="jobs-api-all-sources" data-shopfront="apify">Open on Apify <span aria-hidden="true">↗</span></a></div></header>
+<main id="start">
+<div class="intro"><div class="wrap">
+<p class="flag">The Ultimate Jobs App · For job board owners</p>
+<h1>The feed went quiet.<br>Did all 12 jobs close?</h1>
+<p>Yesterday a nursing board had 12 jobs. This morning the supplier sent nothing. Take the board through 90 days and see what happens to the listings, the paid adverts and the budget.</p>
+</div></div>
+<div class="wrap replay">
+<section aria-labelledby="pickday">
+<div class="introline"><h2 id="pickday">Try a day on the board</h2><span class="disclosure">Fictional jobs · No sign-in</span></div>
+<div class="jump" id="events" hidden>
+<button data-day="1">1 · First import</button><button data-day="5">5 · Paid job</button><button data-day="6" aria-pressed="true">6 · Outage</button><button data-day="9">9 · Back online</button><button data-day="18">18 · Limit reached</button><button data-day="21">21 · Deadline</button><button data-day="32">32 · New month</button>
+</div>
+<div id="daily" class="daily" aria-live="polite" aria-atomic="true">
+<div class="facts"><p class="flag" id="when">Day 6 of 90 · Feed unavailable</p>
+<h3 id="reason">All 12 stayed on the board.</h3>
+<p id="story">The app kept the previous 12 listings and marked all 12 for checking. It couldn’t confirm any of them that day. Both paid slots stayed in place.</p>
+<p id="tip">Check the supplier before removing anything. Jump to day 9 to see the feed return.</p></div>
+<dl><div><dt>On the board</dt><dd id="total">12</dd></div><div><dt>Confirmed today</dt><dd id="ready">0</dd></div><div><dt>Awaiting a check</dt><dd id="waiting">12</dd></div><div><dt>Paid slots filled</dt><dd id="paid">2</dd></div></dl></div>
+<div id="select" hidden>
+<div class="barline"><label for="slider" id="daytag">Day 6</label><span>Move through all 90 days</span></div>
+<input type="range" min="1" max="90" value="6" step="1" id="slider" aria-label="Choose a day">
+<div class="arrows"><button id="prev" type="button">← Previous</button><button id="share" type="button">Copy day link</button><button id="next" type="button">Next →</button></div>
+<p class="share-day"><a id="permalink" href="https://howthtechnologyfactory.pro/guides/job-board-feed-outage.html#day-6" target="_blank" rel="noopener">Open the link to day 6 ↗</a></p>
+<div id="copied" role="status"></div>
+</div>
+<noscript><p>Day 6 is shown above. Turn on JavaScript to choose a different day. You can also see the main results below.</p></noscript>
+</section>
+<section class="story" aria-labelledby="result"><p class="num">What changed over three months</p><h2 id="result">How one job came off the board.</h2>
+<p>On day 36 the supplier stopped responding. On day 37 it was still down. This time one of the jobs had passed its closing date. The board fell from 12 to 11. When the feed returned on day 38, one new job brought it back to 12.</p>
+<p>Across the full example the app replaced 18 paid vacancies. On 14 days it paused new jobs at the monthly limit. The limit in this example covers job fees. Check the costs of your own Apify plan separately.</p>
+<div class="jump" id="compareDays" hidden><button data-day="36">Day 36 · Offline</button><button data-day="37">Day 37 · One expired</button><button data-day="38">Day 38 · Back to 12</button></div>
+</section>
+<aside aria-labelledby="try"><p class="flag">Try the same board on Apify</p><h2 id="try">See all 90 checks in one run.</h2>
+<p>Open the free example and run it as it is. Choose <strong>Output</strong>, then <strong>My board</strong>. The example uses fictional jobs. It makes no changes to your board.</p>
+<div class="start"><a class="open" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo" data-post-id="uja-replay-demo" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources">Try the free example ↗</a><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-post-id="uja-replay-live" data-product-id="jobs-api-all-sources" data-shopfront="apify">Use The Ultimate Jobs App on Apify ↗</a></div>
+<p class="price">Live jobs need a paid Apify plan. The job fee is $0.90 per 1,000 new jobs on the same saved board. Keep up to 5,000 jobs, with up to 500 new or changed jobs per update.</p>
+</aside>
+<p class="small">This page shows the numbers from one fixed practice run. It doesn’t check live jobs or run the app. A job that’s waiting for a check could have closed. <a href="/guides/ultimate-jobs-app.html#cost">Estimate your job fees</a> or <a href="/guides/job-board-import-templates.html">check three sample import files</a>.</p>
+</div></main><footer><div class="wrap bar"><span>Howth Technology Factory</span><a href="/products/jobs-api-all-sources.html">The Ultimate Jobs App</a><a href="/guides/ultimate-jobs-app.html">Owner’s guide</a><a href="/privacy.html">Privacy</a></div></footer>
+</body></html>
