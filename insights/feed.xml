@@ -6,6 +6,13 @@
     <description>Practical workflows and examples for software buyers and operators.</description>
     <atom:link href="https://howthtechnologyfactory.pro/insights/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How to check a tender deadline after a correction</title>
+      <link>https://howthtechnologyfactory.pro/insights/check-tender-deadlines.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-20261220-tenders-01&amp;utm_content=uta-rss-20261220</link>
+      <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/check-tender-deadlines.html</guid>
+      <description>Check the Dundee amendment and separate the submission deadline from the date an offer must remain valid.</description>
+      <pubDate>Sun, 20 Dec 2026 18:15:00 GMT</pubDate>
+    </item>
+    <item>
       <title>How to import an XML job feed without duplicate listings</title>
       <link>https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html?utm_source=htf-insights-rss&amp;utm_medium=rss&amp;utm_campaign=htf-20261219-jobs-feed-01&amp;utm_content=rss-job-feed-id-01&amp;htf_campaign=HTF-20261219-JOBS-FEED-01&amp;htf_product=jobs-api-all-sources&amp;htf_post=rss-job-feed-id-01#compare</link>
       <guid isPermaLink="true">https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html</guid>

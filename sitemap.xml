@@ -327,5 +327,65 @@
     <loc>https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/insights/check-tender-deadlines.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/tender-search.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/construction-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/engineering-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/environmental-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/medical-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/business-services-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/it-services-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/vehicles-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/maintenance-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/software-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/guides/laboratory-tenders.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
 <!-- Availability is described on each canonical product page. -->
