@@ -32,7 +32,7 @@
   "description": "Two imports leave three adverts. One hides a real vacancy. Try two XML files and see how matching by job ID keeps the right jobs on your board.",
   "image": "https://howthtechnologyfactory.pro/assets/og/insight-xml-job-feed-duplicates.png",
   "datePublished": "2026-12-19",
-  "dateModified": "2026-12-19",
+  "dateModified": "2026-12-20",
   "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/xml-job-feed-duplicates.html",
   "author": {
     "@type": "Organization",
@@ -65,8 +65,8 @@
   <div class="hero"><div class="wrap">
     <p class="kicker">Insights / Job boards</p>
     <h1>How to import an XML job feed without duplicate listings</h1>
-    <p class="intro">Your feed has three jobs. Your board has three adverts. One job is still missing. Change one setting and see why.</p>
-    <div class="actions"><a href="#compare">Try the two imports</a><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/preview-nursing-jobs-in-dublin" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-intro" data-marketplace-example="apify">Preview up to 5 jobs on Apify</a></div>
+    <p class="intro">If you import thousands of jobs, the totals can match even when a vacancy disappears. Try two imports and see how one setting protects your listings.</p>
+    <div class="actions"><a href="#compare">Try the two imports</a><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/build-an-xml-job-feed-for-5000-listings" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-intro" data-marketplace-example="apify">See the 5,000-listing setup on Apify</a></div>
   </div></div>
   <div class="wrap layout">
     <article class="prose flow">
@@ -170,7 +170,9 @@
 <p>Decide who owns each field before the next import. The school can correct the hours. Your team decides whether a paid listing stays at the top. Keep the booking and your own edits on the board’s existing record so a fresh copy from a second feed can’t quietly replace them.</p>
 
 <h2 id="on-apify">Check a real feed on Apify</h2>
-<p>We built <a href="/products/jobs-api-all-sources.html#board-examples" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-product">The Ultimate Jobs App</a> for people who run job boards. To see the files, open <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/preview-nursing-jobs-in-dublin" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-first-run" data-marketplace-example="apify">the Dublin preview on Apify</a>. The example uses a small search for nursing jobs in Dublin. Review the settings before you start. It checks up to five jobs for at most $0.0045 in job fees. Starting it uses your Apify credits. It won’t publish to your website.</p>
+<p>We tested <a href="/products/jobs-api-all-sources.html#board-scale" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-product">The Ultimate Jobs App</a> with 5,000 sample jobs on one board. We loaded ten batches of 500, then repeated the first batch. All 5,000 job IDs stayed in the feed, with no extra copies.</p>
+<p>The setup linked above lets you try a live update. It caps job fees at $0.45 per run and $4.50 a month. On 20 December 2026, we checked the same 500 job IDs in the XML, CSV and JSON files after one update. Results depend on your sources and filters.</p>
+<p>For a smaller test, open <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/preview-nursing-jobs-in-dublin" data-product-id="jobs-api-all-sources" data-campaign-id="HTF-20261219-JOBS-FEED-01" data-post-id="job-feed-id-guide-01" data-placement="guide-first-run" data-marketplace-example="apify">the Dublin preview on Apify</a>. Review the settings before you start. This preview checks up to five nursing jobs for at most $0.0045 in job fees. Starting it uses your Apify credits. It won’t publish to your website.</p>
 <p>Open <strong>My board</strong> in the results. Compare a job with its original advert. In the XML feed, look for <code>jobId</code>. That identifies a job. The <strong>Saved board ID</strong> in your settings tells the app which board to remember. Every job on the board shares that setting. If you matched on that value, every job would overwrite the previous one.</p>
 <p>In our Dublin test on 19 December 2026 the first run returned five jobs. The next check kept those five in the feed and charged $0 in new job fees. Vacancies change. Your second check might find additional jobs. Check the IDs in your own importer too. A clean file can still produce duplicate pages if you map the wrong field.</p>
 <p>Before you switch on a daily import, pick one job that changed and one pair that look alike. Save the three page addresses. Tomorrow, check that the corrected advert is still where you left it and that both jobs in the pair are still there. That’s a better morning check than counting to three.</p>

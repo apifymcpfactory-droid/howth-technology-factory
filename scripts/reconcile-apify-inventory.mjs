@@ -28,7 +28,7 @@ const summaryFor = (actor) => {
     return text.length <= 210 ? text : `${text.slice(0, 207).replace(/\s+\S*$/, '')}...`;
 };
 const customerSummary = (actor) => {
-    if (actor.name === 'jobs-api-all-sources') return 'Keep your job board full. Find jobs on employer sites and public feeds, spot early closures and refresh your website with private XML, CSV or JSON.';
+    if (actor.name === 'jobs-api-all-sources') return 'Manage up to 5,000 listings per job board. Schedule updates, skip duplicates and protect paid ads. Import a private XML, CSV or JSON feed.';
     const employer = cleanName(actor.title).replace(/\s+Jobs API(?:\s*\+\s*Report)?$/i, '').trim();
     return `Track ${employer} openings in one clean feed. Get useful job details and direct application links in a consistent format, so recruiting research and monitoring take less manual work.`;
 };
