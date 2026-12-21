@@ -122,6 +122,11 @@
     "scope": "Job fees in USD on the same saved board. Add the separate Apify plan. At most 5,000 active listings. Allow enough space for new jobs.",
     "use": "Give this link to the board owner to review. It does not authorise a run, spend or schedule. Include numbers only."
   },
+  "beforeImport": {
+    "example": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/examples/check-before-import.json",
+    "open": "https://howthtechnologyfactory.pro/guides/job-board-import-templates.html#cavuno",
+    "scope": "Read-only test with three fictional jobs. No Apify run, live import, sign-in or upload."
+  },
   "support": {
     "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/issues",
     "question": "Tell us the market, role, daily target and import format. Keep private board IDs and account credentials out of public support posts."

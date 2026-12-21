@@ -1,0 +1,16 @@
+.feed-note{margin:0 0 1rem;border-block:1px solid var(--rule)}
+.feed-note summary{cursor:pointer;color:var(--blue);font-weight:750;padding:14px 0}
+.feed-note p{font-size:.95rem;margin-bottom:1em}
+.job-sample h3{margin-bottom:10px}
+.job-sample .sample-choice:not([hidden]){display:flex;flex-wrap:wrap;gap:7px;margin:17px 0}
+.sample-choice button{border:1px solid #7283a0;background:#fff;color:var(--ink);border-radius:8px;cursor:pointer;min-height:44px;padding:8px 13px;font:700 .93rem/1.3 "Segoe UI",Roboto,Arial,sans-serif}
+.sample-choice button:hover{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.sample-choice button[aria-pressed=true]{background:var(--night);color:#fff;border-color:var(--night);box-shadow:inset 0 -4px 0 var(--sun)}
+.sample-choice button:focus-visible,.feed-note summary:focus-visible{outline:3px solid #28479f;outline-offset:3px}
+.sample-outcome{margin:16px 0}
+.sample-outcome>p:first-child{font-size:1.13rem;line-height:1.3;margin-bottom:.65em}
+.sample-outcome>p:last-child{font-size:.95rem}
+.sample-outcome .state[data-held]{color:#763407;background:#ffdfbf}
+.job-sample .sample-outcome ul{margin-bottom:12px}
+.job-sample .sample-outcome li{flex-wrap:wrap;gap:5px}
+@media(max-width:420px){.sample-choice button{font-size:.87rem;flex:1 0 auto;padding-inline:9px}.sample-outcome .state{font-size:.77rem}}
