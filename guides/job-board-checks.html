@@ -60,15 +60,30 @@
 <p class="num">02 &nbsp; / &nbsp; Searches without jobs</p>
 <h2 id="roles">55 searches for a cook. Not a sausage.</h2>
 <p>Yesterday your readers searched for cook jobs in Cork. Before ringing another employer, see if there’s anything for those readers to apply for.</p>
-<p class="proof">Supply anonymous search totals by role and place. The app compares them with vacancies. A search count can include the same person twice.</p>
+<p class="proof">The Ultimate Jobs App compares the searches on your board with the jobs you have and the jobs it finds. One cook can search 55 times.</p>
 <a class="detail" href="/assets/ultimate-jobs/v116/jobs-07-demand.png">See a sample demand report <span aria-hidden="true">↗</span></a>
+<details class="demand-paste">
+<summary>How do I use my own figures?</summary>
+<p>Take this sample and change the role, place and number of searches. Use only anonymous totals. Leave out names, email addresses and groups with fewer than five searches.</p>
+<pre id="demandCsv" tabindex="0" aria-label="Sample search totals in CSV format">role,location,searches
+cook,Cork,55</pre>
+<button type="button" id="copyDemand" hidden>Copy the sample CSV</button>
+<span id="copyResult" role="status"></span>
+<p>On Apify, paste the totals into <b>What your readers searched for</b>. Add your current listings under <b>Jobs already on your board</b> so the app can spot the gaps.</p>
+<a class="detail" href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-post-id="uja-demand-import" data-product-id="jobs-api-all-sources" data-shopfront="apify">Set up my board on Apify <span aria-hidden="true">↗</span></a>
+<p class="proof">Live jobs need a paid Apify plan. Each new or changed job on a saved board costs $0.0009 in job fees.</p>
+</details>
 </div>
 <div class="calc"><h3>Spot a gap on the board</h3>
 <label for="searches">Searches for cook jobs</label><input id="searches" type="number" inputmode="numeric" value="55" min="0" max="9999999" step="1">
 <label for="listings">Matching jobs on the board</label><input id="listings" type="number" inputmode="numeric" value="0" min="0" max="5000" step="1">
 <div class="result" aria-live="polite" aria-atomic="true"><strong id="demandValue">55 searches. No jobs.</strong>
 <p id="demandAction">Check the search also finds “chef”. If the board is still empty, try Cork hotels and restaurants before the next alert goes out.</p></div>
-<button type="button" data-reset="demand">Reset example</button></div>
+<button type="button" data-reset="demand">Reset example</button>
+<div class="demand-demo">
+<a class="open" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo" data-marketplace-example="apify" data-post-id="uja-demand-practice" data-product-id="jobs-api-all-sources" data-shopfront="apify">Try the free board on Apify <span aria-hidden="true">↗</span></a>
+<p class="proof">The demo uses fictional nursing jobs. Your figures stay here.</p>
+</div></div>
 </section>
 <section id="repeat" aria-labelledby="import">
 <div class="lead">

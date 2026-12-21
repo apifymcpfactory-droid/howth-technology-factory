@@ -26,10 +26,31 @@
   }
   function demand() {
     const searches = check('searches'), jobs = check('listings');
+    const canShare = searches !== null && searches >= 5;
+    if (byId('demandCsv')) {
+      byId('demandCsv').textContent = canShare ? 'role,location,searches\ncook,Cork,' + searches : '';
+      byId('demandCsv').hidden = !canShare;
+      copyDemand.hidden = !canShare || !navigator.clipboard?.writeText;
+      byId('copyResult').textContent = canShare ? '' : 'Enter a total of five or more searches to see the sample.';
+    }
     if (searches === null || jobs === null) return show('demand', 'Check the figures', 'Use whole numbers. Enter 0 to 9,999,999 searches and 0 to 5,000 jobs.');
+    if (searches > 0 && searches < 5) return show('demand', 'Fewer than five searches', 'The app leaves out small groups. Try a longer date range to see if more searches come in.');
     if (!searches) return show('demand', 'No searches recorded', 'Check the dates and search terms before you decide whether to approach employers.');
     const headline = unit(searches, 'search', 'searches') + '. ' + (jobs ? unit(jobs, 'job', 'jobs') : 'No jobs') + '.';
     show('demand', headline, jobs ? 'Look through the matching jobs. Check the dates and location before you send an alert. A search doesn’t tell you if anyone applied.' : 'Check the search also finds “chef”. If the board is still empty, try Cork hotels and restaurants before the next alert goes out.');
+  }
+  const copyDemand = byId('copyDemand');
+  if (copyDemand && navigator.clipboard?.writeText) {
+    copyDemand.hidden = false;
+    copyDemand.addEventListener('click', async () => {
+      const sample = byId('demandCsv').textContent;
+      try {
+        await navigator.clipboard.writeText(sample);
+        if (sample === byId('demandCsv').textContent) byId('copyResult').textContent = 'Copied the Cork sample with ' + sample.split(',').pop() + ' searches.';
+      } catch {
+        byId('copyResult').textContent = 'Select the two lines above and copy them.';
+      }
+    });
   }
   function replay() {
     if (document.querySelector('input[name="how"]:checked').value === 'match') {
