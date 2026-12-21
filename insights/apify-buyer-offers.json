@@ -19,6 +19,48 @@
   },
   "offers": [
     {
+      "actor": "apifmcpfactory/company-profile-evidence-review",
+      "actorId": "z6IyremaODHkKHM7H",
+      "buyerTask": "The Ultimate Sales Signals App | Find public events that give a supplier a reason to review an account. Check bids, permits, projects and company changes against source links before updating a CRM.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/company-profile-evidence-review.html?htf_campaign=HTF-20261220-SIGNALS-01&htf_product=company-profile-evidence-review&htf_post=ussa-agent-20261221#mcp-connection",
+      "buyUrl": "https://apify.com/apifmcpfactory/company-profile-evidence-review",
+      "pricingUrl": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing",
+      "metadataUrl": "https://api.apify.com/v2/actors/z6IyremaODHkKHM7H",
+      "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/company-profile-evidence-review",
+      "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fcompany-profile-evidence-review/versions/latest",
+      "actorPermissionLevel": "LIMITED_PERMISSIONS",
+      "billingUnit": "USD 0.01 per report of 1 to 25 new or changed signals, including holds. No report fee for empty results or no changes against supplied history. Separate Wikidata workflow costs USD 0.002 per matched report. Platform charges may apply.",
+      "evaluationNote": "Preview one search for free. Confirm the price, build, market, time window and spending authority before running. Apify Free allows three reports per account per UTC month across both workflows. A public record alone does not authorise outreach or a CRM write.",
+      "inputSchemaUrl": "https://apify.com/apifmcpfactory/company-profile-evidence-review/input-schema",
+      "evaluationResources": [
+        {
+          "url": "https://howthtechnologyfactory.pro/skills/the-ultimate-sales-signals-app/searches.json",
+          "mediaType": "application/json",
+          "purpose": "Compare ten public examples with exact Apify inputs before choosing a market."
+        },
+        {
+          "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/skills/the-ultimate-sales-signals-app",
+          "mediaType": "text/html",
+          "purpose": "Read the Agent Skill and inspect the price check and request preview."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/skills/the-ultimate-sales-signals-app/the-ultimate-sales-signals-app-9d12c0744a0a.zip",
+          "mediaType": "application/zip",
+          "purpose": "Free preview with Python 3. Checks current public metadata without credentials, payments or Actor runs."
+        },
+        {
+          "url": "https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid",
+          "mediaType": "text/html",
+          "purpose": "Review the Apify search for software bids with a week to respond. Approve spend separately."
+        }
+      ],
+      "publicExample": {
+        "url": "https://howthtechnologyfactory.pro/insights/software-bids-crm-check.html#practice",
+        "mediaType": "text/html",
+        "description": "Compare preparation time and buyer identity across a 25-notice sample from 20 December 2026. Use fictional CRM accounts for the matching exercise."
+      }
+    },
+    {
       "actor": "apifmcpfactory/eu-procurement-lead-review",
       "actorId": "pdiTbbXGoe0gINCGb",
       "buyerTask": "The Ultimate Tenders App | Find public tenders, check bid deadlines against amendments, and shortlist opportunities across TED, UK Find a Tender, SAM.gov and other public sources.",
