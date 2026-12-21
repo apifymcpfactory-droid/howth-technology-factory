@@ -127,6 +127,98 @@
     "open": "https://howthtechnologyfactory.pro/guides/job-board-import-templates.html#cavuno",
     "scope": "Read-only test with three fictional jobs. No Apify run, live import, sign-in or upload."
   },
+  "chooseExample": {
+    "checkedOn": "2026-12-21",
+    "ownerReviewOnly": true,
+    "meaning": "Give the owner one Apify example to review. Its job fee limit is a ceiling for one run with the saved settings. Live data requires a paid Apify plan. Free accounts get fictional results. Matches can be fewer than the limit.",
+    "authority": "Opening a link does not start a run. Recheck all settings, prices and source rights. Obtain permission for live use, recurring spend or publication.",
+    "options": {
+      "practice": {
+        "when": "Test an outage, paid placement or spending limit on a fictional board for 90 days.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo",
+        "live": false,
+        "jobFeeLimitUsd": 0,
+        "simulatedDays": 90,
+        "check": "Leave the demo selected. There are no live jobs or job fees."
+      },
+      "dublin-nursing": {
+        "when": "Preview up to five nursing jobs in Dublin, Ireland.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/preview-nursing-jobs-in-dublin",
+        "live": true,
+        "jobFeeLimitUsd": 0.0045,
+        "maximumJobsPerRun": 5,
+        "monthlyJobFeeLimitUsd": 1,
+        "check": "Open My board. Check employers and reasons for holding jobs back."
+      },
+      "remote": {
+        "when": "Check up to ten remote jobs from Jobicy.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/preview-remote-jobs-for-a-job-board",
+        "live": true,
+        "jobFeeLimitUsd": 0.009,
+        "maximumJobsPerRun": 10,
+        "monthlyJobFeeLimitUsd": 1,
+        "check": "Check where applicants can live or work. Remote does not always mean worldwide."
+      },
+      "nyc-pay": {
+        "when": "Compare annual salaries for New York City government jobs.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/compare-nyc-government-jobs-by-annual-salary",
+        "live": true,
+        "jobFeeLimitUsd": 0.009,
+        "maximumJobsPerRun": 10,
+        "check": "Use the lower end of each annual pay range. The example excludes hourly rates."
+      },
+      "england-schools": {
+        "when": "Prepare a bulletin of teaching vacancies in England.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/find-teaching-jobs-in-england",
+        "live": true,
+        "jobFeeLimitUsd": 0.009,
+        "maximumJobsPerRun": 10,
+        "check": "Check each school and closing date on the original advert before sharing."
+      },
+      "hong-kong": {
+        "when": "Review Hong Kong civil service jobs by closing date.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/hong-kong-government-jobs-by-closing-date",
+        "live": true,
+        "jobFeeLimitUsd": 0.009,
+        "maximumJobsPerRun": 10,
+        "check": "Check job numbers and local deadlines on the original page."
+      },
+      "catalonia": {
+        "when": "Draft a jobs newsletter for Catalonia with Feina Activa.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/ofertas-de-empleo-en-cataluna-para-tu-boletin",
+        "live": true,
+        "jobFeeLimitUsd": 0.009,
+        "maximumJobsPerRun": 10,
+        "check": "Revisa las ofertas y las fechas antes de enviar el boletín."
+      },
+      "airbnb": {
+        "when": "Review Airbnb vacancies from Greenhouse and get a hiring report.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/scrape-greenhouse-jobs-from-airbnb",
+        "live": true,
+        "jobFeeLimitUsd": 0.009,
+        "maximumJobsPerRun": 10,
+        "check": "Original Jobs API. Each returned row is chargeable. Check application links."
+      },
+      "ats-sample": {
+        "when": "Compare fields from Greenhouse, Lever and Ashby.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/sample-a-mixed-set-of-employer-job-boards",
+        "live": true,
+        "jobFeeLimitUsd": 0.02,
+        "maximumJobsPerRun": 12,
+        "check": "Original Jobs API. Up to four jobs per board. Lever is a demo board. Do not publish its sample jobs."
+      },
+      "xml-board": {
+        "when": "Maintain a private XML job board feed of up to 5,000 active listings.",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/build-an-xml-job-feed-for-5000-listings",
+        "live": true,
+        "jobFeeLimitUsd": 0.45,
+        "maximumJobsPerRun": 500,
+        "monthlyJobFeeLimitUsd": 4.5,
+        "boardCapacity": 5000,
+        "check": "Up to 500 new or changed jobs per update. A 5,000-job target needs at least ten updates from empty. Confirm source rights and budget first."
+      }
+    }
+  },
   "support": {
     "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/issues",
     "question": "Tell us the market, role, daily target and import format. Keep private board IDs and account credentials out of public support posts."

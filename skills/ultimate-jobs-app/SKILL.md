@@ -14,6 +14,12 @@ Howth Technology Factory sells this service on [Apify](https://apify.com/apifmcp
 - For a practice run, use the example below on an authorised Apify account. It makes no outside job lookups and has no job fees.
 - For live data, confirm the market, job type, output format, saved board ID, available budget and the operator's authority to spend. A paid Apify plan is required. Do not start a paid run if any of these are unclear.
 
+## Give the owner one link to the right example
+
+Read the [ten saved Apify examples](https://howthtechnologyfactory.pro/assets/ultimate-jobs/agent-offer.json) under `chooseExample.options`. Match the owner's request to one entry and share its `url`, job fee limit and main caution. If two match, ask which market or output they want. A link opens the example for review. It grants no authority to run it.
+
+For a Dublin nursing board, use `dublin-nursing`. For an ongoing private XML feed, use `xml-board` and explain the per-update and monthly limits. For a demonstration with no live jobs, use `practice` or the [three-job import exercise](https://howthtechnologyfactory.pro/guides/job-board-import-templates.html#cavuno). That exercise needs no Apify account. No real jobs should be published from a sample.
+
 ## Price the first import and the repeat separately
 
 Check [current pricing](https://apify.com/apifmcpfactory/jobs-api-all-sources/pricing) before quoting. At $0.0009 per eligible new job, the first 500 new jobs cost $0.45 in job fees. If the same board next adds 37 new jobs and the rest are unchanged and remembered, the second run costs $0.0333 in job fees. The Apify plan is separate. The original Jobs API charges each returned row.
