@@ -46,7 +46,7 @@
 <p>Todos os 25 avisos tinham uma data limite. Só quatro traziam um número de registro. O resultado muda se sua equipe precisar de duas semanas para enviar a proposta.</p>
 <a class="cta" href="https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid" data-product-id="company-profile-evidence-review" data-shopfront="apify" data-marketplace-example="apify" data-post-id="ussa-pt-br-bids-top">Buscar licitações atuais <span aria-hidden="true">↗</span></a>
 <p class="fine">O exercício é gratuito. Na Apify, US$ 0,01 por relatório de até 25 sinais novos ou alterados, mais eventuais custos da plataforma.</p>
-<a class="secondary" href="#deadline">Mude o prazo mínimo ↓</a></div>
+<a class="secondary" href="#deadline">Mude o prazo mínimo ↓</a><a class="secondary python-jump" href="#python">Teste grátis em Python ↓</a></div>
 <div class="panel" id="deadline" tabindex="-1">
 <p class="tag">Amostra da HTF · 20 de dezembro de 2026</p>
 <fieldset hidden><legend>Dias para preparar a proposta</legend>
@@ -86,6 +86,33 @@
 <div class="options" hidden><button type="button" aria-pressed="false" data-choice="0">Revisar nota</button><button type="button" aria-pressed="false" data-choice="1">Pesquisar</button><button type="button" aria-pressed="false" data-choice="2">Manter bloqueio</button></div><p role="status" class="answer"></p></section>
 <details><summary>Ver as respostas</summary><ol><li><strong>Revisar nota.</strong> Razão social, país e número coincidem. Confira a fonte e as instruções do responsável antes de aprovar uma nota interna.</li><li><strong>Pesquisar.</strong> O nome coincide, mas o país e o número são diferentes. Mantenha os registros separados e verifique a entidade.</li><li><strong>Manter bloqueio.</strong> O bloqueio tem prioridade mesmo quando a identidade confere. Não altere a conta nem a inclua em campanhas.</li></ol></details>
 <a download href="/assets/insights/sales-signals-bids/crm-pt-BR.csv">Baixar três contas de treino (CSV)</a></div></section>
+<section id="python" aria-labelledby="check-title"><div class="wrap">
+<div class="check-grid"><div>
+<p class="tag">Para quem desenvolve integrações de CRM · Python 3.9+</p>
+<h2 id="check-title">Qual linha merece atenção?</h2>
+<p>Teste o programa gratuito com três linhas fictícias. Identifique cadastros sem ID, bloqueios e sinais duplicados antes de importar os dados para o CRM. O programa funciona offline e não altera os arquivos.</p>
+<div class="check-jump"><a class="get-check" download href="/assets/insights/sales-signals-bids/python-crm-check.zip">Baixar o ZIP grátis <span aria-hidden="true">↓</span></a><a href="https://gist.github.com/apifymcpfactory-droid/be32660e5827eff373cfb13953cf40e2">Ver o código em Python</a></div>
+</div><div class="check-rows">
+<p class="tag">Dados fictícios</p>
+<div class="check-row"><b aria-hidden="true">01</b><div><strong>Pronta para análise</strong><span>Com prazo e identificador</span></div></div>
+<div class="check-row"><b aria-hidden="true">02</b><div><strong>Falta o ID do comprador</strong><span>Apenas o prazo de resposta</span></div></div>
+<div class="check-row"><b aria-hidden="true">03</b><div><strong>Bloqueada</strong><span>Com identificador, sem prazo</span></div></div>
+</div></div>
+<div class="howto"><p>Extraia o ZIP. Confira o código e execute este comando na pasta extraída com Python 3.9 ou superior.</p>
+<pre dir="ltr"><code>python record_check.py CRM.csv HOLDS.csv</code></pre>
+<details><summary>Conferir o resultado e usar seus arquivos</summary>
+<p>Compare o resultado com EXPECTED.txt. Copie apenas record_check.py para outra pasta com CRM.csv e HOLDS.csv da mesma execução. Repita o comando nessa pasta. Se o ID de um sinal aparecer duas vezes, o programa para. Confira os arquivos antes de tentar novamente.</p><p class="fine">Resultado esperado em inglês</p>
+<pre class="codeout" lang="en" tabindex="0"><code>Supplied files
+rows                                           3
+response date present                          2
+identifier present                             2
+response date but no identifier                1
+hold, conflict or other review exception       1
+Categories overlap. Identifiers need verification. No CRM data was changed.</code></pre>
+<p>Uma linha pode contar em mais de um total. Um identificador por si só não confirma a identidade nem o consentimento.</p>
+</details>
+<p class="fine">Os arquivos de exemplo têm apenas os oito campos usados pelo programa. O CSV do exercício anterior tem outro formato. Não precisa de conta no Apify. As buscas no Apify são cobradas à parte.</p></div>
+</div></section>
 <div class="wrap paper inner">
 <h2>Repita a pesquisa</h2><p>A busca atual abre na Apify. Cada relatório custa US$ 0,01 por até 25 sinais novos ou alterados, inclusive os que ficam em espera. Sem resultados, não há cobrança pelo relatório. O plano gratuito da Apify permite três relatórios por mês civil em UTC, somando os dois modos. Os custos da plataforma são separados.</p>
 <div class="endlinks"><a class="cta" href="https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid" data-product-id="company-profile-evidence-review" data-shopfront="apify" data-marketplace-example="apify" data-post-id="ussa-pt-br-bids-end">Abrir a busca na Apify <span aria-hidden="true">↗</span></a><a href="/products/company-profile-evidence-review.html#ready-searches">Conheça as 10 buscas prontas</a></div>

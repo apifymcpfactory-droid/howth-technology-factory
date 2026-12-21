@@ -46,7 +46,7 @@
 <p>All 25 notices gave a response date. Only four included a registry number. Give your team two weeks to bid and the picture changes.</p>
 <a class="cta" href="https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid" data-product-id="company-profile-evidence-review" data-shopfront="apify" data-marketplace-example="apify" data-post-id="ussa-en-bids-top">Find current software bids <span aria-hidden="true">↗</span></a>
 <p class="fine">Free exercise below. Apify charges US$0.01 per report of up to 25 new or changed signals, plus any platform costs.</p>
-<a class="secondary" href="#deadline">Change the time to bid ↓</a></div>
+<a class="secondary" href="#deadline">Change the time to bid ↓</a><a class="secondary python-jump" href="#python">Free Python check ↓</a></div>
 <div class="panel" id="deadline" tabindex="-1">
 <p class="tag">HTF sample · 20 December 2026</p>
 <fieldset hidden><legend>Minimum days to bid</legend>
@@ -86,6 +86,33 @@
 <div class="options" hidden><button type="button" aria-pressed="false" data-choice="0">Review a note</button><button type="button" aria-pressed="false" data-choice="1">Research first</button><button type="button" aria-pressed="false" data-choice="2">Keep on hold</button></div><p role="status" class="answer"></p></section>
 <details><summary>View the answers</summary><ol><li><strong>Review a note.</strong> The name, country and ID agree. Review the original notice and the record owner’s instructions before approving an internal note.</li><li><strong>Research first.</strong> The name is the same, but the country and registry ID differ. Keep the records separate and verify the legal entity.</li><li><strong>Keep on hold.</strong> The exclusion takes priority over an identity match. Leave the record untouched and keep it out of outreach.</li></ol></details>
 <a download href="/assets/insights/sales-signals-bids/crm-en.csv">Download three practice accounts (CSV)</a></div></section>
+<section id="python" aria-labelledby="check-title"><div class="wrap">
+<div class="check-grid"><div>
+<p class="tag">For CRM developers · Python 3.9+</p>
+<h2 id="check-title">Which row needs a second look?</h2>
+<p>Run a free Python check on three fictional rows. Catch missing buyer IDs, review holds and spot duplicate signal IDs before a CRM import. The script runs offline and changes nothing.</p>
+<div class="check-jump"><a class="get-check" download href="/assets/insights/sales-signals-bids/python-crm-check.zip">Download the free ZIP <span aria-hidden="true">↓</span></a><a href="https://gist.github.com/apifymcpfactory-droid/be32660e5827eff373cfb13953cf40e2">Read the Python source</a></div>
+</div><div class="check-rows">
+<p class="tag">Fictional test data</p>
+<div class="check-row"><b aria-hidden="true">01</b><div><strong>Ready for review</strong><span>Response date and ID present</span></div></div>
+<div class="check-row"><b aria-hidden="true">02</b><div><strong>Missing buyer ID</strong><span>Response date only</span></div></div>
+<div class="check-row"><b aria-hidden="true">03</b><div><strong>On hold</strong><span>ID present, no response date</span></div></div>
+</div></div>
+<div class="howto"><p>Unzip the files. Review the script, then run this command in the extracted folder with Python 3.9 or later.</p>
+<pre dir="ltr"><code>python record_check.py CRM.csv HOLDS.csv</code></pre>
+<details><summary>Check the result and try your own export</summary>
+<p>Compare the output with EXPECTED.txt. Copy just record_check.py into a separate folder with CRM.csv and HOLDS.csv from one run. Repeat the command there. If a signal ID appears twice, the check stops. Verify the source files before retrying.</p><p class="fine">Expected output in English</p>
+<pre class="codeout" lang="en" tabindex="0"><code>Supplied files
+rows                                           3
+response date present                          2
+identifier present                             2
+response date but no identifier                1
+hold, conflict or other review exception       1
+Categories overlap. Identifiers need verification. No CRM data was changed.</code></pre>
+<p>The totals can overlap. A registry number alone proves neither identity nor permission to contact someone.</p>
+</details>
+<p class="fine">The sample files contain only the eight fields used by the script. The earlier exercise CSV has a different layout. No Apify account is needed. Live Apify searches are priced separately.</p></div>
+</div></section>
 <div class="wrap paper inner">
 <h2>Try the same search</h2><p>The live search opens in Apify. A report of up to 25 new or changed signals costs US$0.01, including held rows. No report fee for empty results. Apify Free accounts have three reports per UTC calendar month shared across both workflows. Platform costs are separate.</p>
 <div class="endlinks"><a class="cta" href="https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid" data-product-id="company-profile-evidence-review" data-shopfront="apify" data-marketplace-example="apify" data-post-id="ussa-en-bids-end">Open the software search <span aria-hidden="true">↗</span></a><a href="/products/company-profile-evidence-review.html#ready-searches">See the 10 prepared searches</a></div>
