@@ -1,0 +1,50 @@
+{
+  "name": "The Ultimate Tenders App | Website development bid review",
+  "publisher": "Howth Technology Factory",
+  "checked": "2026-12-21",
+  "source": "Find a Tender. Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "buyer": "Bron Afon Community Housing",
+  "reference": "BAF26042",
+  "question": "Should the sales forecast contain two GBP 50,000 opportunities? Which evidence should a bid manager retain?",
+  "records": [
+    {
+      "notice": "https://www.find-tender.service.gov.uk/Notice/118481-2026",
+      "ocid": "ocds-h6vhtk-07d275",
+      "published": "2026-12-15T10:31:57Z",
+      "estimatedGBPExVAT": 50000,
+      "questionDeadline": "2027-01-08T12:00:00+00:00",
+      "bidDeadline": "2027-01-15T12:00:00+00:00",
+      "appendix1FileId": "389866"
+    },
+    {
+      "notice": "https://www.find-tender.service.gov.uk/Notice/118800-2026",
+      "ocid": "ocds-h6vhtk-07d32f",
+      "published": "2026-12-15T15:49:36Z",
+      "estimatedGBPExVAT": 50000,
+      "questionDeadline": "2027-01-08T12:00:00+00:00",
+      "bidDeadline": "2027-01-15T12:00:00+00:00",
+      "appendix1FileId": "389929"
+    }
+  ],
+  "review": {
+    "basis": "Manual assessment of the published notices. No buyer confirmation or comparison of the attached files.",
+    "action": "Keep one provisional lead with both records and both appendix references. Confirm the live pack and the correct route with the buyer before submitting.",
+    "estimatedGBPExVATCountedOnce": 50000,
+    "confirmedUniqueOpportunityCount": null,
+    "confirmedAppendix": null
+  },
+  "optionalPaidSearch": {
+    "approval": "Review current pricing and obtain permission before spending. A saved expanded report with results costs USD 0.02. Partial and repeat reports count. Additional platform charges may apply. Historical and live results can differ. The app does not decide which file to use.",
+    "actor": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
+    "input": {
+      "view": "opportunities",
+      "sources": "uk",
+      "watch": "ocds-h6vhtk-07d275,ocds-h6vhtk-07d32f",
+      "keywords": "BAF26042",
+      "maxNotices": 3,
+      "lookbackDays": 30,
+      "documentLimit": 0
+    }
+  }
+}
