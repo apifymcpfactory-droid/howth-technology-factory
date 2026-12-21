@@ -45,6 +45,15 @@
       "maxNotices": 3,
       "lookbackDays": 30,
       "documentLimit": 0
+    },
+    "preview": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/welsh-website-tender",
+    "studioExample": {
+      "date": "2026-12-21",
+      "noticeIds": [
+        "118481-2026",
+        "118800-2026"
+      ],
+      "note": "The app returned two notices. The one-lead recommendation and the file comparison are our manual review."
     }
   }
 }

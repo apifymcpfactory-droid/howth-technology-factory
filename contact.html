@@ -161,6 +161,7 @@
                     <p id="trends-enquiry-guide" hidden class="mt-2 text-sm text-muted">Describe how often you prepare the same comparison, the approximate size of one Interest over time export and which evidence your client report needs. Leave out client names, private exports and login details.</p>
                     <p id="lever-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share the number of public Lever boards, how often you compare the same search and which changes or source gaps need review. Leave out candidate information and login details.</p>
                     <p id="jobs-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many public employer boards you monitor, the hiring platforms you need, and how often the feed should refresh. Leave out candidate information and login details.</p>
+                    <p id="bid-check-guide" hidden class="mt-2 text-sm text-muted">Share only public information. Leave out bid documents, client names, account details and private prices.</p>
                     <p id="ted-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share the procurement categories, roughly how many public notices you review, and how often you verify deadlines. Leave out client names, bid details and private documents.</p>
                     <p id="video-frame-enquiry-guide" hidden class="mt-2 text-sm text-muted">Share roughly how many short clips you review, how often you need cue evidence, and which details the recipient needs. Leave out clip links, footage, client names and unreleased project details.</p>
                 </div>
@@ -328,6 +329,17 @@
         }],
       ]);
       const enquiryProduct = new URLSearchParams(location.search).get('htf_enquiry');
+      if (enquiryProduct === 'eu-procurement-lead-review' && new URLSearchParams(location.search).get('case') === 'notice') {
+        enquiryTopics.set(enquiryProduct, {
+          product: 'The Ultimate Tenders App',
+          question: 'Which tender are you weighing up?',
+          intro: 'We’ll check one public notice with you for free. Tell us what you sell, where you bid and the decision you need to make. We’ll reply with the buyer’s evidence and a search you can try.',
+          example: 'We build bilingual websites in Wales. Two notices show BAF26042. Should I count one project or two?',
+          subject: 'The Ultimate Tenders App | First notice check',
+          guide: 'bid-check-guide',
+          prompts: ['What we sell and where we bid', '', 'Public notice link or reference', '', 'The decision we need to make', '', 'Please leave out private bid information.'],
+        });
+      }
       const enquiry = enquiryTopics.get(enquiryProduct);
       if (enquiry) {
         const form = document.querySelector('[data-contact-form]');
