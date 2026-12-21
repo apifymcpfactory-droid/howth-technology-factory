@@ -1,0 +1,80 @@
+{
+  "title": "The Ultimate Tenders App | World Bank tender check for solar lighting suppliers",
+  "publisher": "Howth Technology Factory",
+  "reviewedOn": "2026-12-21",
+  "purpose": "Worked example for a bid team. HTF read the buyer's documents separately. This file is not Actor output. Recheck the latest amendments before relying on any date or requirement.",
+  "guide": "https://howthtechnologyfactory.pro/guides/world-bank-tenders.html",
+  "buyer": "Electricidade de Moçambique, E.P.",
+  "reference": "MZ-EDM-585750-GO-RFB",
+  "notice": "OP00487259",
+  "country": "Mozambique",
+  "officialNotice": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487259",
+  "documentFolder": "https://drive.google.com/drive/folders/1H_t175M6OVsDwS5TR8DdvslG86-sw4vI",
+  "bidDocument": "https://drive.google.com/file/d/1Kqq9NjVDy_cgwdBh388SFQ9uPLS0RRDH/view?usp=drivesdk",
+  "technicalSpecification": "https://drive.google.com/file/d/1Q6zHinS0MbRyIOoOd8ALjYcjhsz9VZa1/view?usp=drivesdk",
+  "referenceVersion": "VS09",
+  "checkForRevisions": "The buyer posts clarifications and amendments in the document folder. Check it directly.",
+  "bidDelivery": {
+    "mode": "physical",
+    "place": "Maputo",
+    "before": "2027-02-15T14:00:00+02:00",
+    "zone": "Africa/Maputo",
+    "document": "Bid Data Sheet, ITB 22.1, printed page 51 and published procurement notice",
+    "bidOpeningIsNotSubmission": true,
+    "physicalDetails": "Confirm the address and copy instructions in the current Bid Data Sheet before arranging delivery."
+  },
+  "clarifications": {
+    "rule": "Requests should reach the buyer no later than 15 calendar days before bid submission. Use the specified numbered Word or Excel table in English.",
+    "ref": "Bid Data Sheet, ITB 7.1 and 10.1, printed pages 47–48",
+    "question": "For mounting arms, does the 70% minimum or the scoring rule below 200% govern? Please confirm the quantity basis, evidence years and whether a corrigendum will be issued.",
+    "answer": "unresolved in the documents checked"
+  },
+  "qualification": {
+    "ref": "Section III, printed pages 56–60. Check the combined award rules separately if considering both lots.",
+    "currency": "USD",
+    "annualTurnoverAveragePeriodYears": 5,
+    "comparableContractsRequired": 2,
+    "comparableContractsLookbackYears": 10,
+    "manufacturerAuthorizationForReseller": true,
+    "additionalRequirements": true,
+    "eligibility": "Unverified for every individual supplier. Section V on printed page 85 marks both country exclusion entries as not applicable. Check the full bidder, goods, manufacturer and current eligibility conditions separately."
+  },
+  "lots": [
+    {
+      "number": 1,
+      "solarLedLights": 32940,
+      "mountingArms": 32940,
+      "warehouseProvince": "Maputo",
+      "minimumAverageAnnualTurnover": 6900000,
+      "minimumPerComparableContract": 2700000,
+      "armVolumeAt70Percent": 23058,
+      "armVolumeAt200Percent": 65880,
+      "printedSchedulePage": 94
+    },
+    {
+      "number": 2,
+      "solarLedLights": 44980,
+      "mountingArms": 44980,
+      "warehouseProvince": "Nampula",
+      "minimumAverageAnnualTurnover": 9400000,
+      "minimumPerComparableContract": 3700000,
+      "armVolumeAt70Percent": 31486,
+      "armVolumeAt200Percent": 89960,
+      "printedSchedulePage": 96
+    }
+  ],
+  "arithmetic": "Illustration only. Per full lot, multiply the stated quantity of arms by 0.70 and 2.00. The buyer's written clarification is needed. Neither illustration is a confirmed qualification threshold.",
+  "search": {
+    "example": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/world-bank-procurement-notices",
+    "input": {
+      "view": "opportunities",
+      "sources": "worldBank",
+      "lookbackDays": 90,
+      "pages": 2,
+      "maxNotices": 100,
+      "documentLimit": 5
+    },
+    "limits": "A live search covers two pages and can return different opportunities. No particular notice is guaranteed. Obtain approval for a paid run before starting it.",
+    "price": "US$0.02 per saved expanded report with results. Partial and repeat reports with results count. An empty result has no report fee. Separate service or plan costs may apply."
+  }
+}
