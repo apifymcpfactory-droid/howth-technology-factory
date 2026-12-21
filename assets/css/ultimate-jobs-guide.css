@@ -168,3 +168,14 @@ footer{border-top:1px solid var(--rule)}
 #month-limit{margin-top:8px;line-height:1.47}
 @media(max-width:570px){#day-strip{grid-template-columns:repeat(15,minmax(0,1fr))}.daily-adjust{align-items:flex-start;flex-direction:column}.daily-picks button{padding:8px}.monthly-total{padding:16px;flex-direction:column;align-items:start}.monthly-total p{flex:1 1 auto}.daily-card{border-radius:14px}}
 @media(prefers-reduced-motion:no-preference){#day-strip i{transition:background-color .18s ease}}
+
+/* Job board questions */
+#questions .faq-topics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+#questions .faq-topics a{display:inline-flex;align-items:center;min-height:44px;background:var(--ice);color:var(--blue);font-size:.91rem;line-height:1.32;padding:9px 13px;border-radius:8px;text-decoration:none;font-weight:600}
+#questions .faq-topics a:hover,#questions .faq-topics a:focus-visible{text-decoration:underline}
+#questions .faq-topics a:last-child{background:var(--blue);color:var(--paper)}
+#questions .faq-block h3{margin:28px 0 10px;font-size:clamp(1.11rem,2vw,1.24rem);line-height:1.22}
+#questions .faq-block h3:target{border-left:4px solid var(--sun);padding-left:12px}
+#questions .faq-block:not(:has(details:not([hidden]))),#questions:has(details[hidden])>.faq-topics,#questions:has(details[hidden])>p{display:none}
+@media(max-width:520px){#questions .faq-topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:14px}#questions .faq-topics a{justify-content:center;text-align:center;padding:8px 6px;font-size:.88rem}#questions .faq-topics a:last-child{grid-column:1/-1}#questions .faq-block h3{margin-top:20px}}
+@media print{#questions .faq-topics{display:none}}
