@@ -17,7 +17,14 @@ try{
     a.textContent=title;
     a.href='https://ted.europa.eu/en/notice/-/detail/'+encodeURIComponent(id);
     small.textContent=m+' · CPV '+cpv+' · '+id+' · Published '+pub+' · Response '+due;
-    li.append(a,small);list.append(li);
+    li.append(a,small);
+    if(id==='882723-2026' && $('kilkenny')){
+      const check=document.createElement('a');
+      check.href='#kilkenny';
+      check.textContent='Dates differ on Irish eTenders. Compare both records before bidding.';
+      li.append(check);
+    }
+    list.append(li);
   }
   count+=batch.length;more.hidden=count>=filtered.length;
   status.textContent=count?'Showing '+count+' of '+filtered.length.toLocaleString('en')+' matches.':'No match. Try a shorter word or a broader CPV code.';
