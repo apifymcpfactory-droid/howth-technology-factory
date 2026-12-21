@@ -76,5 +76,22 @@
     },
     "limits": "A live search covers two pages and can return different opportunities. No particular notice is guaranteed. Obtain approval for a paid run before starting it.",
     "price": "US$0.02 per saved expanded report with results. Partial and repeat reports with results count. An empty result has no report fee. Separate service or plan costs may apply."
+  },
+  "afterDelivery": {
+    "specificationVersion": "VS05",
+    "batteryClauses": [
+      "VS05 9.1.2.3",
+      "VS05 9.1.2.3(a)",
+      "VS09 Special Conditions, GCC 28.3"
+    ],
+    "batteryTermConfirmed": false,
+    "clarify": "The battery paragraph mentions five years, then three years in part (a). The special conditions also state a five-year minimum. Ask the buyer which battery term and start date control before pricing.",
+    "verificationClause": "VS05 9.1.3",
+    "sampleMinimum": 50,
+    "sampleUnit": "solar luminaires",
+    "selector": "Purchaser, random sample from representative installations",
+    "location": "Mozambique",
+    "timing": "About 24 months from warranty start, or another mutually agreed date",
+    "supplierCosts": "Qualified personnel, test equipment and technical assistance for the agreed checks. Confirm the final contract and latest addenda."
   }
 }
