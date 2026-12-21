@@ -1,0 +1,88 @@
+{
+  "title": "The Ultimate Tenders App | Damp and mould tenders for housing surveyors",
+  "publisher": "Howth Technology Factory",
+  "checked": "2026-12-21",
+  "decision": "Which estimate applies to a Yorkshire surveyor, and what must they check before bidding?",
+  "sourceNote": "Contains public sector information from Find a Tender licensed under the Open Government Licence v3.0.",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "homeGroup": {
+    "notice": "https://www.find-tender.service.gov.uk/Notice/117224-2026",
+    "record": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07cfb5",
+    "frameworkEstimateGBPExVAT": 14775000,
+    "regions": [
+      {
+        "lot": "1",
+        "region": "Scotland",
+        "estimateGBPExVAT": 125000
+      },
+      {
+        "lot": "2",
+        "region": "North-East England",
+        "estimateGBPExVAT": 1550000
+      },
+      {
+        "lot": "3",
+        "region": "North-West England",
+        "estimateGBPExVAT": 4750000
+      },
+      {
+        "lot": "4",
+        "region": "Central and Midlands of England",
+        "estimateGBPExVAT": 2250000
+      },
+      {
+        "lot": "5",
+        "region": "East Coast and Yorkshire",
+        "estimateGBPExVAT": 600000
+      },
+      {
+        "lot": "6",
+        "region": "Southern England",
+        "estimateGBPExVAT": 620000
+      }
+    ],
+    "sumOfRegionalEstimatesGBPExVAT": 9895000,
+    "differenceGBPExVAT": 4880000,
+    "differenceExplained": null,
+    "guaranteedRevenue": false,
+    "questionsDueUTC": "2027-01-07T12:00:00Z",
+    "tendersDueUTC": "2027-01-29T12:00:00Z",
+    "comparison": {
+      "page": "https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=DEC687314&catID=",
+      "summaryDate": "2027-01-30",
+      "fullSubmissionDateTimeUTC": "2027-01-29T12:00:00Z",
+      "check": "Use the earlier deadline for planning. Confirm the latest time and admission requirements with Home Group through the procurement portal."
+    },
+    "admission": {
+      "record": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-068dc9",
+      "relatedMarketLots": [
+        "2",
+        "3"
+      ],
+      "regionalLot": "5",
+      "eligibilityVerified": false,
+      "ask": "Which market categories and surveying or remedial capabilities must our business hold to bid for East Coast and Yorkshire?"
+    }
+  },
+  "berneslaiHomes": {
+    "notice": "https://www.find-tender.service.gov.uk/Notice/120538-2026",
+    "tradeCheck": "https://howthtechnologyfactory.pro/assets/tenders/barnsley-trades.json",
+    "surveyHeading": "16",
+    "remediationHeading": "12",
+    "estimateForSurveysGBPExVAT": null
+  },
+  "method": "The app returned two notices, official links and deadlines, plus the names and admission criteria for the six Home Group lots. HTF read the regional amounts and Barnsley headings from the official records and compared the two deadline displays separately.",
+  "liveSearch": {
+    "listing": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
+    "input": {
+      "view": "opportunities",
+      "sources": "uk",
+      "watch": "ocds-h6vhtk-07cfb5,ocds-h6vhtk-07d720",
+      "keywords": "Damp and Mould Surveying and Consultancy Services, Berneslai",
+      "maxNotices": 2,
+      "lookbackDays": 60,
+      "documentLimit": 0
+    },
+    "cost": "US$0.02 per saved report with results, including partial or repeat runs. Separate Apify costs can apply. Obtain spending approval before running."
+  }
+}
