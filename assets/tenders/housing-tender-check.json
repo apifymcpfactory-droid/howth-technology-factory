@@ -69,7 +69,16 @@
     "tradeCheck": "https://howthtechnologyfactory.pro/assets/tenders/barnsley-trades.json",
     "surveyHeading": "16",
     "remediationHeading": "12",
-    "estimateForSurveysGBPExVAT": null
+    "estimateForSurveysGBPExVAT": null,
+    "entryCheck": {
+      "checkedOn": "2026-12-21",
+      "sourceDocumentList": "https://uk.eu-supply.com/app/rfq/publicpurchase_docs.asp?PID=112195&LID=130406&AllowPrint=1",
+      "mandatoryLots": 1,
+      "otherLots": 20,
+      "mandatoryLotIdentifierConfirmed": null,
+      "documentsListedAfterExpressionOfInterest": 14,
+      "check": "Confirm the mandatory lot, pricing and eligibility in the YORtender pack before assuming a single trade can be quoted on its own. We reviewed the public index only."
+    }
   },
   "method": "The app returned two notices, official links and deadlines, plus the names and admission criteria for the six Home Group lots. HTF read the regional amounts and Barnsley headings from the official records and compared the two deadline displays separately.",
   "liveSearch": {

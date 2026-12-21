@@ -128,5 +128,14 @@
       "documentLimit": 0
     },
     "price": "US$0.02 per saved report with results, including partial or repeat runs. Separate Apify costs can apply."
+  },
+  "entryCheck": {
+    "checkedOn": "2026-12-21",
+    "sourceDocumentList": "https://uk.eu-supply.com/app/rfq/publicpurchase_docs.asp?PID=112195&LID=130406&AllowPrint=1",
+    "mandatoryLots": 1,
+    "otherLots": 20,
+    "mandatoryLotIdentifierConfirmed": null,
+    "documentsListedAfterExpressionOfInterest": 14,
+    "check": "Confirm the mandatory lot, pricing and eligibility in the YORtender pack before assuming a single trade can be quoted on its own. We reviewed the public index only."
   }
 }
