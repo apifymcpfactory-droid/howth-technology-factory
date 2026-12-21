@@ -1,0 +1,120 @@
+{
+  "name": "The Ultimate Jobs App",
+  "publisher": "Howth Technology Factory",
+  "soldBy": "Howth Technology Factory via Apify",
+  "buyer": "Job board owners and agents working on their behalf",
+  "outcome": "Keep up to 5,000 vacancies on one saved board. Review missing jobs before removal. Export XML, CSV or JSON.",
+  "productUrl": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html#mcp-connection",
+  "buyUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+  "pricingUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources/pricing",
+  "actor": "apifmcpfactory/jobs-api-all-sources",
+  "actorId": "0sXHTZPbI71FIO2Gg",
+  "inputSchemaUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources/input-schema",
+  "skillUrl": "https://howthtechnologyfactory.pro/skills/ultimate-jobs-app/SKILL.md",
+  "publicExample": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo",
+  "asOf": "2026-12-21",
+  "pricing": {
+    "currency": "USD",
+    "newJob": 0.0009,
+    "startFee": 0,
+    "maxJobFeePerRun": 0.45,
+    "maxNewOrChangedPerUpdate": 500,
+    "maxListingsPerBoard": 5000,
+    "billing": "Use the same saved board ID. Unchanged jobs it remembers have no extra job fee. The original Jobs API charges each returned row. The Apify plan is separate. Check current prices before approving a run.",
+    "examples": [
+      {
+        "newJobs": 5,
+        "jobFeesUsd": 0.0045
+      },
+      {
+        "newJobs": 37,
+        "jobFeesUsd": 0.0333
+      },
+      {
+        "newJobs": 500,
+        "jobFeesUsd": 0.45
+      },
+      {
+        "newJobs": 5000,
+        "minimumUpdates": 10,
+        "jobFeesUsd": 4.5
+      }
+    ]
+  },
+  "practice": {
+    "requires": "Authorised Apify account. Fictional data only. No job fees.",
+    "server": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources",
+    "tool": "apifmcpfactory--jobs-api-all-sources",
+    "input": {
+      "mode": "example",
+      "budgetUsd": 0
+    },
+    "verification": {
+      "by": "Howth Technology Factory",
+      "method": "MCP",
+      "build": "2.0.9",
+      "date": "2026-12-21",
+      "status": "SUCCEEDED",
+      "chargedJobs": 0,
+      "days": 90,
+      "externalJobRequests": 0
+    },
+    "check": {
+      "DELIVERY.json": {
+        "status": "complete",
+        "mode": "example",
+        "accepted": 0
+      },
+      "SUMMARY.json": {
+        "practice.days.length": 90,
+        "practice.externalRequests": 0
+      }
+    }
+  },
+  "livePreview": {
+    "requires": "Approved live spend on a paid Apify plan. Confirm the market, sources and board ID before using this template.",
+    "scope": "Up to five new jobs across Greenhouse, Lever and Ashby worldwide. Actual matches vary. Board history may reduce results.",
+    "server": "https://mcp.apify.com?tools=call-actor,get-actor-output,get-actor-run",
+    "tool": "call-actor",
+    "templateOnly": true,
+    "replaceBeforeCalling": [
+      "input.profile"
+    ],
+    "argumentsTemplate": {
+      "actor": "apifmcpfactory/jobs-api-all-sources",
+      "input": {
+        "mode": "preview",
+        "boardGoal": 5,
+        "monthlyBudgetUsd": 0.0045,
+        "deliveryFormat": "xml",
+        "market": "world",
+        "worldSources": "daily:greenhouse | daily:lever | daily:ashby",
+        "maxResults": 5,
+        "profile": "REPLACE_WITH_APPROVED_BOARD_ID",
+        "budgetUsd": 0.0045
+      },
+      "callOptions": {
+        "maxTotalChargeUsd": 0.0045
+      },
+      "waitSecs": 10
+    },
+    "evidence": "An HTF Apify preview on build 2.0.8 accepted five jobs at $0.0045 in job fees. The paid MCP template has not been used for that test.",
+    "receipt": "Check DELIVERY.json for completion and accepted count. A successful preview may report mode search. Read the actual charge in Apify."
+  },
+  "followUp": {
+    "statusTool": "get-actor-run",
+    "recordTool": "get-key-value-store-record",
+    "use": [
+      "runId",
+      "recordKey"
+    ],
+    "receipt": "DELIVERY.json",
+    "report": "SUMMARY.json",
+    "boardOwnerView": "MY-BOARD.html",
+    "safety": "Keep the run ID. Check it before retrying. Keep feeds private. Never publish, remove listings or schedule updates without permission."
+  },
+  "support": {
+    "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/issues",
+    "question": "Tell us the market, role, daily target and import format. Keep private board IDs and account credentials out of public support posts."
+  }
+}

@@ -7,6 +7,13 @@
       "type": "skill-md",
       "url": "/skills/check-tender-deadlines/SKILL.md",
       "digest": "sha256:44762a52d0fe663195729fbdba618bc7abf64d0c79a282629d9ab6127ae883ab"
+    },
+    {
+      "name": "ultimate-jobs-app",
+      "type": "skill-md",
+      "description": "Price a job board feed, try 90 simulated days, or preview up to five live jobs with a spending cap in The Ultimate Jobs App on Apify. Use when a job board owner asks for new vacancies, XML, CSV or JSON feeds, or help checking a refresh.",
+      "url": "/skills/ultimate-jobs-app/SKILL.md",
+      "digest": "sha256:05ce96ede956b6b055f88293fb45a0af5cb9e70b6c6dae825ab363645420da1c"
     }
   ]
 }

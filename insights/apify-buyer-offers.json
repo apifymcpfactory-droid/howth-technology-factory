@@ -364,26 +364,47 @@
       "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Fjobs-api-all-sources/versions/latest",
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
       "billingUnit": "USD 0.0009 per eligible new job in saved board history. Original Jobs API charges each returned row. No start fee. Platform usage included. Maximum job fee USD 0.45 per run.",
-      "evaluationNote": "Confirm the price and authorised maximum charge before running. For a no-fee walkthrough choose the simulated 90-day practice board. For a paid trial preview up to ten jobs, then reuse the same saved board ID. Keep the token private. Check publication rights and links. Review any gaps before removing listings. The original jobs sample uses the earlier build.",
+      "evaluationNote": "Read the practice example first. Live access requires an authorised paid Apify plan. Check current fees and spending limits before use. Keep the saved board ID stable. Confirm publication rights and links. Review gaps before removing listings. The original Jobs API uses a different billing rule.",
       "evaluationResources": [
         {
           "url": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html?htf_product=jobs-api-all-sources&htf_campaign=HTF-20261207-MULTI-ATS-FEED-001&htf_post=agent-multi-ats-activepieces-01#activepieces-saved-jobs",
           "mediaType": "text/html",
           "purpose": "Plan a read-only handoff of a completed jobs dataset into an existing Activepieces review flow. The guide shows pagination and source checks before publishing a shortlist."
+        },
+        {
+          "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/sample-a-mixed-set-of-employer-job-boards.md",
+          "mediaType": "text/markdown",
+          "purpose": "Earlier three-input employer example. Use the practice board below for a current no-job-fee check."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/agent-offer.json",
+          "mediaType": "application/json",
+          "purpose": "Check the price and the five-job preview cap. Paid plan and spending authority required for live jobs."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/skills/ultimate-jobs-app/SKILL.md",
+          "mediaType": "text/markdown",
+          "purpose": "Review the step-by-step Apify MCP guide. No automatic runs."
         }
       ],
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources/input-schema",
       "publicExample": {
-        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/sample-a-mixed-set-of-employer-job-boards.md",
+        "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo.md",
         "mediaType": "text/markdown",
-        "description": "Read-only preset configuration and output field schema for three public inputs, with a four-row per-company cap. Inspecting this preset starts no run. The separate historical sample is linked from the evaluation page."
+        "description": "The Ultimate Jobs App | Free job board demo. Inspect the example without starting a run. Use the minimal input in our agent guide when testing the 90-day practice board."
       },
       "nativeExamples": [
+        {
+          "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo",
+          "purpose": "Inspect the fictional practice example. No job fees in example mode."
+        },
         {
           "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/sample-a-mixed-set-of-employer-job-boards",
           "purpose": "Inspect the configured three-input Apify task and its run options before deciding whether to test the feed."
         }
-      ]
+      ],
+      "agentOfferUrl": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/agent-offer.json",
+      "agentSkillUrl": "https://howthtechnologyfactory.pro/skills/ultimate-jobs-app/SKILL.md"
     },
     {
       "actor": "apifmcpfactory/llms-txt-suite",
