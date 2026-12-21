@@ -1,0 +1,150 @@
+{
+  "name": "The Ultimate Tenders App",
+  "publisher": "Howth Technology Factory",
+  "checked": "2026-12-21",
+  "guide": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html#agent-check",
+  "skill": "https://howthtechnologyfactory.pro/skills/check-tender-deadlines/SKILL.md",
+  "scope": "Dated UK deadline examples, separate from optional paid searches. Always check subsequent amendments before acting.",
+  "evidence": "Contains public sector information licensed under the Open Government Licence v3.0. UK Find a Tender, extracts and interpretations by Howth Technology Factory.",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "freeTests": [
+    {
+      "buyer": "Dundee City Council",
+      "question": "Should the agent drop this EV charging contract after 18 December 2026?",
+      "procedure": "ocds-h6vhtk-065882",
+      "sources": [
+        "https://www.find-tender.service.gov.uk/Notice/108826-2026",
+        "https://www.find-tender.service.gov.uk/Notice/112078-2026"
+      ],
+      "expected": {
+        "originalBidDeadline": "2026-12-18T12:00:00Z",
+        "revisedBidDeadline": "2027-01-29T12:00:00Z",
+        "validityThrough": "2027-05-28",
+        "action": "Keep for review. The buyer moved IV.2.2 by 42 days. IV.2.6 concerns validity and IV.2.7 concerns opening."
+      }
+    },
+    {
+      "buyer": "ESPO",
+      "question": "What does the supplier need for access before Christmas?",
+      "procedure": "ocds-h6vhtk-0682a3",
+      "sources": [
+        "https://www.find-tender.service.gov.uk/Notice/119758-2026"
+      ],
+      "expected": {
+        "advisedAgreementBefore": "2026-12-23T16:00:00Z",
+        "processingResumes": "2027-01-04",
+        "enquiryDeadline": "2027-01-08T12:00:00+00:00",
+        "bidDeadline": "2027-01-29T12:00:00+00:00",
+        "action": "Return the confidentiality agreement before 4 pm GMT on 23 December to avoid the holiday delay. This is advice for document access."
+      }
+    },
+    {
+      "buyer": "Welsh Government",
+      "question": "What does 18 January 2027 mean for a temporary staffing supplier?",
+      "sources": [
+        "https://www.find-tender.service.gov.uk/Notice/047671-2026",
+        "https://www.find-tender.service.gov.uk/Notice/084444-2026",
+        "https://www.find-tender.service.gov.uk/Notice/112413-2026"
+      ],
+      "expected": {
+        "plannedPublication": "2027-01-18",
+        "bidDeadline": null,
+        "action": "Check for a later notice. The date is a forecast and the supplied notice gives no bidding cutoff."
+      }
+    }
+  ],
+  "optionalSearch": {
+    "listing": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
+    "actor": "apifmcpfactory/eu-procurement-lead-review",
+    "mcpServer": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review",
+    "tool": "apifmcpfactory--eu-procurement-lead-review",
+    "openapi": "https://api.apify.com/v2/acts/apifmcpfactory~eu-procurement-lead-review/builds/default/openapi.json",
+    "pricing": {
+      "currency": "USD",
+      "unit": "saved report with results",
+      "expanded": {
+        "price": 0.02,
+        "maxResults": 250
+      },
+      "classicTed": {
+        "price": 0.005,
+        "maxResults": 50
+      },
+      "emptyReportFee": 0,
+      "notes": "Partial and repeat reports with results count. Separate Apify plans and payment service costs can apply. Use only within the buyer’s authorised scope and budget."
+    },
+    "examples": [
+      {
+        "title": "EU tender requirements",
+        "review": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/eu-tender-requirements",
+        "input": {
+          "view": "opportunities",
+          "tedReferences": "877508-2026",
+          "documentLimit": 1,
+          "maxNotices": 1,
+          "details": 1
+        }
+      },
+      {
+        "title": "Queensland procurement plans",
+        "review": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/queensland-procurement-pipeline",
+        "input": {
+          "view": "planning",
+          "sources": "queensland",
+          "countries": "AU",
+          "forecastDays": 365,
+          "maxNotices": 75,
+          "timeZone": "Australia/Brisbane"
+        }
+      },
+      {
+        "title": "SAM.gov bid deadlines",
+        "review": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/sam-gov-bid-deadlines",
+        "input": {
+          "view": "opportunities",
+          "sources": "sam",
+          "usStates": "FL",
+          "industry": "NAICS-561612",
+          "lookbackDays": 30,
+          "maxNotices": 8,
+          "timeZone": "Europe/Dublin"
+        }
+      },
+      {
+        "title": "E-Rate school network bids",
+        "review": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/school-network-erate-rfps",
+        "input": {
+          "view": "opportunities",
+          "sources": "erate",
+          "usStates": "GA,FL,TX",
+          "keywords": "switches,firewall",
+          "timeZone": "America/New_York",
+          "pages": 3
+        }
+      },
+      {
+        "title": "UK tender deadline changes",
+        "review": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/uk-tender-deadline-changes",
+        "input": {
+          "view": "opportunities",
+          "sources": "uk",
+          "watch": "ocds-h6vhtk-065882",
+          "maxNotices": 3,
+          "documentLimit": 1
+        }
+      },
+      {
+        "title": "World Bank tender search",
+        "review": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/world-bank-procurement-notices",
+        "input": {
+          "view": "opportunities",
+          "sources": "worldBank",
+          "lookbackDays": 90,
+          "pages": 2,
+          "maxNotices": 100,
+          "documentLimit": 5
+        }
+      }
+    ]
+  }
+}

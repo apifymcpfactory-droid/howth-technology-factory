@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "check-tender-deadlines",
+      "description": "Check public tender amendments and distinguish bid deadlines from enquiries, document access, bid validity and planned publications. Use for a bid calendar or a supplier's shortlist. Includes free UK cases and optional paid searches with The Ultimate Tenders App on Apify.",
+      "type": "skill-md",
+      "url": "/skills/check-tender-deadlines/SKILL.md",
+      "digest": "sha256:44762a52d0fe663195729fbdba618bc7abf64d0c79a282629d9ab6127ae883ab"
+    }
+  ]
+}

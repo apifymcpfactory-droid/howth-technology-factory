@@ -21,28 +21,43 @@
     {
       "actor": "apifmcpfactory/eu-procurement-lead-review",
       "actorId": "pdiTbbXGoe0gINCGb",
-      "buyerTask": "Review recent EU TED notices for a known procurement category and flag published dates for lot-level verification.",
-      "evaluationUrl": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html?htf_campaign=HTF-20261206-TED-DEADLINES-001&htf_product=eu-procurement-lead-review&htf_post=agent-ted-deadline-example-01#ted-deadline-example",
+      "buyerTask": "The Ultimate Tenders App | Find public tenders, check bid deadlines against amendments, and shortlist opportunities across TED, UK Find a Tender, SAM.gov and other public sources.",
+      "evaluationUrl": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html?htf_campaign=HTF-20261220-TENDERS-01&htf_product=eu-procurement-lead-review&htf_post=uta-agent-uk-20261221#agent-check",
       "buyUrl": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
       "pricingUrl": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/pricing",
       "metadataUrl": "https://api.apify.com/v2/acts/pdiTbbXGoe0gINCGb",
       "mcpUrl": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review",
       "officialMcpRegistryUrl": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.apifymcpfactory-droid%2Feu-procurement-lead-review/versions/latest",
       "actorPermissionLevel": "LIMITED_PERMISSIONS",
-      "billingUnit": "USD 0.005 per saved procurement report containing at least one verified TED notice row.",
-      "evaluationNote": "Review the dated IT-services example first. Treat missing or multiple dates as reasons to inspect the official notice. Confirm the relevant lot, deadline, time zone and any corrections in TED before acting.",
+      "billingUnit": "USD 0.02 per saved expanded briefing with 1 to 250 results. USD 0.005 per saved Classic TED report with 1 to 50 results. Repeat and partial reports with results count. An empty search has no report fee. Separate service or plan costs may apply.",
+      "evaluationNote": "Try the three free dated UK cases first. Check each answer against the linked official notices. Use the six supplied inputs only for authorised Apify runs. Confirm the latest buyer terms and deadlines for each lot.",
       "inputSchemaUrl": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/input-schema",
       "evaluationResources": [
         {
-          "url": "https://howthtechnologyfactory.pro/contact.html?htf_enquiry=eu-procurement-lead-review&htf_campaign=HTF-20261206-TED-DEADLINES-001&htf_product=eu-procurement-lead-review&htf_post=agent-ted-shortlist-enquiry-01",
+          "url": "https://howthtechnologyfactory.pro/skills/check-tender-deadlines/SKILL.md",
+          "mediaType": "text/markdown",
+          "purpose": "Check the right field in an amendment and distinguish a bid deadline from earlier access advice and a publication forecast."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/guides/tender-search.html#sample-search",
+          "mediaType": "text/html",
+          "purpose": "Search 4,417 sample TED notices without an account. Use the official record for current status."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/uk-tender-deadline-quiz.html",
+          "mediaType": "text/html",
+          "purpose": "Test three deadline decisions and compare the linked notices."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/contact.html?htf_enquiry=eu-procurement-lead-review&htf_campaign=HTF-20261220-TENDERS-01&htf_product=eu-procurement-lead-review&htf_post=uta-agent-enquiry-20261221",
           "mediaType": "text/html",
           "purpose": "Share this optional form with a buyer who repeatedly verifies public TED deadlines. The buyer supplies and submits their own contact details. Ask for categories, approximate volume and cadence without client names, bid details or private files."
         }
       ],
       "publicExample": {
-        "url": "https://howthtechnologyfactory.pro/assets/eu-procurement-lead-review/04-missing.png",
-        "mediaType": "image/png",
-        "description": "Hosted example showing notice records whose deadline fields require review in TED."
+        "url": "https://howthtechnologyfactory.pro/assets/tenders/agent-examples.json",
+        "mediaType": "application/json",
+        "description": "Three dated UK cases with expected outcomes and official sources. Six example inputs for the API or MCP, each with a link to preview it on Apify."
       }
     },
     {
