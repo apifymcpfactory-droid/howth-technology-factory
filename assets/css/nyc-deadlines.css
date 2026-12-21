@@ -35,3 +35,27 @@
 #deadline-study .selectday{font-size:.98rem}
 .intro h1{max-width:28ch}
 @media (max-width:490px){header .open.top{display:inline-flex;grid-column:1/-1;width:100%;margin-top:4px}header .brand{gap:9px}.intro h1{font-size:clamp(1.78rem,6.85vw,2.1rem)}}
+
+.freshness{scroll-margin:20px;border-top:1px solid var(--rule);padding:clamp(24px,3vw,40px) 0}
+.freshness h2{margin-bottom:14px;font-size:clamp(1.48rem,2.7vw,2.06rem);text-wrap:balance}
+.freshness p{margin:0 0 15px;max-width:76ch}
+.freshness .sample-label{color:var(--blue);font-size:.89rem;font-weight:690}
+.sample-label span{margin-inline:4px;color:#99621e}
+.age-choices{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;background:#f2f6ff;padding:18px;border-radius:12px;margin:20px 0}
+.age-choices label{display:grid;gap:5px;font-weight:640;color:var(--ink);font-size:.94rem;min-width:0}
+.age-choices select{font:inherit;font-weight:530;min-height:44px;background:white;border-radius:7px;min-width:0;max-width:100%;border:1px solid #657695;color:var(--ink);padding:7px 10px}
+.age-choices label.limit{display:flex;align-items:center;gap:9px;min-height:44px;cursor:pointer}
+.freshness [hidden]{display:none}
+.age-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0 0 16px}
+.age-grid>div{border:1px solid #c9d6ec;border-top:4px solid #294c8e;border-radius:10px;padding:clamp(15px,2.4vw,25px)}
+.age-grid>div:first-child{border-top-color:#bd5716}
+.age-grid h3{margin:0 0 12px;font-size:1.04rem;line-height:1.35}
+.age-grid p{margin:0;display:flex;gap:18px;align-items:center;color:var(--quiet);line-height:1.35}
+.age-grid strong{font-size:clamp(2rem,4vw,3rem);line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--blue)}
+.age-grid>div:first-child strong{color:#943f08}
+#age-span{font-weight:655}
+#age-note{display:block;overflow-wrap:anywhere;font-size:.88rem}
+.freshness .story-nav{gap:10px 24px}
+@media(max-width:690px){.age-grid{grid-template-columns:1fr;gap:10px}.age-choices{gap:12px}.age-choices label{flex:1 0 15rem;max-width:100%}.age-grid h3{margin-bottom:8px}.age-choices label.limit{min-height:34px}}
+@media(max-width:385px){.age-choices select{font-size:1rem;padding-inline:5px}.age-grid p{gap:12px}.age-choices{padding:14px}}
+@media print{.freshness{break-inside:avoid}.freshness .story-nav,#age-note{display:none}}
