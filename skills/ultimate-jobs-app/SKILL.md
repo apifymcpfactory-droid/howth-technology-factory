@@ -35,6 +35,8 @@ Save the run ID. If the run is still in progress, check that same ID with `get-a
 1. In `DELIVERY.json`, look for `status` equal to `complete`, `mode` equal to `example` and `accepted` equal to 0.
 2. In `SUMMARY.json`, check that `practice.days` contains 90 days and `practice.externalRequests` is 0. An empty table of live vacancies is expected.
 
+An empty table alone proves nothing. [Check a real practice receipt and eight failed examples](https://howthtechnologyfactory.pro/assets/ultimate-jobs/check-practice.json). Require every day from 1 to 90 exactly once. A missing count is unknown. In the Apify run record, confirm that `chargedEventCounts["job-returned"]` is 0.
+
 If a check fails, report what happened. Never switch from practice to a paid run to resolve it.
 
 ## Preview live jobs with a hard cap

@@ -1,0 +1,237 @@
+{
+  "name": "The Ultimate Jobs App",
+  "publisher": "Howth Technology Factory",
+  "question": "The table has no live jobs. Did the practice run work?",
+  "answer": "Yes for this run. Check the receipt and every practice day before relying on an empty table.",
+  "evidence": "One studio practice run on Apify, followed by eight deliberately altered copies tested offline. No live jobs. No customer data. A pass never authorises spending.",
+  "build": "2.0.9",
+  "startedUTC": "2026-12-21T09:49:28.767Z",
+  "tool": "apifmcpfactory--jobs-api-all-sources",
+  "input": {
+    "mode": "example",
+    "budgetUsd": 0
+  },
+  "observed": {
+    "runStatus": "SUCCEEDED",
+    "mode": "example",
+    "delivery": "complete",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "outsideLookups": 0,
+    "jobsAccepted": 0,
+    "jobsCharged": 0
+  },
+  "fields": {
+    "runStatus": "Apify run status",
+    "mode": "DELIVERY.json mode",
+    "delivery": "DELIVERY.json status",
+    "days": "SUMMARY.json practice.days, day number from each row",
+    "outsideLookups": "SUMMARY.json practice.externalRequests",
+    "jobsAccepted": "DELIVERY.json accepted",
+    "jobsCharged": "Apify run chargedEventCounts.job-returned"
+  },
+  "rule": "Require a successful run, a complete example receipt, and days 1 through 90 exactly once. Require a recorded zero for outsideLookups, jobsAccepted and jobsCharged. A missing value is unknown. Stop if any check fails.",
+  "cases": [
+    {
+      "case": "Actual practice run",
+      "source": "Observed",
+      "change": "None",
+      "expect": "accept",
+      "observed": "pass"
+    },
+    {
+      "case": "Run stopped",
+      "source": "Changed copy, tested offline",
+      "change": {
+        "runStatus": "FAILED"
+      },
+      "expect": "stop",
+      "observed": "run did not succeed"
+    },
+    {
+      "case": "No delivery record",
+      "source": "Changed copy, tested offline",
+      "change": "Remove delivery",
+      "expect": "stop",
+      "observed": "practice receipt missing or incomplete"
+    },
+    {
+      "case": "Zero practice days",
+      "source": "Changed copy, tested offline",
+      "change": {
+        "days": []
+      },
+      "expect": "stop",
+      "observed": "need days 1 to 90 exactly once"
+    },
+    {
+      "case": "One day repeated and one missing",
+      "source": "Changed copy, tested offline",
+      "change": "Replace day 90 with day 1",
+      "expect": "stop",
+      "observed": "need days 1 to 90 exactly once"
+    },
+    {
+      "case": "One outside request",
+      "source": "Changed copy, tested offline",
+      "change": {
+        "outsideLookups": 1
+      },
+      "expect": "stop",
+      "observed": "need a measured zero for outsideLookups"
+    },
+    {
+      "case": "No recorded charge count",
+      "source": "Changed copy, tested offline",
+      "change": "Remove jobsCharged",
+      "expect": "stop",
+      "observed": "need a measured zero for jobsCharged"
+    },
+    {
+      "case": "One accepted job",
+      "source": "Changed copy, tested offline",
+      "change": {
+        "jobsAccepted": 1
+      },
+      "expect": "stop",
+      "observed": "need a measured zero for jobsAccepted"
+    },
+    {
+      "case": "One billable job",
+      "source": "Changed copy, tested offline",
+      "change": {
+        "jobsCharged": 1
+      },
+      "expect": "stop",
+      "observed": "need a measured zero for jobsCharged"
+    }
+  ],
+  "exampleDays": [
+    {
+      "day": 35,
+      "code": "Checked",
+      "stock": 12,
+      "live": 12,
+      "waiting": 0,
+      "added": 0
+    },
+    {
+      "day": 36,
+      "code": "Source down",
+      "stock": 12,
+      "live": 0,
+      "waiting": 12,
+      "added": 0
+    },
+    {
+      "day": 37,
+      "code": "Source down",
+      "stock": 11,
+      "live": 0,
+      "waiting": 11,
+      "added": 0
+    },
+    {
+      "day": 38,
+      "code": "Jobs added",
+      "stock": 12,
+      "live": 12,
+      "waiting": 0,
+      "added": 1
+    }
+  ],
+  "guide": "https://howthtechnologyfactory.pro/skills/ultimate-jobs-app/SKILL.md",
+  "practice": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo",
+  "price": "https://apify.com/apifmcpfactory/jobs-api-all-sources/pricing",
+  "buy": "https://apify.com/apifmcpfactory/jobs-api-all-sources"
+}

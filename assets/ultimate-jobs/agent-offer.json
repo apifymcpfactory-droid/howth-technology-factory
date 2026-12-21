@@ -111,7 +111,8 @@
     "receipt": "DELIVERY.json",
     "report": "SUMMARY.json",
     "boardOwnerView": "MY-BOARD.html",
-    "safety": "Keep the run ID. Check it before retrying. Keep feeds private. Never publish, remove listings or schedule updates without permission."
+    "safety": "Keep the run ID. Check it before retrying. Keep feeds private. Never publish, remove listings or schedule updates without permission.",
+    "practiceEvidence": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/check-practice.json"
   },
   "support": {
     "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/issues",
