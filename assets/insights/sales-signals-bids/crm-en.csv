@@ -1,0 +1,4 @@
+﻿"illustrative_case","account","country","registry_id","do_not_contact","notice_name","notice_country","notice_id","decision","explanation"
+"DEMO-1","Example Harbour","IE","DEMO-007","FALSE","Example Harbour","IE","DEMO-007","Review a note","The name, country and ID agree. Review the original notice and the record owner’s instructions before approving an internal note."
+"DEMO-2","Example Harbour","CA","DEMO-009","FALSE","Example Harbour","IE","DEMO-007","Research first","The name is the same, but the country and registry ID differ. Keep the records separate and verify the legal entity."
+"DEMO-3","Example Harbour","IE","DEMO-007","TRUE","Example Harbour","IE","DEMO-007","Keep on hold","The exclusion takes priority over an identity match. Leave the record untouched and keep it out of outreach."

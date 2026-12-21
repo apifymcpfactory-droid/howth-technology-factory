@@ -1,0 +1,4 @@
+﻿"illustrative_case","account","country","registry_id","do_not_contact","notice_name","notice_country","notice_id","decision","explanation"
+"DEMO-1","Example Harbour","IE","DEMO-007","FALSE","Example Harbour","IE","DEMO-007","Revisar nota","Coinciden razón social, país y número. Revisá el aviso y las instrucciones del responsable antes de aprobar una nota interna."
+"DEMO-2","Example Harbour","CA","DEMO-009","FALSE","Example Harbour","IE","DEMO-007","Investigar","El nombre coincide, pero el país y el número son distintos. Mantené las cuentas separadas y verificá la entidad."
+"DEMO-3","Example Harbour","IE","DEMO-007","TRUE","Example Harbour","IE","DEMO-007","Mantener bloqueo","La exclusión tiene prioridad aunque la identidad coincida. No modifiques la cuenta ni la incluyas en una campaña."
