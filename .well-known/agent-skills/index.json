@@ -14,6 +14,13 @@
       "description": "Price a job board feed, try 90 simulated days, or preview up to five live jobs with a spending cap in The Ultimate Jobs App on Apify. Use when a job board owner asks for new vacancies, XML, CSV or JSON feeds, or help checking a refresh.",
       "url": "/skills/ultimate-jobs-app/SKILL.md",
       "digest": "sha256:05ce96ede956b6b055f88293fb45a0af5cb9e70b6c6dae825ab363645420da1c"
+    },
+    {
+      "name": "the-ultimate-sales-signals-app",
+      "description": "Find source-linked B2B sales signals in public tenders, building permits, projects, grants and company changes with The Ultimate Sales Signals App on Apify. Use to qualify opportunities, check buyer records or prepare a CRM review when a user wants public evidence. Includes a free price check before any paid run.",
+      "type": "archive",
+      "url": "/skills/the-ultimate-sales-signals-app/the-ultimate-sales-signals-app-9d12c0744a0a.zip",
+      "digest": "sha256:9d12c0744a0a1e0eb9227ce16f8ababc7e9e6a51e0000355d49f342201495940"
     }
   ]
 }
