@@ -1,0 +1,130 @@
+{
+  "name": "The Ultimate Tenders App | E-Rate switches and support",
+  "publisher": "Howth Technology Factory",
+  "checked": "2026-12-21",
+  "dataCredit": "Universal Service Administrative Company (USAC), E-Rate Open Competitive Bidding, FCC Form 470. Public Domain. Retrieved 21 December 2026.",
+  "sourceForms": "https://datahub.usac.org/d/jp7a-89nd",
+  "sourceServices": "https://datahub.usac.org/d/39tn-hjzv",
+  "scope": "FCC Form 470 certification date as published, 1–20 December 2026 inclusive. Florida, Georgia and Texas. All applicant types. Funding year 2027.",
+  "questions": [
+    "How many forms match switches, even when maintenance appears separately?",
+    "How many mention only switch maintenance among the switch lines?",
+    "Is an allowable contract date a response deadline?"
+  ],
+  "rows": [
+    {
+      "state": "FL",
+      "raw": 144,
+      "applicationNumbers": 131,
+      "extraRows": 13,
+      "canceled": 5,
+      "certified": 126,
+      "originalOnly": 118,
+      "withCurrent": 8,
+      "billedEntities": 104,
+      "markedRFP": 69,
+      "services": 969,
+      "switchLines": 277,
+      "internalOnly": 17,
+      "maintenanceOnly": 0,
+      "both": 23,
+      "switchForms": 40,
+      "switchBuyers": 35,
+      "switchRfp": 30
+    },
+    {
+      "state": "GA",
+      "raw": 70,
+      "applicationNumbers": 63,
+      "extraRows": 7,
+      "canceled": 5,
+      "certified": 58,
+      "originalOnly": 56,
+      "withCurrent": 2,
+      "billedEntities": 47,
+      "markedRFP": 48,
+      "services": 208,
+      "switchLines": 25,
+      "internalOnly": 11,
+      "maintenanceOnly": 0,
+      "both": 4,
+      "switchForms": 15,
+      "switchBuyers": 15,
+      "switchRfp": 14
+    },
+    {
+      "state": "TX",
+      "raw": 240,
+      "applicationNumbers": 197,
+      "extraRows": 43,
+      "canceled": 3,
+      "certified": 194,
+      "originalOnly": 154,
+      "withCurrent": 40,
+      "billedEntities": 167,
+      "markedRFP": 165,
+      "services": 1955,
+      "switchLines": 409,
+      "internalOnly": 30,
+      "maintenanceOnly": 6,
+      "both": 56,
+      "switchForms": 92,
+      "switchBuyers": 85,
+      "switchRfp": 84
+    },
+    {
+      "state": "All three",
+      "raw": 454,
+      "applicationNumbers": 391,
+      "extraRows": 63,
+      "canceled": 13,
+      "certified": 378,
+      "originalOnly": 328,
+      "withCurrent": 50,
+      "billedEntities": 318,
+      "markedRFP": 282,
+      "services": 3132,
+      "switchLines": 711,
+      "internalOnly": 58,
+      "maintenanceOnly": 6,
+      "both": 83,
+      "switchForms": 147,
+      "switchBuyers": 135,
+      "switchRfp": 128
+    }
+  ],
+  "schoolDistrictApplicantsOnly": {
+    "certifiedForms": 217,
+    "switchForms": 98,
+    "switchBilledEntities": 88,
+    "internalOnly": 27,
+    "maintenanceOnly": 4,
+    "both": 67,
+    "switchFormsWithRFP": 91
+  },
+  "counting": [
+    "For each application number use Current when present. Otherwise use Original. All 63 paired records share a certification date.",
+    "Remove Canceled applications. Join Services Requested to the retained form by both application number and form version.",
+    "Select the two switch functions in the source. Count one form once across the two switch service types. Count distinct billed entity numbers separately.",
+    "Internal only and maintenance only refer to the switch lines within an application. A form can also request other services. An RFP flag belongs to the form."
+  ],
+  "switchFunctions": [
+    "Switches And Necessary Software And Licenses",
+    "Switches"
+  ],
+  "deadlineCheck": "Read the local filing and all amendments for the response deadline. An allowable contract date relates to the waiting period.",
+  "officialRule": "https://www.usac.org/e-rate/applicant-process/competitive-bidding/28-day-waiting-period/",
+  "liveExample": {
+    "url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/school-network-erate-rfps",
+    "input": {
+      "view": "opportunities",
+      "sources": "erate",
+      "usStates": "GA,FL,TX",
+      "keywords": "switches,firewall",
+      "timeZone": "America/New_York",
+      "pages": 3
+    },
+    "difference": "Separate live search including firewalls. Results depend on date and current records. These aggregate counts come from a separate analysis of USAC data. No quantity, contract award or remaining bid period inferred.",
+    "reportFee": "US$0.02 per saved report with results, including partial or repeat runs. Separate Apify costs can apply."
+  }
+}
