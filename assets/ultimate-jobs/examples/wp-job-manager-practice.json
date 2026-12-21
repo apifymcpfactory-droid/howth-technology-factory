@@ -1,0 +1,45 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "7.2"
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "job_manager_enable_types": "1"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://downloads.wordpress.org/plugin/wp-job-manager.2.4.13.zip"
+      },
+      "options": {
+        "activate": true
+      },
+      "progress": {
+        "caption": "Starting WP Job Manager on a temporary site"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\n// Self-contained demonstration for a new WordPress Playground only.\nrequire '/wordpress/wp-load.php';\nif ( PHP_OS_FAMILY !== 'Unknown' || ! is_dir( '/internal' ) ) {\n    throw new Exception( 'Open this example in WordPress Playground.' );\n}\nif ( ! defined( 'JOB_MANAGER_VERSION' ) || ! post_type_exists( 'job_listing' ) ) {\n    throw new Exception( 'WP Job Manager did not start.' );\n}\n$source = <<<'THREE_JOBS'\n\"post_title\",\"post_status\",\"post_content\",\"_company_name\",\"_job_location\",\"_application\",\"_job_expires\",\"_htf_id\"\n\"Cook\",\"draft\",\"Fictional example. Weekday breakfast service. Full-time. Do not publish.\n\nOriginal job: https://example.invalid/job/C01\n\nHowth Technology Factory. Fictional data for mapping only.\",\"Example Quay Hotel\",\"Cork, Ireland\",\"https://example.invalid/apply/C01\",\"2030-01-31\",\"C01\"\n\"Cook\",\"draft\",\"Fictional example. Weekend lunch service. Part-time. Do not publish.\n\nOriginal job: https://example.invalid/job/C02\n\nHowth Technology Factory. Fictional data for mapping only.\",\"Example Quay Hotel\",\"Cork, Ireland\",\"https://example.invalid/apply/C02\",\"2030-01-31\",\"C02\"\n\"Receptionist\",\"draft\",\"Fictional example. Check in hotel guests. Full-time. Do not publish.\n\nOriginal job: https://example.invalid/job/C03\n\nHowth Technology Factory. Fictional data for mapping only.\",\"Example Quay Hotel\",\"Cork, Ireland\",\"https://example.invalid/apply/C03\",\"\",\"C03\"\nTHREE_JOBS;\n$stream = fopen( 'php://temp', 'r+' );\nfwrite( $stream, $source );\nrewind( $stream );\n$columns = fgetcsv( $stream, null, ',', '\"', '' );\n$sample = [];\nwhile ( false !== ( $cells = fgetcsv( $stream, null, ',', '\"', '' ) ) ) {\n    if ( count( $cells ) !== count( $columns ) ) {\n        throw new Exception( 'The sample column count changed.' );\n    }\n    $row = array_combine( $columns, $cells );\n    $key = $row['_htf_id'];\n    if ( ! in_array( $key, [ 'C01', 'C02', 'C03' ], true ) || $row['post_status'] !== 'draft'\n        || $row['_application'] !== 'https://example.invalid/apply/' . $key || isset( $sample[$key] ) ) {\n        throw new Exception( 'Only the three fictional drafts belong in this exercise.' );\n    }\n    $sample[$key] = $row;\n}\nfclose( $stream );\nif ( count( $sample ) !== 3 ) {\n    throw new Exception( 'Expected three jobs in this example.' );\n}\n$existing = get_posts( [ 'post_type' => 'job_listing', 'post_status' => 'any', 'posts_per_page' => 1 ] );\nif ( $existing ) {\n    throw new Exception( 'Start a fresh Playground for this example.' );\n}\nupdate_option( 'blog_public', '0' );\nupdate_option( 'blogname', 'The Ultimate Jobs App | Three sample drafts' );\nupdate_option( 'blogdescription', 'An exercise for job board owners by Howth Technology Factory' );\n$notices = json_decode( get_option( 'job_manager_admin_notices', '[]' ), true );\nif ( $notices === [ 'core_setup' ] ) {\n    update_option( 'job_manager_admin_notices', '[]' );\n}\nif ( ! taxonomy_exists( 'job_listing_type' ) ) {\n    throw new Exception( 'WP Job Manager must have job types enabled.' );\n}\nforeach ( [ 'Full Time', 'Part Time' ] as $type ) {\n    if ( ! term_exists( $type, 'job_listing_type' ) ) {\n        $added = wp_insert_term( $type, 'job_listing_type' );\n        if ( is_wp_error( $added ) ) {\n            throw new Exception( 'The sample shift could not be added.' );\n        }\n        update_term_meta( $added['term_id'], 'employment_type', strtoupper( str_replace( ' ', '_', $type ) ) );\n    }\n}\n$ids = [];\n$counts = [];\nforeach ( [ 1, 2 ] as $pass ) {\n    foreach ( $sample as $key => $row ) {\n        $matches = get_posts( [\n            'post_type' => 'job_listing', 'post_status' => 'draft', 'fields' => 'ids',\n            'meta_key' => '_htf_id', 'meta_value' => $key, 'posts_per_page' => 2,\n        ] );\n        if ( count( $matches ) !== $pass - 1 ) {\n            throw new Exception( 'Unexpected match for ' . $key );\n        }\n        if ( $matches ) {\n            if ( (int) $matches[0] !== (int) $ids[$key] ) {\n                throw new Exception( 'The existing draft changed.' );\n            }\n            continue;\n        }\n        $id = wp_insert_post( wp_slash( [\n            'post_type' => 'job_listing', 'post_status' => 'draft',\n            'post_title' => $row['post_title'], 'post_content' => $row['post_content'],\n            'post_author' => 1,\n        ] ), true );\n        if ( is_wp_error( $id ) ) {\n            throw new Exception( $id->get_error_message() );\n        }\n        foreach ( ['_company_name', '_job_location', '_application', '_job_expires', '_htf_id'] as $name ) {\n            if ( '' === $row[$name] ) {\n                delete_post_meta( $id, $name );\n            } else {\n                update_post_meta( $id, $name, wp_slash( $row[$name] ) );\n            }\n        }\n        // Only this exercise maps its two literal shift labels to native job types.\n        $label = str_contains( $row['post_content'], 'Part-time.' ) ? 'Part Time' : 'Full Time';\n        $term = get_term_by( 'name', $label, 'job_listing_type' );\n        if ( ! $term || is_wp_error( wp_set_object_terms( $id, (int) $term->term_id, 'job_listing_type' ) ) ) {\n            throw new Exception( 'Job types were unavailable.' );\n        }\n        $ids[$key] = $id;\n    }\n    $counts[] = (int) wp_count_posts( 'job_listing' )->draft;\n}\nforeach ( $sample as $key => $row ) {\n    $id = $ids[$key];\n    $post = get_post( $id );\n    if ( ! has_term( $key === 'C02' ? 'Part Time' : 'Full Time', 'job_listing_type', $id ) ) {\n        throw new Exception( 'The sample shift is missing.' );\n    }\n    if ( $post->post_status !== 'draft' || $post->post_title !== $row['post_title'] ) {\n        throw new Exception( 'Draft title or status did not match.' );\n    }\n    foreach ( ['_company_name', '_job_location', '_application', '_job_expires', '_htf_id'] as $name ) {\n        if ( get_post_meta( $id, $name, true ) !== $row[$name] ) {\n            throw new Exception( 'Draft field did not match.' );\n        }\n    }\n}\nif ( $counts !== [3,3] || count( array_unique( $ids ) ) !== 3 || (int) wp_count_posts( 'job_listing' )->publish !== 0 ) {\n    throw new Exception( 'The three sample drafts did not match.' );\n}\necho 'The Ultimate Jobs App | WP Job Manager demo | ' . wp_json_encode( [ 'counts' => $counts, 'ids' => $ids, 'WordPress' => get_bloginfo('version'), 'WP Job Manager' => JOB_MANAGER_VERSION ] );\n",
+      "progress": {
+        "caption": "Reading the same three fictional jobs twice"
+      }
+    }
+  ],
+  "landingPage": "/wp-admin/edit.php?post_type=job_listing&post_status=draft",
+  "meta": {
+    "title": "The Ultimate Jobs App | Try three drafts in WP Job Manager",
+    "author": "apifymcpfactory-droid",
+    "description": "Howth Technology Factory. Two cook jobs in Cork look almost identical. Load a fictional CSV twice and inspect the three WordPress drafts that survive."
+  },
+  "features": {
+    "networking": false
+  }
+}
