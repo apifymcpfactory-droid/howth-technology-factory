@@ -20,6 +20,8 @@ Check [current pricing](https://apify.com/apifmcpfactory/jobs-api-all-sources/pr
 
 Allow up to 500 new or changed jobs per update and 5,000 listings per saved board. Availability depends on sources and filters. Keep the same board ID for the same board. Separate unrelated boards.
 
+[Share an estimate with the board owner](https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html#job-fees-2000-100). The last two numbers in the link are new jobs on day 1 (0 to 5,000) and new jobs each day for the next 29 days (0 to 500). Use digits only. For example, `#job-fees-500-37` means 500 jobs and then 37 per day. Only include those numbers. Sharing an estimate does not authorise a run or payment.
+
 ## Try 90 fictional days
 
 Connect the Apify MCP server at `https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources` through the client's secure Apify sign-in. Keep account tokens in the client's credential store. Never paste them into a post, a prompt or a job description.

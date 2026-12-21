@@ -114,6 +114,14 @@
     "safety": "Keep the run ID. Check it before retrying. Keep feeds private. Never publish, remove listings or schedule updates without permission.",
     "practiceEvidence": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/check-practice.json"
   },
+  "shareableEstimate": {
+    "example": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html#job-fees-2000-100",
+    "template": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html#job-fees-{first}-{daily}",
+    "first": "Whole number from 0 to 5000. New jobs on day 1.",
+    "daily": "Whole number from 0 to 500. New jobs each day for the next 29 days.",
+    "scope": "Job fees in USD on the same saved board. Add the separate Apify plan. At most 5,000 active listings. Allow enough space for new jobs.",
+    "use": "Give this link to the board owner to review. It does not authorise a run, spend or schedule. Include numbers only."
+  },
   "support": {
     "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources/issues",
     "question": "Tell us the market, role, daily target and import format. Keep private board IDs and account credentials out of public support posts."
