@@ -4,3 +4,15 @@ h1{max-width:20ch}h2{max-width:24ch}section p,code{overflow-wrap:anywhere}code{f
 .calc ul{list-style:none;padding:0;margin:0 0 22px}.calc li{display:flex;align-items:center;justify-content:space-between;padding:11px 1px;border-top:1px solid #c8d6eb;gap:8px}.calc li:last-child{border-bottom:1px solid #c8d6eb}.calc small{display:block;color:var(--quiet);font-size:.87rem}.state{display:inline-block;flex:none;border-radius:22px;font-size:.81rem;font-weight:730;background:#d7e5ff;color:#133378;padding:5px 13px}.omit{background:#e2e7f0;color:#43546a}
 .calc .open{background:#183984;color:white;text-align:center}.calc .proof{margin:11px 0 5px;font-size:.88rem}.calc .detail{display:inline-block;min-height:40px}.calc .open:hover{background:#0d265f}.lead .proof{line-height:1.62}.examples .small{max-width:85ch}
 @media(max-width:540px){.calc{padding:17px}.warning{font-size:.95rem}nav{gap:9px}nav a{width:100%;text-align:center}.state{padding:4px 9px}.calc .open{padding:12px}.calc h3{font-size:1.22rem}.calc li{font-size:.96rem}}
+.board-try{margin:21px 0 24px;padding:19px 21px 18px;border-radius:12px;background:var(--night);color:white;max-width:49ch}
+.board-try h3{margin:0 0 6px;font-size:1.13rem;line-height:1.28;color:white}
+.board-try p{font-size:.94rem;color:#e3ecff;margin:8px 0 15px}
+.board-try .open{display:inline-flex;align-items:center;text-align:center;gap:8px;color:var(--night);background:var(--sun)}
+.board-try .open:hover{background:#ffcf95;color:var(--night)}
+.board-try .open:focus-visible{outline:3px solid white;outline-offset:4px}
+.board-try small{display:block;color:#cedbfa;font-size:.81rem;line-height:1.48;margin-top:12px}
+.board-try small a{color:white;text-decoration:underline}
+.wp-map>summary{cursor:pointer;min-height:44px;padding:10px 1px;font-weight:700;color:var(--blue)}
+.wp-map>p{margin:7px 0 12px}
+@media(max-width:540px){.board-try{padding:17px}.board-try .open{display:flex;padding-inline:12px;font-size:.9rem}.board-try small{font-size:.85rem}}
+@media print{.board-try,.board-try h3,.board-try p,.board-try small{color:black;background:white}.board-try .open{display:none}}
