@@ -1,0 +1,132 @@
+{
+  "title": "The Ultimate Tenders App | Barnsley construction tender",
+  "publisher": "Howth Technology Factory",
+  "checked": "2026-12-21",
+  "notice": "https://www.find-tender.service.gov.uk/Notice/120538-2026",
+  "record": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07d720",
+  "procedure": "ocds-h6vhtk-07d720",
+  "buyerNames": [
+    "Barnsley Metropolitan Borough Council",
+    "Berneslai Homes Limited"
+  ],
+  "sourceNote": "Contains public sector information from Find a Tender licensed under the Open Government Licence v3.0.",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "tasks": [
+    "Which part should a rendering firm check?",
+    "Can it quote the entire framework value for that trade?",
+    "When are questions and bids due?"
+  ],
+  "structuredRecord": {
+    "lotIds": [
+      "LOT-0000"
+    ],
+    "estimatedFrameworkGBPExVAT": 4300000,
+    "questionsDue": "2027-01-20T23:55:00+00:00",
+    "tendersDue": "2027-01-25T23:59:00+00:00"
+  },
+  "tradeListFromDescription": [
+    {
+      "label": "00",
+      "trade": "Authorised dayworks"
+    },
+    {
+      "label": "1",
+      "trade": "Joinery and fittings"
+    },
+    {
+      "label": "2",
+      "trade": "Kitchens"
+    },
+    {
+      "label": "3",
+      "trade": "Bathrooms"
+    },
+    {
+      "label": "4",
+      "trade": "Wetrooms"
+    },
+    {
+      "label": "5",
+      "trade": "Shower Rooms"
+    },
+    {
+      "label": "6",
+      "trade": "Domestic plumbing"
+    },
+    {
+      "label": "7",
+      "trade": "Windows and doors"
+    },
+    {
+      "label": "8",
+      "trade": "Masonry and damp entry repairs"
+    },
+    {
+      "label": "9",
+      "trade": "Plastering and tiling"
+    },
+    {
+      "label": "10",
+      "trade": "Decoration"
+    },
+    {
+      "label": "11",
+      "trade": "Insulation"
+    },
+    {
+      "label": "12",
+      "trade": "Damp and mould remediation"
+    },
+    {
+      "label": "13",
+      "trade": "Minor roofing and rainwater"
+    },
+    {
+      "label": "14",
+      "trade": "Drainage"
+    },
+    {
+      "label": "15",
+      "trade": "External works and flooring"
+    },
+    {
+      "label": "16",
+      "trade": "Damp, mould and disrepair surveys"
+    },
+    {
+      "label": "17",
+      "trade": "Rendering and External Wall Insulation"
+    },
+    {
+      "label": "18",
+      "trade": "Disrepair investigations and ancillary services"
+    },
+    {
+      "label": "19",
+      "trade": "Awaab's Law initial safety works"
+    },
+    {
+      "label": "20",
+      "trade": "Disrepair Works"
+    }
+  ],
+  "review": {
+    "basis": "HTF read the trade list in the notice description separately. The app returned the source link, deadlines, estimate and umbrella lot.",
+    "check": "Look first at 17 for rendering and external wall insulation. Check 11 separately for insulation. Verify the current specification, scope and submission steps on YORtender.",
+    "estimateFor17GBPExVAT": null,
+    "workGuaranteed": false
+  },
+  "example": {
+    "url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/uk-construction-tenders",
+    "input": {
+      "view": "opportunities",
+      "sources": "uk",
+      "watch": "ocds-h6vhtk-07d720",
+      "keywords": "Berneslai",
+      "maxNotices": 1,
+      "lookbackDays": 60,
+      "documentLimit": 0
+    },
+    "price": "US$0.02 per saved report with results, including partial or repeat runs. Separate Apify costs can apply."
+  }
+}
