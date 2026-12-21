@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Howth Technology Factory//The Ultimate Tenders App//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nepo407.119568-2026@howthtechnologyfactory.pro
+DTSTAMP:20261221T154900Z
+DTSTART:20270108T120000Z
+SUMMARY:NEPO407 Food Supply - bid cutoff (verify with buyer)
+DESCRIPTION:Checked 21 Dec 2026. Recheck before bidding. Static copy.
+URL:https://www.find-tender.service.gov.uk/Notice/119568-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

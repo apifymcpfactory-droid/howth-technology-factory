@@ -1,0 +1,165 @@
+{
+  "guide": "https://howthtechnologyfactory.pro/guides/uk-food-tenders.html",
+  "checked": "2026-12-21",
+  "buyer": "The Association of North East Councils Limited (NEPO)",
+  "procedure": "ocds-h6vhtk-06b7f9",
+  "title": "NEPO407 - Food Supply",
+  "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-06b7f9",
+  "latestNoticeAtCheck": "https://www.find-tender.service.gov.uk/Notice/119568-2026",
+  "history": [
+    {
+      "updated": "2026-11-05",
+      "source": "https://www.find-tender.service.gov.uk/Notice/105134-2026",
+      "bid": "2026-12-07T12:00:00Z",
+      "enquiries": "2026-11-30T12:00:00Z"
+    },
+    {
+      "updated": "2026-12-02",
+      "source": "https://www.find-tender.service.gov.uk/Notice/114300-2026",
+      "bid": "2026-12-17T17:00:00Z",
+      "enquiries": "2026-11-30T12:00:00Z"
+    },
+    {
+      "updated": "2026-12-17",
+      "source": "https://www.find-tender.service.gov.uk/Notice/119568-2026",
+      "bid": "2027-01-08T12:00:00Z",
+      "enquiries": "2026-11-30T12:00:00Z"
+    }
+  ],
+  "frameworkEstimateGBPExVAT": 200000000,
+  "lots": [
+    {
+      "lot": "1",
+      "title": "Multi-Temperature (Ambient and Frozen Products) - Newcastle upon Tyne",
+      "estimateGBPExVAT": 32000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "1B",
+      "title": "Multi-temperature (Ambient and Frozen Products) - Gateshead, Sunderland & South Tyneside",
+      "estimateGBPExVAT": 40000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "1C",
+      "title": "Multi-Temperature (Ambient and Frozen Products) - Darlington, Durham, Hartlepool, Middlesbrough, Redcar and Cleveland, Stockton-on-Tees",
+      "estimateGBPExVAT": 35000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "1D",
+      "title": "Multi-Temperature (Ambient and Frozen Products) - North Tyneside & Northumberland",
+      "estimateGBPExVAT": 13000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "2",
+      "title": "Fresh Produce (Fruit, Vegetables and Short Life Products)",
+      "estimateGBPExVAT": 32000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "3",
+      "title": "Fresh Meat (Poultry, Beef and Meat Products)",
+      "estimateGBPExVAT": 18000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "4A",
+      "title": "Nursery Milk - Direct Delivery",
+      "estimateGBPExVAT": 6000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "4B",
+      "title": "Bulk Milk & Kitchen Milk",
+      "estimateGBPExVAT": 5000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "4C",
+      "title": "Organic Milk",
+      "estimateGBPExVAT": 1000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "5",
+      "title": "Meal Concepts & Food to Go",
+      "estimateGBPExVAT": 18000000,
+      "purpose": "Supply",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    },
+    {
+      "lot": "6",
+      "title": "Exception and Contingent Arrangements",
+      "estimateGBPExVAT": 200000000,
+      "purpose": "Contingency",
+      "publishedWeightsPct": {
+        "Quality": 45,
+        "Price": 50,
+        "ESG": 5
+      }
+    }
+  ],
+  "interpretation": "Lot 6 covers contingent supply. Use the framework estimate once. No volumes are guaranteed. Confirm dates, terms and eligibility on the Open portal.",
+  "provenance": "The studio run returned the framework estimate, current deadlines, lot titles and linked notices. The lot figures, criteria, historical times and interpretation come from a separate check of the official UK record.",
+  "example": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/uk-food-tenders",
+  "input": {
+    "view": "opportunities",
+    "sources": "uk",
+    "watch": "ocds-h6vhtk-06b7f9",
+    "keywords": "NEPO407",
+    "maxNotices": 1,
+    "lookbackDays": 90,
+    "documentLimit": 0
+  }
+}
