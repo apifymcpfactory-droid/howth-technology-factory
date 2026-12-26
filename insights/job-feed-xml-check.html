@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ultimate Jobs App | Free XML and RSS job feed checker</title>
+<meta name="description" content="Check a saved XML, RSS or Atom job feed in your browser. Spot a broken link format, count job titles and find repeated links. No upload or sign-in.">
+<link rel="canonical" href="https://howthtechnologyfactory.pro/insights/job-feed-xml-check.html">
+<link rel="alternate" type="application/rss+xml" href="/insights/feed.xml" title="Howth Technology Factory Insights">
+<meta property="og:url" content="https://howthtechnologyfactory.pro/insights/job-feed-xml-check.html">
+<meta property="og:title" content="The Ultimate Jobs App | Free XML and RSS job feed checker">
+<meta property="og:description" content="Check a saved XML, RSS or Atom job feed in your browser. Spot a broken link format, count job titles and find repeated links. No upload or sign-in.">
+<meta property="og:site_name" content="Howth Technology Factory">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://howthtechnologyfactory.pro/assets/insights/job-feed-xml-check.png">
+<meta property="og:image:alt" content="In a fictional feed, one XML error stops the file. With the link corrected, three rows show two different links.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Ultimate Jobs App | Free XML and RSS job feed checker">
+<meta name="twitter:description" content="Check a saved XML, RSS or Atom job feed in your browser. Spot a broken link format, count job titles and find repeated links. No upload or sign-in.">
+<meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/insights/job-feed-xml-check.png">
+<link rel="icon" href="/assets/insights/htf-agentic-mark.png">
+<link rel="stylesheet" href="/assets/css/jobs-fields.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/job-feed-xml-check.html","headline":"One & can stop a whole job feed.","image":["https://howthtechnologyfactory.pro/assets/insights/job-feed-xml-check.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"description":"Check a saved XML, RSS or Atom job feed in your browser. Spot a broken link format, count job titles and find repeated links. No upload or sign-in.","inLanguage":"en"}</script>
+<link rel="stylesheet" href="/assets/css/jobs-xml.css?v=1">
+<script type="module" src="/assets/js/jobs-xml.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#controls">Check a feed</a>
+<header><div class="wrap bar">
+<a class="brand" href="/products/jobs-api-all-sources.html"><img width="38" height="38" src="/assets/insights/htf-agentic-mark.png" alt="Howth Technology Factory"><span>The Ultimate Jobs App</span></a>
+<a class="demo" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-rss-demo-26" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-rss-demo-26">Free board demo ↗</a></div></header>
+<main>
+<section class="wrap intro">
+<p class="stamp">For job board owners &nbsp; / &nbsp; XML and RSS</p>
+<h1>One &amp; can stop a whole job feed.</h1>
+<p>Your board shows no new jobs. Has hiring stopped, or is one character stopping your website from reading the file?</p>
+<p class="small">Try the example or choose a saved feed. The check runs on this device. No upload, sign-in or job fee.</p>
+</section>
+<section class="wrap" aria-label="Job feed checker" tabindex="-1" id="controls">
+<div id="fallback" class="choices"><h2>Check a saved feed</h2><p>Turn on JavaScript in a current browser to use the checker. The explanation below works without it.</p></div>
+<div class="tools" id="live" hidden>
+<div class="choices">
+<h2>Try a practice feed</h2>
+<p>Three made-up adverts. The first job link contains an &amp; sign. Switch between the two files to see what the reader can open.</p>
+<div class="presets"><button id="broken" type="button">Before the fix</button><button type="button" id="fixed">After the fix</button></div>
+<div id="sample-line"><span id="mini-state">Line 9 &nbsp; / &nbsp; The file stops here</span><code>…?id=350<mark id="snippet">&amp;</mark>board=wind</code></div>
+<hr>
+<h2>Check your own file</h2>
+<p>Use a saved XML, RSS or Atom file up to 5 MB. No private web address or login needed.</p>
+<input id="file" type="file" hidden accept=".xml,.rss,.atom,text/xml,application/xml,application/rss+xml,application/atom+xml">
+<div class="pick"><button id="choose" type="button">Choose a file</button><button id="reset" type="button" hidden>Clear result</button></div>
+<a class="move" href="#check-result">See the result ↓</a>
+</div>
+<aside aria-label="What the file reader found">
+<div class="readout" id="check-result" tabindex="-1">
+<div aria-live="polite" aria-atomic="true">
+<p class="stamp" id="label"></p>
+<h2 id="result-title"></h2>
+<div id="numbers" class="tiles" hidden>
+<div class="tile"><strong id="total"></strong><small>Entries</small></div>
+<div class="tile"><strong id="links"></strong><small>Distinct links</small></div>
+<div class="tile"><strong id="repeat"></strong><small>Repeat links</small></div>
+</div>
+<p id="meaning"></p>
+<p id="more-fields" hidden><span id="details"></span></p>
+</div>
+<div class="options"><button id="copy" type="button">Copy the result</button><a href="#how">What to check next</a></div>
+<p class="status" id="copy-status" role="status"></p>
+</div>
+<div class="contact"><p>The checker reads the file without opening any job links. It can’t tell you if a job is still open.</p>
+<a href="/insights/job-feed-field-check.html">Which fields does your importer need? ↗</a></div>
+</aside>
+</div>
+</section>
+<section class="wrap notes" id="how"><div class="story">
+<h2>What went wrong on line 9?</h2>
+<p>The job link uses an &amp; to separate two parts of a web address. In the text of an XML file, the <a href="https://www.w3.org/TR/REC-xml/#syntax">XML rules</a> say to write that character as <code>&amp;amp;</code>. The reader turns it back into an ordinary &amp; when it opens the file.</p>
+<p>Only the first link in the practice file has this mistake. It stops the reader from reaching the other jobs. Go back to the <a href="#controls">practice feed</a> and choose <strong>After the fix</strong>. The feed now opens. One link appears twice.</p>
+<p>Fix the way the file is written, then export a fresh copy. A blanket replacement can break text that was already correct. A section marked <code>CDATA</code> can contain a plain &amp;.</p>
+<h2>Should I take the old jobs down?</h2>
+<p>Keep the last working feed while you check. A file that fails to open tells you nothing about whether the employer is still hiring. A valid file with no entries may simply mean there’s nothing new today.</p>
+<details><summary>Which layouts and fields can I check?</summary>
+<p>For RSS 2.0 we count <code>item</code> entries in the channel, with title, link and guid. For Atom we count entries with a title, an alternate link and an ID. For XML with a row called <code>job</code> directly inside the outer tag, we look for title, url or link, and jobId or id. A saved <code>MANAGED.xml</code> from The Ultimate Jobs App uses this layout.</p>
+<p>Counts use non-empty values. Two matching link values count as one distinct link and one repeat. Different tracking codes count separately. A job ID can help you tell two roles on the same careers page apart. Check the original before you remove anything.</p>
+<p>This is a first check of XML structure. Your importer may need more fields, a particular date format or a different layout. Use a complete UTF-8 file. Very complex files and those with document type, entity or stylesheet declarations are skipped.</p></details>
+<details><summary>What happens to my file?</summary>
+<p>This page runs the check in your browser. There’s no upload form, analytics script or file storage. The result you can copy contains counts or a short explanation. It leaves out the file name, web addresses and job details. Clear the result to return to the example.</p></details>
+<div class="setup"><h2>See a board set up for 5,000 jobs</h2>
+<p>Each update can bring in up to 500 new or changed jobs. Live jobs require a paid Apify plan. The job fee is $0.90 per 1,000 eligible new jobs on the same board. This example caps job fees at $0.45 per run and $4.50 a month.</p><a class="action" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/build-an-xml-job-feed-for-5000-listings?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-rss-check-26" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-rss-check-26">See the 5,000-job setup on Apify ↗</a>
+<p class="small">Opening the example lets you review the settings. Start a run only when you’re ready. The free demo uses fictional jobs.</p></div>
+<p>Howth Technology Factory makes <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-rss-app-26" data-shopfront="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-rss-app-26">The Ultimate Jobs App</a>. The checker above works on saved files, including those from other suppliers. It won’t change your board or repair your file.</p>
+</div></section>
+<section class="end"><div class="wrap"><h2>Before your next import</h2>
+<div class="endlinks"><a href="/insights/job-feed-field-check.html#need/posted,salary">Compare XML, CSV and JSON</a><a href="/guides/job-board-import-templates.html">Test duplicate job titles</a><a href="/products/jobs-api-all-sources.html">See The Ultimate Jobs App</a></div></div></section>
+</main>
+<footer><div class="wrap bar"><a href="/">Howth Technology Factory</a><a href="/insights/">More from the studio</a></div></footer>
+</body></html>

@@ -1,0 +1,23 @@
+#sample-line{background:var(--pale);padding:16px 18px;font-size:.81rem;font-weight:650;border-radius:12px}
+#sample-line span{color:var(--plain)}
+#sample-line code{font:650 clamp(1rem,2.1vw,1.3rem)/1.46 Consolas,monospace;overflow-wrap:anywhere;display:block;margin-top:8px}
+mark{background:var(--sun);color:var(--ink);padding:.05em .12em;border-radius:3px}
+hr{margin:24px 0;border:0;border-bottom:1px solid var(--stroke)}
+.pick{display:flex;flex-wrap:wrap;gap:10px}
+#choose{background:var(--blue);color:white;border-color:var(--blue);padding-inline:1.55em}
+#choose:hover{background:#0d486b}
+#check-result:focus{outline:3px solid #0277b1;outline-offset:3px}
+#copy{color:var(--ink);background:var(--sun);border:0}
+#copy:hover{background:#ffcf79}
+#result-title{margin:15px 0 17px;font-size:clamp(1.7rem,2.8vw,2.32rem)}
+#meaning{font-size:1.1rem;line-height:1.51}
+.tiles{margin-block:18px}
+.tile strong{font-size:clamp(1.8rem,3.8vw,3rem);overflow-wrap:anywhere}
+.tile small{font-size:.92rem;margin-top:5px}
+#more-fields{text-wrap:balance;color:#d7e4f0;border-top:1px solid #546b80;padding-top:14px;margin-top:15px;font-size:.96rem;line-height:1.63}
+.options{gap:15px;align-items:center}
+.options a{color:var(--sea);font-size:.94rem;font-weight:650}
+.options a:focus-visible{outline-color:var(--sea)}
+@media(max-width:860px){.intro{padding-bottom:18px}.choices>p{margin-top:.55rem;margin-bottom:.75rem}.choices .move{margin-bottom:0}.tools{gap:16px}.presets{margin-bottom:12px}.presets button{flex-grow:1}.contact{padding-top:12px}#sample-line{padding:10px 12px}#sample-line code{margin-top:4px}hr{margin:16px 0}.choices{padding:18px}}
+@media(max-width:480px){.intro{padding-top:23px}.intro h1{font-size:2rem}.intro p:not(.stamp,.small){font-size:1.1rem}#meaning{font-size:1rem}.tile small{font-size:.81rem}.tiles{gap:9px}.tile strong{font-size:1.95rem}.choices>p{font-size:.95rem}#result-title{margin-top:9px;font-size:1.56rem}.presets button{padding-inline:.65em}.readout{padding:19px}}
+@media(max-width:365px){.tile strong{font-size:1.44rem}.tiles{gap:7px}.tile small{font-size:.76rem}.presets{gap:5px}.choices{padding:14px}.presets button{font-size:.8rem}#sample-line code{font-size:.89rem}#choose{padding-inline:1em}.bar{min-height:60px}.pick button{font-size:.87rem}}
