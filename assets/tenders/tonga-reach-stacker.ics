@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Howth Technology Factory//The Ultimate Tenders App//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:op00487208-receipt@howthtechnologyfactory.pro
+DTSTAMP:20261226T180236Z
+DTSTART:20270120T010000Z
+SUMMARY:Tonga reach stacker - Quote due by email
+DESCRIPTION:TO-PAT-571773-GO-RFB. Check buyer updates. Static copy.
+URL:https://projects.worldbank.org/en/projects-operations/procurement-det
+ ail/OP00487208?lang=en
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:op00487208-opening@howthtechnologyfactory.pro
+DTSTAMP:20261226T180236Z
+DTSTART:20270120T020000Z
+SUMMARY:Tonga reach stacker - Bid opening - submissions closed
+DESCRIPTION:TO-PAT-571773-GO-RFB. Check buyer updates. Static copy.
+URL:https://projects.worldbank.org/en/projects-operations/procurement-det
+ ail/OP00487208?lang=en
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
