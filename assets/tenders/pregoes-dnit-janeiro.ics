@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Howth Technology Factory//The Ultimate Tenders App//PT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dnit-393018-2026-19@howthtechnologyfactory.pro
+DTSTAMP:20261226T214759Z
+DTSTART:20270107T130000Z
+SUMMARY:DNIT ES - Encerramento - Sinalização semafórica nas rodovias f
+ ederais
+DESCRIPTION:UASG 393018. 04892707001000-1-000019/2026. Dados do PNCP em 2
+ 6/12/2026. Agenda estática. Verifique alterações no portal antes de e
+ nviar a proposta. Horários convertidos por Howth Technology Factory.
+URL:https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/comp
+ ras/acompanhamento-compra?compra=39301805000172026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dnit-393009-2026-11@howthtechnologyfactory.pro
+DTSTAMP:20261226T214759Z
+DTSTART:20270107T140000Z
+SUMMARY:DNIT AM - Encerramento - Manutenção rodoviária na BR-319
+DESCRIPTION:UASG 393009. 04892707000291-1-000011/2026. Dados do PNCP em 2
+ 6/12/2026. Agenda estática. Verifique alterações no portal antes de e
+ nviar a proposta. Horários convertidos por Howth Technology Factory.
+URL:https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/land
+ ing?destino=acompanhamento-compra&compra=39300905900392026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
