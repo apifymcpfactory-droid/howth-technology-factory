@@ -52,6 +52,11 @@
           "url": "https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/software-rfps-with-seven-days-to-bid",
           "mediaType": "text/html",
           "purpose": "Review the Apify search for software bids with a week to respond. Approve spend separately."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/austender-supplier-check.json",
+          "mediaType": "application/json",
+          "purpose": "Test whether two AusTender awards survive a CRM import. Includes two records, expected counts and a prepared search. Check permission and cost before a live run."
         }
       ],
       "publicExample": {

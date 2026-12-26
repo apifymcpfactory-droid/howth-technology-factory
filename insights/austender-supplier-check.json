@@ -1,0 +1,73 @@
+{
+  "name": "The Ultimate Sales Signals App",
+  "publisher": "Howth Technology Factory",
+  "scenario": "Keep distinct Australian supplier awards separate during a CRM import",
+  "version": 1,
+  "purpose": "Read-only comparison of selected fields from two historical examples. A live search can return different records.",
+  "observedUtc": "2026-12-26T21:46:45.537Z",
+  "explanation": "https://howthtechnologyfactory.pro/insights/austender-supplier-check.html",
+  "credit": "Adapted from Australian Government Department of Finance, AusTender. Selected and reordered fields. No endorsement implied.",
+  "licence": "CC BY 3.0 Australia",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/au/",
+  "sample": [
+    {
+      "source": "au-suppliers",
+      "reference": "CN4298154",
+      "company": "EFFECTIVE PEOPLE PTY LTD",
+      "companyId": "",
+      "title": "Labour Hire",
+      "date": "2026-12-24",
+      "detail": "Contract published for National Environmental Protection Agency. The published period is 2027-01-31 to 2028-01-28. Check current status and any extensions. Project country only.",
+      "deadline": "2028-01-28",
+      "dateType": "Contract end",
+      "isResponseDate": false,
+      "role": "Named contract supplier",
+      "sourceUrl": "https://api.tenders.gov.au/ocds/findById/CN4298154"
+    },
+    {
+      "source": "au-suppliers",
+      "reference": "CN4298155",
+      "company": "HAYS SPECIALIST RECRUITMENT (AUSTRALIA) PTY LIMITED",
+      "companyId": "",
+      "title": "Labour Hire",
+      "date": "2026-12-24",
+      "detail": "Contract published for National Environmental Protection Agency. The published period is 2027-01-31 to 2028-01-28. Check current status and any extensions. Project country only.",
+      "deadline": "2028-01-28",
+      "dateType": "Contract end",
+      "isResponseDate": false,
+      "role": "Named contract supplier",
+      "sourceUrl": "https://api.tenders.gov.au/ocds/findById/CN4298155"
+    }
+  ],
+  "expected": {
+    "distinctAwardRecords": 2,
+    "distinctSupplierNames": 2,
+    "openResponseDeadlines": 0,
+    "automaticAccountMatches": 0,
+    "crmWrites": 0,
+    "outreachMessages": 0,
+    "review": [
+      "Check each source and supplier identity separately.",
+      "Use the source and reference to identify the award in this sample. Compare revisions before updating existing records.",
+      "Check any extension against the current source before planning a review."
+    ]
+  },
+  "optionalSearch": {
+    "actor": "apifmcpfactory/company-profile-evidence-review",
+    "id": "z6IyremaODHkKHM7H",
+    "exampleUrl": "https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/australia-contract-supplier-research?utm_source=htf&utm_medium=insights&utm_campaign=htf-20261226-signals-72&utm_content=ussa72-au-awards-agent",
+    "input": {
+      "mode": "signals",
+      "days": 90,
+      "focus": "au-suppliers",
+      "limit": 25
+    },
+    "pricingUrl": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing",
+    "reportEventUsd": 0.01,
+    "reportLimit": 25,
+    "conditions": "A report contains 1 to 25 new or changed signals including holds. Empty results and completely unchanged results against supplied history incur no report fee. Platform charges may apply. Apify Free allows three reports per account per UTC month across both workflows.",
+    "authority": "This example grants no spending or execution permission. Confirm terms, current price, account allowance and a spending cap with the operator before running. Keep credentials and client data private.",
+    "paymentDocumentation": "https://docs.apify.com/agents/payments",
+    "prepaidNote": "Apify lists a USD 1 minimum for its optional prepaid token. The balance expires after 14 days and unused credit is non-refundable. This route was not tested with funds."
+  }
+}
