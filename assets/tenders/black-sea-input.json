@@ -1,0 +1,11 @@
+{
+  "view": "opportunities",
+  "sources": "worldBank",
+  "projectIds": "P179950",
+  "keywords": "Black Sea",
+  "lookbackDays": 90,
+  "pages": 1,
+  "maxNotices": 1,
+  "details": 0,
+  "documentLimit": 1
+}
