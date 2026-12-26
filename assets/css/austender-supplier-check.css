@@ -56,6 +56,15 @@ output{color:var(--saffron);font-size:30px;font-weight:700;letter-spacing:-.032e
 .json,.footnote>a{display:inline-block;font-weight:700}
 .footnote{grid-column:1/-1;color:#37485a}
 .footnote h2{font-size:21px}
+.window{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,6.1vw,86px);align-items:start;scroll-margin-top:14px}
+.calendar{background:#e2f1f3;padding:clamp(17px,2.4vw,27px);border-radius:13px;font-size:16px}
+.calendar legend{border:0;padding:8px 0 2px}
+.calendar label{display:inline-flex;gap:6px;min-height:44px;margin-right:15px;font-variant-numeric:tabular-nums}
+.calendar a{display:inline-block;margin-top:12px}
+.calendar strong{font-size:clamp(24px,2vw,30px);display:block;letter-spacing:-.03em;margin:4px 0}
+#movement{border-top:1px solid #92b3b9;margin:6px 0 0;padding-top:12px;font-size:15px;font-weight:650}
+.replay{font-size:15px;line-height:1.45;color:#354b5b;margin-top:10px}
+@media(max-width:760px){.window{grid-template-columns:1fr;gap:22px}}
 footer .wrap{border-top:1px solid #aebec4;flex-wrap:wrap;gap:15px 23px;padding:22px 0 38px;font-size:15px}
 footer a:first-child{margin-right:auto;font-weight:700}
 @media(max-width:900px){.intro,.body{gap:26px}.award{grid-template-columns:1fr;gap:4px}.cta{font-size:16px}.label{letter-spacing:1.2px;font-size:12px}}

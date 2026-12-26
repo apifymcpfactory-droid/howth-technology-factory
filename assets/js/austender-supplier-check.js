@@ -21,4 +21,23 @@
   calculate();
   keys.hidden = false;
   id('meter').hidden = false;
+  // Counts from one 25-row export with a fixed set of references. No network request.
+  const horizon = id('horizon');
+  if (horizon) {
+    const totals = {5:[0,1], 30:[1,1], 60:[2,2], 90:[4,4]};
+    function review() {
+      const days = horizon.querySelector(':checked').value;
+      const [before, now] = totals[days];
+      const added = now - before;
+      id('movement').textContent = days + '-day window · ' + before +
+        (before === 1 ? ' award' : ' awards') + ' on 25 Dec → ' + now + ' on 26 Dec';
+      id('reminder').textContent = added + (added === 1 ? ' new review' : ' new reviews');
+      id('handover').textContent = added
+        ? 'CN4298260 moved from 6 to 5 days left. Check for an extension before changing the account.'
+        : 'CN4298260 was already in this window. No further awards entered it on 26 December.';
+    }
+    horizon.addEventListener('change', review);
+    review();
+    horizon.hidden = false;
+  }
 })();
