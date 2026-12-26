@@ -1,0 +1,2 @@
+# Preserve calendar line endings on the published downloads.
+*.ics -text
