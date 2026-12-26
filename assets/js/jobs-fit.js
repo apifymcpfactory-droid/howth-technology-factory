@@ -99,3 +99,76 @@
     },{once:true});
   }
 })();
+
+(() => {
+  "use strict";
+  const get=id=>document.getElementById(id);
+  const dataset=JSON.parse(get("annual-ranges").textContent);
+  const min=get("minimum"), pattern=get("pattern");
+  const map={"All":"any","Hybrid":"hybrid","Remote":"remote","On site":"onsite"};
+  const dollars=n=>"$"+Number(n).toLocaleString("en-US");
+  function shareSalary(){
+    const url=new URL(location.pathname,location.origin);
+    url.hash="pay/"+min.value+"/"+map[pattern.value];
+    return url.href;
+  }
+  function preview(){
+    return JSON.stringify({
+      mode:"preview", market:"world",
+      worldSources:"daily:greenhouse | daily:lever | daily:ashby",
+      countryCode:"US", workplace:map[pattern.value], salary:"published",
+      salaryPeriod:"year", salaryCurrency:"USD", minSalary:Number(min.value),
+      boardGoal:5000, maxResults:10, deliveryFormat:"xml",
+      profile:"board-fit-preview", budgetUsd:0.009, monthlyBudgetUsd:0.009
+    },null,2);
+  }
+  function update(fromControls=false){
+    const [total,pass,miss,low]=dataset[pattern.value][min.value];
+    get("salary-title").textContent="What counts as a "+dollars(min.value)+" job?";
+    get("solid-count").textContent=pass;
+    get("stretch-count").textContent=miss;
+    get("low-count").textContent=low;
+    get("solid").style.width=(pass*100/total)+"%";
+    get("stretch").style.width=(miss*100/total)+"%";
+    const bottom=pass===0?"None qualify on starting pay.":pass===1?"One qualifies on starting pay.":pass+" qualify on starting pay.";
+    get("alert-result").textContent="The top of the range would put "+(pass+miss)+" of "+total+" in the email. "+bottom;
+    get("threshold-backup").hidden=true;
+    get("pay-options-code").value=preview();
+    get("threshold-notice").textContent="";
+    if(fromControls)try{history.replaceState(null,"",shareSalary());}catch(_){}
+  }
+  function restore(){
+    const parts=location.hash.match(/^#pay\/(\d{5,6})\/(any|remote|hybrid|onsite)$/);
+    pattern.value=parts?Object.keys(map).find(key=>map[key]===parts[2]):"All";
+    min.value=parts&&Object.hasOwn(dataset.All,parts[1])?parts[1]:"200000";
+    update();
+  }
+  function locate(){
+    if(location.hash.startsWith("#pay/")||location.hash==="#salary-test"){
+      restore();get("salary-test").scrollIntoView({block:"start"});
+    }
+  }
+  async function copy(make,message){
+    const value=make();
+    try{
+      await navigator.clipboard.writeText(value);
+      if(make()===value){get("threshold-backup").hidden=true;get("threshold-notice").textContent=message;}
+    }catch(_){
+      if(make()!==value)return;
+      const area=get("threshold-text");
+      get("threshold-backup").hidden=false;
+      area.value=value;area.focus();area.select();
+      get("threshold-notice").textContent="Use Copy on your device.";
+    }
+  }
+  min.addEventListener("change",()=>update(true));
+  pattern.addEventListener("change",()=>update(true));
+  get("copy-threshold").addEventListener("click",()=>copy(preview,"Settings copied. No search has run."));
+  get("share-threshold").addEventListener("click",()=>copy(shareSalary,"Link copied with this salary and working pattern."));
+  window.addEventListener("hashchange",locate);
+  window.addEventListener("load",locate,{once:true});
+  restore();
+  get("salary-controls").disabled=false;
+  get("threshold-links").hidden=false;
+  get("pay-options").hidden=false;
+})();

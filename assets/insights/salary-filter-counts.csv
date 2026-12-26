@@ -1,0 +1,41 @@
+snapshot_utc,scope,workplace,annual_floor_usd,distinct_job_ids,start_at_or_above_floor,range_crosses_floor,entirely_below_floor,upper_end_at_or_above_floor
+2026-12-20,US code and reported annual USD,All,75000,122,101,19,2,120
+2026-12-20,US code and reported annual USD,All,90000,122,94,19,9,113
+2026-12-20,US code and reported annual USD,All,100000,122,90,14,18,104
+2026-12-20,US code and reported annual USD,All,120000,122,77,19,26,96
+2026-12-20,US code and reported annual USD,All,150000,122,54,24,44,78
+2026-12-20,US code and reported annual USD,All,175000,122,39,26,57,65
+2026-12-20,US code and reported annual USD,All,200000,122,21,25,76,46
+2026-12-20,US code and reported annual USD,All,250000,122,5,19,98,24
+2026-12-20,US code and reported annual USD,Remote,75000,36,33,2,1,35
+2026-12-20,US code and reported annual USD,Remote,90000,36,31,2,3,33
+2026-12-20,US code and reported annual USD,Remote,100000,36,27,5,4,32
+2026-12-20,US code and reported annual USD,Remote,120000,36,23,6,7,29
+2026-12-20,US code and reported annual USD,Remote,150000,36,17,7,12,24
+2026-12-20,US code and reported annual USD,Remote,175000,36,13,6,17,19
+2026-12-20,US code and reported annual USD,Remote,200000,36,7,6,23,13
+2026-12-20,US code and reported annual USD,Remote,250000,36,2,4,30,6
+2026-12-20,US code and reported annual USD,Hybrid,75000,37,30,7,0,37
+2026-12-20,US code and reported annual USD,Hybrid,90000,37,29,6,2,35
+2026-12-20,US code and reported annual USD,Hybrid,100000,37,29,5,3,34
+2026-12-20,US code and reported annual USD,Hybrid,120000,37,24,6,7,30
+2026-12-20,US code and reported annual USD,Hybrid,150000,37,22,4,11,26
+2026-12-20,US code and reported annual USD,Hybrid,175000,37,19,5,13,24
+2026-12-20,US code and reported annual USD,Hybrid,200000,37,13,8,16,21
+2026-12-20,US code and reported annual USD,Hybrid,250000,37,2,13,22,15
+2026-12-20,US code and reported annual USD,On site,75000,44,34,10,0,44
+2026-12-20,US code and reported annual USD,On site,90000,44,30,11,3,41
+2026-12-20,US code and reported annual USD,On site,100000,44,30,4,10,34
+2026-12-20,US code and reported annual USD,On site,120000,44,26,7,11,33
+2026-12-20,US code and reported annual USD,On site,150000,44,13,11,20,24
+2026-12-20,US code and reported annual USD,On site,175000,44,5,13,26,18
+2026-12-20,US code and reported annual USD,On site,200000,44,1,9,34,10
+2026-12-20,US code and reported annual USD,On site,250000,44,1,0,43,1
+2026-12-20,US code and reported annual USD,Unknown,75000,5,4,0,1,4
+2026-12-20,US code and reported annual USD,Unknown,90000,5,4,0,1,4
+2026-12-20,US code and reported annual USD,Unknown,100000,5,4,0,1,4
+2026-12-20,US code and reported annual USD,Unknown,120000,5,4,0,1,4
+2026-12-20,US code and reported annual USD,Unknown,150000,5,2,2,1,4
+2026-12-20,US code and reported annual USD,Unknown,175000,5,2,2,1,4
+2026-12-20,US code and reported annual USD,Unknown,200000,5,0,2,3,2
+2026-12-20,US code and reported annual USD,Unknown,250000,5,0,2,3,2
