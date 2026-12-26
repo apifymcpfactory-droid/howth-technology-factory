@@ -9,6 +9,44 @@ try{
  const rows=(await res.json()).filter(row=>row[4].startsWith(prefix));
  const indexed=rows.map(row=>[row,norm(row[5]+' '+row[4]+' '+row[0])]);
  [...new Set(rows.map(row=>row[3]))].sort().forEach(m=>market.add(new Option(m,m)));
+ const panel=$('ted-pick'),chosenRows=new Map();
+ function drawPicks(){
+  if(!panel)return;
+  const n=chosenRows.size,full=n>=3,box=$('ted-set');
+  $('ted-result').textContent=full?'Three chosen. Remove one to pick another.':'';
+  $('ted-run').hidden=!n;
+  box.replaceChildren();
+  for(const [id,title] of chosenRows){
+   const b=document.createElement('button');
+   b.type='button'; b.className='ted-chip'; b.textContent=id+' ×'; b.title=title;
+   b.setAttribute('aria-label','Remove '+id+' from selection');
+   b.onclick=()=>{chosenRows.delete(id);drawPicks();(box.querySelector('button')||query).focus()};
+   box.append(b);
+  }
+  for(const b of list.querySelectorAll('button[data-ted]')){
+   const selected=chosenRows.has(b.dataset.ted);
+   b.setAttribute('aria-pressed',String(selected));
+   b.disabled=!selected&&full;
+   b.textContent=selected?'Selected':'Select';
+  }
+  const input={view:'opportunities',tedReferences:[...chosenRows.keys()].join(','),documentLimit:0,details:0,maxNotices:n};
+  panel.querySelector('textarea').value=n?JSON.stringify(input,null,2):'';
+ }
+ if(panel){
+  panel.hidden=false;
+  $('ted-copy').onclick=async()=>{
+   const area=panel.querySelector('textarea'), value=area.value;
+   if(!value)return;
+   try{
+    await navigator.clipboard.writeText(value);
+    if(area.value===value)$('ted-result').textContent='Copied. Paste into the JSON editor on Apify. No run has started.';
+   }catch{
+    if(area.value!==value)return;
+    $('ted-see').open=true;area.focus();area.select();
+    $('ted-result').textContent='Copy the selected JSON, then paste it on Apify.';
+   }
+  };
+ }
  let filtered=[],count=0;
  function add(){
   const batch=filtered.slice(count,count+10);
@@ -24,8 +62,21 @@ try{
       check.textContent='Dates differ on Irish eTenders. Compare both records before bidding.';
       li.append(check);
     }
+    if(panel&&/^\d{5,6}-\d{4}$/.test(id)){
+     const pick=document.createElement('button'),back=document.createElement('a');
+     pick.type='button';pick.dataset.ted=id;pick.className='ted-choice';
+     pick.setAttribute('aria-label','Select TED '+id);
+     back.href='#ted-pick';back.textContent='Review selection';back.className='ted-review';
+     pick.onclick=()=>{
+      if(chosenRows.has(id))chosenRows.delete(id);
+      else if(chosenRows.size<3)chosenRows.set(id,title);
+      drawPicks();
+     };
+     li.append(pick,back);
+    }
     list.append(li);
   }
+  drawPicks();
   count+=batch.length;more.hidden=count>=filtered.length;
   status.textContent=count?'Showing '+count+' of '+filtered.length.toLocaleString('en')+' matches.':'No match. Try a shorter word or a broader CPV code.';
  }
