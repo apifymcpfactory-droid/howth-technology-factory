@@ -1,0 +1,116 @@
+{
+  "name": "The Ultimate Tenders App | Which buyer needs GPU services?",
+  "publisher": "Howth Technology Factory",
+  "checked": "2026-12-26",
+  "question": "You operate a managed GPU service with an integration team. Which of these three notices merits a document check? Where do the other two go?",
+  "source": "TED, Supplement to the Official Journal of the European Union. Original notices linked per record. Selection and analysis by Howth Technology Factory.",
+  "terms": "https://ted.europa.eu/en/legal-notice",
+  "method": "Three handpicked public references. Fields from a studio run of The Ultimate Tenders App. The routing guide is our separate reading of the original notices. This is a fixed example. Check for changes with the buyer.",
+  "records": [
+    {
+      "noticeId": "851756-2026",
+      "procedureId": "18c56ea0-e362-40e1-ab30-53b3a2abaabf",
+      "title": "JN blaga po odprtem postopku za izdelavo oz. nakup, dobavo in montažo pisarniške pohištvene opreme, ki je proizvedena iz okolj. manj obrem. materialov za potrebe MNZJU, GPU in PU",
+      "buyers": [
+        "MINISTRSTVO ZA NOTRANJE ZADEVE IN JAVNO UPRAVO"
+      ],
+      "cpvCodes": [
+        "39130000"
+      ],
+      "publicationDate": "2026-12-08",
+      "deadlines": [
+        {
+          "kind": "clarification",
+          "date": "2026-12-30",
+          "clock": "10:00:00+01:00",
+          "utc": "2026-12-30T09:00:00.000Z",
+          "lot": "LOT-0000"
+        },
+        {
+          "kind": "bid",
+          "date": "2027-01-15",
+          "clock": "10:00:00+01:00",
+          "utc": "2027-01-15T09:00:00.000Z",
+          "lot": "LOT-0000"
+        }
+      ],
+      "sourceUrl": "https://ted.europa.eu/en/notice/-/detail/851756-2026"
+    },
+    {
+      "noticeId": "893438-2026",
+      "procedureId": "64411875-984b-446c-85de-8b51066b02c5",
+      "title": "Ersatzbeschaffung Lamarr-GPU-Cluster",
+      "buyers": [
+        "Technische Universität Dortmund"
+      ],
+      "cpvCodes": [
+        "48820000"
+      ],
+      "publicationDate": "2026-12-22",
+      "deadlines": [
+        {
+          "kind": "clarification",
+          "date": "2027-01-13",
+          "clock": "23:59:59+01:00",
+          "utc": "2027-01-13T22:59:59.000Z",
+          "lot": "LOT-0001"
+        },
+        {
+          "kind": "bid",
+          "date": "2027-01-29",
+          "clock": "10:00:00+01:00",
+          "utc": "2027-01-29T09:00:00.000Z",
+          "lot": "LOT-0001"
+        }
+      ],
+      "sourceUrl": "https://ted.europa.eu/en/notice/-/detail/893438-2026"
+    },
+    {
+      "noticeId": "868566-2026",
+      "procedureId": "b3f6f7b6-52e1-45f7-830a-96c4ae3ae3ef",
+      "title": "2026-004 KI-Basisinfrastruktur",
+      "buyers": [
+        "Kanton Luzern Dienststelle Informatik"
+      ],
+      "cpvCodes": [
+        "72000000"
+      ],
+      "publicationDate": "2026-12-15",
+      "deadlines": [
+        {
+          "kind": "bid",
+          "date": "2027-03-08",
+          "clock": "12:00:00+01:00",
+          "utc": "2027-03-08T11:00:00.000Z",
+          "lot": "LOT-0000"
+        }
+      ],
+      "sourceUrl": "https://ted.europa.eu/en/notice/-/detail/868566-2026"
+    }
+  ],
+  "editorialGuide": {
+    "851756-2026": {
+      "route": "exclude",
+      "reason": "Office furniture, main CPV 39130000. The acronym in the title is misleading for a compute supplier."
+    },
+    "893438-2026": {
+      "route": "system integrator",
+      "reason": "Installed GPU cluster, including handover and service. The EUR 9m gross ceiling covers the base configuration."
+    },
+    "868566-2026": {
+      "route": "managed services",
+      "reason": "The buyer asks for GPU as a service alongside inference, secure connections, integration, training and exit services. Check the restricted documents."
+    }
+  },
+  "liveSearch": {
+    "input": {
+      "view": "opportunities",
+      "tedReferences": "868566-2026,893438-2026,851756-2026",
+      "documentLimit": 0,
+      "details": 0,
+      "maxNotices": 3
+    },
+    "apify": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
+    "cost": "USD 0.02 per saved expanded report with results, including partial and repeated reports. Separate Apify charges may apply."
+  }
+}
