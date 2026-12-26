@@ -25,7 +25,8 @@
     gtag('config', 'G-L6Z8NX31VS');
   </script>
 <script defer src="/assets/js/main.js" data-analytics-only></script>
-<script defer src="/assets/js/job-board-checks.js"></script>
+<script defer src="/assets/js/job-board-checks.js?v=2"></script>
+<link rel="stylesheet" href="/assets/css/job-booking.css">
 </head>
 <body>
 <a class="skip" href="#paid">Skip to the examples</a>
@@ -40,19 +41,29 @@
 <nav aria-label="Choose a check"><a href="#paid">01 &nbsp; Paid adverts</a><a href="#demand">02 &nbsp; Missing jobs</a><a href="#repeat">03 &nbsp; Repeat imports</a></nav>
 </div></div>
 <div class="wrap examples">
-<section id="paid" aria-labelledby="hospital">
+<section id="paid" tabindex="-1" aria-labelledby="hospital">
 <div class="lead">
 <p class="num">01 &nbsp; / &nbsp; Paid adverts</p>
 <h2 id="hospital">They paid for 30 days. The job went in two.</h2>
-<p>A hospital fills its nursing post on day two. It still needs a physio. How much time is left on the booking?</p>
+<p id="bookingStory">A hospital fills its nursing post on day two. It still needs a physio. How much time is left on the booking?</p>
 <p class="proof">The Ultimate Jobs App checks the closing date against the paid end date you supply. It flags the gap and leaves the advert alone.</p>
 <a class="detail" href="/assets/ultimate-jobs/v116/jobs-04-paid.png">See a real warning on a sample board <span aria-hidden="true">↗</span></a>
+<div class="practice">
+<a class="open" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo" data-marketplace-example="apify" data-post-id="uja-share-bookings-26" data-product-id="jobs-api-all-sources" data-shopfront="apify">Try the free board on Apify <span aria-hidden="true">↗</span></a>
+<p class="small">See what needs a call after 90 days on a fictional board. Live jobs and imports require a paid Apify plan.</p>
+</div>
 </div>
 <div class="calc"><h3>Check the booking</h3>
 <label for="paidDays">Days paid for</label><input id="paidDays" type="number" inputmode="numeric" min="1" max="365" step="1" value="30">
 <label for="closedOn">Days the job was open</label><input id="closedOn" type="number" inputmode="numeric" min="0" max="365" step="1" value="2">
 <div class="result" aria-live="polite" aria-atomic="true"><strong id="paidValue">28 days left</strong><div class="track" aria-hidden="true"><span id="paidBar"></span></div>
 <p id="paidAction">Ring the hospital. Check the booking terms and ask if they’d like to use the remaining days for the physio job.</p></div>
+<div class="booking-tools" id="bookingTools" hidden>
+<button type="button" id="copyBooking">Copy a link to this example</button>
+<button type="button" id="teamBooking">Copy a note for my team</button>
+</div>
+<p class="small" role="status" id="bookingStatus"></p>
+<textarea id="bookingManual" rows="5" aria-label="Select and copy this note or link" readonly hidden></textarea>
 <button type="button" data-reset="paid">Reset example</button></div>
 </section>
 <section id="demand" aria-labelledby="roles">
@@ -71,7 +82,7 @@ cook,Cork,55</pre>
 <span id="copyResult" role="status"></span>
 <p>On Apify, paste the totals into <b>What your readers searched for</b>. Add your current listings under <b>Jobs already on your board</b> so the app can spot the gaps.</p>
 <a class="detail" href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-post-id="uja-demand-import" data-product-id="jobs-api-all-sources" data-shopfront="apify">Set up my board on Apify <span aria-hidden="true">↗</span></a>
-<p class="proof">Live jobs need a paid Apify plan. Each new or changed job on a saved board costs $0.0009 in job fees.</p>
+<p class="proof">Live jobs need a paid Apify plan. The app charges $0.90 per 1,000 new jobs on the same saved board.</p>
 </details>
 </div>
 <div class="calc"><h3>Spot a gap on the board</h3>

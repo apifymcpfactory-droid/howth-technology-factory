@@ -1,0 +1,13 @@
+#paid .practice{margin-top:22px}
+.practice .open{display:inline-flex}
+.practice .small{max-width:39ch;margin-top:12px}
+#paid:focus{outline:none}
+.booking-tools:not([hidden]){display:flex;flex-wrap:wrap;gap:8px 18px;margin-block:4px}
+.booking-tools button{border:1px solid #aebfe0;border-radius:8px;background:#fff;min-height:44px;padding:8px 13px;text-decoration:none}
+.booking-tools button:hover{border-color:var(--blue);text-decoration:underline}
+#bookingStatus:not(:empty){margin-top:12px}
+#bookingManual{display:block;width:100%;margin-top:10px;font:inherit;line-height:1.4;padding:9px;color:var(--ink);border:1px solid var(--quiet);border-radius:8px}
+#bookingManual[hidden]{display:none}
+@media(max-width:760px){.examples #paid{gap:16px}#paid .lead{display:contents}#paid .num{order:-4}#paid h2{order:-3;margin:0}#paid #bookingStory{order:-2;margin:0}#paid .calc{order:-1}#paid .practice{margin:0}#paid .proof{margin:0}}
+@media(max-width:427px){.booking-tools button{width:100%;text-align:left}.practice .open{display:flex}}
+@media print{.booking-tools,.practice,#bookingManual,#bookingStatus{display:none!important}}
