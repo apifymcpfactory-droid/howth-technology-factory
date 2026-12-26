@@ -13,7 +13,7 @@
       "type": "skill-md",
       "description": "Price a job board feed, try 90 simulated days, or preview up to five live jobs with a spending cap in The Ultimate Jobs App on Apify. Use when a job board owner asks for new vacancies, XML, CSV or JSON feeds, or help checking a refresh.",
       "url": "/skills/ultimate-jobs-app/SKILL.md",
-      "digest": "sha256:05ce96ede956b6b055f88293fb45a0af5cb9e70b6c6dae825ab363645420da1c"
+      "digest": "sha256:3ccb21f1d1320f0beb7cf7a9dac057a461293425eef9dc78f3270bc872a2a871"
     },
     {
       "name": "the-ultimate-sales-signals-app",
@@ -21,6 +21,13 @@
       "type": "archive",
       "url": "/skills/the-ultimate-sales-signals-app/the-ultimate-sales-signals-app-9d12c0744a0a.zip",
       "digest": "sha256:9d12c0744a0a1e0eb9227ce16f8ababc7e9e6a51e0000355d49f342201495940"
+    },
+    {
+      "name": "apify-job-board-refresh-review",
+      "description": "Help a job board owner decide what to keep, check or hold after a saved feed refresh in The Ultimate Jobs App. Use for \"my job feed came back empty\", \"did those jobs close or did the source go down?\", \"can I replace yesterday’s XML?\", \"check the paid adverts before import\" or a fictional outage drill. Reads an existing Apify run first. Leaves the board, budgets and schedule alone.",
+      "type": "skill-md",
+      "url": "/skills/apify-job-board-refresh-review/SKILL.md",
+      "digest": "sha256:4cdce54bd54004ea17674c0a6928ca69a868063182ac95457ba514d86a3ca103"
     }
   ]
 }
