@@ -1,0 +1,56 @@
+{
+  "name": "The Ultimate Tenders App | Who does the physical work?",
+  "scope": "Historical exercise only. Read this evidence before the commentary. A managed GPU provider can integrate existing systems. It has no crew for installation at the customer's site. Its data centre arrangement has not been checked.",
+  "task": [
+    "Which team should review the scope?",
+    "Which physical obligation can you identify? Who performs an on-site installation, if any?",
+    "Name one fact that could reverse your initial decision. Point to a specific field for each answer."
+  ],
+  "provenance": {
+    "source": "TED, Supplement to the Official Journal of the European Union",
+    "html": "https://ted.europa.eu/en/notice/696157-2025/html",
+    "terms": "https://ted.europa.eu/en/legal-notice",
+    "preparedBy": "Howth Technology Factory",
+    "checked": "2026-12-26",
+    "method": "A separate selection from the official notice. English summaries are supplied by the studio. No Apify run was made for this case. This file does not show the fields a live run would return."
+  },
+  "record": {
+    "noticeId": "696157-2025",
+    "publication": "2025-10-22",
+    "kind": "Change notice",
+    "procedure": "c004c20e-714f-475d-b773-90f030e148e9",
+    "lot": "LOT-0001",
+    "mainCPV": "72000000",
+    "scopeEvidence": [
+      {
+        "section": "5.1",
+        "sourcePhrase": "Bereitstellung und den Betrieb",
+        "summary": "Provision and operation of an AI platform as a service, including GPU compute and MLOps support."
+      },
+      {
+        "section": "5.1",
+        "sourcePhrase": "Integration bestehender On-Premises-Systeme zu ermöglichen",
+        "summary": "Enable integration of existing on-premises systems. The notice refers to the statement of work and draft contract for further scope."
+      }
+    ],
+    "selectionEvidence": [
+      {
+        "section": "5.1.9",
+        "type": "minimum",
+        "sourcePhrase": "mindestens 5 km Abstand zwischen den zwei Standorten",
+        "summary": "Technical equipment declaration. EU or EEA data centres, two sites at least 5 km apart, distinct buildings, separate cooling and separate power supplies. Failure to meet minimum requirements leads to exclusion."
+      },
+      {
+        "section": "5.1.9",
+        "type": "one scoring point",
+        "summary": "At least three sites with at least two of them 200 km apart. This criterion applies in the scoring of applicants who meet the minimums."
+      }
+    ],
+    "event": {
+      "section": "5.1.12",
+      "type": "Receipt of requests to participate",
+      "deadline": "2025-11-18T10:00:00+01:00",
+      "status": "past"
+    }
+  }
+}
