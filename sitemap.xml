@@ -416,5 +416,10 @@
   <url><loc>https://howthtechnologyfactory.pro/guides/job-board-feed-outage.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://howthtechnologyfactory.pro/ana/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://howthtechnologyfactory.pro/ana/es/</loc><lastmod>2026-12-20</lastmod></url>
+  <url>
+    <loc>https://howthtechnologyfactory.pro/insights/world-bank-tender-deadlines.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
 <!-- Availability is described on each canonical product page. -->

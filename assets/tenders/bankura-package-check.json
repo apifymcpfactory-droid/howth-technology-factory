@@ -1,0 +1,82 @@
+{
+  "dateChecked": "2026-12-26",
+  "source": "https://datacatalog.worldbank.org/search/dataset/0037795/world-bank-procurement-notices",
+  "attribution": "World Bank Procurement Notices | CC BY 4.0 | Howth Technology Factory comparison, 26 Dec 2026",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "project": "P177876",
+  "scope": "Six December notices in Bankura, West Bengal. Selected fields and times transcribed from the published notices. No timezone conversion. Comparison by HTF. For review only. Use buyer portal for current terms.",
+  "records": [
+    {
+      "package": "IN-DPMU - BANKURA-583328-CW-RFB",
+      "notice": "OP00487834",
+      "block": "Raipur",
+      "firstLocation": "Garpahar",
+      "bidDate": "2027-01-08",
+      "separateTimeField": "14:00",
+      "onlineReceiptInText": "14:00",
+      "comparison": "Times agree in this snapshot",
+      "supplierCalendar": "Unconfirmed. Check latest buyer documents and amendments.",
+      "source": "https://search.worldbank.org/api/v2/procnotices?format=json&id=OP00487834&rows=1"
+    },
+    {
+      "package": "IN-DPMU - BANKURA-583329-CW-RFB",
+      "notice": "OP00487839",
+      "block": "Ranibandh",
+      "firstLocation": "Benkakocha",
+      "bidDate": "2027-01-08",
+      "separateTimeField": "14:00",
+      "onlineReceiptInText": "14:00",
+      "comparison": "Times agree in this snapshot",
+      "supplierCalendar": "Unconfirmed. Check latest buyer documents and amendments.",
+      "source": "https://search.worldbank.org/api/v2/procnotices?format=json&id=OP00487839&rows=1"
+    },
+    {
+      "package": "IN-DPMU - BANKURA-583341-CW-RFB",
+      "notice": "OP00487842",
+      "block": "Ranibandh",
+      "firstLocation": "Keliapathar",
+      "bidDate": "2027-01-08",
+      "separateTimeField": "14:00",
+      "onlineReceiptInText": "14:00",
+      "comparison": "Times agree in this snapshot",
+      "supplierCalendar": "Unconfirmed. Check latest buyer documents and amendments.",
+      "source": "https://search.worldbank.org/api/v2/procnotices?format=json&id=OP00487842&rows=1"
+    },
+    {
+      "package": "IN-DPMU - BANKURA-583343-CW-RFB",
+      "notice": "OP00487846",
+      "block": "Ranibandh",
+      "firstLocation": "Komo",
+      "bidDate": "2027-01-08",
+      "separateTimeField": "14:00",
+      "onlineReceiptInText": "14:00",
+      "comparison": "Times agree in this snapshot",
+      "supplierCalendar": "Unconfirmed. Check latest buyer documents and amendments.",
+      "source": "https://search.worldbank.org/api/v2/procnotices?format=json&id=OP00487846&rows=1"
+    },
+    {
+      "package": "IN-DPMU - BANKURA-583345-CW-RFB",
+      "notice": "OP00487867",
+      "block": "Ranibandh",
+      "firstLocation": "Chilagara",
+      "bidDate": "2027-01-08",
+      "separateTimeField": "14:00",
+      "onlineReceiptInText": "14:00",
+      "comparison": "Times agree in this snapshot",
+      "supplierCalendar": "Unconfirmed. Check latest buyer documents and amendments.",
+      "source": "https://search.worldbank.org/api/v2/procnotices?format=json&id=OP00487867&rows=1"
+    },
+    {
+      "package": "IN-DPMU - BANKURA-583346-CW-RFB",
+      "notice": "OP00487871",
+      "block": "Ranibandh",
+      "firstLocation": "Shushunigeria",
+      "bidDate": "2027-01-08",
+      "separateTimeField": "00:00",
+      "onlineReceiptInText": "14:00",
+      "comparison": "Times differ",
+      "supplierCalendar": "Unconfirmed. Check latest buyer documents and amendments.",
+      "source": "https://search.worldbank.org/api/v2/procnotices?format=json&id=OP00487871&rows=1"
+    }
+  ]
+}
