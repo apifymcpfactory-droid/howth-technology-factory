@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ultimate Jobs App | Job feed checker for XML, CSV and JSON</title>
+<meta name="description" content="Pick the fields your job board needs. See how many of the same 500 jobs include them in XML, CSV and JSON. Download the field map without sending us data.">
+<link rel="canonical" href="https://howthtechnologyfactory.pro/insights/job-feed-field-check.html">
+<link rel="alternate" type="application/rss+xml" href="/insights/feed.xml" title="Howth Technology Factory Insights">
+<meta property="og:url" content="https://howthtechnologyfactory.pro/insights/job-feed-field-check.html">
+<meta property="og:title" content="The Ultimate Jobs App | Job feed checker for XML, CSV and JSON">
+<meta property="og:description" content="Pick the fields your job board needs. See how many of the same 500 jobs include them in XML, CSV and JSON. Download the field map without sending us data.">
+<meta property="og:site_name" content="Howth Technology Factory">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://howthtechnologyfactory.pro/assets/insights/job-feed-field-check.png">
+<meta property="og:image:alt" content="All three files held 500 jobs. The JSON file had a country code for 475. The CSV and XML files had no separate country field.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Ultimate Jobs App | Job feed checker for XML, CSV and JSON">
+<meta name="twitter:description" content="Pick the fields your job board needs. See how many of the same 500 jobs include them in XML, CSV and JSON. Download the field map without sending us data.">
+<meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/insights/job-feed-field-check.png">
+<link rel="icon" href="/assets/insights/htf-agentic-mark.png">
+<link rel="stylesheet" href="/assets/css/jobs-fields.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/job-feed-field-check.html","headline":"Your job board needs a country code. Which file has it?","image":["https://howthtechnologyfactory.pro/assets/insights/job-feed-field-check.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"description":"Pick the fields your job board needs. See how many of the same 500 jobs include them in XML, CSV and JSON. Download the field map without sending us data.","inLanguage":"en"}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
+<script defer src="/assets/js/main.js" data-analytics-only></script>
+<script defer src="/assets/js/jobs-fields.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#controls">Choose your fields</a>
+<header><div class="wrap bar">
+<a class="brand" href="/products/jobs-api-all-sources.html"><img width="38" height="38" src="/assets/insights/htf-agentic-mark.png" alt="Howth Technology Factory"><span>The Ultimate Jobs App</span></a>
+<a class="demo" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-file-free-26" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-file-free-26">Free board demo ↗</a></div></header>
+<main>
+<section class="wrap intro">
+<p class="stamp">For job board owners &nbsp; / &nbsp; Feed imports</p>
+<h1>Your job board needs a country code. Which file has it?</h1>
+<p>Our team saved the same 500 jobs in three files. All 500 had a location. Only the JSON file had a separate country code, and 25 jobs were missing it even there.</p>
+<p class="small">Try the fields your website needs. We use counts from one run. You keep your own data.</p>
+</section>
+<section class="wrap tools" id="controls" tabindex="-1" aria-label="Compare the three saved job feeds">
+<div class="choices" id="picker" hidden>
+<h2>What does your site need?</h2>
+<p>Every check includes a job ID, title, employer, location and listing link.</p>
+<div class="presets" role="group" aria-label="Try a common requirement"><button type="button" data-choice="country" aria-pressed="true">Country code</button>
+<button type="button" data-choice="pay" aria-pressed="false">Pay and posting date</button>
+<button type="button" data-choice="remote" aria-pressed="false">Remote eligibility</button>
+<button type="button" data-choice="quick" aria-pressed="false">Basic job card</button></div>
+<a href="#counts" class="move">See the counts ↓</a><fieldset><legend>Add your own requirements</legend>
+<label class="req"><input type="checkbox" name="field" value="countryCodes" checked><span>Country code<small>A list in this JSON file. Your importer may need one value.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="posted"><span>Posting date<small>The date in the source. It can be missing.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="salary"><span>Pay text<small>The original pay wording. No currency conversion.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="workplace"><span>Working arrangement<small>Remote, hybrid or on site. We left out 182 marked unknown.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="employment"><span>Contract type<small>For example, full time or part time.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="category"><span>Category<small>Check how the category fits your board.</small></span></label>
+</fieldset>
+<details id="more"><summary>More fields, including deadlines and application links</summary><fieldset><legend class="sr">More required fields</legend>
+<label class="req"><input type="checkbox" name="field" value="reference"><span>Source reference<small>An optional reference from the source. For updates, use job ID.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="listingLanguage"><span>Advert language<small>When supplied. A country does not prove a language.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="sourceName"><span>Source name<small>The source behind the listing.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="creditLine"><span>Credit line<small>Keep any required credit with the advert.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="licenceUrl"><span>Licence link<small>Check the actual terms for each source.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="closes"><span>Closing date<small>Missing from this batch. Never guess a deadline.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="applyUrl"><span>Separate application link<small>An application link has a different purpose from a listing link.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="description"><span>Full description<small>The three saved feeds in this sample do not contain this field.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="salaryMin"><span>Minimum salary<small>This sample has pay text only in the saved files.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="remoteScope"><span>Where remote staff can work<small>A remote label or a country code cannot establish this.</small></span></label>
+<label class="req"><input type="checkbox" name="field" value="skills"><span>Skills list<small>No separate list of skills in these saved feeds.</small></span></label>
+</fieldset></details>
+<a href="#counts" class="move">See the counts ↓</a></div>
+<aside id="counts" tabindex="-1" aria-label="Results for this sample">
+<div class="readout"><p class="stamp">Jobs with every selected field</p>
+<div id="result" aria-live="polite" aria-atomic="true">
+<p id="selection">Basic job card and country code</p>
+<div class="tiles"><div class="tile"><span>JSON</span><strong id="n-json">475</strong><div class="track" aria-hidden="true"><div class="bar-fill" id="b-json" style="width:95%"></div></div><small>of 500 jobs</small></div>
+<div class="tile"><span>CSV</span><strong id="n-csv">0</strong><div class="track" aria-hidden="true"><div class="bar-fill" id="b-csv" style="width:0%"></div></div><small>of 500 jobs</small></div>
+<div class="tile"><span>XML</span><strong id="n-xml">0</strong><div class="track" aria-hidden="true"><div class="bar-fill" id="b-xml" style="width:0%"></div></div><small>of 500 jobs</small></div></div>
+<p id="verdict">JSON has all six fields for 475 jobs.</p>
+<p id="why">Your site will need to read a list of country codes. The XML and CSV files have location text only.</p>
+</div>
+<div class="options" hidden id="actions"><button type="button" id="share">Copy this check</button><button type="button" id="download">Get field map · CSV</button><button type="button" id="brief">Copy a setup brief</button></div>
+<p class="status" id="status" role="status"></p>
+</div>
+<div class="contact"><p><b>Need a particular field?</b> Send Shane your selection and the name of your board software. Leave out passwords, feed links and job data.</p><a id="email" data-enquiry-product="jobs-api-all-sources" data-post-id="uja-file-help-26" href="mailto:shane@howthtechnologyfactory.pro?subject=Job%20board%20feed%20question">Ask Shane about these fields ↗</a></div><a href="#controls" class="move">Change the fields ↑</a>
+</aside>
+</section>
+<section class="wrap notes"><div class="story">
+<h2>Is one missing field a deal breaker?</h2>
+<p>Imagine your board requires a pay figure and a posting date. The saved files had pay text for 206 jobs and a date for 489. Only <strong>200 had both</strong>. Making pay optional lets another 289 through that check.</p>
+<p>If you promise readers a minimum salary, keep that extra check. Pay text can mean a range, an hourly rate or a salary in a different currency. A filled box alone won’t tell you which.</p>
+<h2>Which file should you connect?</h2>
+<ol>
+<li><strong>Start with your importer.</strong> Check the names and format it expects. These counts come from <code>MANAGED.json</code>, <code>MANAGED.csv</code> and <code>MANAGED.xml</code>. The files for reviewing changes can have different fields.</li>
+<li><strong>Keep the feed private.</strong> Your site needs a way to read a private file. If it only takes public links, arrange a separate export of approved jobs. Never put a private Apify address or key in a public feed.</li>
+<li><strong>Give updates a stable ID.</strong> Use <code>jobId</code>. Our run returned 500 job IDs and only 158 source references. Check the latest status before removing an advert. A missing row on its own does not confirm a closure.</li>
+</ol>
+<div class="setup"><h2>See a board set up for 5,000 jobs</h2>
+<p>Each update can bring in up to 500 new or changed jobs. Live jobs require a paid Apify plan. The job fee is $0.90 per 1,000 eligible new jobs on the same board. This example caps job fees at $0.45 per run and $4.50 a month.</p><a class="action" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/build-an-xml-job-feed-for-5000-listings?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-file-check-26" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-file-check-26">See the 5,000-job setup on Apify ↗</a>
+<p class="small">Opening the example lets you review the settings. Start a run only when you’re ready. The free demo uses fictional jobs.</p></div>
+<details id="proof"><summary>Where did the numbers come from?</summary>
+<p>Howth Technology Factory makes <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-file-actor-26" data-shopfront="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-file-actor-26">The Ultimate Jobs App</a>. On 20 December 2026, we checked the saved feeds from our own Apify run of version 2.0.8. The 500 listings came from Stapply’s daily Greenhouse, Lever and Ashby files. We matched all 500 job IDs across the three files.</p>
+<p>We counted actual values. An empty list, an empty cell, a missing field or “Unknown” did not count. We saw 182 “Unknown” working arrangements. For links we looked for an HTTPS address. We counted posting dates in year, month and day format. The figures don’t confirm that a link works or that you can publish the job. Always check the source, permissions and deadlines.</p>
+<p>The country check looks for at least one entry in <code>countryCodes</code>. A country code does not establish where an employer will hire remote staff. A zero describes this sample. Results vary with source, changes to the app and date.</p>
+<p>The choices stay in your browser. The shared link and setup brief include the field names. The CSV gives the count for each field on its own and the number of jobs meeting all your requirements. No individual jobs are in the download.</p></details>
+</div></section>
+<section class="end"><div class="wrap"><h2>Try another check</h2><div class="endlinks"><a href="/guides/job-board-import-templates.html">Test duplicate job titles</a><a href="/insights/job-board-feed-filters.html">Set a salary rule</a><a href="/products/jobs-api-all-sources.html">See The Ultimate Jobs App</a></div></div></section>
+<script id="data" type="application/json">{"keys":["jobId","title","employer","location","url","applyUrl","posted","salary","employment","workplace","category","reference","closes","countryCodes","listingLanguage","creditLine","description","remoteScope","licenceUrl","sourceName","salaryMin","skills"],"labels":{"jobId":"Job ID","title":"Job title","employer":"Employer name","location":"Location text","url":"Listing link","countryCodes":"Country code","posted":"Posting date","salary":"Pay text","workplace":"Working arrangement","employment":"Contract type","category":"Category","reference":"Source reference","listingLanguage":"Advert language","sourceName":"Source name","creditLine":"Credit line","licenceUrl":"Licence link","closes":"Closing date","applyUrl":"Separate application link","description":"Full description","salaryMin":"Minimum salary","remoteScope":"Where remote staff can work","skills":"Skills list"},"sample":{"xml":{"1111101111100001001100":135,"1111101000110001001100":133,"1111101101000001001100":5,"1111101111100011001100":23,"1111101000110011001100":25,"1111101000100001001100":5,"1111101110100001001100":7,"1111101111000001001100":21,"1111101111000011001100":6,"1111101000100011001100":4,"1111101101100001001100":2,"1111100111100001001100":4,"1111100110100011001100":1,"1111101011100011001100":13,"1111101011100001001100":85,"1111101010100001001100":5,"1111101001000001001100":3,"1111101001100001001100":3,"1111100011100011001100":2,"1111101011000001001100":9,"1111101011000011001100":4,"1111100011100001001100":3,"1111100110100001001100":1,"1111101110100011001100":1},"csv":{"1111101111100001001100":135,"1111101000110001001100":133,"1111101101000001001100":5,"1111101111100011001100":23,"1111101000110011001100":25,"1111101000100001001100":5,"1111101110100001001100":7,"1111101111000001001100":21,"1111101111000011001100":6,"1111101000100011001100":4,"1111101101100001001100":2,"1111100111100001001100":4,"1111100110100011001100":1,"1111101011100011001100":13,"1111101011100001001100":85,"1111101010100001001100":5,"1111101001000001001100":3,"1111101001100001001100":3,"1111100011100011001100":2,"1111101011000001001100":9,"1111101011000011001100":4,"1111100011100001001100":3,"1111100110100001001100":1,"1111101110100011001100":1},"json":{"1111101111100101001100":134,"1111101000110001001100":8,"1111101111100001001100":1,"1111101000110101001100":125,"1111101101000101001100":5,"1111101111100111001100":23,"1111101000110111001100":22,"1111101000100101001100":5,"1111101110100101001100":5,"1111101111000101001100":21,"1111101111000111001100":6,"1111101110100001001100":2,"1111101000100111001100":4,"1111101101100101001100":2,"1111100111100101001100":4,"1111100110100111001100":1,"1111101011100111001100":13,"1111101011100101001100":80,"1111101011100001001100":5,"1111101000110011001100":3,"1111101010100001001100":1,"1111101001000101001100":3,"1111101010100101001100":4,"1111101001100101001100":3,"1111100011100011001100":2,"1111101011000101001100":9,"1111101011000111001100":3,"1111100011100001001100":2,"1111101011000011001100":1,"1111100110100101001100":1,"1111100011100101001100":1,"1111101110100111001100":1}},"presets":{"country":["countryCodes"],"pay":["salary","posted"],"remote":["workplace","remoteScope"],"quick":[]}}</script>
+</main>
+<footer><div class="wrap bar"><a href="/">Howth Technology Factory</a><a href="/insights/">More from the studio</a></div></footer>
+</body></html>
