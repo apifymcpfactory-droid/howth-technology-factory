@@ -1,0 +1,74 @@
+{
+  "name": "The Ultimate Tenders App | Voirie de Saint-Louis au Sénégal",
+  "source": "https://datacatalog.worldbank.org/search/dataset/0037795/world-bank-procurement-notices",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "Howth Technology Factory",
+  "guide": "https://howthtechnologyfactory.pro/insights/appel-offres-saint-louis-senegal.html",
+  "checked": "2026-12-26",
+  "method": "Sélection et vérification manuelles de trois avis de la Banque mondiale. Les heures sont locales. Le champ confirmedDeadline reste vide en l’absence de confirmation indépendante. Contrôler les rectificatifs avant toute remise.",
+  "records": [
+    {
+      "country": "Sénégal",
+      "notice": "OP00487415",
+      "reference": "SN-PUMA-572683-CW-RFB",
+      "source": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487415",
+      "noticeDate": "14-Dec-2026",
+      "indexDate": "2027-01-19",
+      "indexTime": "10:00",
+      "sectionSubmissionLocal": "2026-01-19 10:00",
+      "sectionOpeningLocal": "2027-01-19 10:00",
+      "electronicSubmission": false,
+      "status": "conflict_confirm_with_buyer",
+      "confirmedDeadline": null,
+      "lots": [
+        {
+          "lot": 1,
+          "roadLengthM": 1300,
+          "liquidityOrCreditXOF": 800000000,
+          "tenderSecurityXOF": 26000000
+        },
+        {
+          "lot": 2,
+          "roadLengthM": 1445,
+          "liquidityOrCreditXOF": 900000000,
+          "tenderSecurityXOF": 28000000
+        },
+        {
+          "lot": 3,
+          "roadLengthM": 1070,
+          "liquidityOrCreditXOF": 700000000,
+          "tenderSecurityXOF": 21000000
+        }
+      ]
+    },
+    {
+      "country": "Mali",
+      "notice": "OP00487708",
+      "reference": "ML-MESIP-580682-GO-RFB",
+      "source": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487708",
+      "noticeDate": "15-Dec-2026",
+      "indexDate": "2027-01-19",
+      "indexTime": "10:00",
+      "sectionSubmissionLocal": "2027-01-19 10:00",
+      "sectionOpeningLocal": "2027-01-19 10:30",
+      "electronicSubmission": false,
+      "status": "verify_latest_addenda",
+      "confirmedDeadline": null
+    },
+    {
+      "country": "Togo",
+      "notice": "OP00487405",
+      "reference": "TG-UAP-PASLT-579276-GO-RFB",
+      "source": "https://projects.worldbank.org/fr/projects-operations/procurement-detail/OP00487405",
+      "noticeDate": "14-Dec-2026",
+      "indexDate": "2027-01-25",
+      "indexTime": "10:00",
+      "sectionSubmissionLocal": "2027-01-25 10:00",
+      "sectionOpeningLocal": "2027-01-25 10:30",
+      "electronicSubmission": false,
+      "status": "verify_latest_addenda",
+      "confirmedDeadline": null
+    }
+  ],
+  "apify": "https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/world-bank-procurement-notices"
+}
