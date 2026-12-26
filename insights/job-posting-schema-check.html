@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ultimate Jobs App | Free JobPosting schema checker</title>
+<meta name="description" content="Check one job page’s JSON-LD in your browser. Catch an expired vacancy or a missing country on a remote job before the next alert goes out. No upload.">
+<link rel="canonical" href="https://howthtechnologyfactory.pro/insights/job-posting-schema-check.html">
+<link rel="alternate" type="application/rss+xml" href="/insights/feed.xml" title="Howth Technology Factory Insights">
+<meta property="og:url" content="https://howthtechnologyfactory.pro/insights/job-posting-schema-check.html">
+<meta property="og:title" content="The Ultimate Jobs App | Free JobPosting schema checker">
+<meta property="og:description" content="Check one job page’s JSON-LD in your browser. Catch an expired vacancy or a missing country on a remote job before the next alert goes out. No upload.">
+<meta property="og:site_name" content="Howth Technology Factory">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://howthtechnologyfactory.pro/assets/insights/job-posting-schema-check.png">
+<meta property="og:image:alt" content="Example job page at 10:30. The job closed at 09:05 but its structured data says applications close at 17:00.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Ultimate Jobs App | Free JobPosting schema checker">
+<meta name="twitter:description" content="Check one job page’s JSON-LD in your browser. Catch an expired vacancy or a missing country on a remote job before the next alert goes out. No upload.">
+<meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/insights/job-posting-schema-check.png">
+<link rel="icon" href="/assets/insights/htf-agentic-mark.png">
+<link rel="stylesheet" href="/assets/css/jobs-fields.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/job-posting-schema-check.html","headline":"The job closed at 9.05. Does Google know?","image":["https://howthtechnologyfactory.pro/assets/insights/job-posting-schema-check.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"description":"Check one job page’s JSON-LD in your browser. Catch an expired vacancy or a missing country on a remote job before the next alert goes out. No upload.","inLanguage":"en"}</script>
+<link rel="stylesheet" href="/assets/css/jobs-schema.css?v=1">
+<script type="module" src="/assets/js/jobs-schema.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#controls">Check a job page</a>
+<header><div class="wrap bar">
+<a class="brand" href="/products/jobs-api-all-sources.html"><img width="38" height="38" src="/assets/insights/htf-agentic-mark.png" alt="Howth Technology Factory"><span>The Ultimate Jobs App</span></a>
+<a class="demo" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-deadline-demo-26" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-deadline-demo-26">Free board demo ↗</a></div></header>
+<main>
+<section class="wrap intro">
+<p class="stamp">For job board owners &nbsp; / &nbsp; Google job listings</p>
+<h1>The job closed at 9.05. Does Google know?</h1>
+<p>A reader sees “Closed”. The code behind the page still says “Open until five”. Check what your job page tells search engines.</p>
+<p class="small">Try the examples or paste the job details from your own page. Your data stays in this browser.</p>
+</section>
+<section class="wrap" aria-label="JobPosting schema checker" id="controls" tabindex="-1">
+<div class="choices" id="fallback"><h2>Check one job page</h2><p>Turn on JavaScript to try the checker. You can also follow the steps below by hand.</p></div>
+<div hidden id="enhanced">
+<div class="presets" role="group" aria-label="Choose what to check"><button type="button" id="closed" aria-pressed="true">Closed early</button><button type="button" id="remote" aria-pressed="false">Remote, but where?</button><button type="button" id="own" aria-pressed="false">Check my page</button></div>
+<div class="tools">
+<div class="choices">
+<div id="sample">
+<p class="stamp">Fictional job · 8 January 2027 · 10:30 UTC</p>
+<h2 id="case"></h2>
+<p id="fact"></p>
+<div class="line"><code id="field"></code><b id="value"></b></div>
+<details id="codebox"><summary>See the example JSON-LD</summary><pre id="code" tabindex="0"></pre><p>Part of a teaching exercise. These job details are made up.</p></details>
+</div>
+<div id="private" hidden>
+<h2>Check a page you manage</h2>
+<p>Use a copy of the public job details. Leave out personal data, links with access keys and private notes.</p>
+<label for="page">What’s on the page?</label>
+<select id="page" autocomplete="off"><option value="single">One job</option><option value="list">A list of jobs</option></select>
+<label for="state">Is the employer taking applications?</label>
+<select id="state" autocomplete="off"><option value="unknown">I need to check</option><option value="open">Yes</option><option value="closed">No, the job is closed</option></select>
+<label for="deadline">Did the employer give a closing date?</label>
+<select id="deadline" autocomplete="off"><option value="unknown">I’m not sure</option><option value="yes">Yes</option><option value="no">No</option></select>
+<label for="raw">JobPosting JSON-LD</label>
+<p id="hint">Paste one JSON block, up to 250,000 characters. Leave out the script tags. <a href="#find">Where do I find it?</a></p>
+<textarea id="raw" rows="6" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off" aria-describedby="hint" placeholder='{ "@type": "JobPosting", … }'></textarea>
+<div class="edit"><button class="primary" type="button" id="check">Check this job</button><button type="button" id="clear">Clear my data</button></div>
+</div>
+</div>
+<div>
+<div class="readout" id="result">
+<p id="label" class="stamp"></p>
+<h2 id="verdict" tabindex="-1"></h2>
+<p id="change" hidden></p>
+<p id="summary"></p>
+<ul id="actions"></ul>
+<div class="options"><button type="button" id="fix">Show the correction</button><button type="button" id="copy">Copy checklist</button></div>
+<p class="status" id="status" role="status"></p>
+</div>
+<div class="readout" id="tip" hidden>
+<p class="stamp">Before you paste</p>
+<h2>Start with the individual job.</h2><p>Look for the block containing <code>JobPosting</code>. Paste the braces and everything between them.</p>
+<p>We compare dates against your device clock. Check local deadlines with the employer.</p>
+</div>
+<p class="contact">This check reads a copy of the code. It can’t see Google’s index or change your site. <a href="#limits">What does it miss?</a></p>
+<p class="sr" id="announce" role="status"></p>
+</div>
+</div>
+</div>
+</section>
+<section class="notes wrap"><div class="story">
+<h2 id="find">Where do I find the job details?</h2>
+<p>A vacancy can appear twice on the same page. Once as the advert people read and once as structured data, a short block of code that tells search engines about the role.</p>
+<ol>
+<li>Open a job you manage. Choose <b>View page source</b> in your desktop browser. If your website adds the details later, ask the person who runs it for the final JSON-LD.</li>
+<li>Search for <code>JobPosting</code>. Look for a script marked <code>application/ld+json</code>. Copy only the JSON inside it. Your page may use another format.</li>
+<li>Choose <a href="#controls">Check my page</a>. Tell the checker whether applications are still open, then paste the JSON. Compare the result with what readers see and where the Apply button takes them.</li>
+</ol>
+<h2>When the employer fills the job early</h2>
+<p>If the advert closed this morning, show that on the page and stop sending applicants to a dead end. Google gives you three ways to handle the old listing. Set <code>validThrough</code> to the true past deadline, remove the <code>JobPosting</code> data, or remove the page and return a 404 or 410 response.</p>
+<p>If there’s no closing date, leave it out. Keep the date the employer first posted the job. A feed refresh doesn’t make an old vacancy new.</p>
+<h2>A remote vacancy can have a border</h2>
+<p>Someone in Brazil might see “Remote” and apply for a role open only to people working in Canada. Explain the restriction in the advert. Use <code>TELECOMMUTE</code> when someone can do the whole job remotely and name eligible countries in <code>applicantLocationRequirements</code>. For an office job, check the workplace country in <code>jobLocation</code>.</p>
+<p>Check the <a href="https://developers.google.com/search/docs/appearance/structured-data/job-posting" rel="noopener noreferrer">Google Search Central job posting guidance</a>. Try Google’s <a href="https://search.google.com/test/rich-results" rel="noopener noreferrer">Rich Results Test</a> on a public job page. Those links open Google’s tools without sending your pasted text.</p>
+<details id="limits"><summary>What does this checker miss?</summary>
+<p>It looks for one JobPosting object in JSON, including common lists and @graph blocks. It checks a short list of fields, date conflicts and location clues. It recognises dates such as 2027-01-08 and times such as 2027-01-08T17:00:00Z. Dates with no time zone close to today may need a manual check.</p>
+<p>It can’t read other scripts, follow references, interpret every schema format or decide whether the description is complete. It doesn’t test a live page, verify eligibility or predict ranking. Google alone decides whether to show the job.</p></details>
+<details><summary>What happens to my data?</summary>
+<p>This checker runs on your device. It has no upload, tracking script or saved history. The checklist contains advice only. It leaves out your code, company name and links. Switching examples keeps your work here until you clear it or leave the page.</p></details>
+<div class="setup"><h2>What if the entire feed goes quiet?</h2>
+<p>On day 37 of our fictional board, the supplier is down. One job has passed its closing date. Eleven others are waiting for a check.</p>
+<a class="action" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-closed-26" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-closed-26">Run the free example on Apify ↗</a>
+<p class="small">Sign in and run the example as it is. The 90 days use fictional jobs. No live search or job fee. You can also <a href="/guides/job-board-feed-outage.html#day-37">see day 37 without signing in</a>.</p></div>
+<p>Howth Technology Factory makes <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-closed-app-26" data-shopfront="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-closed-app-26">The Ultimate Jobs App</a>. It helps you keep a feed of up to 5,000 jobs, with up to 500 new or changed jobs per update. Live jobs need a paid Apify plan. Job fees are $0.90 per 1,000 eligible new jobs on the same saved board. Your website controls the markup it publishes.</p>
+</div></section>
+<section class="end"><div class="wrap"><h2>Check the job before the next alert</h2><div class="endlinks"><a href="/insights/job-feed-xml-check.html">Check a saved XML feed</a><a href="/insights/job-alert-closing-times.html">Test your alert time</a><a href="/insights/job-feed-field-check.html">Check the fields in your feed</a><a href="/products/jobs-api-all-sources.html">See The Ultimate Jobs App</a></div></div></section>
+</main>
+<footer><div class="wrap bar"><a href="/">Howth Technology Factory</a><a href="/insights/">More from the studio</a></div></footer>
+</body></html>
