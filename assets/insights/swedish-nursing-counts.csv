@@ -1,0 +1,9 @@
+sample_date_utc,occupation_group,words_present_from_test_set,distinct_ad_ids,reported_positions,ads_reporting_more_than_one_position
+2026-12-26,Z8ci_bBE_tmx,distriktssköterska,2,2,0
+2026-12-26,Z8ci_bBE_tmx,nurse or nurses,1,1,0
+2026-12-26,Z8ci_bBE_tmx,medicinsjuksköterska,8,8,0
+2026-12-26,Z8ci_bBE_tmx,none of the seven test words,60,85,11
+2026-12-26,Z8ci_bBE_tmx,sjuksköterskor,107,362,81
+2026-12-26,Z8ci_bBE_tmx,sjuksköterska,307,386,32
+2026-12-26,Z8ci_bBE_tmx,sjuksköterska + distriktssköterska,9,9,0
+2026-12-26,Z8ci_bBE_tmx,ssk,6,8,2
