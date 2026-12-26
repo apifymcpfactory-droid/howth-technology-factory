@@ -21,13 +21,13 @@
 <meta name="twitter:description" content="Try three filters on a real job feed. Of 500 listings, 37 had a US country code, remote work and an annual pay figure. See what fits your job board.">
 <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/insights/job-board-feed-filters.png">
 <link rel="icon" href="/assets/insights/htf-agentic-mark.png">
-<link rel="stylesheet" href="/assets/css/jobs-fit.css">
+<link rel="stylesheet" href="/assets/css/jobs-fit.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "mainEntityOfPage": "https://howthtechnologyfactory.pro/insights/job-board-feed-filters.html", "headline": "How many of 500 jobs would you put on your board?", "image": ["https://howthtechnologyfactory.pro/assets/insights/job-board-feed-filters.png"], "datePublished": "2026-12-26", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Howth Technology Factory", "url": "https://howthtechnologyfactory.pro/"}, "publisher": {"@type": "Organization", "name": "Howth Technology Factory", "url": "https://howthtechnologyfactory.pro/"}, "description": "Try three filters on a real job feed. Of 500 listings, 37 had a US country code, remote work and an annual pay figure. See what fits your job board.", "inLanguage": "en"}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
 <script defer src="/assets/js/main.js" data-analytics-only></script>
-<script type="application/json" id="sample">{"US|Hybrid|year":37,"US|On site|hour":36,"none|Unknown|blank":12,"US|On site|year":44,"none|On site|hour":1,"GB|Unknown|blank":6,"US|Unknown|blank":139,"US|Remote|year":37,"GB|On site|year":2,"CA|Unknown|blank":2,"CA|Remote|year":5,"US|Unknown|year":5,"CA|Hybrid|year":5,"FR|Remote|year":1,"other|Remote|year":2,"other|Hybrid|year":4,"US|Remote|partial":2,"none|Unknown|year":2,"GB|Hybrid|year":1,"IN|Unknown|blank":3,"US|Remote|hour":1,"other|Unknown|blank":10,"other|On site|year":2,"CA|On site|year":3,"other|Remote|month":1,"IN|On site|year":3,"US|Hybrid|partial":4,"US|Unknown|partial":2,"FR|On site|year":1,"CA|Hybrid|blank":5,"GB|Hybrid|blank":8,"other|Hybrid|blank":15,"US|Remote|blank":19,"none|Remote|blank":9,"other|Hybrid|partial":1,"US|Hybrid|blank":11,"GB|Remote|year":2,"IN|Hybrid|year":1,"US|On site|blank":17,"GB|On site|blank":2,"UA|On site|blank":2,"other|Remote|blank":16,"UA|Remote|blank":4,"other|On site|blank":6,"IN|Hybrid|blank":2,"CA|Remote|blank":3,"FR|Hybrid|blank":1,"FR|Remote|blank":1,"none|On site|blank":1,"other|Unknown|year":1}</script>
-<script defer src="/assets/js/jobs-fit.js"></script>
+<script type="application/json" id="sample">{"US|Hybrid|year|USD":37,"US|On site|hour|USD":36,"none|Unknown|blank|-":12,"US|On site|year|USD":44,"none|On site|hour|USD":1,"GB|Unknown|blank|-":6,"US|Unknown|blank|-":139,"US|Remote|year|USD":36,"GB|On site|year|GBP":2,"CA|Unknown|blank|-":2,"CA|Remote|year|CAD":5,"US|Unknown|year|USD":5,"CA|Hybrid|year|CAD":5,"FR|Remote|year|EUR":1,"other|Remote|year|AUD":1,"other|Hybrid|year|EUR":3,"US|Remote|partial|USD":1,"none|Unknown|year|EUR":2,"GB|Hybrid|year|GBP":1,"IN|Unknown|blank|-":3,"US|Remote|hour|USD":1,"other|Unknown|blank|-":10,"other|On site|year|EUR":1,"CA|On site|year|CAD":3,"other|Remote|month|EUR":1,"IN|On site|year|INR":3,"US|Hybrid|partial|-":3,"US|Unknown|partial|-":2,"FR|On site|year|EUR":1,"CA|Hybrid|blank|-":5,"GB|Hybrid|blank|-":8,"other|Hybrid|blank|-":15,"US|Remote|blank|-":19,"none|Remote|blank|-":9,"other|Hybrid|partial|CZK":1,"US|Hybrid|blank|-":10,"GB|Remote|year|GBP":2,"IN|Hybrid|year|INR":1,"US|On site|blank|-":17,"GB|On site|blank|-":2,"UA|On site|blank|-":2,"other|Remote|blank|-":16,"UA|Remote|blank|-":4,"other|On site|blank|-":6,"US|Hybrid|blank|USD":1,"IN|Hybrid|blank|-":2,"US|Remote|partial|-":1,"CA|Remote|blank|-":3,"other|On site|year|AUD":1,"US|Hybrid|partial|USD":1,"US|Remote|year|CAD":1,"other|Remote|year|MXN":1,"FR|Hybrid|blank|-":1,"other|Hybrid|year|USD":1,"FR|Remote|blank|-":1,"none|On site|blank|-":1,"other|Unknown|year|EUR":1}</script>
+<script defer src="/assets/js/jobs-fit.js?v=2"></script>
 </head>
 <body>
 <a href="#filters" class="skip">Skip to the filters</a>
@@ -46,7 +46,8 @@
 <div class="pick"><label for="country">Country</label><select id="country"><option value="any">All records</option><option value="US" selected>United States</option><option value="GB">United Kingdom</option><option value="CA">Canada</option><option value="FR">France</option><option value="IN">India</option><option value="UA">Ukraine</option></select></div>
 <div class="pick"><label for="work">Work</label><select id="work"><option value="any">Any arrangement</option><option value="Remote" selected>Remote</option><option value="Hybrid">Hybrid</option><option value="On site">On site</option></select></div>
 <div class="pick"><label for="pay">Pay</label><select id="pay"><option value="any">Any pay details</option><option value="year" selected>Annual pay</option><option value="hour">Hourly pay</option><option value="month">Monthly pay</option></select></div>
-<div class="examples"><button type="button" class="reset" data-example="any/any/any">Show all 500</button><button type="button" data-example="CA/Remote/any">Try Canada</button><button type="button" data-example="US/Remote/year">Reset</button></div>
+<div class="pick"><label for="currency">Currency</label><select id="currency"><option value="any">Any currency</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="EUR">EUR</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="INR">INR</option><option value="CZK">CZK</option><option value="MXN">MXN</option></select></div>
+<div class="examples"><button type="button" class="reset" data-example="any/any/any">Show all 500</button><button type="button" data-example="CA/Remote/any">Try Canada</button><button type="button" data-example="US/Remote/year/USD">US dollars</button><button type="button" data-example="US/Remote/year">Reset</button></div>
 </fieldset>
 <div id="actions" hidden><button class="link" type="button" id="share">Copy a link to this result</button><span id="note" role="status"></span><label id="fallback" hidden>Link to these filters<input id="permalink" readonly></label></div>
 <noscript>Turn on JavaScript to change the example. The US results and full method are below.</noscript>
@@ -59,6 +60,7 @@
 <div class="stage"><span id="label0">United States</span><div class="track"><span id="b0" style="width:70.8%"></span></div><b id="n0">354</b></div>
 <div class="stage"><span id="label1">Remote</span><div class="track"><span id="b1" style="width:11.8%"></span></div><b id="n1">59</b></div>
 <div class="stage"><span id="label2">Annual pay</span><div class="track"><span id="b2" style="width:7.4%"></span></div><b id="n2">37</b></div>
+<div class="stage" id="currency-row" hidden><span id="label3">Any currency</span><div class="track"><span id="b3"></span></div><b id="n3">37</b></div>
 </div>
 <p id="empty" hidden>No matches in this sample. That tells us nothing about the number of openings today.</p>
 <p id="alt">22 more records meet the first two conditions if you drop the pay rule.</p></div></div>
@@ -66,16 +68,34 @@
 </section>
 <section class="wrap next" aria-labelledby="use"><div>
 <h2 id="use">Try these rules on your board</h2>
-<p>Open the 5,000-job example in The Ultimate Jobs App. Set the four fields shown here, check your limits and review the first batch before publishing.</p>
+<p>Open the 5,000-job example in The Ultimate Jobs App. Set the fields shown here and check your limits before starting. You can also copy the settings below for a smaller paid preview.</p>
 <a class="cta" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/build-an-xml-job-feed-for-5000-listings" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-fit-setup">Open the setup on Apify <span aria-hidden="true">&nbsp;↗</span></a>
 <p class="small">Live jobs need a paid Apify plan. This example caps job fees at $0.45 per run and $4.50 a month. <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/pricing">See pricing</a>.</p></div>
 <div><dl class="details">
 <div><dt>Country or territory</dt><dd id="locset">US</dd></div>
 <div><dt>Working pattern</dt><dd id="workset">Remote</dd></div>
 <div><dt>Published pay</dt><dd id="payset">Pay shown</dd></div>
-<div><dt>Pay period</dt><dd id="periodset">Per year</dd></div></dl>
-<p class="small">Enter these choices yourself. The example opens with its own defaults. Check the pay amount and currency in the results. <a class="demo" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-fit-try">Practise free with fictional jobs <span aria-hidden="true">&nbsp;↗</span></a></p></div>
+<div><dt>Pay period</dt><dd id="periodset">Per year</dd></div>
+<div><dt>Currency</dt><dd id="currencyset">Any currency</dd></div></dl>
+<p class="small">The example opens with its own settings. Enter the choices above or use the preview below. <a class="demo" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo" data-shopfront="apify" data-marketplace-example="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-fit-try">Practise free with fictional jobs <span aria-hidden="true">&nbsp;↗</span></a></p></div>
 </section>
+<details class="wrap setup" id="recipe" hidden>
+<summary>Copy my settings for a paid preview on Apify</summary>
+<div class="setup-body">
+<div>
+<h3>Check up to 10 live jobs</h3>
+<p id="recipe-filters"></p>
+<p>The preview checks the latest daily files for Greenhouse, Lever and Ashby. The results can differ from our December sample. You need a paid Apify plan.</p>
+<ol><li>Copy the settings. In <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-shopfront="apify" data-product-id="jobs-api-all-sources" data-post-id="uja-fit-copy">The Ultimate Jobs App on Apify</a>, open a fresh input and choose <strong>JSON</strong>.</li>
+<li>Paste the settings. Review the board ID and the price before you press <strong>Start</strong>.</li>
+<li>Check who can apply, confirm the pay and open the original job before publishing.</li></ol>
+<p><strong>Job fees are capped at $0.009 per run and per month for this board ID.</strong> Apify plan costs are separate. Changing the ID starts a separate history and limit. Keep your ID for repeat runs.</p>
+</div>
+<div class="snip"><label for="settings">Your Apify input</label>
+<textarea spellcheck="false" id="settings" readonly rows="17"></textarea>
+<button id="copy-in" type="button">Copy settings</button> <span id="copied" role="status"></span>
+<p>Copying is free. It never starts a run or changes an existing board.</p>
+</div></div></details>
 <article class="story">
 <h2>The 38th job</h2>
 <p>A company lists a remote job in the US. It says exactly how much it pays. You know the currency, the employer and where to apply. Your newsletter goes out in an hour. Would you put it in?</p>
@@ -88,7 +108,7 @@
 <p>Finally, choose Annual pay. Of those 59, we found the 37 with a yearly figure, one with an hourly rate and two with some pay information that didn’t pass our check. Another 19 had nothing in the pay field. All 59 are accounted for. You can decide how much time you want to spend checking the other 22.</p>
 <aside><p><strong>A quick way to check a supplier’s sample</strong></p><p>Ask for a count after each of your rules, in the order you actually use them. If most of the jobs disappear on the second step, that’s the first thing to ask about on the call.</p></aside>
 <h2>One more question before you hit send</h2>
-<p>Which currency will readers assume you mean? In this batch, 36 of the 37 records had USD in the currency field. If your subject line promises salaries in US dollars, one more job needs a second look. You can set the currency in the app as well.</p>
+<p>Which currency will readers assume you mean? In this batch, 36 of the 37 records had USD in the currency field. If your subject line promises salaries in US dollars, one more job needs a second look. Choose <a href="#mix/US/Remote/year/USD">US dollars</a> to see those 36. They covered 16 employer names. All 36 were marked full time. None had a separate entry in the remote scope field. Check where each person can work before you send the jobs to everyone on your list.</p>
 <p>Country deserves the same care. A US label and a remote label can both be correct for a vacancy that only accepts applicants in three states. Read the employer’s location conditions before putting “anywhere in the US” next to it. A reader who spends half an hour on an application will remember where they found the advert.</p>
 <p>Some boards accept several markets. Try Canada with Remote and Any pay details. Eight records matched. Change the pay rule to Annual pay and five remain. That’s a very small sample. It gives you three records to investigate, which is more useful than trying to draw conclusions about the whole Canadian market.</p>
 <h2>What would it cost to keep checking?</h2>
@@ -104,7 +124,7 @@
 <p>Look at what disappeared as well. If a whole employer goes missing in one go, check whether the source was available before you remove its jobs. This <a href="/guides/job-board-feed-outage.html">worked example of a feed going offline</a> shows why that matters when a customer has paid to be on your board.</p>
 <h2 id="method">Where the numbers came from</h2>
 <p>Howth Technology Factory publishes The Ultimate Jobs App. On 20 December 2026 we ran it on Apify using Stapply’s daily files from Greenhouse, Lever and Ashby. The 500 listings included 167 from Greenhouse, 168 from Lever and 165 from Ashby. Together they showed 230 different employer names. The run was set to review jobs first. We didn’t check every application link or verify that each post was still open.</p>
-<p>For this exercise, we counted the country and working pattern recorded on each listing. For a specific pay period we required a positive numeric minimum, a currency and the chosen period. We didn’t convert currencies or estimate a salary from a daily or hourly rate. The app’s search settings help narrow a fresh search. This calculator applies the checks to the saved sample only.</p>
+<p>For this exercise, we counted the country and working pattern recorded on each listing. For a specific pay period we required a positive numeric minimum, a currency and the chosen period. The currency filter checks the currency code. Without a pay period, a code on its own can pass that filter. We didn’t convert currencies or estimate a salary from a daily or hourly rate. The app’s search settings help narrow a fresh search. This calculator applies the checks to the saved sample only.</p>
 <p>“All records” includes every country and records without a country code. We’ve included six individual countries as examples. The batch was limited to 500 jobs and came from three files on one day. It can’t tell you the total number of jobs available in any country or what you’ll get tomorrow. Check the original terms and your permission to republish before putting any feed on your website.</p>
 </article>
 <section class="wrap end">
