@@ -99,6 +99,21 @@
           "url": "https://howthtechnologyfactory.pro/contact.html?htf_enquiry=eu-procurement-lead-review&htf_campaign=HTF-20261220-TENDERS-01&htf_product=eu-procurement-lead-review&htf_post=uta-agent-enquiry-20261221",
           "mediaType": "text/html",
           "purpose": "Share this optional form with a buyer who repeatedly verifies public TED deadlines. The buyer supplies and submits their own contact details. Ask for categories, approximate volume and cadence without client names, bid details or private files."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/assets/tenders/tamil-nadu-it-bids.csv",
+          "mediaType": "text/csv",
+          "purpose": "Compare the two IT deadlines in World Bank project P176404. Bid times come from a studio run. The two technical opening times were checked separately."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/assets/tenders/tamil-nadu-project-input.json",
+          "mediaType": "application/json",
+          "purpose": "Exact studio input for the two Tamil Nadu notices. Check the linked invitations and price before any authorised repeat run. The 30-day window moves."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/assets/tenders/kilkenny-review-check.json",
+          "mediaType": "application/json",
+          "purpose": "Free Irish construction case. Test whether a review appointment could be mistaken for an unconfirmed bid deadline when exporting a calendar."
         }
       ],
       "publicExample": {
