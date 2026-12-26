@@ -96,6 +96,7 @@
 <button id="copy-in" type="button">Copy settings</button> <span id="copied" role="status"></span>
 <p>Copying is free. It never starts a run or changes an existing board.</p>
 </div></div></details>
+<p class="small">Running a jobs newsletter? <a href="#editor">Try this check before the next email goes out</a>.</p>
 <article class="story">
 <h2>The 38th job</h2>
 <p>A company lists a remote job in the US. It says exactly how much it pays. You know the currency, the employer and where to apply. Your newsletter goes out in an hour. Would you put it in?</p>
@@ -111,6 +112,16 @@
 <p>Which currency will readers assume you mean? In this batch, 36 of the 37 records had USD in the currency field. If your subject line promises salaries in US dollars, one more job needs a second look. Choose <a href="#mix/US/Remote/year/USD">US dollars</a> to see those 36. They covered 16 employer names. All 36 were marked full time. None had a separate entry in the remote scope field. Check where each person can work before you send the jobs to everyone on your list.</p>
 <p>Country deserves the same care. A US label and a remote label can both be correct for a vacancy that only accepts applicants in three states. Read the employer’s location conditions before putting “anywhere in the US” next to it. A reader who spends half an hour on an application will remember where they found the advert.</p>
 <p>Some boards accept several markets. Try Canada with Remote and Any pay details. Eight records matched. Change the pay rule to Annual pay and five remain. That’s a very small sample. It gives you three records to investigate, which is more useful than trying to draw conclusions about the whole Canadian market.</p>
+<h2 id="editor">Would you send an $88,000 job to the $100,000 list?</h2>
+<p>The advert says $88,000 to $126,000. Your reader asked for jobs <em>starting</em> at $100,000. You can probably picture the reply if you send it.</p>
+<p>That’s a made-up example. In the actual batch, 27 of the 36 US remote listings with annual pay in US dollars had a starting figure of at least $100,000. All 27 still needed someone to check where applicants could live.</p>
+<aside aria-labelledby="n8n">
+<h3 id="n8n">Give your editor a head start</h3>
+<p>We made a free n8n example that reads 14 fictional listings and gives you 12 jobs to check in a spreadsheet. It flags a pay range that falls short, spots a repeated advert and holds two versions of the same job that disagree about location.</p>
+<p>Try it without an Apify account. To use your own jobs, make a copy and connect it to a completed run of The Ultimate Jobs App. The example never sends emails or changes your site.</p>
+<div class="links"><a class="cta" href="https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/jobs-api-all-sources/n8n-editor-check">Get the n8n example</a><a href="https://raw.githubusercontent.com/apifymcpfactory-droid/mcp-factory-servers/main/apify/jobs-api-all-sources/n8n-editor-check/job-board-review.csv">See the finished CSV</a></div>
+<p class="small">Live job searches need a paid Apify plan. Your n8n host may charge for running a workflow.</p>
+</aside>
 <h2>What would it cost to keep checking?</h2>
 <p>The job fee in <a href="/products/jobs-api-all-sources.html">The Ultimate Jobs App</a> is $0.90 per 1,000 new jobs on the same saved board. Here are two different decisions you can make with a file this size.</p>
 <ul>
