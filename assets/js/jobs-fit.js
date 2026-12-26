@@ -92,4 +92,10 @@
   restore();
   get("filters").disabled=false;
   get("actions").hidden=false;
+  // Let the calculator reach its final height before lining up a shared story link.
+  if(location.hash==="#editor"){
+    window.addEventListener("load",()=>{
+      if(location.hash==="#editor") get("editor").scrollIntoView({block:"start"});
+    },{once:true});
+  }
 })();
