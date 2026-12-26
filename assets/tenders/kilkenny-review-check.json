@@ -1,0 +1,62 @@
+{
+  "source": "Howth Technology Factory | The Ultimate Tenders App",
+  "purpose": "Independent calendar file example for a bid team. The event is a suggested internal check. No deadline is confirmed. No buyer or personal calendar was used.",
+  "reviewed": "2026-12-26",
+  "source_records": [
+    "https://ted.europa.eu/en/notice/882723-2026/xml",
+    "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9706847"
+  ],
+  "portal_reference": "9706847",
+  "source_times": [
+    {
+      "event": "clarification",
+      "TED_882723_2026_v01": "2027-01-14T12:00:00+00:00",
+      "eTenders_9706847": "2027-01-20T12:00:00+00:00"
+    },
+    {
+      "event": "submission",
+      "TED_882723_2026_v01": "2027-01-28T16:00:00+00:00",
+      "eTenders_9706847": "2027-02-03T16:00:00+00:00"
+    },
+    {
+      "event": "opening",
+      "TED_882723_2026_v01": "2027-01-28T16:30:00+00:00",
+      "eTenders_9706847": "2027-02-03T16:30:00+00:00"
+    }
+  ],
+  "review_at_dublin": "2027-01-11T09:00:00+00:00",
+  "hours_before_earlier_clarification": 75,
+  "file": "https://howthtechnologyfactory.pro/assets/tenders/kilkenny-review.ics",
+  "file_sha256": "a0c62f2450876f880d9d15d07cd14c199b0ac5f39020c66692e18550675787e5",
+  "actual_file_test": {
+    "written_and_read_back": "Python icalendar 7.3.3",
+    "parsed_and_reserialized": "ical.js 2.2.1",
+    "title": "VERIFY DATES | Kilkenny 9706847 | Bid dates unconfirmed",
+    "start_utc": "2027-01-11T09:00:00.000Z",
+    "status": "TENTATIVE",
+    "unchanged": true
+  },
+  "simulated_column_limits": [
+    {
+      "title": "VERIFY DATES | Kilkenny 9706847 | Bid dates unconfirmed",
+      "utc": "2027-01-11T09:00:00.000Z",
+      "example_action": "review only"
+    },
+    {
+      "title": "VERIFY DATES",
+      "utc": "2027-01-11T09:00:00.000Z",
+      "example_action": "review only"
+    },
+    {
+      "title": "VERIFY DATE",
+      "utc": "2027-01-11T09:00:00.000Z",
+      "example_action": "withhold for manual review"
+    },
+    {
+      "title": null,
+      "utc": "2027-01-11T09:00:00.000Z",
+      "example_action": "withhold for manual review"
+    }
+  ],
+  "decision": "If a downstream system treats every time as a submission deadline, send no timestamp. Ask the bid owner to check the latest pack and seek clarification now."
+}

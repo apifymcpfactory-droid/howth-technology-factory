@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Howth Technology Factory//Tender review example//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+SUMMARY:VERIFY DATES | Kilkenny 9706847 | Bid dates unconfirmed
+DTSTART:20270111T090000Z
+DTEND:20270111T091500Z
+DTSTAMP:20261226T221208Z
+UID:review-9706847-20270111@howthtechnologyfactory.pro
+DESCRIPTION:Internal reminder only. Ask for clarification now. Check the l
+ atest documents and buyer messages on eTenders. Two public records differe
+ d by six days when checked on 26 December 2026. The review time was select
+ ed for this example and is not set by the buyer.
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+URL:https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=97
+ 06847
+END:VEVENT
+END:VCALENDAR
