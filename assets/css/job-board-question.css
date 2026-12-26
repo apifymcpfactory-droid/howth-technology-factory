@@ -1,0 +1,30 @@
+main [data-board-ask] {
+  background:#fff;
+  color:#11263d;
+  border:1px solid #ccd6df;
+  border-inline-start:5px solid #ffbc49;
+  border-radius:0 12px 12px 0;
+  width:min(91%,890px);
+  margin:28px auto;
+  padding:clamp(18px,2.4vw,27px);
+  font:1rem/1.5 system-ui,sans-serif;
+  text-align:left;
+  min-width:0;
+}
+main [data-board-ask][hidden],main [data-board-ask] textarea[hidden]{display:none}
+main [data-board-ask="salary"]{width:100%;margin-bottom:6px;padding:17px}
+main [data-board-ask] h3{margin:0 0 .4rem;font:760 1.15rem/1.28 system-ui,sans-serif;letter-spacing:-.02em;color:#122b45}
+main [data-board-ask] p{font:.94rem/1.5 system-ui,sans-serif;margin:0;color:#46596b;max-width:76ch;overflow-wrap:anywhere}
+main [data-board-ask] .jq-choice{font-weight:620;color:#203e5c}
+main [data-board-ask] .jq-steps{display:flex;gap:12px 21px;align-items:center;flex-wrap:wrap;margin:15px 0 11px}
+main [data-board-ask] :is(button,a){font:690 .91rem/1.35 system-ui,sans-serif;min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:11px 16px;border:1px solid #aebccd;border-radius:8px;background:#fff;color:#173c60;text-decoration:none}
+main [data-board-ask] button{cursor:pointer}
+main [data-board-ask] button:hover{background:#edf5ff}
+main [data-board-ask] a{background:#163855;color:#fff;border-color:#163855}
+main [data-board-ask] a:hover{background:#24577f}
+main [data-board-ask] :focus-visible{outline:3px solid #0074b6;outline-offset:3px}
+main [data-board-ask] p:last-of-type{font-size:.85rem}
+main [data-board-ask] textarea{display:block;width:100%;min-height:112px;margin:12px 0 0;padding:12px;resize:vertical;color:#11263d;background:#f5f8fb;border:1px solid #74879b;font:.88rem/1.4 system-ui,sans-serif}
+main [data-board-ask] [role="status"]:not(:empty){font-size:.89rem;font-weight:620;margin:8px 0 0;color:#194e82}
+@media(max-width:480px){main [data-board-ask] :is(button,a){width:100%;padding:10px 8px}main [data-board-ask="salary"]{padding:15px}}
+@media print{main [data-board-ask]{display:none}}

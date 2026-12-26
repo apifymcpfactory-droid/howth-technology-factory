@@ -29,6 +29,8 @@
 <script type="application/json" id="sample">{"US|Hybrid|year|USD":37,"US|On site|hour|USD":36,"none|Unknown|blank|-":12,"US|On site|year|USD":44,"none|On site|hour|USD":1,"GB|Unknown|blank|-":6,"US|Unknown|blank|-":139,"US|Remote|year|USD":36,"GB|On site|year|GBP":2,"CA|Unknown|blank|-":2,"CA|Remote|year|CAD":5,"US|Unknown|year|USD":5,"CA|Hybrid|year|CAD":5,"FR|Remote|year|EUR":1,"other|Remote|year|AUD":1,"other|Hybrid|year|EUR":3,"US|Remote|partial|USD":1,"none|Unknown|year|EUR":2,"GB|Hybrid|year|GBP":1,"IN|Unknown|blank|-":3,"US|Remote|hour|USD":1,"other|Unknown|blank|-":10,"other|On site|year|EUR":1,"CA|On site|year|CAD":3,"other|Remote|month|EUR":1,"IN|On site|year|INR":3,"US|Hybrid|partial|-":3,"US|Unknown|partial|-":2,"FR|On site|year|EUR":1,"CA|Hybrid|blank|-":5,"GB|Hybrid|blank|-":8,"other|Hybrid|blank|-":15,"US|Remote|blank|-":19,"none|Remote|blank|-":9,"other|Hybrid|partial|CZK":1,"US|Hybrid|blank|-":10,"GB|Remote|year|GBP":2,"IN|Hybrid|year|INR":1,"US|On site|blank|-":17,"GB|On site|blank|-":2,"UA|On site|blank|-":2,"other|Remote|blank|-":16,"UA|Remote|blank|-":4,"other|On site|blank|-":6,"US|Hybrid|blank|USD":1,"IN|Hybrid|blank|-":2,"US|Remote|partial|-":1,"CA|Remote|blank|-":3,"other|On site|year|AUD":1,"US|Hybrid|partial|USD":1,"US|Remote|year|CAD":1,"other|Remote|year|MXN":1,"FR|Hybrid|blank|-":1,"other|Hybrid|year|USD":1,"FR|Remote|blank|-":1,"none|On site|blank|-":1,"other|Unknown|year|EUR":1}</script>
 <script type="application/json" id="annual-ranges">{"All":{"75000":[122,101,19,2],"90000":[122,94,19,9],"100000":[122,90,14,18],"120000":[122,77,19,26],"150000":[122,54,24,44],"175000":[122,39,26,57],"200000":[122,21,25,76],"250000":[122,5,19,98]},"Remote":{"75000":[36,33,2,1],"90000":[36,31,2,3],"100000":[36,27,5,4],"120000":[36,23,6,7],"150000":[36,17,7,12],"175000":[36,13,6,17],"200000":[36,7,6,23],"250000":[36,2,4,30]},"Hybrid":{"75000":[37,30,7,0],"90000":[37,29,6,2],"100000":[37,29,5,3],"120000":[37,24,6,7],"150000":[37,22,4,11],"175000":[37,19,5,13],"200000":[37,13,8,16],"250000":[37,2,13,22]},"On site":{"75000":[44,34,10,0],"90000":[44,30,11,3],"100000":[44,30,4,10],"120000":[44,26,7,11],"150000":[44,13,11,20],"175000":[44,5,13,26],"200000":[44,1,9,34],"250000":[44,1,0,43]},"Unknown":{"75000":[5,4,0,1],"90000":[5,4,0,1],"100000":[5,4,0,1],"120000":[5,4,0,1],"150000":[5,2,2,1],"175000":[5,2,2,1],"200000":[5,0,2,3],"250000":[5,0,2,3]}}</script>
 <script defer src="/assets/js/jobs-fit.js?v=4"></script>
+<link rel="stylesheet" href="/assets/css/job-board-question.css?v=1">
+<script defer src="/assets/js/job-board-question.js?v=1"></script>
 </head>
 <body>
 <a href="#filters" class="skip">Skip to the filters</a>
@@ -98,6 +100,14 @@
 <p>Copying is free. It never starts a run or changes an existing board.</p>
 </div></div></details>
 <p class="wrap small">Running a jobs newsletter? <a href="#editor">Try this check before the next email goes out</a>.</p>
+<section data-board-ask="filters" hidden aria-labelledby="ask-filters">
+<h3 id="ask-filters">Would these filters work on your board?</h3>
+<p class="jq-choice"></p>
+<div class="jq-steps"><a data-enquiry-product="jobs-api-all-sources" data-post-id="uja-ask-filters-26">Ask Shane about setup</a><button type="button">Copy a brief for my team</button></div>
+<p>Send the filters and ask which ones to use, or copy your choices and a question for a colleague or agent. The email opens for review. You decide whether to send it. Leave private links and passwords out.</p>
+<div role="status"></div>
+<textarea hidden rows="6" readonly aria-label="Setup brief to copy" spellcheck="false"></textarea>
+</section>
 <article class="story">
 <h2>The 38th job</h2>
 <p>A company lists a remote job in the US. It says exactly how much it pays. You know the currency, the employer and where to apply. Your newsletter goes out in an hour. Would you put it in?</p>
@@ -142,6 +152,14 @@
 <div id="threshold-notice" role="status"></div>
 <details id="pay-options" hidden><summary>See the settings before you copy</summary><label>Apify input in JSON<textarea id="pay-options-code" rows="8" readonly spellcheck="false"></textarea></label></details>
 <label id="threshold-backup" hidden>Copy this text<textarea readonly rows="4" id="threshold-text"></textarea></label>
+<section data-board-ask="salary" hidden aria-labelledby="ask-salary">
+<h3 id="ask-salary">Does the starting pay have to clear your cutoff?</h3>
+<p class="jq-choice"></p>
+<div class="jq-steps"><a data-enquiry-product="jobs-api-all-sources" data-post-id="uja-ask-salary-26">Ask Shane about setup</a><button type="button">Copy a brief for my team</button></div>
+<p>Take your cutoff and the result with you. The email opens for review. You decide whether to send it. Leave private links and passwords out.</p>
+<div role="status"></div>
+<textarea hidden rows="6" readonly aria-label="Setup brief to copy" spellcheck="false"></textarea>
+</section>
 <p class="disclaimer">Changing these numbers is free. To check up to ten live jobs, paste the settings into a fresh JSON input on <a data-product-id="jobs-api-all-sources" data-shopfront="apify" data-post-id="uja-fit-range" href="https://apify.com/apifmcpfactory/jobs-api-all-sources">Apify</a>. A paid plan is required. This uses the same <strong>board-fit-preview</strong> ID as the first example. Both share a monthly limit of $0.009 in job fees, with the same cap per run. Check the settings before you press Start.</p>
 <p class="disclaimer">Sample from 20 December 2026. Five jobs have no clear working pattern. They count under “All patterns”. <a href="/assets/insights/salary-filter-counts.csv" download>Get the counts (CSV)</a> · <a href="#method">How we counted</a></p>
 </section>

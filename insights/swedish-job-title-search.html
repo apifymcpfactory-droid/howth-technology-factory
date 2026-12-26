@@ -28,6 +28,8 @@
 <script defer src="/assets/js/main.js" data-analytics-only></script>
 <script id="groups" type="application/json">[{"keys":["district"],"posts":2,"positions":2,"several":0},{"keys":["en"],"posts":1,"positions":1,"several":0},{"keys":["med"],"posts":8,"positions":8,"several":0},{"keys":["other"],"posts":60,"positions":85,"several":11},{"keys":["pl"],"posts":107,"positions":362,"several":81},{"keys":["sg"],"posts":307,"positions":386,"several":32},{"keys":["sg","district"],"posts":9,"positions":9,"several":0},{"keys":["short"],"posts":6,"positions":8,"several":2}]</script>
 <script defer src="/assets/js/titles-board.js?v=1"></script>
+<link rel="stylesheet" href="/assets/css/job-board-question.css?v=1">
+<script defer src="/assets/js/job-board-question.js?v=1"></script>
 </head>
 <body>
 <a href="#controls" class="skip">Skip to the word choices</a>
@@ -90,6 +92,14 @@
 <details id="details"><summary id="summary">See your settings</summary><textarea readonly hidden spellcheck="false" aria-label="Search settings for Apify" id="plan" rows="14"></textarea></details>
 </section>
 </div>
+<section data-board-ask="words" hidden aria-labelledby="ask-words">
+<h3 id="ask-words">Which words belong in your saved search?</h3>
+<p class="jq-choice"></p>
+<div class="jq-steps"><a data-enquiry-product="jobs-api-all-sources" data-post-id="uja-ask-words-26">Ask Shane about setup</a><button type="button">Copy a brief for my team</button></div>
+<p>Keep your words, the result and a link to this example. The email opens for review. You decide whether to send it. Leave private links and passwords out.</p>
+<div role="status"></div>
+<textarea hidden rows="6" readonly aria-label="Setup brief to copy" spellcheck="false"></textarea>
+</section>
 <article class="story" aria-labelledby="desk">
 <h2 id="desk">Would you drop Sweden after one result?</h2>
 <p>Imagine you run a nursing job board. You’ve promised the editor a first look at Sweden before Friday. You’ve already got a search that works well in England. You change the country, leave the job title alone and get one advert.</p>
