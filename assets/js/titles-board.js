@@ -2,8 +2,9 @@
   'use strict';
   const byId = id => document.getElementById(id);
   const rows = JSON.parse(byId('groups').textContent);
-  const words = {en:['nurse','nurses'],sg:['sjuksköterska'],pl:['sjuksköterskor'],short:['ssk'],district:['distriktssköterska'],med:['medicinsjuksköterska']};
-  const choices = Object.keys(words);
+  const words = {en:['nurse','nurses'],sg:['sjuksköterska'],pl:['sjuksköterskor'],short:['ssk'],district:['distriktssköterska'],med:['medicinsjuksköterska'],"surgery":["kirurgisjuksköterska"],"contact":["kontaktsjuksköterska"],"anaesthesia":["anestesisjuksköterska"],"theatre":["operationssjuksköterska"],"intensive":["intensivvårdssjuksköterska"]};
+  const choices = Object.keys(words).filter(k=>byId(k));
+  const first = choices.slice(0,6), more = choices.slice(6);
   const read = () => choices.filter(k => byId(k).checked);
   const count = keys => rows.filter(row => row.keys.some(key => keys.includes(key)))
     .reduce((a,r) => ({ads:a.ads+r.posts,roles:a.roles+r.positions,multi:a.multi+r.several}),{ads:0,roles:0,multi:0});
@@ -24,7 +25,9 @@
     say('many',multi);
     say('explain', !keys.length ? 'Choose at least one word to make a plan.' :
       keys.length===1 && keys[0]==='en' ? '“Nurse” found none. “Nurses” found one. Try adding the two Swedish words.' :
-      ads===440 ? 'Even all seven words together leave 60 titles out. Inspect the gaps before ruling out a market.' :
+      keys.length===choices.length ? 'These 12 words found 460 of the titles. The remaining 40 adverts reported 52 positions.' :
+      keys.length===first.length && first.every(k=>keys.includes(k)) ? 'The first seven words leave 60 titles out. Try the five specialist titles to see what they add.' :
+      keys.length===2 && keys.includes('sg') && keys.includes('pl') ? 'These two words left 77 adverts out. In 46, the word was part of a longer title such as kirurgisjuksköterska.' :
       'A title only has to match one word. If it matches two, it still counts once.');
     say('spoken',ads+' of 500 headlines match. '+roles+' reported positions. '+(500-ads)+' adverts left out.');
     byId('match-bar').style.width=(ads/5)+'%';
@@ -39,10 +42,16 @@
     for (const id of ['copy-status','plan-status']) say(id,'');
     byId('copy-fallback').hidden=true;
     byId('pair').disabled=['sg','pl'].every(k=>keys.includes(k));
+    const extra=more.filter(k=>keys.includes(k)).length;
+    if(byId('plus')) {
+      byId('plus').disabled=extra===more.length;
+      say('special-count',extra ? '('+extra+' selected)' : '');
+    }
     if(edited) history.replaceState(null,'','#words/'+(keys.join('+')||'none'));
   };
   const choose = (keys,edited) => {
     for(const k of choices) byId(k).checked=keys.includes(k);
+    if(byId('more-titles')) byId('more-titles').open=more.some(k=>keys.includes(k));
     display(edited);
   };
   const restore = () => {
@@ -56,7 +65,8 @@
   for (const k of choices) byId(k).addEventListener('change',()=>display(true));
   byId('pair').addEventListener('click',()=>choose([...read(),'sg','pl'],true));
   byId('english').addEventListener('click',()=>choose(['en'],true));
-  byId('all').addEventListener('click',()=>choose(choices,true));
+  byId('all').addEventListener('click',()=>choose(first,true));
+  byId('plus')?.addEventListener('click',()=>choose([...read(),...more],true));
   byId('copy-view').addEventListener('click',async()=>{
     const url=new URL(location.pathname,location.origin);
     url.hash='words/'+(read().join('+')||'none');
@@ -79,8 +89,17 @@
       say('plan-status','Copy the selected settings below.');
     }
   });
+  for (const link of document.querySelectorAll('a[href^="#words/"]')) {
+    link.addEventListener('click',e=>{
+      if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+      if(link.hash===location.hash) restore();
+      byId('pick').focus({preventScroll:true});
+      byId('pick').scrollIntoView({block:'start'});
+    });
+  }
   window.addEventListener('hashchange',restore);
   restore();
   byId('controls').disabled=false;
+  if(byId('specials')) byId('specials').disabled=false;
   for (const id of ['copy-view','english','all']) byId(id).disabled=false;
 })();

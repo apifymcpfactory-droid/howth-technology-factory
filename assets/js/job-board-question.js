@@ -5,7 +5,7 @@
   const get = id => choices(id).value;
   const label = id => choices(id).textContent.trim();
   const money = {All:'any', Remote:'remote', Hybrid:'hybrid', 'On site':'onsite'};
-  const titles = {en:'nurse or nurses',sg:'sjuksköterska',pl:'sjuksköterskor',short:'ssk',district:'distriktssköterska',med:'medicinsjuksköterska'};
+  const titles = {en:'nurse or nurses',sg:'sjuksköterska',pl:'sjuksköterskor',short:'ssk',district:'distriktssköterska',med:'medicinsjuksköterska',"surgery":"kirurgisjuksköterska","contact":"kontaktsjuksköterska","anaesthesia":"anestesisjuksköterska","theatre":"operationssjuksköterska","intensive":"intensivvårdssjuksköterska"};
   const sampleLink = suffix => 'https://howthtechnologyfactory.pro'+location.pathname+'#'+suffix;
   const recipes = {
     filters() {
@@ -26,7 +26,7 @@
         hours==='0'?'How do I check that each advert is still open when the email goes out?':'How can I leave readers more than '+hours+' hours to apply?',sampleLink('time/'+['day','hour','room'].map(get).join('/'))];
     },
     words() {
-      const keys=Object.keys(titles).filter(k=>by(k).checked);
+      const keys=Object.keys(titles).filter(k=>by(k)?.checked);
       if(!keys.length) return null;
       return ['Swedish nursing job titles',keys.map(k=>titles[k]).join(' · '),by('figure').textContent+' out of 500 sample titles matched.',
         'How would I use these words in a saved search without repeating adverts?',sampleLink('words/'+keys.join('+'))];
@@ -56,7 +56,7 @@
     }
     const widgets = {
       filters: ['country','work','pay','currency'], salary: ['minimum','pattern'],
-      clock: ['day','hour','room'], words: [...Object.keys(titles),'pair','english','all']
+      clock: ['day','hour','room'], words: [...Object.keys(titles),'pair','english','all','plus']
     };
     for (const id of widgets[panel.dataset.boardAsk]) by(id)?.addEventListener(by(id).tagName==='BUTTON'?'click':'change', render);
     if(panel.dataset.boardAsk==='clock') document.querySelectorAll('[data-choice]').forEach(x=>x.addEventListener('click',render));

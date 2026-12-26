@@ -21,15 +21,15 @@
 <meta name="twitter:description" content="Try English and Swedish search terms on the titles of 500 nursing adverts. See which ones you miss, then copy your search settings for The Ultimate Jobs App on Apify.">
 <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/insights/swedish-job-title-search.png">
 <link rel="icon" href="/assets/insights/htf-agentic-mark.png">
-<link rel="stylesheet" href="/assets/css/titles-board.css?v=1">
+<link rel="stylesheet" href="/assets/css/titles-board.css?v=2">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/swedish-job-title-search.html","headline":"How many of 500 Swedish nursing adverts would two English words find?","image":["https://howthtechnologyfactory.pro/assets/insights/swedish-job-title-search.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"description":"Try English and Swedish search terms on the titles of 500 nursing adverts. See which ones you miss, then copy your search settings for The Ultimate Jobs App on Apify.","inLanguage":"en"}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
 <script defer src="/assets/js/main.js" data-analytics-only></script>
-<script id="groups" type="application/json">[{"keys":["district"],"posts":2,"positions":2,"several":0},{"keys":["en"],"posts":1,"positions":1,"several":0},{"keys":["med"],"posts":8,"positions":8,"several":0},{"keys":["other"],"posts":60,"positions":85,"several":11},{"keys":["pl"],"posts":107,"positions":362,"several":81},{"keys":["sg"],"posts":307,"positions":386,"several":32},{"keys":["sg","district"],"posts":9,"positions":9,"several":0},{"keys":["short"],"posts":6,"positions":8,"several":2}]</script>
-<script defer src="/assets/js/titles-board.js?v=1"></script>
+<script id="groups" type="application/json">[{"keys":["anaesthesia"],"posts":4,"positions":9,"several":3},{"keys":["contact"],"posts":4,"positions":4,"several":0},{"keys":["district"],"posts":2,"positions":2,"several":0},{"keys":["en"],"posts":1,"positions":1,"several":0},{"keys":["intensive"],"posts":3,"positions":7,"several":1},{"keys":["med"],"posts":8,"positions":8,"several":0},{"keys":["other"],"posts":40,"positions":52,"several":5},{"keys":["pl"],"posts":107,"positions":362,"several":81},{"keys":["sg"],"posts":307,"positions":386,"several":32},{"keys":["sg","district"],"posts":9,"positions":9,"several":0},{"keys":["short"],"posts":6,"positions":8,"several":2},{"keys":["surgery"],"posts":6,"positions":6,"several":0},{"keys":["theatre"],"posts":3,"positions":7,"several":2}]</script>
+<script defer src="/assets/js/titles-board.js?v=2"></script>
 <link rel="stylesheet" href="/assets/css/job-board-question.css?v=1">
-<script defer src="/assets/js/job-board-question.js?v=1"></script>
+<script defer src="/assets/js/job-board-question.js?v=2"></script>
 </head>
 <body>
 <a href="#controls" class="skip">Skip to the word choices</a>
@@ -47,7 +47,7 @@
 <noscript><p>Turn on JavaScript to change the search. Adding the two Swedish words brings the count to 424 of 500. The full breakdown is below.</p></noscript>
 <section class="timecard" aria-labelledby="pick">
 <div class="choices">
-<h2 id="pick">Try the title search</h2>
+<h2 id="pick" tabindex="-1">Try the title search</h2>
 <p>Choose any words. The number beside each one shows how many adverts you’d gain or lose by ticking or unticking it.</p>
 <div class="mini" aria-hidden="true">Titles found &nbsp;<strong id="mini">1</strong> of 500</div>
 <div class="presets"><button class="action" disabled id="pair">Add both Swedish words</button><button disabled id="english">Reset</button></div>
@@ -59,7 +59,19 @@
 <label class="choice"><input type="checkbox" id="district"><span lang="sv">distriktssköterska</span><b id="gain-district">+11</b></label>
 <label class="choice"><input type="checkbox" id="med"><span lang="sv">medicinsjuksköterska</span><b id="gain-med">+8</b></label>
 </fieldset>
-<button disabled class="linklike" id="all">Select all seven words</button>
+<button disabled class="linklike" id="all">Select the first seven words</button>
+<details id="more-titles">
+<summary>Try five more specialist titles <span id="special-count"></span></summary>
+<p>A search for <span lang="sv">sjuksköterska</span> as a whole word would miss <span lang="sv">kirurgisjuksköterska</span>. Pick individual titles or add all five.</p>
+<fieldset disabled id="specials"><legend class="sr">Specialist job titles</legend>
+<label class="choice"><input type="checkbox" id="surgery"><span lang="sv">kirurgisjuksköterska</span><b id="gain-surgery">+6</b></label>
+<label class="choice"><input type="checkbox" id="contact"><span lang="sv">kontaktsjuksköterska</span><b id="gain-contact">+4</b></label>
+<label class="choice"><input type="checkbox" id="anaesthesia"><span lang="sv">anestesisjuksköterska</span><b id="gain-anaesthesia">+4</b></label>
+<label class="choice"><input type="checkbox" id="theatre"><span lang="sv">operationssjuksköterska</span><b id="gain-theatre">+3</b></label>
+<label class="choice"><input type="checkbox" id="intensive"><span lang="sv">intensivvårdssjuksköterska</span><b id="gain-intensive">+3</b></label>
+</fieldset>
+<button disabled id="plus">Add all five</button>
+</details>
 </div>
 <div class="panel">
 <p class="stamp">Platsbanken &nbsp;·&nbsp; 26 Dec 2026</p>
@@ -119,6 +131,12 @@
 <p>On your own board you can do the same check with one of last week’s exports. Take a job you’d be surprised to miss and put its exact title next to the words your search uses. Look for an abbreviation, another spelling or a word that’s been joined to another one. It’s easy to miss Swedish compound words when you’re looking for a complete word on its own.</p>
 <p>Before keeping a new term, try it on a second set of adverts. Read a few of the extra matches. An abbreviation that makes perfect sense on a nursing board can mean something else entirely across a wider range of occupations. Remove it if the editor is spending longer rejecting the extras than finding useful ones.</p>
 <blockquote>“Which jobs did we miss?” is a much easier question to answer when you’ve kept a few examples of what you wanted.</blockquote>
+<h2 id="compounds">Where were the other 77?</h2>
+<p>On their own, <a href="#words/sg+pl">the two common Swedish words</a> found 423 of 500 titles. Of the 77 left out, 46 contained a longer word ending in <span lang="sv">sjuksköterska</span> or <span lang="sv">sjuksköterskor</span>. Those adverts reported 60 positions. We counted those endings separately to see what the whole words missed.</p>
+<p>The first seven terms found 440 titles. <a href="#words/en+sg+pl+short+district+med+surgery+contact+anaesthesia+theatre+intensive">Try all 12</a> and you’ll see 460. Those extra 20 adverts reported 33 positions. We picked these five specialist terms after reading this sample. The increase could be different on a fresh set of jobs.</p>
+<aside id="svenska" lang="sv"><h3>Vad händer med sammansatta ord?</h3>
+<p>En sökning i rubrikerna på de fristående orden <i>sjuksköterska</i> och <i>sjuksköterskor</i> gav 423 träffar. Av de 77 återstående rubrikerna innehöll 46 ett sammansatt ord med någon av de här ändelserna, till exempel <i>kirurgisjuksköterska</i>. De 46 annonserna avsåg enligt arbetsgivarna 60 tjänster.</p>
+<p>Vi gjorde en egen jämförelse av 500 annonser från Platsbanken den 26 december 2026. Vi testade inte sökfunktionen på Platsbankens webbplats. <a href="#words/sg+pl">Prova med två ord</a> och välj sedan fler yrkestitlar.</p></aside>
 <h2 id="live">Take a short list into the app</h2>
 <p>Pick the words you’d like to try and <a href="#plan-box">copy the settings above</a>. They start with Sweden and look in the title. We’ve left automatic alternatives switched off so you can see exactly which words you chose. A vertical line between words means that any one of them will do.</p>
 <p>Run the plan first. If you’ve already got a saved board called <code>swedish-titles</code>, choose a different name for this test. Keep that name for the next run so you retain its history and spending limit. Check the words, the market and the limit in the plan before you ask for current results.</p>
@@ -128,7 +146,7 @@
 <p>On 26 December 2026 at 17:56 UTC we took five pages of 100 adverts directly from <a href="https://data.arbetsformedlingen.se/dataservice/jobsearch/" lang="sv">Arbetsförmedlingen</a>, Sweden’s public employment service. We used the <a href="https://jobsearch.api.jobtechdev.se/">JobSearch service</a> for Platsbanken, selected <span lang="sv">Grundutbildade sjuksköterskor</span> (group <code>Z8ci_bBE_tmx</code>) and asked for the latest adverts first. This was a separate check of the public source.</p>
 <p>The 500 records had 500 different advert IDs and publication dates from 18 to 25 December. We searched only the headline, ignored upper and lower case and matched whole words. We kept the accents. We counted a title once if any selected word matched. Two adverts with different IDs could still describe the same job.</p>
 <p>Across the full sample, 126 adverts reported more than one position. Adding the position counts gave 861. We made no check of individual openings, eligibility, working language or suitability. The figures describe this batch only. The occupation group was chosen in advance, so they can’t tell you the success rate of an ordinary search across all jobs in Sweden.</p>
-<p class="credit"><a href="/assets/insights/swedish-nursing-counts.csv" download>Download the eight groups as a CSV</a> to check our sums. The file gives counts only. The row with two words joined by a plus sign contains the nine titles that would otherwise be easy to count twice.</p>
+<p class="credit">Download the counts for <a href="/assets/insights/swedish-nursing-counts.csv" download>the first seven words</a> or <a href="/assets/insights/swedish-specialist-titles.csv" download>all 12 words</a> as a CSV. The file gives counts only. The row with two words joined by a plus sign contains the nine titles that would otherwise be easy to count twice.</p>
 </article>
 <section class="end"><div class="wrap"><h2>Which adverts would make your next email?</h2><div class="endlinks"><a href="/insights/job-board-feed-filters.html">Try a pay filter</a><a href="/insights/job-alert-closing-times.html">Check closing times</a><a href="/products/jobs-api-all-sources.html">See how the app works</a></div></div></section>
 </main>

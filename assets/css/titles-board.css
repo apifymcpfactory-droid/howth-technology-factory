@@ -69,3 +69,15 @@ textarea{width:100%;font-size:.9rem;font-family:Consolas,monospace;padding:.8rem
 @media(max-width:520px){.choice{font-size:.94rem;gap:9px}.choice b{font-size:.88rem}.panel #explain{min-height:0}.action{font-size:.87rem;padding:.69rem .77rem}.try{gap:16px}.standfirst{line-height:1.41}}
 @media(max-width:345px){.choice{font-size:.86rem}.action{font-size:.82rem}}
 @media(prefers-reduced-motion:reduce){#match-bar{transition:none}}
+
+#more-titles{padding:9px 0 0;margin-top:8px;border-top:1px solid #dfe5eb;color:var(--navy)}
+#more-titles summary{display:list-item;padding:10px 0 12px;color:var(--blue)}
+#more-titles #special-count{font-weight:550;font-size:.95em}
+#more-titles p{margin:0;line-height:1.55}
+#specials{margin-top:16px}
+#specials .choice span{min-width:0;overflow-wrap:anywhere}
+#more-titles button{margin-top:10px}
+#svenska{overflow-wrap:anywhere}
+@media(min-width:851px){#more-titles summary{font-size:1rem}}
+#pick{scroll-margin:32px}
+article :is(p,aside){overflow-wrap:anywhere}
