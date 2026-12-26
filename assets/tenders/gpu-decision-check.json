@@ -5,7 +5,7 @@
   "source": "TED, Supplement to the Official Journal of the European Union. Original notices linked per record. Selection and analysis by Howth Technology Factory.",
   "terms": "https://ted.europa.eu/en/legal-notice",
   "brief": "A managed GPU provider has integration capacity and no installation crew. Which notice should they review first?",
-  "method": "The records retain fields saved by The Ultimate Tenders App in a studio run. The German and Slovenian excerpts are from the notices. Short excerpts can omit decisive conditions. We added the English reading, decision, review trigger and official HTML links by hand. No supplier eligibility is established.",
+  "method": "The records retain fields saved by The Ultimate Tenders App in a studio run. The excerpts come from the notices. The app returned “Prepare bid” because a future bid date was reported. “Bid lead” is a role. No individual has been assigned. A null amount means the saved row supplied no figure. Short excerpts can omit decisive conditions. We added the English reading, decision, review trigger and official HTML links in editorialGuide by hand. No supplier eligibility is established.",
   "records": [
     {
       "noticeId": "851756-2026",
@@ -35,7 +35,13 @@
         }
       ],
       "sourceUrl": "https://ted.europa.eu/en/notice/-/detail/851756-2026",
-      "excerpt": "Izdelava in montaža pohištva za potrebe MNZJU"
+      "excerpt": "Izdelava in montaža pohištva za potrebe MNZJU",
+      "action": "Prepare bid",
+      "actionDate": "2027-01-15",
+      "bidOwner": "Bid lead",
+      "amount": null,
+      "currency": null,
+      "observedAt": "2026-12-26T17:13:32.563Z"
     },
     {
       "noticeId": "893438-2026",
@@ -65,7 +71,13 @@
         }
       ],
       "sourceUrl": "https://ted.europa.eu/en/notice/-/detail/893438-2026",
-      "excerpt": "Der Auftrag umfasst die Lieferung, Einbringung, Installation, Inbetriebnahme, Dokumentation, Abnahme und den Service eines betriebsfertigen Lamarr-GPU-Cluster einschließlich der für den Betrieb erforderlichen IT-seitigen Infrastruktur. Der Auftragnehmer verantwortet die Ende-zu-Ende-Funktion des Auftrags von den in Anlage 6.2 dargestellten gebäudeseitigen Übergabepunkten für Stromversorgung und Kühlung bis zur vom ITMC bereitgestellten externen Netzübergabe. Persistente Forschungs-, Projekt-, Home-, Software- und Management-HA-Speicher sind nicht Bestand"
+      "excerpt": "Der Auftrag umfasst die Lieferung, Einbringung, Installation, Inbetriebnahme, Dokumentation, Abnahme und den Service eines betriebsfertigen Lamarr-GPU-Cluster einschließlich der für den Betrieb erforderlichen IT-seitigen Infrastruktur. Der Auftragnehmer verantwortet die Ende-zu-Ende-Funktion des Auftrags von den in Anlage 6.2 dargestellten gebäudeseitigen Übergabepunkten für Stromversorgung und Kühlung bis zur vom ITMC bereitgestellten externen Netzübergabe. Persistente Forschungs-, Projekt-, Home-, Software- und Management-HA-Speicher sind nicht Bestand",
+      "action": "Prepare bid",
+      "actionDate": "2027-01-29",
+      "bidOwner": "Bid lead",
+      "amount": null,
+      "currency": null,
+      "observedAt": "2026-12-26T17:13:32.563Z"
     },
     {
       "noticeId": "868566-2026",
@@ -88,7 +100,13 @@
         }
       ],
       "sourceUrl": "https://ted.europa.eu/en/notice/-/detail/868566-2026",
-      "excerpt": "Im Rahmen der vorliegenden Ausschreibung wird eine Full-Service-Anbieterin gesucht, die für den Kanton Luzern eine sichere, skalierbare und zukunftsfähige KI-Basisinfrastruktur bereitstellt. Der Beschaffungsgegenstand umfasst Inference as a Service, GPU as a Service, sichere Anbindungen sowie ergänzende Beratungs-, Schulungs-, Einführungs- und Integrationsleistungen und schlussendlich End-of-Life Services. Die Lösung muss KI-Funktionalitäten für Fachapplikationen und weitere berechtigte Anwendungsfälle zentral, kontrolliert und datenschutzkonform bereits"
+      "excerpt": "Im Rahmen der vorliegenden Ausschreibung wird eine Full-Service-Anbieterin gesucht, die für den Kanton Luzern eine sichere, skalierbare und zukunftsfähige KI-Basisinfrastruktur bereitstellt. Der Beschaffungsgegenstand umfasst Inference as a Service, GPU as a Service, sichere Anbindungen sowie ergänzende Beratungs-, Schulungs-, Einführungs- und Integrationsleistungen und schlussendlich End-of-Life Services. Die Lösung muss KI-Funktionalitäten für Fachapplikationen und weitere berechtigte Anwendungsfälle zentral, kontrolliert und datenschutzkonform bereits",
+      "action": "Prepare bid",
+      "actionDate": "2027-03-08",
+      "bidOwner": "Bid lead",
+      "amount": null,
+      "currency": null,
+      "observedAt": "2026-12-26T17:13:32.563Z"
     }
   ],
   "editorialGuide": {
@@ -106,7 +124,10 @@
       "sourcePhrase": "Installation, Inbetriebnahme",
       "reading": "The contractor must install and commission equipment.",
       "reconsiderWhen": "Reconsider if the team can deliver the installation and service obligations itself or through a permitted arrangement.",
-      "officialHtml": "https://ted.europa.eu/en/notice/893438-2026/html"
+      "officialHtml": "https://ted.europa.eu/en/notice/893438-2026/html",
+      "reviewQuestion": "Who can take responsibility for physical installation and commissioning under the tender terms?",
+      "confirmedInstaller": null,
+      "nextCheck": "Read the installation and subcontracting terms before accepting the work. If unclear, check for changes to the clarification deadline of 13 January 2027 at 23:59:59 CET before asking the buyer."
     },
     "868566-2026": {
       "decision": "managed services",
