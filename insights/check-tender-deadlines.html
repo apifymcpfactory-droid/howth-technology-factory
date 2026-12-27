@@ -72,13 +72,44 @@
 <h2 id="pair-title">Same buyer, same title. Which deadline would you keep?</h2>
 <p>Two Corserv road treatment notices give bidders until 2pm on <strong>22 January</strong> and <strong>29 January 2027</strong> respectively. Both give the same time for questions, 2pm on 20 January. If your tracker keeps the later row, it hides a week’s difference. Keep both references until you confirm the position with the buyer.</p>
 <p><a href="https://www.find-tender.service.gov.uk/Notice/118485-2026">First Cornwall notice</a> · <a href="https://www.find-tender.service.gov.uk/Notice/119551-2026">Second Cornwall notice</a></p>
-<h3>A cancellation on one reference and a scope change on the other</h3>
-<p>Yorwaste issued two notices for a waste wood treatment outlet. Their histories matter more than the matching title.</p>
-<ol><li><a href="https://www.find-tender.service.gov.uk/Notice/118942-2026">118942-2026</a> was followed by <a href="https://www.find-tender.service.gov.uk/Notice/119277-2026">a cancellation</a>. Retire that deadline.</li>
-<li><a href="https://www.find-tender.service.gov.uk/Notice/119273-2026">119273-2026</a> was <a href="https://www.find-tender.service.gov.uk/Notice/120651-2026">updated on 21 December</a>. The submission time stayed at noon on 21 January 2027. The mix of waste wood grades A, B and C was clarified. Check your facility’s acceptance criteria before pricing.</li></ol>
+<h3 id="yorwaste" style="scroll-margin-top:6rem">Which notice did the buyer cancel seven minutes later?</h3>
+<p>On 16 December, a second Yorwaste notice appeared at 14:40:17 UTC. At 14:47:33 the buyer cancelled the <strong>first</strong> one. Both carried the reference <code>PROC 27/28-033/P00032</code>. If you close every row with that reference, you lose the other bid too.</p>
+<p><strong>One search on 27 December returned two results.</strong> Our studio ran The Ultimate Tenders App on Apify with both procedure IDs. <a href="/assets/tenders/yorwaste-two-results.csv" download>Get the two results free (CSV)</a> or check the notices below.</p>
+<ol><li><strong>Closed or cancelled</strong> · <a href="https://www.find-tender.service.gov.uk/Notice/118942-2026">118942-2026</a> was followed by <a href="https://www.find-tender.service.gov.uk/Notice/119277-2026">a cancellation</a>. Retire the date for procedure <code>07d386</code>.</li>
+<li><strong>Prepare bid</strong> · <a href="https://www.find-tender.service.gov.uk/Notice/119273-2026">119273-2026</a> was <a href="https://www.find-tender.service.gov.uk/Notice/120651-2026">updated on 21 December</a>. The submission time for <code>07d446</code> stayed at noon on 21 January 2027, UK time. The notice gives 5pm on 6 January for questions. Confirm that your outlet can take the clarified mix of waste wood grades A, B and C before pricing.</li></ol>
+<p class="ufine">These are the report’s suggested actions. Always verify the latest notices, terms and suitability with the buyer. We calculated the 7 minutes and 16 seconds from UK Cabinet Office publication times. The CSV contains selected report fields and source links. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+<h3>Check whether anything has changed</h3>
+<p>Copy this search. Open the UK example on Apify, replace the Dundee input in the JSON editor and review before running. To monitor another bid, change the procedure IDs in <code>watch</code>.</p>
+<p><button class="ubtn" style="cursor:pointer;border:none" id="copy-wood-search" type="button" hidden>Copy two-ID search</button> <a class="ubtn" data-shopfront="apify" data-campaign-id="HTF-20261220-TENDERS-01" data-post-id="uta-wood-20261227" href="https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/uk-tender-deadline-changes">Open UK example on Apify ↗</a></p>
+<p class="ufine" id="wood-copy-msg" role="status"></p>
+<details id="wood-copy-panel"><summary>View the tested search</summary><pre style="overflow-wrap:anywhere;white-space:pre-wrap"><code id="wood-input">{
+  &quot;view&quot;: &quot;opportunities&quot;,
+  &quot;sources&quot;: &quot;uk&quot;,
+  &quot;watch&quot;: &quot;ocds-h6vhtk-07d386,ocds-h6vhtk-07d446&quot;,
+  &quot;maxNotices&quot;: 2,
+  &quot;documentLimit&quot;: 0
+}</code></pre><a href="/assets/tenders/yorwaste-search.json" download>Download the JSON</a></details>
+<p class="ufine">This search costs US$0.02 per saved report with results, including partial and repeated reports. Empty searches carry no report fee. Separate Apify charges may apply.</p>
+<script>
+(() => {
+  const button = document.querySelector('#copy-wood-search');
+  const status = document.querySelector('#wood-copy-msg');
+  const code = document.querySelector('#wood-input');
+  if (!button || !status || !code || !navigator.clipboard?.writeText) return;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(code.textContent.trim());
+      status.textContent = 'Copied. Replace the sample JSON in the UK example on Apify.';
+    } catch {
+      document.querySelector('#wood-copy-panel').open = true;
+      status.textContent = 'Select the search below and copy it manually.';
+    }
+  });
+  button.hidden = false;
+})();
+</script>
 <p><a class="ubtn" href="/assets/tenders/uk-same-title-tender-check.csv" download>Compare all seven pairs (CSV)</a></p>
 <p>Test your process with the free file. A single buyer and title can lead to different IDs. Verify each history before changing a due date or counting a new opportunity.</p>
-<p>For a fresh lookup, <a data-shopfront="apify" data-campaign-id="HTF-20261220-TENDERS-01" data-post-id="uta-pairs-20261226" href="https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/uk-tender-deadline-changes">open the Dundee example on Apify</a> and replace the <code>watch</code> value with <code>ocds-h6vhtk-07d446</code> for the second wood notice. Always confirm the current status with the official source. US$0.02 per saved expanded briefing with results, including partial and repeated reports. Separate Apify fees may apply.</p>
 <details><summary>How we found seven pairs</summary><p>We analysed the <a href="https://www.data.gov.uk/dataset/44846d4f-aa38-440b-b77c-3e086c8873d0/uk-public-procurement-notices-december-2026">Cabinet Office daily Find a Tender XML files</a> separately. In the week of 14–20 December there were 784 UK1 to UK4 notices. Keeping the last published record per procurement ID left 675. Ignoring case and whitespace in buyer name and title gave 668 combinations. Seven pairs needed review. Two pairs had different submission deadlines. These counts do not establish how many separate contracts were available.</p>
 <p>We checked those 14 IDs through 24 December for further events, including cancellations. Dates and times are UK local for these examples. The file is a historical sample. Later changes are possible. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p></details>
 </section>

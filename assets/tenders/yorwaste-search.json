@@ -1,0 +1,7 @@
+{
+  "view": "opportunities",
+  "sources": "uk",
+  "watch": "ocds-h6vhtk-07d386,ocds-h6vhtk-07d446",
+  "maxNotices": 2,
+  "documentLimit": 0
+}
