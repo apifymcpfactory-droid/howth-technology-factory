@@ -73,8 +73,17 @@
 <p>Two Corserv road treatment notices give bidders until 2pm on <strong>22 January</strong> and <strong>29 January 2027</strong> respectively. Both give the same time for questions, 2pm on 20 January. If your tracker keeps the later row, it hides a week’s difference. Keep both references until you confirm the position with the buyer.</p>
 <p><a href="https://www.find-tender.service.gov.uk/Notice/118485-2026">First Cornwall notice</a> · <a href="https://www.find-tender.service.gov.uk/Notice/119551-2026">Second Cornwall notice</a></p>
 <h3 id="yorwaste" style="scroll-margin-top:6rem">Which notice did the buyer cancel seven minutes later?</h3>
+<figure style="margin:1rem 0">
+<video aria-label="Which bid got binned? Two UK tender records in 58 seconds." controls playsinline preload="none" width="1280" height="720" style="display:block;width:100%;height:auto;max-width:48rem;aspect-ratio:16/9" data-product-video="eu-procurement-lead-review" poster="/assets/tenders/yorwaste-bid-desk.png">
+<source src="/assets/tenders/yorwaste-bid-desk.mp4" type="video/mp4">
+<track kind="captions" src="/assets/tenders/yorwaste-bid-desk.en.vtt" srclang="en" label="English">
+<a href="https://www.youtube.com/watch?v=6hmNq9M_YpU">Watch Which bid got binned? on YouTube</a>
+</video>
+<figcaption class="ufine">Which bid got binned? · 58 seconds. Ben shreds both files. Only one should have gone in the bin. Fictional characters, real UK notices. <a href="https://www.youtube.com/watch?v=6hmNq9M_YpU">Watch on YouTube</a></figcaption>
+</figure>
+<p><a href="/assets/tenders/yorwaste-two-results.csv" download>Compare the two results free (CSV)</a> · <a href="#yorwaste-recheck">Copy the search and review the Apify price</a></p>
 <p>On 16 December, a second Yorwaste notice appeared at 14:40:17 UTC. At 14:47:33 the buyer cancelled the <strong>first</strong> one. Both carried the reference <code>PROC 27/28-033/P00032</code>. If you close every row with that reference, you lose the other bid too.</p>
-<p><strong>One search on 27 December returned two results.</strong> Our studio ran The Ultimate Tenders App on Apify with both procedure IDs. <a href="/assets/tenders/yorwaste-two-results.csv" download>Get the two results free (CSV)</a> or check the notices below.</p>
+<p><strong>One search on 27 December returned two results.</strong> Our studio ran The Ultimate Tenders App on Apify with both procedure IDs. Here is how to check the results against the original notices.</p>
 <ol><li><strong>Closed or cancelled</strong> · <a href="https://www.find-tender.service.gov.uk/Notice/118942-2026">118942-2026</a> was followed by <a href="https://www.find-tender.service.gov.uk/Notice/119277-2026">a cancellation</a>. Retire the date for procedure <code>07d386</code>.</li>
 <li><strong>Prepare bid</strong> · <a href="https://www.find-tender.service.gov.uk/Notice/119273-2026">119273-2026</a> was <a href="https://www.find-tender.service.gov.uk/Notice/120651-2026">updated on 21 December</a>. The submission time for <code>07d446</code> stayed at noon on 21 January 2027, UK time. The notice gives 5pm on 6 January for questions. Confirm that your outlet can take the clarified mix of waste wood grades A, B and C before pricing.</li></ol>
 <p class="ufine">These are the report’s suggested actions. Always verify the latest notices, terms and suitability with the buyer. We calculated the 7 minutes and 16 seconds from UK Cabinet Office publication times. The CSV contains selected report fields and source links. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
@@ -91,7 +100,7 @@
 </ol>
 <p class="ufine">HTF tested a separate sorting rule on this example. All 24 row orders kept 120651-2026 for review. We then hid one procedure ID at a time. In all 96 trials the rule flagged the affected line and withheld the decision. Those missing IDs were simulated. The four source records all had IDs. We ran this test outside the app.</p>
 </details>
-<h3>Check whether anything has changed</h3>
+<h3 id="yorwaste-recheck" style="scroll-margin-top:6rem">Check whether anything has changed</h3>
 <p>Copy this search. Open the UK example on Apify, replace the Dundee input in the JSON editor and review before running. To monitor another bid, change the procedure IDs in <code>watch</code>.</p>
 <p><button class="ubtn" style="cursor:pointer;border:none" id="copy-wood-search" type="button" hidden>Copy two-ID search</button> <a class="ubtn" data-shopfront="apify" data-campaign-id="HTF-20261220-TENDERS-01" data-post-id="uta-wood-20261227" href="https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/uk-tender-deadline-changes">Open UK example on Apify ↗</a></p>
 <p class="ufine" id="wood-copy-msg" role="status"></p>
