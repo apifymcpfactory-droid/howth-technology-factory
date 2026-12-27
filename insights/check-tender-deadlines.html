@@ -78,6 +78,8 @@
 <ol><li><strong>Closed or cancelled</strong> · <a href="https://www.find-tender.service.gov.uk/Notice/118942-2026">118942-2026</a> was followed by <a href="https://www.find-tender.service.gov.uk/Notice/119277-2026">a cancellation</a>. Retire the date for procedure <code>07d386</code>.</li>
 <li><strong>Prepare bid</strong> · <a href="https://www.find-tender.service.gov.uk/Notice/119273-2026">119273-2026</a> was <a href="https://www.find-tender.service.gov.uk/Notice/120651-2026">updated on 21 December</a>. The submission time for <code>07d446</code> stayed at noon on 21 January 2027, UK time. The notice gives 5pm on 6 January for questions. Confirm that your outlet can take the clarified mix of waste wood grades A, B and C before pricing.</li></ol>
 <p class="ufine">These are the report’s suggested actions. Always verify the latest notices, terms and suitability with the buyer. We calculated the 7 minutes and 16 seconds from UK Cabinet Office publication times. The CSV contains selected report fields and source links. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p>
+<p><strong>Who arranges the haulage?</strong> Yorwaste does. The supplier nominates the receiving point and must show available processing capacity of at least 25,000 tonnes a year. Check that capacity against the corrected mix of grades before quoting.</p>
+<p>The <a href="https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07d386">cancellation record</a> names <code>07d446</code> as the replacement. Its <a href="https://www.find-tender.service.gov.uk/api/1.0/ocdsRecordPackages/ocds-h6vhtk-07d446">separate history</a> explains why a diary alone can miss a change. The grade description changed while the bid deadline stayed the same.</p>
 <details id="yorwaste-history" style="scroll-margin-top:6rem">
 <summary>Would reversing the file bring a cancelled bid back to life?</summary>
 <p>On 16 December, the first notice appeared at 08:46:06 UTC. The cancellation followed at 14:47:33 UTC. An export that gives only the date shows 16 December twice. Choosing the last line can make the answer depend on the order of your spreadsheet.</p>
@@ -85,7 +87,7 @@
 <ol>
 <li>Group by <code>procedureId</code>. Keep every notice, including the cancelled one, as evidence.</li>
 <li>Compare <code>publishedUTC</code> within each procedure. In this example the cancellation affects only <code>07d386</code>. Check the scope of any amendment against the buyer’s record.</li>
-<li>If an ID is missing, keep the line visible and ask for a check before assigning a bid or booking transport.</li>
+<li>If an ID is missing, keep the line visible and verify the notice before ruling the job out or reserving processing capacity.</li>
 </ol>
 <p class="ufine">HTF tested a separate sorting rule on this example. All 24 row orders kept 120651-2026 for review. We then hid one procedure ID at a time. In all 96 trials the rule flagged the affected line and withheld the decision. Those missing IDs were simulated. The four source records all had IDs. We ran this test outside the app.</p>
 </details>
