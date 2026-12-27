@@ -1,0 +1,106 @@
+{
+  "product": "The Ultimate Sales Signals App",
+  "guide": "https://howthtechnologyfactory.pro/insights/bodacc-crm.html",
+  "language": "fr",
+  "observed": "2026-12-27T02:26:08.713Z",
+  "purpose": "Compare one dated notice with five alternative, illustrative CRM states. Demonstration only. No account data, no live write, no outreach. Do not import these rows into a real CRM.",
+  "signal": {
+    "reference": "A20260248235",
+    "company": "BUN STATION",
+    "companyId": "132508979",
+    "date": "2026-12-26",
+    "country": "FR",
+    "source": "fr-transfers",
+    "sourceUrl": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260248235",
+    "title": "Business sale or transfer notice published",
+    "role": "Company named in the notice",
+    "action": "Confirm the parties, effective date and any correction on BODACC before changing the account owner, service agreement or marketing segment.",
+    "status": "watch",
+    "publisher": "DILA • BODACC, France",
+    "licence": "Licence Ouverte / Open Licence 2.0",
+    "terms": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0"
+  },
+  "separateReview": {
+    "checked": "2026-12-27T08:50:04.413Z",
+    "source": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260248235",
+    "issuer": "DILA • BODACC, France",
+    "sourceField": "listeprecedentproprietaire",
+    "sirenPreviousOwner": "428127211",
+    "activityStart": "2026-11-30",
+    "lagDays": 26,
+    "warning": "Previous owner and named company have different SIRENs. Neither publication nor matching is permission to contact someone. Verify the parties, dates and subsequent corrections."
+  },
+  "cases": [
+    {
+      "scenario": "two companies",
+      "demoCSV": "crmId,company,country,companyId,suppressed\r\nDEMO-101,BUN STATION,FR,132508979,FALSE\r\nDEMO-102,Ancien propriétaire fictif,FR,428127211,FALSE\r\n",
+      "expected": {
+        "match": "name + registry ID",
+        "crmId": "DEMO-101",
+        "disposition": "check timing",
+        "drafts": 0
+      }
+    },
+    {
+      "scenario": "prior only",
+      "demoCSV": "crmId,company,country,companyId,suppressed\r\nDEMO-102,Ancien propriétaire fictif,FR,428127211,FALSE\r\n",
+      "expected": {
+        "match": "unmatched",
+        "crmId": "",
+        "disposition": "check timing",
+        "drafts": 0
+      }
+    },
+    {
+      "scenario": "suppressed",
+      "demoCSV": "crmId,company,country,companyId,suppressed\r\nDEMO-101,BUN STATION,FR,132508979,TRUE\r\nDEMO-102,Ancien propriétaire fictif,FR,428127211,FALSE\r\n",
+      "expected": {
+        "match": "suppressed",
+        "crmId": "DEMO-101",
+        "disposition": "hold",
+        "drafts": 0
+      }
+    },
+    {
+      "scenario": "name only",
+      "demoCSV": "crmId,company,country,companyId,suppressed\r\nDEMO-101,BUN STATION,FR,,FALSE\r\n",
+      "expected": {
+        "match": "name only",
+        "crmId": "DEMO-101",
+        "disposition": "verify identity",
+        "drafts": 0
+      }
+    },
+    {
+      "scenario": "conflicting ID",
+      "demoCSV": "crmId,company,country,companyId,suppressed\r\nDEMO-101,BUN STATION,FR,428127211,FALSE\r\n",
+      "expected": {
+        "match": "conflict",
+        "crmId": "",
+        "disposition": "resolve conflict",
+        "drafts": 0
+      }
+    }
+  ],
+  "studioTest": {
+    "firstReportRows": 25,
+    "firstReportNoticesWithMultipleSirens": 13,
+    "secondReportRows": 25,
+    "repeatReferences": 0,
+    "distinctSirensAcrossBoth": 50,
+    "notes": "Previous history supplied in the second run. Different rows from a backlog, not new arrivals since the first search. No customer data."
+  },
+  "optionalSearch": {
+    "actor": "apifmcpfactory/company-profile-evidence-review",
+    "reviewURL": "https://console.apify.com/actors/z6IyremaODHkKHM7H?addFromActorId=z6IyremaODHkKHM7H&utm_source=htf-agent&utm_medium=discovery&utm_campaign=htf-20261226-signals-72&utm_content=ussa72-bodacc-agent",
+    "input": {
+      "mode": "signals",
+      "focus": "fr-transfers",
+      "days": 7,
+      "limit": 25
+    },
+    "pricing": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing",
+    "cost": "USD 0.01 per report of 1–25 new or changed signals including holds and watches. Platform fees may apply. Apify Free allows 3 shared reports per UTC month across both workflows.",
+    "requires": "Only with the account owner’s authorization. Inspect the price and usage limits in Apify first. No automatic execution or connection to a CRM."
+  }
+}

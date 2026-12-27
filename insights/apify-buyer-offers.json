@@ -67,6 +67,11 @@
           "url": "https://howthtechnologyfactory.pro/insights/sec-form-d-leads.json",
           "mediaType": "application/json",
           "purpose": "Check a Form D alert against the original filing. Distinguish the total offering from the amount reported sold. Ask for approval before any live search."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/bodacc-crm.json",
+          "mediaType": "application/json",
+          "purpose": "Test how two SIRENs in one French BODACC notice affect a CRM match. Five illustrative cases, no live account data. Check exclusions before any action."
         }
       ],
       "publicExample": {
