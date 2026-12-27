@@ -53,3 +53,17 @@ body{font-size:1.05rem}
 footer .wrap{align-items:flex-start;flex-direction:column;gap:0}
 }
 @media(max-width:370px){.brand{font-size:.94rem;max-width:49%;line-height:1.12}.bar .demo{padding:.5rem .65rem}.actions a.btn{width:100%;padding:.9rem}}
+#two-boards{margin-top:2.2rem;padding-top:1.55rem;border-top:1px solid #dad5c7}
+#two-boards .kicker{color:#75400a}
+.job-slips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.9rem;margin:1.3rem 0 .9rem}
+.job-slips div{background:#fff;border:1px solid #dfdacd;border-radius:1rem;padding:1.2rem}
+.job-slips dt{font-size:1.26rem;font-weight:780}
+.job-slips dd{margin:0;font-size:1.03rem}
+.job-slips dd:first-of-type{display:flex;gap:.45rem 1rem;flex-wrap:wrap;border-bottom:1px dashed #c3ccce;padding:.45rem 0 .9rem;margin-bottom:.75rem}
+.job-slips span{color:var(--muted)}
+#two-boards details{padding:0 1.15rem;border-radius:.9rem;background:#dfedf2}
+#two-boards details[open]{padding-bottom:.5rem}
+#two-boards summary{cursor:pointer;font-weight:760;min-height:48px;padding:.83rem 0;color:#113c4f}
+#two-boards details[open] summary{border-bottom:1px solid #b2c5ca}
+#two-boards summary:hover{text-decoration:underline;text-underline-offset:.2em}
+#two-boards .fine{margin-top:1.1rem}

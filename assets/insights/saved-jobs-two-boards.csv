@@ -1,0 +1,6 @@
+board,build,startedUTC,mode,sourceStatus,newJobs,changedJobs,unchanged,ready,pending,jobsInFeed,apifyEventCount,jobFeeUSD
+A,2.0.3,2026-12-19T10:14:17.695Z,preview,limited,5,0,0,5,0,5,5,0.0045
+A,2.0.3,2026-12-19T10:15:05.520Z,merge,limited,0,0,5,5,0,5,0,0
+A,2.0.3,2026-12-19T10:16:42.894Z,merge,limited,0,0,5,5,0,5,0,0
+B,2.0.8,2026-12-20T10:41:20.467Z,preview,limited,5,0,0,5,0,5,5,0.0045
+B,2.0.8,2026-12-20T10:41:49.126Z,merge,not requested,0,0,0,0,5,5,0,0

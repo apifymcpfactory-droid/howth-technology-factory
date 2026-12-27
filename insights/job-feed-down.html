@@ -45,7 +45,7 @@
 <a href="/assets/insights/job-feed-down.mp4">Watch the film as an MP4</a>
 </video>
 <p id="description">Your board had 12 jobs yesterday. This morning’s check found none. Dave, the office shredder, has a suggestion.</p>
-<nav aria-label="Film options"><a href="#script">Read the story</a><a href="/assets/insights/job-feed-down.mp4">Open the video</a></nav>
+<nav aria-label="Film options"><a href="#script">Read the story</a><a href="/assets/insights/job-feed-down.mp4">Open the video</a><a href="#two-boards">Compare two boards</a></nav>
 </div>
 </section>
 <section class="wrap paper">
@@ -53,7 +53,7 @@
 <h2>What would you send your subscribers?</h2>
 <p>If a feed fails, yesterday’s jobs could still be open. Keep them on file. Leave them out of your next alert until you can check. A closing date you already have is a different story.</p>
 <p>The Ultimate Jobs App lets you schedule checks on Apify. You can see which jobs need a second look before you publish.</p>
-<div class="ticket">
+<div class="ticket" id="try-board">
 <h3>Try 90 days in one run</h3>
 <p>On Apify, keep <strong>Try a 90-day example</strong> selected and press <strong>Start</strong>. Open <strong>Output</strong>, then <strong>My board</strong>. Compare days 36 and 38. How many of those 12 jobs are actually new?</p>
 <div class="actions">
@@ -65,6 +65,22 @@
 <h3>What does a live board cost?</h3>
 <p>You need a paid Apify plan for live jobs. Our job fee is $0.90 per 1,000 eligible new jobs. If your saved board remembers 900 jobs and you add 100 new ones, that’s $0.09 in job fees. Apify plan charges are separate.</p>
 <p><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources" data-product-id="jobs-api-all-sources" data-shopfront="apify" data-post-id="uja-dave-live-27">See The Ultimate Jobs App on Apify</a> <span aria-hidden="true">·</span> <a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/pricing">Check prices</a></p>
+<section id="two-boards" aria-labelledby="two-head">
+<p class="kicker">Five runs on Apify · Two saved boards</p>
+<h2 id="two-head">Would you put both lists in Friday’s email?</h2>
+<p>You’re preparing a weekly roundup. Each board has five listings. The last update on each cost $0 in job fees. Take a look at the two receipts.</p>
+<dl class="job-slips">
+<div><dt>Board A</dt><dd><strong>5 ready</strong> <span>0 waiting</span></dd><dd>The app checked the same five jobs again. All five were unchanged.</dd></div>
+<div><dt>Board B</dt><dd><strong>0 ready</strong> <span>5 waiting</span></dd><dd>The last update kept all five jobs on file. It didn’t check the source.</dd></div>
+</dl>
+<details>
+<summary>Which jobs would we hold?</summary>
+<p><strong>All five on B.</strong> Leave them on file and check them before sending the email. On A, five passed the check. If you promised readers <em>new</em> jobs only, neither update added any.</p>
+<p>The first run on each board added five jobs, at $0.0045 per board. Across all five runs, ten additions cost <strong>$0.009 in job fees</strong>. That’s less than one US cent. A paid Apify plan costs extra.</p>
+<p><a href="#try-board">Try a free example where the source comes back</a></p>
+</details>
+<p class="fine"><a href="/assets/insights/saved-jobs-two-boards.csv" download>Download the five receipts (CSV)</a> or <a href="/assets/ultimate-jobs/check-repeat.json">see how we checked them</a>. These figures are from our own runs on 19 and 20 December 2026. They show what the app recorded then. They don’t tell you which jobs are open today.</p>
+</section>
 <div id="script">
 <h2>The film in words</h2>
 <p>To a swing tune, a stack of 12 job ads appears above a bright red office shredder. Yesterday there were 12 jobs. Today the feed has failed. Would you delete them all? Dave’s eyes light up.</p>
