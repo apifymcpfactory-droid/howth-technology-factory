@@ -22,12 +22,12 @@
 <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/insights/japan-crm.png">
 <meta name="twitter:image:alt" content="One Japanese corporate number, two company names. Review the existing CRM account before importing a new one.">
 <link rel="icon" href="/assets/insights/htf-agentic-mark.png">
-<link rel="stylesheet" href="/assets/css/japan-crm.css">
+<link rel="stylesheet" href="/assets/css/japan-crm.css?v=review-2">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/japan-crm.html","headline":"The Ultimate Sales Signals App | 法人番号で社名変更を確認","description":"法人番号を使って、社名変更によるCRMの二重登録を防ぐ方法。国税庁の実例と、変更情報を最大5件確認できる検索条件を紹介します。 Check a Japanese company name change before you import a duplicate.","image":["https://howthtechnologyfactory.pro/assets/insights/japan-crm.png"],"datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"inLanguage":["ja","en"],"citation":"https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2160002004147"}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
 <script defer src="/assets/js/main.js" data-analytics-only></script>
-<script defer src="/assets/js/japan-crm.js"></script>
+<script defer src="/assets/js/japan-crm.js?v=review-2"></script>
 </head>
 <body>
 <a href="#start" class="skip"><span lang="ja">検索条件へ</span><span lang="en">Skip to search</span></a>
@@ -79,8 +79,18 @@
 <select id="match"><option value="one">1</option><option value="zero">0</option><option value="many">2+</option></select>
 <output for="match" id="outcome" aria-live="polite"></output>
 </div>
-<p><span lang="ja">一致する取引先が1件なら、担当者の確認後に旧商号を別名として残し、社名の更新を検討します。0件または複数件の場合は、照合が済むまで登録を保留します。</span><span lang="en">If one record matches, review a name update and preserve the former name as an alias. With zero or multiple matches, hold the import until someone can resolve the identity.</span></p>
+<p><span lang="ja">一致する取引先が1件なら、社名の変更を確認し、承認された場合に限り旧商号を別名として残します。0件または複数件の場合は、照合が済むまで登録を保留します。</span><span lang="en">If one record matches, review the name change. Keep the former name as an alias only if approved. With zero or multiple matches, hold the import until someone can resolve the identity.</span></p>
 <p><span lang="ja">この例は照合手順の説明です。CRMは更新されません。社名変更から購買意欲は判断できません。</span><span lang="en">This exercise leaves your CRM untouched. A change of name says nothing about intent to buy.</span></p>
+<details id="identity-check">
+<summary><span lang="ja">同じ更新を2回読み込んだ後、法人番号を削除したら？</span><span lang="en">What if a repeated record arrives without its ID?</span></summary>
+<p><span lang="ja">JSONのサンプルを使い、テスト環境で次の3通りを試してください。</span><span lang="en">Use the JSON example below to test your import in a scratch copy.</span></p>
+<ol>
+<li><span lang="ja">国と法人番号が完全に一致する取引先が1件なら、確認用のタスクを1件作成し、メモを加えます。</span><span lang="en">Match country and corporate number to exactly one account. Open one review and add a note.</span></li>
+<li><span lang="ja">同じレコードを再度読み込みます。タスクは1件のまま、メモも残ることを確認します。</span><span lang="en">Import the same record again. You should still have one review with your note intact.</span></li>
+<li><span lang="ja"><code>companyId</code> だけを削除して再度試します。参照番号が同じでも照合は保留します。既存のメモは残します。</span><span lang="en">Remove only <code>companyId</code> and retry. Hold that row even though its reference looks familiar. Keep the existing note.</span></li>
+</ol>
+<p><span lang="ja">重複判定の前に法人番号を確認します。参照番号やURLに含まれる数字で補完しません。取引先の追加、更新、外部への送信はいずれも0件です。</span><span lang="en">Check identity before duplicates. Never infer a missing ID from the reference or URL. Expect zero account creations, updates or outbound messages.</span></p>
+</details>
 <a class="download" href="/insights/japan-crm.json"><span lang="ja">AIエージェント用の照合テストを開く</span><span lang="en">Test your CRM agent against this record</span> · JSON ↗</a>
 </section>
 <section id="fees">
@@ -93,6 +103,27 @@
 </div>
 <p><span lang="ja">新規・変更分は要確認・保留分を含めて1〜25件で0.01米ドルです。0件の場合や、指定した履歴と比較して変更がない場合、レポート料金はかかりません。Apify Freeは両機能を合わせて1アカウントあたり月3レポートまでです（UTC基準）。Apifyの利用料が別途発生する場合があります。</span><span lang="en">A report of 1–25 new or changed signals costs US$0.01, including watch and hold records. Empty and fully unchanged results against supplied history carry no report fee. Apify Free allows three reports per account per UTC month across both workflows. Platform charges may apply.</span></p>
 <a  data-shopfront="apify" data-product-id="company-profile-evidence-review" data-post-id="ussa72-japan-crm-fees" href="https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing?utm_source=htf&amp;utm_medium=insights&amp;utm_campaign=htf-20261226-signals-72&amp;utm_content=ussa72-japan-crm-fees"><span lang="ja">最新の料金を確認 ↗</span><span lang="en">Check current prices ↗</span></a>
+<div class="batch" id="timing" hidden>
+<h3><span lang="ja">正しく処理できた変更1件あたりの時間は？</span><span lang="en">How much time does each correct decision take?</span></h3>
+<p><span lang="ja">同じ週の同じデータを両方の方法で確認します。保留や重複の再確認にかかった時間も含めます。正しく処理できた変更だけを1件ずつ数え、未解決のものは除きます。</span><span lang="en">Try both methods on the same weekly sample. Include time spent checking holds and duplicates. Count each correctly resolved change once. Leave unresolved rows out of the count.</span></p>
+<div class="compare">
+<fieldset><legend><span lang="ja">現在の方法</span><span lang="en">Current process</span></legend>
+<label for="currentTime"><span lang="ja">合計時間（分）</span><span lang="en">Total reviewer minutes</span></label>
+<input id="currentTime" type="number" step="any" min="0" inputmode="decimal" autocomplete="off">
+<label for="currentCount"><span lang="ja">正しく処理できた件数</span><span lang="en">Correctly resolved changes</span></label>
+<input id="currentCount" type="number" step="1" min="0" inputmode="numeric" autocomplete="off">
+</fieldset>
+<fieldset><legend><span lang="ja">今回のテスト</span><span lang="en">Trial with this search</span></legend>
+<label for="trialTime"><span lang="ja">合計時間（分）</span><span lang="en">Total reviewer minutes</span></label>
+<input id="trialTime" type="number" step="any" min="0" inputmode="decimal" autocomplete="off">
+<label for="trialCount"><span lang="ja">正しく処理できた件数</span><span lang="en">Correctly resolved changes</span></label>
+<input id="trialCount" type="number" step="1" min="0" inputmode="numeric" autocomplete="off">
+</fieldset>
+</div>
+<output for="currentTime currentCount trialTime trialCount" id="speed" aria-live="polite"></output>
+<p class="fine"><span lang="ja">集計値のみを入力してください。計算はブラウザ内で行い、料金は含みません。</span><span lang="en">Enter totals only. This calculation runs in your browser and excludes fees.</span></p>
+<a href="#start"><span lang="ja">5件の検索条件に戻る ↑</span><span lang="en">Get the five-record search ↑</span></a>
+</div>
 <div class="ask" id="agency">
 <h3><span lang="ja">複数の顧客のCRMを管理していますか？</span><span lang="en">Managing CRM imports for several clients?</span></h3>
 <p><span lang="ja">ご利用のCRM、月間レポート数の目安、照合で困っている点をお知らせください。顧客のデータや認証情報は不要です。</span><span lang="en">Tell Shane which CRM you use, roughly how many reports you need per month and what would make a match unsafe. Leave out client records and credentials.</span></p>

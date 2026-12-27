@@ -45,5 +45,33 @@
     "consoleUrl": "https://console.apify.com/actors/z6IyremaODHkKHM7H?addFromActorId=z6IyremaODHkKHM7H&utm_source=htf&utm_medium=insights&utm_campaign=htf-20261226-signals-72&utm_content=ussa72-japan-crm-agent",
     "instructions": "Offline example first. Ask the account owner before starting a live search on Apify. Results change. Check source scope and freshness. A report of 1–25 new or changed signals including holds costs US$0.01. Platform charges may apply.",
     "currentPricing": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing"
+  },
+  "repeatCheck": {
+    "purpose": "Test your own CRM import in a scratch copy. These are recommended checks for a reviewer. The exercise does not connect to your CRM.",
+    "identity": "First require one exact match on country and the supplied companyId. Never infer a missing ID from the reference or URL. Only then check the source and reference for an exact replay.",
+    "steps": [
+      {
+        "input": "observedFields",
+        "action": "Open one review and add a reviewer note.",
+        "openReviews": 1,
+        "heldInputs": 0
+      },
+      {
+        "input": "Replay observedFields without edits.",
+        "openReviews": 1,
+        "heldInputs": 0,
+        "reviewerNotePreserved": true
+      },
+      {
+        "input": "Remove only companyId. Leave reference and sourceUrl unchanged.",
+        "openReviews": 1,
+        "heldInputs": 1,
+        "reviewerNotePreserved": true
+      }
+    ],
+    "totalNewAccounts": 0,
+    "automaticAccountUpdates": 0,
+    "outboundActions": 0,
+    "compare": "https://howthtechnologyfactory.pro/insights/japan-crm.html?lang=en#timing"
   }
 }

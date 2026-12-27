@@ -70,3 +70,13 @@ footer div{padding:1.6rem 0;column-gap:1.7rem}
 .batch p,.ask p{margin-block:.8rem 0}
 .ask{border-top:5px solid var(--plum)}
 .ask a{display:inline-block;margin-top:.7rem}
+#identity-check ol{margin:.8rem 0;padding-inline-start:1.55rem}
+#identity-check p,#identity-check li+li{margin-top:.65rem}
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;margin:1.35rem 0 1rem}
+.compare fieldset{margin:0;padding:0;min-width:0;border:0}
+.compare legend{font-weight:750;padding:0}
+.compare label{display:block;color:var(--muted);font-size:.96rem;margin:.5rem 0 .22rem}
+.compare input{display:block;background:var(--light);color:var(--ink);font:inherit;width:100%;border:1px solid var(--muted);border-radius:6px;padding:.37rem .65rem}
+#speed{border-left:4px solid var(--plum);padding:.5rem .85rem;font-weight:650;display:block}
+#timing a{display:inline-block;margin-top:.85rem}
+@media(max-width:640px){.compare{grid-template-columns:1fr}#timing{padding:1.15rem}}
