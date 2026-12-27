@@ -136,6 +136,8 @@ export function formatReview(bins, keyword) {
 function start() {
   const node = id => document.getElementById(id);
   const links = [...node('terms').querySelectorAll('a')];
+  const originalTitle = node('topic').textContent;
+  const originalIntro = node('topicBody').cloneNode(true);
   function paint() {
     const route = location.hash.toLowerCase();
     const found = examples.findIndex(s => route === '#try/' + s[0].toLowerCase());
@@ -146,6 +148,10 @@ function start() {
       else a.removeAttribute('aria-current');
     });
     const [term,n,m,left,word,right,explain] = examples[choice];
+    node('topic').textContent = term === 'IT' ? 'Why did an IT job alert send me to the gym?' : originalTitle;
+    const intro = node('topicBody');
+    if (term === 'IT') intro.textContent = 'We searched 500 job titles for “IT”. An ad for a fitness counselor turned up. Check the two letters after the F.';
+    else intro.replaceChildren(...originalIntro.cloneNode(true).childNodes);
     const mark = document.createElement('mark');
     mark.textContent = word;
     node('cut').replaceChildren(left, mark, right);
