@@ -13,7 +13,19 @@
   const slots=get('slots'), sold=get('sold'), group=get('group'), cap=get('cap');
   const error=get('error'), summary=get('summary'), dots=get('dots'), reset=get('original');
   const value=field=>/^\d{1,3}$/.test(field.value)?Number(field.value):NaN;
+  function readPlan(hash,choices){
+    const m=/^#plan\/([a-zA-Z]{2,9})\/([1-9]\d{0,2})\/(0|[1-9]\d{0,2})\/([1-4])$/.exec(hash);
+    if(!m || !choices.includes(m[1]) || Number(m[2])>500 || Number(m[3])>Number(m[2])) return null;
+    return m.slice(1);
+  }
+  const share=get('share'), copied=get('copied'), linkBox=get('copyLabel'), link=get('copyUrl');
+  const choices=Array.from(group.options,o=>o.value);
+  const localLink=()=>location.origin+location.pathname+'#plan/'+[group.value,value(slots),value(sold),cap.value].join('/');
+  let revision=0;
   function refresh() {
+    revision++;
+    linkBox.hidden=copied.hidden=true;
+    link.value='';
     const spaces=value(slots),paid=value(sold),limit=Number(cap.value);
     const valid=spaces>=1&&spaces<=500;
     sold.max=String(valid?spaces:500);
@@ -21,6 +33,7 @@
     const report=plan(buckets,spaces,paid,limit);
     slots.setAttribute('aria-invalid',String(!valid));
     sold.setAttribute('aria-invalid',String(!(paid>=0&&paid<=Number(sold.max))));
+    share.disabled=!report;
     summary.hidden=!report;
     error.hidden=!!report;
     if(!report){
@@ -49,9 +62,36 @@
   }
   for(const field of [slots,sold]) field.addEventListener('input',refresh);
   for(const field of [group,cap]) field.addEventListener('change',refresh);
-  reset.hidden=false;
+  get('tools').hidden=false;
+  share.addEventListener('click',async()=>{
+    if(share.disabled) return;
+    const url=localLink();
+    const seen=revision;
+    link.value=url;
+    try{
+      await navigator.clipboard.writeText(url);
+      if(seen!==revision)return;
+      copied.textContent='Link copied. It opens these four choices on the sample.';
+    }catch{
+      if(seen!==revision)return;
+      copied.textContent='Copy this link to share your choices.';
+      linkBox.hidden=false;
+      link.focus();
+      link.select();
+    }
+    copied.hidden=false;
+  });
   reset.addEventListener('click',()=>{
     slots.value='50'; sold.value='3'; group.value='usremote'; cap.value='2'; refresh();
   });
+  function loadChoice(){
+    const args=readPlan(location.hash,choices);
+    if(!args)return;
+    [group.value,slots.value,sold.value,cap.value]=args;
+    refresh();
+    get('plan').scrollIntoView({block:'start'});
+  }
+  window.addEventListener('hashchange',loadChoice);
   refresh();
+  loadChoice();
 })();

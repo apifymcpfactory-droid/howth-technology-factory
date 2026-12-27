@@ -17,12 +17,12 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/css/job-board-backfill.css">
+<link rel="stylesheet" href="/assets/css/job-board-backfill.css?v=2">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Ultimate Jobs App | Job board backfill calculator","description":"Filling a job board? Set aside space for paid ads. See how many listings you could use from a real 500-job import. Try the free demo on Apify.","inLanguage":"en","datePublished":"2026-12-27","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"image":"https://howthtechnologyfactory.pro/assets/insights/job-board-backfill.png","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/job-board-backfill.html"}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
 <script defer src="/assets/js/main.js" data-analytics-only></script>
-<script defer src="/assets/js/job-board-backfill.js"></script>
+<script defer src="/assets/js/job-board-backfill.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#plan">Skip to the calculator</a>
@@ -64,7 +64,12 @@
 <div class="blocks" id="dots" aria-hidden="true"><i class="booked"></i><i class="booked"></i><i class="booked"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="key"><span class="reserve" id="reserved">3 paid</span><span id="checks">47 to check</span><span class="empty" id="missing">0 gaps</span></div>
 </div>
-<button type="button" id="original" hidden>Restore the example</button>
+<div class="tools" hidden id="tools">
+<button type="button" id="share">Copy this plan</button>
+<button type="button" id="original">Restore the example</button>
+</div>
+<p class="fine" id="copied" role="status" hidden></p>
+<label id="copyLabel" hidden>Link to these numbers <input id="copyUrl" type="text" readonly></label>
 <noscript><p>The figures above are the starting example. Turn on JavaScript to change them.</p></noscript>
 </section>
 </div></section>
