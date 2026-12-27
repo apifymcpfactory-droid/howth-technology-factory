@@ -56,6 +56,15 @@ try{
     a.href='https://ted.europa.eu/en/notice/-/detail/'+encodeURIComponent(id);
     small.textContent=m+' · CPV '+cpv+' · '+id+' · Published '+pub+' · Response '+due;
     li.append(a,small);
+    if(id==='881943-2026'){
+      small.textContent=m+' · CPV '+cpv+' · '+id+' · Published '+pub+' · Notice cancellation';
+      const reason=document.createElement('a');
+      reason.href='https://ted.europa.eu/pl/notice/881943-2026/html';
+      reason.textContent='Section 10 records the cancellation of notice 875029-2026. Check with the buyer before relying on any date for this project.';
+      li.append(reason);
+      list.append(li);
+      continue;
+    }
     if(id==='882723-2026' && $('kilkenny')){
       const check=document.createElement('a');
       check.href='#kilkenny';
