@@ -1,0 +1,40 @@
+@import url("/assets/css/job-board-categories.css?v=1");
+:root{--gold:#ffbf4a;--ink:#132a40;--deep:#0a2335;--paper:#f6f7fa}
+.hero .label{margin-bottom:1.02rem}
+.hero .fine a{color:white}
+.hero aside .data b{min-width:3.3em;text-align:right}
+.hero .top{padding-block:clamp(2rem,4vw,3.8rem)}
+#check{scroll-margin:10px}
+#check .label{margin-bottom:.55rem}
+#check .check{grid-template-columns:1.14fr minmax(0,1fr)}
+.controls label{display:block;font-weight:720}
+small{font-weight:500;display:block;color:var(--steel)}
+.amountfield{display:flex;align-items:center;gap:.45rem;margin:.75rem 0}
+.amountfield input{font:inherit;font-weight:700;font-size:1.45rem;border:1px solid #6a7c92;border-radius:.5rem;padding:.4rem;width:6rem;text-align:center}
+.amountfield b{font-size:1.6rem}
+#hint{font-size:.94rem;color:#873000}
+#hint:empty,#feedback:empty{margin:0}
+.tools button{min-width:3.92rem}
+button[aria-pressed=true]{color:white;background:#153b5c;border-color:#153b5c}
+.promises{display:grid;grid-template-columns:1fr 1fr;gap:.76rem}
+.choice{background:#153552;color:white;border-radius:.68rem;padding:1rem}
+.choice.alt{background:#dcebf7;color:#10273d}
+.choice p{font-size:1rem;font-weight:630;line-height:1.3}
+.choice>strong{display:block;font-size:2.28rem;letter-spacing:-.04em;line-height:1.1}
+#strict{color:var(--gold)}
+.answer{position:static}
+.answer .amount{margin-bottom:0}
+progress{width:100%;height:1.15rem;margin:.64rem 0;accent-color:#175989}
+.legend{gap:1rem;align-items:baseline}
+.legend strong{font-variant-numeric:tabular-nums}
+#plain,#feedback:not(:empty){display:block;font-size:.92rem;margin:1rem 0 0}
+#direct{font:inherit;border:1px solid #758093;border-radius:.4rem;margin-top:.32rem;padding:.62rem;width:100%}
+.contrast .steps{min-width:0}
+.contrast .steps p{color:var(--ink)!important;font-size:1.02rem!important}
+.story p{max-width:76ch}
+.story a{overflow-wrap:anywhere}
+header a:last-child{text-align:right}
+@media(max-width:880px){#check .check{grid-template-columns:1fr}}
+@media(max-width:550px){.choice{padding:.86rem}.choice>strong{font-size:1.92rem}.tools button{font-size:1rem;min-height:44px}.hero .top{gap:1.21rem}.hero aside .data{padding:.5rem}.hero aside .data b{min-width:2.9em}.legend{gap:.62rem}}
+@media(max-width:364px){.choice p{font-size:.93rem}.choice{padding:.64rem}.choice>strong{font-size:1.72rem}.hero .data b{font-size:1.25rem}.promises{gap:.4rem}}
+@media print{.tools,.extras,.amountfield,.controls{display:none!important}.choice{border:1px solid #888}#strict{color:black!important}}
