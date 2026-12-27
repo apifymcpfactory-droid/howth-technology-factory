@@ -16,6 +16,12 @@
   function render(item) {
     const result = summary(item);
     byId('pick').value = item.key;
+    const chart = byId('chart-download');
+    if (chart) {
+      chart.href = '/assets/insights/ireland/irish-vacancies-' + item.key + '.png';
+      chart.textContent = item.key === 'all' ? 'Download the national chart (PNG)' : 'Download the chart for this sector (PNG)';
+      chart.setAttribute('aria-label', 'Download the chart for ' + result.name + ' as a PNG');
+    }
     byId('label').textContent = result.name;
     byId('amount').textContent = fmt(item.n[8]);
     byId('diff').textContent = result.change;
