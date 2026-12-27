@@ -58,5 +58,22 @@
       "example_action": "withhold for manual review"
     }
   ],
-  "decision": "If a downstream system treats every time as a submission deadline, send no timestamp. Ask the bid owner to check the latest pack and seek clarification now."
+  "decision": "If a downstream system treats every time as a submission deadline, send no timestamp. Ask the bid owner to check the latest pack and seek clarification now.",
+  "source_recheck": {
+    "date": "2026-12-27",
+    "portal_id": "9706847",
+    "source_times_unchanged": true,
+    "estimates_in_euros": {
+      "TED_882723_2026_v01": {
+        "label": "EstimatedOverallContractAmount",
+        "amount": 3250000
+      },
+      "eTenders_9706847": {
+        "label": "Estimated value (EUR)",
+        "amount": 3000000
+      }
+    },
+    "amount_for_forecast": null,
+    "reason": "The public displays differ. Confirm the basis and scope with the buyer before forecasting. No award or budget change is inferred."
+  }
 }
