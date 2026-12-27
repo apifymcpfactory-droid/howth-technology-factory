@@ -8,7 +8,7 @@
     "currency": "USD",
     "event": "job-returned",
     "unit": 0.0009,
-    "appliesTo": "New or changed jobs on the saved board, while history still covers them. Live searches need a paid Apify plan. Keep plan and any separate platform costs outside this calculation. Classic searches can charge for repeated rows."
+    "appliesTo": "Eligible new jobs on the saved board. While the board remembers a job, an update to it or a repeat has no new job fee. Live searches need a paid Apify plan. Keep plan and any separate platform costs outside this calculation. Classic searches can charge for repeated rows."
   },
   "runs": [
     {
