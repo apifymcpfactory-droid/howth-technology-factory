@@ -100,3 +100,15 @@ footer a:first-child{color:var(--ink);font-weight:700;margin-right:auto}
 @media(max-width:950px){.hero,.picker{grid-template-columns:1fr;gap:34px}.hero,.picker,.guide{max-width:710px;margin-left:auto;margin-right:auto}h1 br{display:none}h1 br:after{content:" "}.intro{max-width:58ch}.board h2{font-size:28px}.hero{padding:47px 0}.picker{padding:35px}.hours li{grid-template-columns:65px 1fr 30px 80px}.dots i{flex-basis:40px}}
 @media(max-width:560px){body{font-size:16px}.wrap{width:91%}.top{min-height:69px;gap:9px}.top .brand{gap:8px;font-size:14px;max-width:211px}.top img{width:31px;height:31px}.top>a:last-child{font-size:13px}.hero{padding:32px 0;gap:28px}h1{font-size:clamp(41px,10.5vw,52px);line-height:1.04;letter-spacing:-.057em;margin:12px 0 16px}h1 br{display:block}.eyebrow{font-size:11px;letter-spacing:.076em}.intro{font-size:18px}.jump{gap:14px;margin-top:21px}.action{width:100%}.sub{margin:auto}.board,.picker{padding:22px 19px;border-radius:19px}.board h2{font-size:23px}.hours li{grid-template-columns:46px minmax(0,1fr) 17px 58px;gap:7px}.dots{gap:3px}.display p:first-child{font-size:15px;gap:12px}.display{margin:20px 0 16px}.display strong{font-size:36px}.board .note{font-size:13px}.try{padding:19px 16px}.pair button,.pair a{width:100%}.guide{margin:45px auto;font-size:17px}.card{padding:20px 17px}.card p,.method{font-size:16px}.trades label{font-size:15px;padding:9px 10px}.method li{font-size:15px}pre{font-size:13px}.board h2{line-height:1.16}#times span{font-size:14px}}
 @media(forced-colors:active){#times input:checked+span,.trades label:has(input:checked){outline:2px solid Highlight}#times input:focus-visible+span{outline:3px dashed LinkText}.dots i{border:2px solid CanvasText}}
+
+.sector{margin-top:19px}
+.staff{margin:22px auto 0;border:1px solid #d5cced;border-radius:20px;padding:0;background:#fff}
+.staff>summary{padding:18px clamp(15px,3vw,34px);line-height:1.45;font-size:clamp(16px,2vw,20px)}
+.staff[open]>summary{border-bottom:1px solid #d5cced}
+.staff .picker{border:0;border-radius:0 0 20px 20px;align-items:start}
+.staff .lot,.staff .try{min-width:0;overflow-wrap:anywhere}
+.staff .lot p+p{margin-top:16px}
+.staff .lot .note strong{color:var(--ink)}
+.staff .copy[hidden]{display:none}
+@media(max-width:950px){.staff{max-width:760px}.staff .picker{margin:0 auto;width:100%;max-width:none}}
+@media(max-width:700px){.staff .picker{gap:20px}.staff .try h2,.staff .lot h3{font-size:24px;line-height:1.13;margin:7px 0 10px}.staff .try p{margin:8px 0;line-height:1.42}.staff .pair{margin-top:13px}.staff .picker{padding:14px}.staff .try{padding:12px 14px}.staff>summary{padding:12px 14px}.staff .lot{padding:0 6px 6px}.staff .lot p+p{margin-top:11px}}

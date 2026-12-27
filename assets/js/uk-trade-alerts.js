@@ -86,4 +86,32 @@
   refresh();
   copy.hidden = false;
   details.open = false;
+  const staff = byId('staffing');
+  const staffInput = byId('staff-input');
+  const staffButton = byId('copy-staff');
+  const staffText = byId('staff-query');
+  const staffAck = byId('staff-ack');
+  staffInput.open = false;
+  staff.open = location.hash === '#staffing';
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#staffing') staff.open = true;
+  });
+  staffButton.hidden = false;
+  staffButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(staffText.textContent);
+      staffAck.textContent = 'Staffing search copied. Paste into Input → JSON on Apify.';
+      staffButton.textContent = 'Copied ✓';
+    } catch {
+      staffInput.open = true;
+      const selection = window.getSelection();
+      if (selection) {
+        const range = document.createRange();
+        range.selectNodeContents(staffText);
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      staffAck.textContent = 'Copy the JSON shown below and paste it into Apify.';
+    }
+  });
 })();
