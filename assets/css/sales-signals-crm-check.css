@@ -103,4 +103,41 @@ footer .bar span{margin-right:auto;font-weight:650}
 @media(max-width:346px){.open span{display:none}.open{font-size:13px}.brand img{width:28px;height:28px}.brand{font-size:15px;gap:7px}.bar{gap:9px}}
 @media print{.first-action{display:none}.intro{display:block}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.wire-link{display:inline-block;margin-top:18px;color:var(--blue);font-size:16px;font-weight:650}
+.cabling{scroll-margin-top:12px;border:1px solid var(--line);border-radius:20px;margin-top:35px;background:#fff;overflow-wrap:anywhere}
+.cabling>summary{padding:21px clamp(18px,3vw,38px);font-size:clamp(18px,2.1vw,25px);line-height:1.24;letter-spacing:-.02em}
+.cabling>summary::marker,.wire-notes summary::marker,.wire-run summary::marker{color:var(--blue)}
+.wire-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:stretch}
+.wire-stats,.wire-run{padding:clamp(21px,3vw,38px);min-width:0}
+.wire-stats{background:var(--ink);color:#fff}
+.wire-run{border-block:1px solid var(--line);color:var(--muted)}
+.wire-kicker{font-size:15px;font-weight:700;color:var(--gold);margin:0}
+.wire-stats h2,.wire-run h3{font-size:clamp(24px,2.25vw,32px);line-height:1.13;letter-spacing:-.035em;margin:8px 0 16px}
+.wire-run h3{color:var(--ink)}
+.wire-run p{line-height:1.45}
+.wire-run .over{margin:0}
+.wire-stats label,.wire-date,.wire-price,.wire-notes,#wire-check{font-size:15px;line-height:1.45}
+.wire-stats label{display:block;color:var(--tint);margin:0 0 5px}
+#wire-state,#wire-json{padding:10px 12px;color:var(--ink);background:#fff;font:inherit;width:100%;border:1px solid var(--line);border-radius:9px}
+#wire-state{font-weight:650}
+#wire-state:focus-visible{outline-color:var(--gold)}
+.wire-counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:21px 0}
+.wire-counts p{margin:0;display:grid;gap:4px;line-height:1.24;align-content:start}
+.wire-counts p span{color:var(--tint);font-size:15px}
+.wire-counts p span:first-child{color:var(--gold);font-weight:700}
+.wire-counts strong{font-size:clamp(19px,2.1vw,27px);letter-spacing:-.028em;font-variant-numeric:tabular-nums}
+.wire-date{border-top:1px solid #536a82;color:var(--tint);padding-top:14px}
+.wire-buttons{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 5px}
+.wire-buttons .try{display:flex;flex:1 1 152px;justify-content:center;text-align:center;padding:14px 10px;font-size:16px;font-weight:700}
+.wire-buttons a.try{background:var(--ink);color:#fff}
+.wire-buttons a.try:hover{background:var(--blue)}
+#wire-notice{font-size:15px;font-weight:650;color:var(--blue)}
+#wire-notice:empty{margin:0}
+#wire-json{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere;resize:vertical}
+.wire-notes{padding:10px clamp(18px,3vw,38px);color:var(--muted)}
+.wire-notes[open]{padding-bottom:22px}
+.wire-notes p{max-width:84ch}
+@media(max-width:825px){.wire-grid{grid-template-columns:100%}.wire-stats h2,.wire-run h3{font-size:24px;margin:4px 0 11px}.wire-counts{margin:14px 0;gap:9px}.wire-counts p span,.wire-date,#wire-check{font-size:14px}.wire-date{padding-top:10px}.wire-run{font-size:16px}.wire-buttons .try{flex-basis:124px;font-size:15px;padding-inline:5px}.wire-run,.wire-stats{padding:18px}.wire-buttons{margin-top:14px}}
+@media(max-width:370px){.wire-counts p span{font-size:13px}.wire-counts strong{font-size:17px}.wire-buttons{gap:6px}.wire-buttons .try{font-size:14px;flex-basis:108px}.cabling>summary,.wire-run,.wire-stats{padding:14px}.wire-stats h2,.wire-run h3{font-size:21px}.wire-counts{margin:12px 0}.wire-kicker{font-size:14px}}
+@media print{.wire-buttons,#wire-manual,#wire-notice{display:none}.wire-stats,.wire-stats *{background:white!important;color:black!important}.cabling{break-inside:avoid}}
 @media print{.controls,fieldset,.response,.next,.trial,.open{display:none!important}.case[hidden]{display:grid!important}.case{break-inside:avoid}.record{background:white;color:black;border:1px solid}.record:after{display:none}.record *{color:black!important}}
