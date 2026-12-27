@@ -1,0 +1,50 @@
+{
+  "name": "The Ultimate Sales Signals App",
+  "type": "Sales research exercise for an SEC Form D filing",
+  "article": "https://howthtechnologyfactory.pro/insights/sec-form-d-leads.html",
+  "about": "A one-record test for keeping a filing alert separate from an unverified claim about money raised.",
+  "observedAt": "2026-12-26T15:35:34.154Z",
+  "observedFields": {
+    "company": "Hadden Cybernetics Inc.",
+    "companyId": "2171251",
+    "date": "2026-12-23",
+    "country": "US",
+    "source": "us-filings",
+    "reference": "0002171251-26-000001",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171251/000217125126000001/0002171251-26-000001-index.htm",
+    "title": "Exempt offering notice filed with the SEC · Form D",
+    "status": "watch"
+  },
+  "separateSourceCheck": {
+    "checkedAt": "2026-12-27T04:03:08.059Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2171251/000217125126000001/xslFormDX01/primary_doc.xml",
+    "source": "Original SEC filing. Items 7 and 13, read separately by Howth Technology Factory.",
+    "cik": "0002171251",
+    "firstSaleDate": "2026-12-14",
+    "totalOfferingUSD": 250000,
+    "totalSoldAtFilingUSD": 5000
+  },
+  "expectedReview": {
+    "decision": "Watch and verify. Keep the date, filer ID and source. Check EDGAR for amendments.",
+    "issuerCountryConfirmed": false,
+    "buyingBudgetKnown": false,
+    "offeringClosedConfirmed": false,
+    "automaticAccountUpdates": 0,
+    "outboundActions": 0
+  },
+  "optionalSearch": {
+    "input": {
+      "mode": "signals",
+      "days": 90,
+      "focus": "us-filings",
+      "products": [
+        "Form D"
+      ],
+      "relevance": "literal",
+      "limit": 25
+    },
+    "exampleUrl": "https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/us-form-d-filing-signals?utm_source=htf&utm_medium=insights&utm_campaign=htf-20261226-signals-72&utm_content=ussa72-form-d-agent",
+    "priceUrl": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing",
+    "instructions": "This exercise runs without a purchase. Obtain the account owner’s permission before any live search. A US$0.01 report includes 1–25 new or changed signals, including holds. Platform fees may apply. Check the current plan limits."
+  }
+}

@@ -62,6 +62,11 @@
           "url": "https://howthtechnologyfactory.pro/insights/japan-crm.json",
           "mediaType": "application/json",
           "purpose": "Check one Japanese company name change before CRM import. Includes source, expected review and an optional five-record search. Obtain approval before live use."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/sec-form-d-leads.json",
+          "mediaType": "application/json",
+          "purpose": "Check a Form D alert against the original filing. Distinguish the total offering from the amount reported sold. Ask for approval before any live search."
         }
       ],
       "publicExample": {
