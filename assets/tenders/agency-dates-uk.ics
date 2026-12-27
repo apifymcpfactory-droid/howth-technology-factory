@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Howth Technology Factory//UK agency dates//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:UK agency pitch dates - verify against buyer portals
+BEGIN:VEVENT
+UID:07d0f9-bid-agency-27@howthtechnologyfactory.pro
+DTSTAMP:20261227T113216Z
+DTSTART:20270108T120000Z
+SUMMARY:NHS campaign - Bid due (UK)
+URL:https://www.find-tender.service.gov.uk/Notice/117793-2026
+DESCRIPTION:Check for changes with the buyer before acting. Snapshot 27 
+ December 2026. UK Cabinet Office - Find a Tender. Contains public secto
+ r information licensed under the Open Government Licence v3.0. https://
+ www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07c406-questions-agency-27@howthtechnologyfactory.pro
+DTSTAMP:20261227T113216Z
+DTSTART:20270113T120000Z
+SUMMARY:Northern School of Art - Questions due (UK)
+URL:https://www.find-tender.service.gov.uk/Notice/111926-2026
+DESCRIPTION:Check for changes with the buyer before acting. Snapshot 27 
+ December 2026. UK Cabinet Office - Find a Tender. Contains public secto
+ r information licensed under the Open Government Licence v3.0. https://
+ www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07c406-bid-agency-27@howthtechnologyfactory.pro
+DTSTAMP:20261227T113216Z
+DTSTART:20270120T120000Z
+SUMMARY:Northern School of Art - Bid due (UK)
+URL:https://www.find-tender.service.gov.uk/Notice/111926-2026
+DESCRIPTION:Check for changes with the buyer before acting. Snapshot 27 
+ December 2026. UK Cabinet Office - Find a Tender. Contains public secto
+ r information licensed under the Open Government Licence v3.0. https://
+ www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07d69e-questions-agency-27@howthtechnologyfactory.pro
+DTSTAMP:20261227T113216Z
+DTSTART:20270115T235959Z
+SUMMARY:Petersfield tourism - Questions due (UK)
+URL:https://www.find-tender.service.gov.uk/Notice/120335-2026
+DESCRIPTION:Check for changes with the buyer before acting. Snapshot 27 
+ December 2026. UK Cabinet Office - Find a Tender. Contains public secto
+ r information licensed under the Open Government Licence v3.0. https://
+ www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07d69e-bid-agency-27@howthtechnologyfactory.pro
+DTSTAMP:20261227T113216Z
+DTSTART:20270129T235959Z
+SUMMARY:Petersfield tourism - Bid due (UK)
+URL:https://www.find-tender.service.gov.uk/Notice/120335-2026
+DESCRIPTION:Check for changes with the buyer before acting. Snapshot 27 
+ December 2026. UK Cabinet Office - Find a Tender. Contains public secto
+ r information licensed under the Open Government Licence v3.0. https://
+ www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07d747-psq-agency-27@howthtechnologyfactory.pro
+DTSTAMP:20261227T113216Z
+DTSTART:20270118T120000Z
+SUMMARY:Nexus marketing - PSQ due (UK)
+URL:https://www.find-tender.service.gov.uk/Notice/120617-2026
+DESCRIPTION:Check for changes with the buyer before acting. Snapshot 27 
+ December 2026. UK Cabinet Office - Find a Tender. Contains public secto
+ r information licensed under the Open Government Licence v3.0. https://
+ www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
