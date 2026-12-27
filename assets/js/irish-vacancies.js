@@ -19,7 +19,7 @@
     const chart = byId('chart-download');
     if (chart) {
       chart.href = '/assets/insights/ireland/irish-vacancies-' + item.key + '.png';
-      chart.textContent = item.key === 'all' ? 'Download the national chart (PNG)' : 'Download the chart for this sector (PNG)';
+      chart.textContent = item.key === 'all' ? 'Download the national chart (PNG)' : 'Download chart (PNG) · ' + item.label.replace(/¹$/, '');
       chart.setAttribute('aria-label', 'Download the chart for ' + result.name + ' as a PNG');
     }
     byId('label').textContent = result.name;
