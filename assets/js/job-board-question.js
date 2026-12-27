@@ -22,8 +22,9 @@
     clock() {
       const when=label('day')+' 2027 at '+label('hour')+' GMT';
       const hours=get('room');
-      return ['Teaching jobs in England',when+' · '+label('room'),by('remaining').textContent+' out of 440 sample links passed the time check.',
-        hours==='0'?'How do I check that each advert is still open when the email goes out?':'How can I leave readers more than '+hours+' hours to apply?',sampleLink('time/'+['day','hour','room'].map(get).join('/'))];
+      const hold=by('mid-hold')?.checked;
+      return ['Teaching jobs in England',when+' · '+label('room')+(hold?' · 35 midnight adverts set aside':''),by('remaining').textContent+' out of 440 sample links passed the time check.',
+        hours==='0'?'How do I check that each advert is still open when the email goes out?':'How can I leave readers more than '+hours+' hours to apply?',sampleLink('time/'+['day','hour','room'].map(get).join('/')+(hold?'/midnight':''))];
     },
     words() {
       const keys=Object.keys(titles).filter(k=>by(k)?.checked);
@@ -56,7 +57,7 @@
     }
     const widgets = {
       filters: ['country','work','pay','currency'], salary: ['minimum','pattern'],
-      clock: ['day','hour','room'], words: [...Object.keys(titles),'pair','english','all','plus']
+      clock: ['day','hour','room','mid-hold'], words: [...Object.keys(titles),'pair','english','all','plus']
     };
     for (const id of widgets[panel.dataset.boardAsk]) by(id)?.addEventListener(by(id).tagName==='BUTTON'?'click':'change', render);
     if(panel.dataset.boardAsk==='clock') document.querySelectorAll('[data-choice]').forEach(x=>x.addEventListener('click',render));

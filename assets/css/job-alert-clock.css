@@ -50,4 +50,13 @@ footer .bar{min-height:110px;padding:24px 0;font-size:.88rem}
 @media(max-width:850px){.timecard,.try{grid-template-columns:1fr}.choices p{max-width:none}.ctas{justify-items:start;text-align:left}.intro{padding-top:27px}.under{padding:18px 0}.under button{justify-content:flex-start}.story{margin:42px auto}.wrap{width:min(92%,700px)}.story{width:min(90%,670px)}}
 @media(max-width:520px){.bar{min-height:62px;font-size:.9rem;gap:10px}.brand{gap:7px}.brand img{width:31px;height:31px}.eyebrow,.stamp{font-size:.73rem;letter-spacing:.035em}.eyebrow span{padding:0 3px}.intro{padding:24px 0 20px}.standfirst{font-size:1.1rem}h1{font-size:clamp(1.83rem,7.8vw,2.35rem)}.try,.choices,.panel,.story aside{padding:19px}.timecard{border-radius:16px}.pair{gap:9px}.choices p,.note{font-size:.9rem}fieldset{margin-top:17px}.presets{gap:6px;margin-top:17px}button{padding:.49rem .54rem;font-size:.81rem}dl{font-size:.87rem}.hero{font-size:1.28rem;gap:15px}.hero strong{font-size:4.15rem}.story p,.story li{font-size:1.06rem}.story blockquote{font-size:1.33rem}.story h2{margin-top:1.55em}.endlinks{flex-direction:column;align-items:flex-start}}
 @media(max-width:370px){.bar .brand{font-size:.81rem}.brand img{width:27px;height:27px}.demo{font-size:.77rem}select{font-size:16px;padding:.57rem .26rem}.pair{grid-template-columns:1.45fr 1fr}.choices,.panel{padding:16px}button{font-size:.76rem;padding:.45rem .48rem}}
+.mid-choice{display:flex;align-items:center;gap:.62rem;cursor:pointer;margin-top:12px;min-height:44px}
+.mid-choice input{width:1.26rem;height:1.26rem;flex:none;margin:0;padding:0;accent-color:var(--blue)}
+#mid-tip{margin:0;color:var(--soft);font-size:.87rem;line-height:1.45}
+#mid-bar{background:#83ddd1;width:0}
+#mid-row[hidden]{display:none}
+#mid-row dt::before{background:#83ddd1}
+#midnight{scroll-margin:20px}
+.story aside h3{margin:0 0 12px;line-height:1.3}
+.mid-choice:focus-within{outline:3px solid #2272a9;outline-offset:3px;border-radius:4px}
 @media print{.timecard,.try{display:block}.panel,.stamp,.end,.panel dl div:last-child,#explain{color:black;background:white}.action,.presets,.under button,.demo{display:none}.story{width:100%}}
