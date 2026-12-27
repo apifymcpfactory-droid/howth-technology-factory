@@ -82,3 +82,17 @@ footer{background:white}
 @media(max-width:540px){.bar{font-size:.86rem;gap:6px}.brand{font-size:.94rem;gap:7px}.brand img{width:27px;height:27px}.intro .small{font-size:.91rem}h1{font-size:2.23rem}.stamp{font-size:.74rem;letter-spacing:.087em}.tile{font-size:.91rem}.tile strong{font-size:2.45rem}.tile small{font-size:.79rem}.tiles{gap:14px}.choices{padding:16px}.req{padding:11px 5px}.req small{font-size:.9rem}.readout{padding:20px}.options button,.presets button{font-size:.86rem}.options button{flex-grow:1}.notes .story{font-size:1.11rem}.endlinks{flex-direction:column}.demo{text-align:right}}
 @media(max-width:369px){.bar{font-size:.78rem}.brand{font-size:.87rem}.tile strong{font-size:2.04rem}.tiles{gap:9px}.tile small{font-size:.7rem}.readout{padding:16px}.req{gap:9px}}
 @media print{.options,.move,.presets,.demo,.skip,.end,.contact,footer{display:none!important}.readout{background:white;color:var(--ink)}.readout *{color:var(--ink)!important}aside{position:static}}
+.limits-demo{margin:1.55rem 0 1.25rem;font:1rem/1.5 "Segoe UI",Arial,sans-serif;background:var(--ink);color:#fff;border-radius:16px;overflow:hidden}
+.limits-controls{display:flex;flex-wrap:wrap;gap:12px 20px;background:var(--pale);color:var(--ink);padding:20px 24px}
+.limits-controls label{font-weight:680;flex:1 1 11rem;min-width:0}
+.limits-controls select{display:block;width:100%;margin-top:5px;border:1px solid #6f879b;padding:10px 8px;min-height:44px;background:white;color:var(--ink);border-radius:8px;font:400 1rem/1.4 "Segoe UI",Arial,sans-serif}
+.limits-controls select:focus-visible{outline:3px solid #0277b1;outline-offset:3px}
+.limits-result{padding:21px 24px 24px}
+.limits-demo p{margin:0}
+.limits-bar{height:13px;border-radius:9px;overflow:hidden;display:flex;margin:14px 0 15px;background:var(--sun)}
+#limits-bar{width:45.61%;background:var(--sea)}
+.limits-big{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 22px;justify-content:space-between;font-size:clamp(1.17rem,3vw,1.56rem);font-weight:700;line-height:1.23}
+.limits-big strong{font-weight:inherit}
+#limits-hidden{color:var(--sun)}
+@media(max-width:500px){.limits-controls,.limits-result{padding:17px}}
+@media print{.limits-result,.limits-big #limits-hidden{color:var(--ink)}}

@@ -50,7 +50,7 @@
     }else if(chosen.includes('workplace')){
       why='We excluded the 182 marked unknown. A remote label alone cannot confirm who may apply.';
     }else if(chosen.includes('reference')){
-      why='Use jobId for updates if your site accepts it. The source reference is often blank.';
+      why='Use jobId for updates if your site accepts it. The optional reference field is often blank.';
     }
     text('verdict',verdict);text('why',why);text('status','');
     const frag='#need/'+(chosen.join(',')||'basic');
@@ -71,7 +71,7 @@
     ].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n';
   }
   function restore(){
-    if(location.hash==='#counts'||location.hash==='#controls'||location.hash==='#proof')return;
+    if(location.hash==='#counts'||location.hash==='#controls'||location.hash==='#proof'||location.hash==='#short-list'||location.hash==='#two-cities')return;
     let bits=location.hash.match(/^#need\/([A-Za-z,]{1,260})$/);
     let list=bits?(bits[1]==='basic'?[]:bits[1].split(',')):presets.country;
     if(!list.every(k=>extra.includes(k)))list=presets.country;
@@ -94,7 +94,7 @@
     window.setTimeout(()=>URL.revokeObjectURL(obj),1500);
     text('status','Field map ready. Counts only.');
   });
-  if(['#counts','#controls','#proof'].includes(location.hash))choose(presets.country);else restore();
+  if(['#counts','#controls','#proof','#short-list','#two-cities'].includes(location.hash))choose(presets.country);else restore();
   window.addEventListener('hashchange',restore);
   for(const a of document.querySelectorAll('a.move')){
     a.addEventListener('click',event=>{

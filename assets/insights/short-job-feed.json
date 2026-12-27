@@ -1,0 +1,181 @@
+{
+  "title": "What does a shorter job feed leave out?",
+  "publisher": "Howth Technology Factory",
+  "basis": "20 December 2026, 10:42:57 UTC, The Ultimate Jobs App 2.0.8. One studio run. 500 distinct job IDs and 500 distinct listing links in the dataset and MANAGED.json. The two sets of ID and link pairs matched. Stapply daily files. The counts describe just this sample.",
+  "sample": {
+    "listings": 500,
+    "recognisedLinks": 478,
+    "employerBoards": 218,
+    "checkSeparately": {
+      "jobs.eu.lever.co": 11,
+      "job-boards.eu.greenhouse.io": 4,
+      "otherDomains": 7
+    }
+  },
+  "key": "In this exercise a board is a platform plus its lowercased board name. A posting adds that platform’s posting ID. The common URL patterns below give candidate matches. Check the original board before merging. Treat regional hosts separately.",
+  "patterns": {
+    "jobs.ashbyhq.com": "/board/uuid",
+    "jobs.lever.co": "/board/uuid",
+    "job-boards.greenhouse.io": "/board/jobs/number",
+    "boards.greenhouse.io": "/board/jobs/number"
+  },
+  "boardsByListingCount": {
+    "ashby": {
+      "1": 8,
+      "2": 8,
+      "3": 23,
+      "4": 18
+    },
+    "lever": {
+      "1": 9,
+      "2": 35,
+      "3": 26
+    },
+    "greenhouse": {
+      "1": 26,
+      "2": 65
+    }
+  },
+  "howToCount": "For each board size k, multiply the number of boards of size k by the smaller of k and your limit. Add the products to find the return count. Exclude the 22 unresolved URLs from both sides of this comparison.",
+  "checks": [
+    {
+      "limit": 1,
+      "seen": 218,
+      "missing": 260,
+      "affectedBoards": 175
+    },
+    {
+      "limit": 2,
+      "seen": 393,
+      "missing": 85,
+      "affectedBoards": 67
+    },
+    {
+      "limit": 3,
+      "seen": 460,
+      "missing": 18,
+      "affectedBoards": 18
+    },
+    {
+      "limit": 4,
+      "seen": 478,
+      "missing": 0,
+      "affectedBoards": 0
+    }
+  ],
+  "warning": "Each cut is a simulation. None of the counts proves a role closed. A filtered page is never a complete employer inventory.",
+  "practice": {
+    "note": "Original fictional identifiers, deliberately unrelated to the 500 listings. Check the logic without making network calls or spending money.",
+    "directBoard": {
+      "source": "practice",
+      "board": "seaview",
+      "postings": [
+        {
+          "id": "A",
+          "role": "Cook",
+          "city": "Cork"
+        },
+        {
+          "id": "B",
+          "role": "Cook",
+          "city": "Cobh"
+        }
+      ]
+    },
+    "observations": [
+      {
+        "id": "1",
+        "result": "complete",
+        "scope": "one match",
+        "fullBoard": false,
+        "upstreamPostingIds": [
+          "A"
+        ],
+        "feeUnits": 1,
+        "expect": {
+          "open": [
+            "A",
+            "B"
+          ],
+          "rowsToAdd": 0,
+          "closures": 0,
+          "newCharges": 1
+        }
+      },
+      {
+        "id": "1",
+        "result": "replayed receipt",
+        "scope": "one match",
+        "fullBoard": false,
+        "upstreamPostingIds": [
+          "A"
+        ],
+        "feeUnits": 1,
+        "expect": {
+          "open": [
+            "A",
+            "B"
+          ],
+          "rowsToAdd": 0,
+          "closures": 0,
+          "newCharges": 0
+        }
+      },
+      {
+        "id": "2",
+        "result": "complete",
+        "scope": "filtered, no matching titles",
+        "fullBoard": false,
+        "upstreamPostingIds": [],
+        "feeUnits": 0,
+        "expect": {
+          "open": [
+            "A",
+            "B"
+          ],
+          "rowsToAdd": 0,
+          "closures": 0,
+          "newCharges": 0
+        }
+      },
+      {
+        "id": "3",
+        "result": "timeout",
+        "scope": "unknown",
+        "fullBoard": false,
+        "upstreamPostingIds": null,
+        "feeUnits": null,
+        "expect": {
+          "open": [
+            "A",
+            "B"
+          ],
+          "rowsToAdd": 0,
+          "closures": 0,
+          "newCharges": null,
+          "holdReservedBudget": true
+        }
+      },
+      {
+        "id": "4",
+        "result": "complete",
+        "scope": "verified full list from the employer",
+        "fullBoard": true,
+        "upstreamPostingIds": [
+          "A"
+        ],
+        "feeUnits": 0,
+        "expect": {
+          "open": [
+            "A"
+          ],
+          "rowsToAdd": 0,
+          "closures": 1,
+          "newCharges": 0
+        }
+      }
+    ],
+    "rules": "Only an authoritative full employer snapshot can close a missing row in this exercise. Treat the first invoice as payable even if the same posting was already known. Process each invoice once. The sample uses abstract fee units. The timeout has no confirmed charge and keeps its reservation pending. This is a proposed importer test. The Actor has its own live prices and rules for missing jobs."
+  },
+  "evidence": "https://howthtechnologyfactory.pro/insights/job-feed-field-check.html#short-list"
+}
