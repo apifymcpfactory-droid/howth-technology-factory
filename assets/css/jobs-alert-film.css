@@ -1,0 +1,12 @@
+.intro a.film-jump{color:var(--blue);margin-top:7px;line-height:1.4;overflow-wrap:anywhere}
+.intro a.film-jump:focus-visible{outline:3px solid var(--blue)}
+.pay-film.time-film{margin:34px auto 0;background:#0e1e3d}
+.pay-film.time-film h2{font-size:clamp(1.7rem,3.8vw,2.4rem);line-height:1.1;margin:.43em 0 .58em}
+.pay-film.time-film .flag{font-size:.84rem;font-weight:770;letter-spacing:.04em}
+.pay-film.time-film video{height:auto;max-width:100%;object-fit:contain;aspect-ratio:9/16}
+.pay-film.time-film .open{color:#102740;background:#ffd24d}
+.pay-film.time-film .open:hover{background:#ffdf7b}
+.pay-film.time-film a:not(.open){color:#77f2da}
+.pay-film.time-film .format a{display:inline-flex;align-items:center;min-height:44px}
+#controls{scroll-margin-block-start:18px}
+@media (max-width:760px){.pay-film.time-film{margin-top:26px}.time-film>div{min-width:0}}
