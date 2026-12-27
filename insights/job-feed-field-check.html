@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://howthtechnologyfactory.pro/assets/insights/job-feed-field-check.png">
 <link rel="icon" href="/assets/insights/htf-agentic-mark.png">
 <link rel="stylesheet" href="/assets/css/jobs-fields.css?v=1">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/job-feed-field-check.html","headline":"Your job board needs a country code. Which file has it?","image":["https://howthtechnologyfactory.pro/assets/insights/job-feed-field-check.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"description":"Pick the fields your job board needs. See how many of the same 500 jobs include them in XML, CSV and JSON. Download the field map without sending us data.","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/job-feed-field-check.html","headline":"Your job board needs a country code. Which file has it?","image":["https://howthtechnologyfactory.pro/assets/insights/job-feed-field-check.png"],"datePublished":"2026-12-26","dateModified":"2026-12-27","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"description":"Pick the fields your job board needs. See how many of the same 500 jobs include them in XML, CSV and JSON. Download the field map without sending us data.","inLanguage":"en"}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
 <script defer src="/assets/js/main.js" data-analytics-only></script>
@@ -38,7 +38,7 @@
 <p class="stamp">For job board owners &nbsp; / &nbsp; Feed imports</p>
 <h1>Your job board needs a country code. Which file has it?</h1>
 <p>Our team saved the same 500 jobs in three files. All 500 had a location. Only the JSON file had a separate country code, and 25 jobs were missing it even there.</p>
-<p class="small">Try the fields your website needs. We use counts from one run. You keep your own data.</p>
+<p class="small">Try the fields your website needs. We use counts from one run. You keep your own data. <a href="#two-cities">Try the same job title in two cities</a>.</p>
 </section>
 <section class="wrap tools" id="controls" tabindex="-1" aria-label="Compare the three saved job feeds">
 <div class="choices" id="picker" hidden>
@@ -90,6 +90,21 @@
 <h2>Is one missing field a deal breaker?</h2>
 <p>Imagine your board requires a pay figure and a posting date. The saved files had pay text for 206 jobs and a date for 489. Only <strong>200 had both</strong>. Making pay optional lets another 289 through that check.</p>
 <p>If you promise readers a minimum salary, keep that extra check. Pay text can mean a range, an hourly rate or a salary in a different currency. A filled box alone won’t tell you which.</p>
+<h2 id="two-cities">Which job did the importer hide?</h2>
+<p>Same employer. Same title. Detroit offered <strong>$22 an hour</strong> and Chicago offered <strong>$24</strong>. If your reader asks for at least $23, it matters which one survives.</p>
+<p>We checked <strong>500 listings</strong> from our 20 December Apify run. Matching on employer and title alone gave 489 groups. Eleven pairs shared a name and a title. Every pair had two locations, two listing links and two IDs. In four pairs the pay differed too.</p>
+<p>One employer may still be advertising one role in two cities. You can group those adverts for your reader and keep both links, places and rates. A change to one city should never overwrite the other.</p>
+<details><summary>Try five imports with two fictional jobs</summary>
+<ol>
+<li>Set the alert at $23 an hour. Save both jobs. Chicago qualifies.</li>
+<li>Reverse the order next day. Neither job is new.</li>
+<li>Raise Detroit to $23. Update the existing advert. Detroit now qualifies.</li>
+<li>Send a partial file with Detroit alone. Keep Chicago open.</li>
+<li>Restore the complete file. Both jobs should still be there, with no repeat alert.</li>
+</ol>
+<p><a href="/assets/insights/same-title-two-cities.json" download>Get the five practice files in one JSON download</a>. It includes the expected result for each step. This is a separate exercise for your importer. The employer, IDs and changes are fictional.</p>
+</details>
+<p>For the count we removed extra spaces, normalised the text to Unicode NFC and used lower case. Adding location gave 500 different groups in this sample. That leaves open the question of how many people the employer wants to hire. The 168 Lever, 167 Greenhouse and 165 Ashby listings came via <a href="https://data.stapply.ai/">Stapply</a>. <a href="/insights/hourly-job-alerts.html">Test another hourly rate</a>.</p>
 <h2>Which file should you connect?</h2>
 <ol>
 <li><strong>Start with your importer.</strong> Check the names and format it expects. These counts come from <code>MANAGED.json</code>, <code>MANAGED.csv</code> and <code>MANAGED.xml</code>. The files for reviewing changes can have different fields.</li>

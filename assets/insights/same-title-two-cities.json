@@ -1,0 +1,215 @@
+{
+  "title": "The Ultimate Jobs App | Same job title in two cities",
+  "help": "Five fictional input batches for testing your importer away from a live site. All prices are USD per hour. This is a test case you can adapt, separate from the live Actor schema.",
+  "source": "Howth Technology Factory. Fictional data. No live or public job links.",
+  "url": "https://howthtechnologyfactory.pro/insights/job-feed-field-check.html#two-cities",
+  "key": [
+    "source",
+    "id"
+  ],
+  "rule": "Retain each posting ID. A change to observed alone does not count as a job change. Below the $23 alert threshold, keep the job on file but leave it out of the alert. A partial batch cannot close an absent ad.",
+  "alertRule": {
+    "currency": "USD",
+    "period": "hour",
+    "minimum": 23
+  },
+  "batches": [
+    {
+      "number": 1,
+      "complete": true,
+      "ads": [
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "D17",
+          "title": "Example assistant",
+          "city": "Detroit",
+          "minimumUSD": 22,
+          "maximumUSD": 22,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-20"
+        },
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "C21",
+          "title": "Example assistant",
+          "city": "Chicago",
+          "minimumUSD": 24,
+          "maximumUSD": 24,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-20"
+        }
+      ],
+      "expected": {
+        "added": [
+          "D17",
+          "C21"
+        ],
+        "changed": [],
+        "closed": [],
+        "onFile": [
+          "C21",
+          "D17"
+        ],
+        "newlyEligible": [
+          "C21"
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "complete": true,
+      "ads": [
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "C21",
+          "title": "Example assistant",
+          "city": "Chicago",
+          "minimumUSD": 24,
+          "maximumUSD": 24,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-21"
+        },
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "D17",
+          "title": "Example assistant",
+          "city": "Detroit",
+          "minimumUSD": 22,
+          "maximumUSD": 22,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-21"
+        }
+      ],
+      "expected": {
+        "added": [],
+        "changed": [],
+        "closed": [],
+        "onFile": [
+          "C21",
+          "D17"
+        ],
+        "newlyEligible": []
+      }
+    },
+    {
+      "number": 3,
+      "complete": true,
+      "ads": [
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "C21",
+          "title": "Example assistant",
+          "city": "Chicago",
+          "minimumUSD": 24,
+          "maximumUSD": 24,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-22"
+        },
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "D17",
+          "title": "Example assistant",
+          "city": "Detroit",
+          "minimumUSD": 23,
+          "maximumUSD": 23,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-22"
+        }
+      ],
+      "expected": {
+        "added": [],
+        "changed": [
+          "D17"
+        ],
+        "closed": [],
+        "onFile": [
+          "C21",
+          "D17"
+        ],
+        "newlyEligible": [
+          "D17"
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "complete": false,
+      "ads": [
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "D17",
+          "title": "Example assistant",
+          "city": "Detroit",
+          "minimumUSD": 23,
+          "maximumUSD": 23,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-23"
+        }
+      ],
+      "expected": {
+        "added": [],
+        "changed": [],
+        "closed": [],
+        "onFile": [
+          "C21",
+          "D17"
+        ],
+        "newlyEligible": []
+      }
+    },
+    {
+      "number": 5,
+      "complete": true,
+      "ads": [
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "C21",
+          "title": "Example assistant",
+          "city": "Chicago",
+          "minimumUSD": 24,
+          "maximumUSD": 24,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-24"
+        },
+        {
+          "source": "Example employer board",
+          "employer": "Example Studio",
+          "id": "D17",
+          "title": "Example assistant",
+          "city": "Detroit",
+          "minimumUSD": 23,
+          "maximumUSD": 23,
+          "period": "hour",
+          "posted": "2026-12-01",
+          "observed": "2026-12-24"
+        }
+      ],
+      "expected": {
+        "added": [],
+        "changed": [],
+        "closed": [],
+        "onFile": [
+          "C21",
+          "D17"
+        ],
+        "newlyEligible": []
+      }
+    }
+  ]
+}
