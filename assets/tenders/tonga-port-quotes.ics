@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Howth Technology Factory//The Ultimate Tenders App//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+SUMMARY:Quote due | Tonga | Portable weighbridge or cargo scale
+DTSTART:20270115T010000Z
+DTSTAMP:20261227T002240Z
+UID:op00484764-receipt@howthtechnologyfactory.pro
+DESCRIPTION:TO-PAT-545065-GO-RFQ. Email by 14:00 Tonga time. Check latest 
+ instructions with the buyer. Static copy.
+TRANSP:TRANSPARENT
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00484764?lang=en
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tonga reach stacker - Quote due by email
+DTSTART:20270120T010000Z
+DTSTAMP:20261226T180236Z
+UID:op00487208-receipt@howthtechnologyfactory.pro
+DESCRIPTION:TO-PAT-571773-GO-RFB. Check buyer updates. Static copy.
+TRANSP:TRANSPARENT
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487208?lang=en
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Quote due | Tonga | Boat\, outboard and trailer
+DTSTART:20270122T010000Z
+DTSTAMP:20261227T002240Z
+UID:op00485488-receipt@howthtechnologyfactory.pro
+DESCRIPTION:TO-PAT-550608-GO-RFQ. Email by 14:00 Tonga time. Check latest 
+ instructions with the buyer. Static copy.
+TRANSP:TRANSPARENT
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00485488?lang=en
+END:VEVENT
+END:VCALENDAR
