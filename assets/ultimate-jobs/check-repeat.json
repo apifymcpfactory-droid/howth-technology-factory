@@ -1,0 +1,108 @@
+{
+  "product": "The Ultimate Jobs App",
+  "publisher": "Howth Technology Factory",
+  "question": "If I run the check again, what can I be charged?",
+  "shortAnswer": "Five new jobs came to $0.0045 in job fees. The next two checks on board A each added $0. On board B the next run also added $0, but all five jobs still needed a check. Read the status before you send an alert.",
+  "scope": "Five completed studio runs on Apify across two saved boards. Each figure uses the job fee on its run. We excluded plan and other Apify costs. There were no customer payments. This sample covers successful runs only.",
+  "price": {
+    "currency": "USD",
+    "event": "job-returned",
+    "unit": 0.0009,
+    "appliesTo": "New or changed jobs on the saved board, while history still covers them. Live searches need a paid Apify plan. Keep plan and any separate platform costs outside this calculation. Classic searches can charge for repeated rows."
+  },
+  "runs": [
+    {
+      "board": "A",
+      "build": "2.0.3",
+      "startedUTC": "2026-12-19T10:14:17.695Z",
+      "mode": "preview",
+      "sourceStatus": "limited",
+      "newJobs": 5,
+      "changedJobs": 0,
+      "unchanged": 0,
+      "ready": 5,
+      "pending": 0,
+      "jobsInFeed": 5,
+      "apifyEventCount": 5,
+      "jobFeeUSD": 0.0045
+    },
+    {
+      "board": "A",
+      "build": "2.0.3",
+      "startedUTC": "2026-12-19T10:15:05.520Z",
+      "mode": "merge",
+      "sourceStatus": "limited",
+      "newJobs": 0,
+      "changedJobs": 0,
+      "unchanged": 5,
+      "ready": 5,
+      "pending": 0,
+      "jobsInFeed": 5,
+      "apifyEventCount": 0,
+      "jobFeeUSD": 0
+    },
+    {
+      "board": "A",
+      "build": "2.0.3",
+      "startedUTC": "2026-12-19T10:16:42.894Z",
+      "mode": "merge",
+      "sourceStatus": "limited",
+      "newJobs": 0,
+      "changedJobs": 0,
+      "unchanged": 5,
+      "ready": 5,
+      "pending": 0,
+      "jobsInFeed": 5,
+      "apifyEventCount": 0,
+      "jobFeeUSD": 0
+    },
+    {
+      "board": "B",
+      "build": "2.0.8",
+      "startedUTC": "2026-12-20T10:41:20.467Z",
+      "mode": "preview",
+      "sourceStatus": "limited",
+      "newJobs": 5,
+      "changedJobs": 0,
+      "unchanged": 0,
+      "ready": 5,
+      "pending": 0,
+      "jobsInFeed": 5,
+      "apifyEventCount": 5,
+      "jobFeeUSD": 0.0045
+    },
+    {
+      "board": "B",
+      "build": "2.0.8",
+      "startedUTC": "2026-12-20T10:41:49.126Z",
+      "mode": "merge",
+      "sourceStatus": "not requested",
+      "newJobs": 0,
+      "changedJobs": 0,
+      "unchanged": 0,
+      "ready": 0,
+      "pending": 5,
+      "jobsInFeed": 5,
+      "apifyEventCount": 0,
+      "jobFeeUSD": 0
+    }
+  ],
+  "checks": [
+    "Matched the run, board and completion receipt privately. Read DELIVERY.json, SUMMARY.json, STATUS.json and MANAGED.json for each run.",
+    "Compared the job IDs in each board with that board's first run. Each retained its five distinct IDs. No jobs were marked for removal. A limited search cannot confirm the rest of the market.",
+    "Matched Apify's chargedEventCounts for job-returned to both DELIVERY.json events and SUMMARY.json billing.events. Multiplied by the event price on that run. The totals agreed for all five runs.",
+    "Read the source status alongside the fee. On board B the source was not requested. Keep the five on hold until they can be checked."
+  ],
+  "beforeRetry": [
+    "Check the original run in your own Apify account. Compare the charged job count and price with its receipt. Pause if the receipt is incomplete, the counts disagree, or a run is still in progress.",
+    "Keep the same board and saved history. Decide how many additional events you can afford and check both spending limits before you authorise a fresh run.",
+    "If another five jobs are billable at $0.0009 each, that adds $0.0045. Two sets of five billable jobs would total $0.009 in job fees. Check the original charges before assuming a free retry or a refund."
+  ],
+  "links": {
+    "practice": "https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo",
+    "practiceCheck": "https://howthtechnologyfactory.pro/assets/ultimate-jobs/check-practice.json",
+    "guide": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/blob/main/skills/apify-job-board-refresh-review/SKILL.md",
+    "runRecord": "https://docs.apify.com/api/v2/actor-run-get",
+    "product": "https://apify.com/apifmcpfactory/jobs-api-all-sources"
+  }
+}
