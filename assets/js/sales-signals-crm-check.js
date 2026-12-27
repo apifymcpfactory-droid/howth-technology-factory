@@ -18,7 +18,7 @@
     if (jump) {
       const currentCase = cards[index].dataset;
       const destination = new URL(trial.href);
-      const placement = 'ussa72-first-' + cards[index].id;
+      const placement = cards[index].id === 'software' ? 'ussa72-action-software' : 'ussa72-first-' + cards[index].id;
       destination.searchParams.set('utm_content', placement);
       jump.href = destination.href;
       jump.dataset.postId = placement;
