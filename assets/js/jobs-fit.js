@@ -122,6 +122,10 @@
       profile:"board-fit-preview", budgetUsd:0.009, monthlyBudgetUsd:0.009
     },null,2);
   }
+  function adjacentDollar(value){
+    const n=Number(value);
+    return Object.hasOwn(dataset.All,n+1)?n+1:n-1;
+  }
   function update(fromControls=false){
     const [total,pass,miss,low]=dataset[pattern.value][min.value];
     get("salary-title").textContent="What counts as a "+dollars(min.value)+" job?";
@@ -132,6 +136,17 @@
     get("stretch").style.width=(miss*100/total)+"%";
     const bottom=pass===0?"None qualify on starting pay.":pass===1?"One qualifies on starting pay.":pass+" qualify on starting pay.";
     get("alert-result").textContent="The top of the range would put "+(pass+miss)+" of "+total+" in the email. "+bottom;
+    const other=adjacentDollar(min.value);
+    const nearby=dataset[pattern.value][other][1];
+    const change=nearby-pass;
+    const message=get("dollar-difference");
+    message.hidden=false;
+    const who=Math.abs(change)===1?" job":" jobs";
+    const result=nearby===0?"no jobs qualify":nearby===1?"one job qualifies":nearby+" jobs qualify";
+    message.textContent=change===0
+      ?"At "+dollars(other)+", the count stays the same."
+      :"At "+dollars(other)+", "+result+" on starting pay. That’s "+Math.abs(change)+(change>0?" more":" fewer")+who+".";
+    get("change-dollar").textContent=other>Number(min.value)?"Try $1 more":"Try $1 less";
     get("threshold-backup").hidden=true;
     get("pay-options-code").value=preview();
     get("threshold-notice").textContent="";
@@ -161,6 +176,10 @@
       get("threshold-notice").textContent="Use Copy on your device.";
     }
   }
+  get("change-dollar").addEventListener("click",()=>{
+    min.value=String(adjacentDollar(min.value));
+    min.dispatchEvent(new Event("change",{bubbles:true}));
+  });
   min.addEventListener("change",()=>update(true));
   pattern.addEventListener("change",()=>update(true));
   get("copy-threshold").addEventListener("click",()=>copy(preview,"Settings copied. No search has run."));
