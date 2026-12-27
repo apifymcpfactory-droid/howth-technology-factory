@@ -4,7 +4,7 @@
   const tabs = Array.from(box.querySelectorAll('.switch button'));
   const cards = tabs.map(tab => document.getElementById(tab.dataset.id));
   const next = box.querySelector('.next');
-  const jump = document.querySelector('header a.open');
+  const jump = document.querySelector('.first-action .try');
   const done = new Set();
   const url = new URL(location.href);
   let current = 0;
@@ -15,12 +15,17 @@
       tabs[i].setAttribute('aria-pressed', String(i === index));
     });
     const trial = cards[index].querySelector('a.try');
-    const destination = new URL(trial.href);
-    const placement = 'review-header-' + cards[index].id;
-    destination.searchParams.set('utm_content', placement);
-    jump.href = destination.href;
-    jump.dataset.postId = 'ussa72-' + placement;
-    jump.setAttribute('aria-label', trial.textContent.trim() + ' in Apify');
+    if (jump) {
+      const currentCase = cards[index].dataset;
+      const destination = new URL(trial.href);
+      const placement = 'ussa72-first-' + cards[index].id;
+      destination.searchParams.set('utm_content', placement);
+      jump.href = destination.href;
+      jump.dataset.postId = placement;
+      jump.querySelector('span').textContent = currentCase.search;
+      document.querySelector('.intro h1').textContent = currentCase.heading;
+      document.querySelector('.intro .promise').textContent = currentCase.promise;
+    }
     next.firstChild.nodeValue = index === cards.length - 1 ? 'First example ' : 'Next example ';
     if (move) {
       tabs[index].focus({preventScroll: true});
