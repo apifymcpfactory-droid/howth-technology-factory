@@ -1,0 +1,49 @@
+{
+  "name": "The Ultimate Sales Signals App",
+  "type": "CRM review exercise",
+  "about": "A one-company test for a CRM import. The existing account is illustrative. The two names and corporate number are from one official record.",
+  "page": "https://howthtechnologyfactory.pro/insights/japan-crm.html",
+  "existingAccountExample": {
+    "country": "JP",
+    "corporateNumber": "2160002004147",
+    "legalName": "有限会社壹心プロパティーズ"
+  },
+  "observedFields": {
+    "company": "株式会社わかちあいマネジメント",
+    "companyId": "2160002004147",
+    "country": "JP",
+    "title": "Registered name changed",
+    "date": "2026-12-24",
+    "reference": "2160002004147-2026-12-24-11",
+    "sourceUrl": "https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2160002004147",
+    "status": "watch"
+  },
+  "observedAt": "2026-12-27T00:25:18.139Z",
+  "sourceNote": "Source: National Tax Agency Corporate Number Publication Site (https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=2160002004147), selected and edited by Howth Technology Factory. The former name was obtained separately from the publication site.",
+  "licence": "https://www.houjin-bangou.nta.go.jp/en/riyokiyaku/",
+  "expectedReview": {
+    "existingAccountCandidates": 1,
+    "duplicateAccountsToCreate": 0,
+    "automaticUpdates": 0,
+    "outboundActions": 0,
+    "review": "Confirm the exact Japanese corporate number and name history. Keep the former name as an alias if approved. If no unique match exists, stop for review."
+  },
+  "optionalSearch": {
+    "input": {
+      "mode": "signals",
+      "focus": "jp-changes",
+      "days": 7,
+      "limit": 5,
+      "exclude": [
+        "Corporate number assigned"
+      ]
+    },
+    "observed": {
+      "nameChanges": 2,
+      "locationChanges": 3
+    },
+    "consoleUrl": "https://console.apify.com/actors/z6IyremaODHkKHM7H?addFromActorId=z6IyremaODHkKHM7H&utm_source=htf&utm_medium=insights&utm_campaign=htf-20261226-signals-72&utm_content=ussa72-japan-crm-agent",
+    "instructions": "Offline example first. Ask the account owner before starting a live search on Apify. Results change. Check source scope and freshness. A report of 1–25 new or changed signals including holds costs US$0.01. Platform charges may apply.",
+    "currentPricing": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing"
+  }
+}

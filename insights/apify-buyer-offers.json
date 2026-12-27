@@ -57,6 +57,11 @@
           "url": "https://howthtechnologyfactory.pro/insights/austender-supplier-check.json",
           "mediaType": "application/json",
           "purpose": "Test whether two AusTender awards survive a CRM import. Includes two records, expected counts and a prepared search. Check permission and cost before a live run."
+        },
+        {
+          "url": "https://howthtechnologyfactory.pro/insights/japan-crm.json",
+          "mediaType": "application/json",
+          "purpose": "Check one Japanese company name change before CRM import. Includes source, expected review and an optional five-record search. Obtain approval before live use."
         }
       ],
       "publicExample": {
