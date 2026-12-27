@@ -1,0 +1,10 @@
+{
+  "view": "opportunities",
+  "sources": "worldBank",
+  "projectIds": "P158000",
+  "lookbackDays": 30,
+  "pages": 1,
+  "maxNotices": 3,
+  "details": 0,
+  "documentLimit": 2
+}
