@@ -27,7 +27,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
 <script defer src="/assets/js/main.js" data-analytics-only></script>
-<script defer src="/assets/js/japan-crm.js?v=review-2"></script>
+<script defer src="/assets/js/japan-crm.js?v=rename-3"></script>
 </head>
 <body>
 <a href="#start" class="skip"><span lang="ja">検索条件へ</span><span lang="en">Skip to search</span></a>
@@ -70,6 +70,34 @@
   ]
 }</code></pre></details>
 <p><span lang="ja">2026年12月27日に開発元がこの条件で実行したところ、社名変更2件、所在地変更3件が表示されました。実行日によっては、結果が異なる場合や0件の場合もあります。</span><span lang="en">Our local test on 27 December 2026 returned two name changes and three registered location changes. Your search can return different records or none.</span></p>
+<details id="stale">
+<summary><span lang="ja">旧商号が残っている取引先を見つけるには？</span><span lang="en">Would a filter hide the name change?</span></summary>
+<p><span lang="ja"><strong>旧商号を探すときは、照合済みの取引先だけに絞り込まないでください。</strong> 公開された法人番号と旧商号を使い、架空の取引先を1件用意しました。実際の顧客データは不要です。</span><span lang="en"><strong>Leave the matched accounts filter off when looking for old names.</strong> Try one fictional CRM account with a real corporate number and former name. You can leave your client data out.</span></p>
+<p><span lang="ja">2026年12月21日〜27日のデータを使った開発元のテストでは、5件中1件が法人番号の一致と商号の不一致で <code>conflict</code> となり、残り4件は未照合でした。<code>matchedOnly</code> を有効にすると結果は0件でした。架空の取引先を新商号に変えると1件が一致しました。</span><span lang="en">We tested 21–27 December 2026. Of five results, one showed a <code>conflict</code> because the number matched but the name differed. Four were unmatched. With <code>matchedOnly</code> on, the search returned zero. With the current name in the mock account, it returned one match.</span></p>
+<p><span lang="ja">下の検索条件は最初のテスト用です。Apify の Input → JSON に貼り付け、設定と料金を確認してから実行してください。新規・変更分は1〜25件で0.01米ドルです。Apifyの利用料が別途発生する場合があります。</span><span lang="en">This input runs the first test. Paste it under Input → JSON and check the settings before you start. Each report of 1–25 new or changed records costs US$0.01. Apify charges may apply.</span></p>
+<div class="actions"><button type="button" id="copyCase" hidden><span lang="ja">1. 旧商号の例をコピー</span><span lang="en">1. Copy old-name test</span></button><a class="primary" target="_blank" rel="noopener" data-shopfront="apify" data-product-id="company-profile-evidence-review" data-post-id="ussa72-japan-rename-test" href="https://console.apify.com/actors/z6IyremaODHkKHM7H?addFromActorId=z6IyremaODHkKHM7H&amp;utm_source=htf&amp;utm_medium=insights&amp;utm_campaign=htf-20261226-signals-72&amp;utm_content=ussa72-japan-rename-test"><span lang="ja">2. Apifyを開く ↗</span><span lang="en">2. Open Apify ↗</span></a></div>
+<p role="status" id="caseResult"></p>
+<pre><code id="caseQuery">{
+  "mode": "signals",
+  "focus": "jp-changes",
+  "days": 7,
+  "limit": 5,
+  "exclude": [
+    "Corporate number assigned"
+  ],
+  "accounts": [
+    {
+      "crmId": "EXAMPLE-001",
+      "country": "JP",
+      "company": "有限会社壹心プロパティーズ",
+      "companyId": "2160002004147"
+    }
+  ],
+  "until": "2026-12-27"
+}</code></pre>
+<p><span lang="ja">社名を変更する前に国税庁の履歴を確認してください。この検索はCRMを更新しません。実行時点により結果は変わります。</span><span lang="en">Check the official history before any rename. This search leaves your CRM untouched. Results may change as source coverage moves on.</span></p>
+<p><a href="#timing"><span lang="ja">確認作業にかかる時間を比べる ↓</span><span lang="en">Compare review time per correct change ↓</span></a></p>
+</details>
 <p class="ask" id="ready"><span lang="ja">JSONの貼り付けが不要な検索もあります。</span><span lang="en">Want to skip the JSON?</span> <a data-shopfront="apify" data-product-id="company-profile-evidence-review" data-marketplace-example="apify" data-post-id="ussa72-japan-crm-ready" href="https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/japan-company-changes-crm?utm_source=htf&amp;utm_medium=insights&amp;utm_campaign=htf-20261226-signals-72&amp;utm_content=ussa72-japan-crm-ready" target="_blank" rel="noopener"><span lang="ja">Apifyで設定済みの検索を開く ↗</span><span lang="en">Open the prepared search on Apify ↗</span></a><br><span lang="ja">過去90日間の最大25件が対象です。法人番号の新規指定も含みます。実行前に検索条件と料金を確認してください。</span><span lang="en">This version checks 90 days and can include newly assigned numbers. Check the settings and price before you run it for up to 25 records.</span></p>
 </section>
 <section>

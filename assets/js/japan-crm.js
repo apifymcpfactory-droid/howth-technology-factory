@@ -41,6 +41,7 @@
     toggle.lang = next === 'ja' ? 'en' : 'ja';
     toggle.textContent = next === 'ja' ? 'English' : '日本語';
     result.textContent = '';
+    byId('caseResult').textContent = '';
     display();
     compare();
   }
@@ -50,16 +51,23 @@
   toggle.hidden = false;
   select.addEventListener('change', display);
   byId('exercise').hidden = false;
+  const openCase = () => { if (location.hash === '#stale') byId('stale').open = true; };
+  openCase();
+  window.addEventListener('hashchange', openCase);
   if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-    byId('copy').hidden = false;
-    byId('copy').addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(byId('query').textContent);
-        result.textContent = language === 'ja' ? 'コピーしました。Apify の Input → JSON に貼り付けてください。' : 'Copied. Paste into Input → JSON on Apify.';
-      } catch {
-        byId('payload').open = true;
-        result.textContent = language === 'ja' ? '下のJSONを選択し、手動でコピーしてください。' : 'Select and copy the JSON below.';
-      }
-    });
+    function attachCopy(button, data, status, panel) {
+      byId(button).hidden = false;
+      byId(button).addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(byId(data).textContent);
+          byId(status).textContent = language === 'ja' ? 'コピーしました。Apify の Input → JSON に貼り付けてください。' : 'Copied. Paste into Input → JSON on Apify.';
+        } catch {
+          byId(panel).open = true;
+          byId(status).textContent = language === 'ja' ? '下のJSONを選択し、手動でコピーしてください。' : 'Select and copy the JSON below.';
+        }
+      });
+    }
+    attachCopy('copy', 'query', 'result', 'payload');
+    attachCopy('copyCase', 'caseQuery', 'caseResult', 'stale');
   }
 })();
