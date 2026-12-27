@@ -65,3 +65,8 @@ footer div{padding:1.6rem 0;column-gap:1.7rem}
 @media(max-width:900px){.grid{grid-template-columns:1fr;gap:1.8rem}.grid,.lower{max-width:675px}.lead{max-width:none}.slip{padding:1.45rem}h1{font-size:clamp(2.38rem,8vw,4rem)}html[lang=ja] h1{font-size:clamp(1.94rem,6.65vw,3rem)}.changes strong{font-size:1.16rem}}
 @media(max-width:510px){.actions>*{width:100%}.actions{gap:.65rem}.brand{gap:.5rem}.brand img{width:28px;height:28px}.bar{padding-block:12px;gap:8px}.grid{padding-block:1.85rem}.lead{font-size:1.04rem}#toggle{padding:.55rem .74rem}.slip{padding:1.18rem}.slip .id{font-size:.86rem}.id strong{font-size:1.08rem}.changes strong{font-size:1.01rem}.exercise{padding:1rem}pre{font-size:.86rem}body{font-size:16px}}
 @media(max-width:365px){.brand{font-size:.85rem}.slip .id{display:grid}.changes strong{font-size:.96rem}html[lang=ja] h1{font-size:1.72rem}.changes li{padding-left:17px}}
+.ask,.batch{padding:1.35rem 1.5rem;border-radius:12px;background:white;border:1px solid var(--line)}
+.batch h3,.ask h3{margin:0;line-height:1.35;font-size:1.24rem}
+.batch p,.ask p{margin-block:.8rem 0}
+.ask{border-top:5px solid var(--plum)}
+.ask a{display:inline-block;margin-top:.7rem}

@@ -15,6 +15,14 @@
   function calculate() {
     id('subtotal').textContent = 'US$' + (Number(price.value) / 100).toFixed(2);
   }
+  const contact = id('supplier-enquiry');
+  const draft = contact && contact.getAttribute('href');
+  function addEstimate() {
+    if (!draft) return;
+    contact.setAttribute('href', draft.replace('about%20____%20billable', 'about%20' + encodeURIComponent(price.value) + '%20billable'));
+  }
+  price.addEventListener('change', addEstimate);
+  addEstimate();
   keys.addEventListener('change', choose);
   price.addEventListener('change', calculate);
   choose();

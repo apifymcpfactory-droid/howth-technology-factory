@@ -70,3 +70,6 @@ footer a:first-child{margin-right:auto;font-weight:700}
 @media(max-width:900px){.intro,.body{gap:26px}.award{grid-template-columns:1fr;gap:4px}.cta{font-size:16px}.label{letter-spacing:1.2px;font-size:12px}}
 @media(max-width:760px){.wrap{width:min(92%,570px)}.intro,.body{grid-template-columns:1fr;padding:32px 0}.bar{font-size:14px;padding:14px 0}.bar>a:last-child{flex:none}.brand{gap:8px}.brand img{width:28px;height:28px}.lead,.cost{max-width:none}h1{max-width:15ch;font-size:clamp(39px,9vw,54px);margin:10px 0 15px}.cta{margin:19px 0 12px;justify-content:space-between;width:100%}.body{gap:34px}.body section{padding-top:18px}.sample{border-radius:13px}.meter{padding:16px}}
 @media(max-width:420px){.bar>a:last-child{display:none}.brand{letter-spacing:-.48px;font-size:15px}.intro{padding-top:26px}.cost{font-size:14px}.award{padding:12px 0}.sample{padding:18px}.label{letter-spacing:1px}.body{font-size:16px}}
+.enquiry{margin:1.4rem 0 0;padding:1.18rem 1.26rem;background:#fff;border-radius:12px;border-top:5px solid var(--ocean)}
+.enquiry h3{margin:0 0 .45rem;line-height:1.36;font-size:1.22rem}
+.enquiry a{display:inline-block;margin-top:.72rem}
