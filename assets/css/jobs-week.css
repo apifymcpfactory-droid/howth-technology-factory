@@ -63,3 +63,13 @@ footer .bar{min-height:98px;padding:24px 0;font-size:.9rem}
 @media(max-width:800px){.window{grid-template-columns:1fr}.tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%;gap:5px}.tabs button{padding:.45rem .28rem;font-size:.86rem;align-self:stretch}.tabs button span{display:none}.chooser label{display:flex;width:100%;align-items:center;justify-content:space-between}.chooser{padding:.85rem}.reminder{padding:1rem}.proof-grid{grid-template-columns:1fr 1fr}.story{margin-block:2.5rem}.offer{padding:1.24rem}#story-body{min-height:0}.ask{margin-bottom:2rem}.standfirst{font-size:1.16rem}}
 @media(max-width:530px){.bar{min-height:60px;font-size:.84rem;gap:6px}.brand{gap:7px}.brand img{width:28px;height:28px}.eyebrow,.stamp{font-size:.72rem;letter-spacing:.05em}.intro{padding:25px 0 17px}.standfirst{font-size:1.09rem}h1{font-size:2.25rem}.story{font-size:1.12rem}.tabs button{font-size:.78rem}#days li{font-size:.87rem;grid-template-columns:3.56rem 1fr auto;padding:.45rem .37rem}#days span{font-size:.79rem}#days b{font-size:.73rem}.proof{padding-block:2rem}.paper{padding:1rem}.actions button{font-size:.8rem}.endlinks{flex-direction:column;align-items:flex-start}}
 @media(max-width:379px){.bar{font-size:.77rem}.brand img{width:23px;height:23px}.tabs{grid-template-columns:1fr}.chooser select{font-size:.9rem}#days li{grid-template-columns:3.5rem 1fr}#days b{display:none}}
+.chooser{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem 1.3rem}
+.chooser label{display:flex;align-items:center;gap:.45rem;justify-content:space-between}
+.chooser select{min-width:0;max-width:100%;padding-right:10px}
+.chooser .tabs{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.reminder{padding:1rem clamp(.8rem,3vw,2rem)}
+.reminder p+p{margin-top:.65rem}
+@media(min-width:741px){.chooser select{flex-grow:1}}
+@media(max-width:740px){.chooser label{display:grid;align-content:start;grid-template-columns:100%;gap:.25rem}.chooser{grid-template-columns:1.28fr 1fr;gap:.6rem}}
+@media(max-width:420px){.chooser .tabs{grid-template-columns:1fr}}
+@media(max-width:374px){.chooser{grid-template-columns:1fr}.chooser label{display:grid;grid-template-columns:1fr 65%;gap:.5rem}.chooser select{padding-inline:6px;max-width:100%}}
