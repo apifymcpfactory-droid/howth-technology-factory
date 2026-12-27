@@ -38,6 +38,10 @@
 <p class="ukick">For Indian IT suppliers · Tamil Nadu RIGHTS · 26 December 2026</p>
 <h1>Can you still submit both IT bids at 3.30pm?</h1>
 <p class="ulead">Only the computer bid is still open at 3.30pm on 18 January 2027 under the published timetable. The cloud bid closes at 3pm. At 4pm the buyer is due to open the technical part of the cloud bids just as the computer bid closes.</p>
+<p><strong>Check both bids in one search.</strong> Paste the project search into the Apify example’s JSON editor. Review it before you run.</p>
+<p><button type="button" class="ubtn" style="border:0;cursor:pointer" id="copy-tender-input" hidden>Copy P176404 search</button> <a class="ubtn" data-shopfront="apify" data-campaign-id="HTF-20261220-TENDERS-01" data-post-id="uta-tnit-top-20261227" href="https://apify.com/apifmcpfactory/eu-procurement-lead-review/examples/world-bank-procurement-notices">Open Apify example ↗</a></p>
+<p class="ufine" id="tender-copy-status" role="status"></p>
+<p class="ufine">US$0.02 per saved report with results for this search, including repeats and partial results. Empty searches have no report fee. Separate Apify charges may apply. <a href="#project-search">See the input and what our run returned</a>.</p>
 <aside class="upanel">
 <h2>Two bid folders for one project</h2>
 <p><strong>3pm submission · 4pm technical opening</strong><br>Cloud operations for the Social Protection Delivery System. <a href="https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487581">IN-CWDA-575743-NC-RFB</a>.</p>
@@ -48,11 +52,10 @@
 <h2>What could go wrong in a sales tracker?</h2>
 <p>If you keep one row per World Bank project, these two opportunities collapse into one. Keep a separate row for each bid reference. Record submission and technical opening in different fields. Confirm your portal access and digital signature certificate early.</p>
 <p>For the cloud bid, check the bid validity period before you ask for security. The invitation says the security must remain valid for 60 days <em>after bid validity ends</em>. Counting from 18 January would use the wrong starting point.</p>
-<h2>Try the same search on Apify</h2>
+<h2 id="project-search" style="scroll-margin-top:6rem">What did the project search return?</h2>
 <p>On 26 December we ran The Ultimate Tenders App once for project <strong>P176404</strong>. It returned both references, dates, bid times and source links. We read the two opening times in the original invitations and added them to the CSV.</p>
-<p>Copy this search. Open the World Bank example and replace its input in the JSON editor. Review it before you run. The search covers 30 days and returns up to two matches. As the notices age or change, results can differ or be empty.</p>
-<p><button type="button" class="ubtn" style="border:0;cursor:pointer" id="copy-tender-input" hidden>Copy search input</button> <a href="/assets/tenders/tamil-nadu-project-input.json" download>Download input (JSON)</a></p>
-<p class="ufine" id="tender-copy-status" role="status"></p>
+<p>Download the input or use the copy button above. Replace the sample JSON in the World Bank example. The search covers 30 days and returns up to two matches. As the notices age or change, results can differ or be empty.</p>
+<p><a href="/assets/tenders/tamil-nadu-project-input.json" download>Download input (JSON)</a></p>
 <details><summary>Read the input</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;padding:1rem"><code id="tender-input">{
   &quot;view&quot;: &quot;opportunities&quot;,
   &quot;sources&quot;: &quot;worldBank&quot;,
