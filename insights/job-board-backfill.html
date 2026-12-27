@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ultimate Jobs App | Job board backfill calculator</title>
+<meta name="description" content="Filling a job board? Set aside space for paid ads. See how many listings you could use from a real 500-job import. Try the free demo on Apify.">
+<link rel="canonical" href="https://howthtechnologyfactory.pro/insights/job-board-backfill.html">
+<link rel="alternate" type="application/rss+xml" href="/insights/feed.xml" title="Howth Technology Factory Insights">
+<meta property="og:url" content="https://howthtechnologyfactory.pro/insights/job-board-backfill.html">
+<meta property="og:title" content="The Ultimate Jobs App | Job board backfill calculator">
+<meta property="og:description" content="Filling a job board? Set aside space for paid ads. See how many listings you could use from a real 500-job import. Try the free demo on Apify.">
+<meta property="og:site_name" content="Howth Technology Factory">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://howthtechnologyfactory.pro/assets/insights/job-board-backfill.png">
+<meta property="og:image:alt" content="Three paid ads and room for up to 47 listings on a 50-space board.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/job-board-backfill.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Ultimate Jobs App | Job board backfill calculator","description":"Filling a job board? Set aside space for paid ads. See how many listings you could use from a real 500-job import. Try the free demo on Apify.","inLanguage":"en","datePublished":"2026-12-27","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"image":"https://howthtechnologyfactory.pro/assets/insights/job-board-backfill.png","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/job-board-backfill.html"}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
+<script defer src="/assets/js/main.js" data-analytics-only></script>
+<script defer src="/assets/js/job-board-backfill.js"></script>
+</head>
+<body>
+<a class="skip" href="#plan">Skip to the calculator</a>
+<header><nav class="wrap"><a class="brand" href="/products/jobs-api-all-sources.html"><img src="/assets/insights/htf-agentic-mark.png" width="36" height="36" alt="Howth Technology Factory"> The Ultimate Jobs App</a><a href="#plan">Try calculator</a></nav></header>
+<main>
+<section class="hero"><div class="wrap split">
+<div class="intro">
+<p class="label">For job board owners</p>
+<h1>50 spaces.<br>3 paid ads.<br><em>What fills the other 47?</em></h1>
+<p>You’ve sold the top spots. Keep them for your advertisers. For the gaps, bring in jobs from a feed. That’s called <strong>job board backfill</strong>.</p>
+<p>The Ultimate Jobs App gives you a private feed on Apify. Try 90 days of updates in one free run.</p>
+<div class="buttons"><a class="cta" href="https://console.apify.com/create-task-from-example/ysjEe1o1iazbd6qfQ" data-product-id="jobs-api-all-sources" data-shopfront="apify" data-marketplace-example="apify" data-post-id="uja-space-copy-27">Add the free demo to Apify ↗</a><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-space-preview-27" data-product-id="jobs-api-all-sources" data-shopfront="apify" data-marketplace-example="apify" data-post-id="uja-space-preview-27">Preview first <span aria-hidden="true">↗</span></a></div>
+<p class="fine">The demo uses fictional jobs. Sign in to Apify to run it. Live jobs need a paid Apify plan.</p>
+</div>
+<section class="panel" id="plan" aria-labelledby="calc">
+<h2 id="calc">Job board backfill calculator</h2>
+<p class="fine">Plan a page using our 20 December sample. Nothing goes live.</p>
+<div class="settings">
+<label>Spaces on the page <input id="slots" type="number" step="1" min="1" max="500" inputmode="numeric" value="50" required aria-describedby="hint"></label>
+<label>Kept for paid ads <input id="sold" type="number" step="1" min="0" max="50" inputmode="numeric" value="3" required aria-describedby="hint"></label>
+<label>Jobs to include <select id="group">
+<option value="usremote" data-counts="13,8,6,3">US tag and remote</option>
+<option value="remote" data-counts="16,21,11,3">Remote · all tags</option>
+<option value="all" data-counts="46,116,50,18">All listings</option>
+<option value="US" data-counts="47,74,33,15">US tag</option>
+<option value="ca" data-counts="9,1,4,0">Canada tag</option>
+<option value="uk" data-counts="9,3,2,0">UK tag</option>
+<option value="health" data-counts="12,12,3,1">Health tag</option>
+<option value="sales" data-counts="38,18,9,1">Sales tag</option>
+<option value="tech" data-counts="31,12,2,0">Technology tag</option>
+</select></label>
+<label>Jobs per employer name <select id="cap"><option value="1">1 per name</option><option value="2" selected>Up to 2</option><option value="3">Up to 3</option><option value="4">No limit</option></select></label>
+</div>
+<p class="fine" id="hint">Use 1 to 500 spaces. Paid ads can take up to the whole page.</p>
+<p id="error" role="alert" hidden></p>
+<div id="summary" aria-live="polite" aria-atomic="true">
+<p class="result" id="line">47 could fit. No gaps left.</p>
+<p id="facts">59 listings from 30 employer names. Your limit sets 12 aside.</p>
+<div class="blocks" id="dots" aria-hidden="true"><i class="booked"></i><i class="booked"></i><i class="booked"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="key"><span class="reserve" id="reserved">3 paid</span><span id="checks">47 to check</span><span class="empty" id="missing">0 gaps</span></div>
+</div>
+<button type="button" id="original" hidden>Restore the example</button>
+<noscript><p>The figures above are the starting example. Turn on JavaScript to change them.</p></noscript>
+</section>
+</div></section>
+<div class="wrap story">
+<section id="how">
+<p class="label">One batch from three sources</p>
+<h2>How 500 jobs became 47</h2>
+<p>We imported 500 jobs through The Ultimate Jobs App. Of those, 59 carried a US tag and said remote. They came from 30 different employer names.</p>
+<p>Give each name one spot and you get 30 listings. Seventeen names had a second job. Allow two each and you have 47 to check. The other 12 can wait.</p>
+<p><strong>Before publishing</strong>, check that each role is still open, that your readers can apply and that you have permission to publish it. Remote work can have location limits. Leave out jobs you already carry.</p>
+<details><summary>Where did the numbers come from?</summary>
+<p>Our Apify run on 20 December 2026 used version 2.0.8. The 500 distinct job IDs came from Stapply’s daily files for Lever (168), Greenhouse (167) and Ashby (165).</p>
+<p>We counted each employer name once after tidying up case, spacing and text formatting. Different names can belong to the same company. The groups overlap. Each choice uses the same batch.</p>
+<p>The reserved spaces and the limit per name are planning choices on this page. Set them in your own publishing process. The calculator assumes the paid ads are separate. It can’t check them against the file.</p>
+<p><a href="/assets/insights/job-board-backfill.csv" download>Download the nine sets of counts (CSV)</a> · <a href="/insights/find-employers-for-your-job-board.html">Compare your own employer list</a></p>
+</details>
+</section>
+<section>
+<p class="label">Your first import</p>
+<h2>What would you pay?</h2>
+<p>All 500 were new to our board. At $0.90 per 1,000, that came to <strong>$0.45 in job fees</strong>. Picking 47 for the front page afterwards doesn’t reduce the bill. Your Apify plan costs extra.</p>
+<p>Keep the same saved board and its history. Jobs the board recognises carry no new job fee. You can collect up to 500 new or changed jobs per update and keep up to 5,000 on file.</p>
+<p>Connect the private XML, CSV or JSON feed to your importer. Set a schedule on Apify. If a source goes quiet, check the jobs before you take them down.</p>
+<p><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/build-an-xml-job-feed-for-5000-listings?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-space-import-27" data-product-id="jobs-api-all-sources" data-shopfront="apify" data-marketplace-example="apify" data-post-id="uja-space-import-27">See the paid import settings <span aria-hidden="true">↗</span></a></p>
+<p class="fine">Up to $0.45 per run and $4.50 a month in job fees with those settings. Review the limits before you start. Availability varies.</p>
+<p><a href="/guides/job-board-import-templates.html">Test an import file</a> · <a href="/insights/job-feed-down.html#two-boards">Check two saved boards</a></p>
+</section>
+</div>
+<section class="end"><div class="wrap">
+<p class="label">On Apify</p><h2>See your first 90 days in one go.</h2>
+<p>Keep “Try a 90-day example” selected. Press Start, then open Output and My board. On day 36, all 12 jobs need checking. What happens when the source comes back?</p>
+<div class="buttons"><a class="cta" href="https://apify.com/apifmcpfactory/jobs-api-all-sources/examples/the-ultimate-jobs-app-free-job-board-demo?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-space-demo-27" data-product-id="jobs-api-all-sources" data-shopfront="apify" data-marketplace-example="apify" data-post-id="uja-space-demo-27">Open the free example <span aria-hidden="true">↗</span></a><a href="https://apify.com/apifmcpfactory/jobs-api-all-sources?utm_source=htf_insights&amp;utm_medium=referral&amp;utm_campaign=htf-20261226-jobs-fit-01&amp;utm_content=uja-space-actor-27" data-product-id="jobs-api-all-sources" data-shopfront="apify" data-post-id="uja-space-actor-27">See the app and pricing <span aria-hidden="true">↗</span></a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="/">Howth Technology Factory</a><a href="/insights/">More examples</a></div></footer>
+</body></html>

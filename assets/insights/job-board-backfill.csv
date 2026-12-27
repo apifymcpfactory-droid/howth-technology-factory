@@ -1,0 +1,10 @@
+sample,group,job_ids,names,names_with_one,names_with_two,names_with_three,names_with_four,cap_one,cap_two,cap_three,cap_four
+usremote,US tag and remote,59,30,13,8,6,3,30,47,56,59
+remote,Remote · all tags,103,51,16,21,11,3,51,86,100,103
+all,All listings,500,230,46,116,50,18,230,414,482,500
+US,US tag,354,169,47,74,33,15,169,291,339,354
+ca,Canada tag,23,14,9,1,4,0,14,19,23,23
+uk,UK tag,21,14,9,3,2,0,14,19,21,21
+health,Health tag,49,28,12,12,3,1,28,44,48,49
+sales,Sales tag,105,66,38,18,9,1,66,94,104,105
+tech,Technology tag,61,45,31,12,2,0,45,59,61,61
