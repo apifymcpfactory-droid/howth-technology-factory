@@ -1,0 +1,57 @@
+{
+  "name": "The Ultimate Sales Signals App",
+  "scope": "One historical AusTender source comparison selected by Howth Technology Factory. The amounts come directly from the source. They do not appear in the report. The separate search below did not return this contract.",
+  "source": "https://api.tenders.gov.au/ocds/findById/CN4279323",
+  "at": "2026-12-28T12:47:12.996Z",
+  "attribution": "Adapted from the Australian Government Department of Finance, AusTender. Selected and compared two releases. Calendar dates refer to Sydney.",
+  "licence": "https://creativecommons.org/licenses/by/3.0/au/",
+  "contract": "CN4279323",
+  "amendment": "CN4279323-A1",
+  "supplier": "HUDSON AUST PTY LIMITED",
+  "buyer": "Australian Prudential Regulation Authority",
+  "title": "Temporary Personnel Services",
+  "releases": [
+    {
+      "releaseId": "prod-c83aeffbce9449e2942c8186ea948020-4ebf23ccc5db380e83b21e3693d63860",
+      "publishedUtc": "2026-09-28T00:43:38Z",
+      "reportedValueAUD": "100809.24",
+      "contractEndSydney": "2027-12-02"
+    },
+    {
+      "releaseId": "prod-c83aeffbce9449e2942c8186ea948020-97b76377420138aea3449f692cde4be6",
+      "publishedUtc": "2026-12-24T00:25:20Z",
+      "reportedValueAUD": "391820.84",
+      "contractEndSydney": "2027-12-02"
+    }
+  ],
+  "review": {
+    "valueIncreaseAUD": "291011.60",
+    "contractEndChanged": false,
+    "remindersToMove": 0,
+    "newAwards": 0,
+    "expectedDistinctContractsAfterTwoImports": 1,
+    "crmWrites": 0,
+    "decision": "Verify scope and the latest notice before changing the account note. Retain the original version. No new tender or automatic renewal is implied."
+  },
+  "nextSearch": {
+    "input": {
+      "mode": "signals",
+      "days": 7,
+      "focus": "au-suppliers",
+      "limit": 25,
+      "products": [
+        "Temporary Personnel Services"
+      ],
+      "relevance": "title"
+    },
+    "asOf": "2026-12-28T12:46:21.614Z",
+    "source": "Local studio example using the same search settings. Check the latest results independently.",
+    "records": 6,
+    "distinctSupplierNames": 5,
+    "reportPriceUSD": "0.01",
+    "limit": 25,
+    "console": "https://console.apify.com/actors/z6IyremaODHkKHM7H?addFromActorId=z6IyremaODHkKHM7H&utm_source=htf&utm_medium=insights&utm_campaign=htf-20261226-signals-72&utm_content=ussa72-au-staffing-7d",
+    "price": "https://apify.com/apifmcpfactory/company-profile-evidence-review/pricing",
+    "terms": "The report fee applies from the first report of up to 25 new or changed signals, including holds. No report fee for empty or fully unchanged results against supplied history. Apify costs can apply. Apify Free accounts have three reports per UTC month across both workflows, paid from available credit. Obtain permission and check costs before running. No execution or payment is authorised by this file."
+  }
+}

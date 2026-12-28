@@ -73,3 +73,19 @@ footer a:first-child{margin-right:auto;font-weight:700}
 .enquiry{margin:1.4rem 0 0;padding:1.18rem 1.26rem;background:#fff;border-radius:12px;border-top:5px solid var(--ocean)}
 .enquiry h3{margin:0 0 .45rem;line-height:1.36;font-size:1.22rem}
 .enquiry a{display:inline-block;margin-top:.72rem}
+
+.au-jump{display:inline-block;margin-top:1.15rem;color:var(--aqua);font-weight:650;font-size:16px}
+.revision>div{min-width:0}
+.au-proof{border-left:4px solid var(--saffron);padding:.85rem 1rem;margin:1.25rem 0;background:var(--paper);border-radius:0 10px 10px 0}
+.au-proof p{display:flex;justify-content:space-between;align-items:baseline;gap:3px 1em;flex-wrap:wrap;font-size:15px}
+.au-proof p+p{border-top:1px solid var(--line);margin-top:.65em;padding-top:.65em}
+.au-proof strong{font-size:20px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.trial h2{font-size:clamp(23px,2.1vw,30px)}
+.au-run{display:flex;flex-wrap:wrap;gap:10px;margin-top:1rem}
+.au-run button,.au-run a{border:0;border-radius:8px;padding:13px 17px;display:inline-flex;align-items:center;margin:0;font:inherit;font-weight:700;line-height:1.3;text-decoration:none;background:var(--ink);color:var(--paper);cursor:pointer}
+.au-run a{background:var(--saffron);color:var(--ink)}
+.au-run a:hover,.au-run button:hover{text-decoration:underline}
+#au-copy-status:not(:empty){font-weight:650;margin-top:10px}
+.trial .au-rate{font-size:15px;margin-top:13px}
+.trial .au-rate a{display:inline;margin:0}
+#au-settings pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;user-select:all;line-height:1.45}

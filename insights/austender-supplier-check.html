@@ -23,7 +23,7 @@
 <meta name="twitter:image:alt" content="AusTender lists two Labour Hire contracts with different suppliers on the same day. Keep both award references.">
 <link rel="icon" href="/assets/insights/htf-agentic-mark.png">
 <link rel="stylesheet" href="/assets/css/austender-supplier-check.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/austender-supplier-check.html","headline":"Which supplier won the work?","description":"See why two Australian labour hire contracts with matching dates need separate CRM records. Try the supplier search or check your agent against two real awards.","image":["https://howthtechnologyfactory.pro/assets/insights/austender-supplier-check.png"],"datePublished":"2026-12-26","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"Howth Technology Factory"},"inLanguage":"en-AU"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":"https://howthtechnologyfactory.pro/insights/austender-supplier-check.html","headline":"Which supplier won the work?","description":"See why two Australian labour hire contracts with matching dates need separate CRM records. Try the supplier search or check your agent against two real awards.","image":["https://howthtechnologyfactory.pro/assets/insights/austender-supplier-check.png"],"datePublished":"2026-12-26","dateModified":"2026-12-28","author":{"@type":"Organization","name":"Howth Technology Factory","url":"https://howthtechnologyfactory.pro/"},"publisher":{"@type":"Organization","name":"Howth Technology Factory"},"inLanguage":"en-AU"}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6Z8NX31VS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-L6Z8NX31VS');</script>
 <script defer src="/assets/js/main.js" data-analytics-only></script>
@@ -38,7 +38,8 @@
 <h1>Which supplier won the work?</h1>
 <p class="lead">Two labour hire contracts named the same buyer, job and dates. A CRM import that grouped them together would lose a supplier.</p>
 <a class="cta" data-shopfront="apify" data-product-id="company-profile-evidence-review" data-post-id="ussa72-au-awards-search" href="https://apify.com/apifmcpfactory/company-profile-evidence-review/examples/australia-contract-supplier-research?utm_source=htf&amp;utm_medium=insights&amp;utm_campaign=htf-20261226-signals-72&amp;utm_content=ussa72-au-awards-search">Open the Australian supplier search <span aria-hidden="true">↗</span></a>
-<p class="cost">Apify · 90 days · up to 25 new or changed signals per US$0.01 report, including holds. <a href="#price">Check account limits</a>.</p></div>
+<p class="cost">Apify · 90 days · up to 25 new or changed signals per US$0.01 report, including holds. <a href="#price">Check account limits</a>.</p>
+<a class="au-jump" href="#changes">See a real amendment and try the staffing search ↓</a></div>
 <div class="sample" id="compare">
 <p class="label">AusTender &nbsp; / &nbsp; 24 Dec 2026</p>
 <h2>Labour Hire</h2>
@@ -53,6 +54,41 @@
 <div class="award"><a href="https://api.tenders.gov.au/ocds/findById/CN4298155" aria-label="Read the original AusTender record CN4298155">CN4298155<span aria-hidden="true"> ↗</span></a><strong>Hays Specialist Recruitment (Australia) Pty Limited</strong></div></div>
 </div></section>
 <div class="wrap body">
+<section class="window revision" id="changes" aria-labelledby="amend-title">
+<div>
+<p class="label">One staffing contract · One amendment</p>
+<h2 id="amend-title">Should the renewal reminder move?</h2>
+<p>Hudson Aust Pty Limited supplied temporary personnel services to the Australian Prudential Regulation Authority. The reported contract value rose by <strong>A$291,011.60</strong>. The end date stayed at <strong>2 December 2027</strong>.</p>
+<div class="au-proof">
+<p><span>28 Sep 2026 · Original</span><strong>A$100,809.24</strong></p>
+<p><span>24 Dec 2026 · Amendment A1</span><strong>A$391,820.84</strong></p>
+</div>
+<p class="au-note"><strong>Keep the reminder.</strong> Ask the account owner to check the revised scope. Keep both versions under one contract. An increase alone tells you nothing about work still available.</p>
+<p class="replay">We compared the values directly in <a href="https://api.tenders.gov.au/ocds/findById/CN4279323">AusTender CN4279323 ↗</a>. The Ultimate Sales Signals App exports source links for the awards it finds. It does not report contract values.</p>
+<a class="json" href="/insights/austender-amendment.json" download>Get this before-and-after example (JSON) ↓</a>
+</div>
+<div class="calendar trial">
+<p class="label">Your next search · Australia</p>
+<h2>Which suppliers won staffing work this week?</h2>
+<p>In a separate 7-day check on 28 December 2026, we found <b>6 awards across 5 supplier names</b>. The title was “Temporary Personnel Services”. The Hudson example above was outside these six results.</p>
+<p>Copy this search into <b>Input → JSON</b> on Apify. Check the price, then select <b>Start</b>. Open one source and compare the end date with your reminder.</p>
+<div class="au-run"><button id="au-copy" type="button" hidden>Copy search</button>
+<a data-shopfront="apify" data-product-id="company-profile-evidence-review" data-post-id="ussa72-au-staffing-7d" href="https://console.apify.com/actors/z6IyremaODHkKHM7H?addFromActorId=z6IyremaODHkKHM7H&amp;utm_source=htf&amp;utm_medium=insights&amp;utm_campaign=htf-20261226-signals-72&amp;utm_content=ussa72-au-staffing-7d" target="_blank" rel="noopener">Open Apify ↗</a></div>
+<p id="au-copy-status" role="status" aria-live="polite"></p>
+<p class="au-rate">US$0.01 per report of up to 25 new or changed signals, including holds. Platform charges may apply. <a href="#price">Check account limits</a>.</p>
+<details id="au-settings"><summary>See search settings</summary><pre><code id="au-input">{
+  "mode": "signals",
+  "days": 7,
+  "focus": "au-suppliers",
+  "limit": 25,
+  "products": [
+    "Temporary Personnel Services"
+  ],
+  "relevance": "title"
+}</code></pre></details>
+<p class="replay">This was a local studio check. Results change. No account file or CRM connection is needed.</p>
+</div>
+</section>
 <section class="lesson"><p class="label">Before an account review</p>
 <h2>Keep each award. Check each supplier.</h2>
 <p>Suppose your staffing agency tracks subcontracting partners. Both suppliers won work. Look up each legal entity, compare it with your existing accounts and check its delivery role. Only then decide if a partner review makes sense.</p>
@@ -105,7 +141,7 @@
 <p class="replay">This example uses a local rule. The search does not schedule reminders or update a CRM.</p></div>
 </section>
 <section class="footnote"><h2>Sources and scope</h2>
-<p>Adapted from the Australian Government Department of Finance, AusTender, under <a href="https://creativecommons.org/licenses/by/3.0/au/">CC BY 3.0 Australia</a>. We selected fields, shortened the display names in the illustration and used eastern Australian calendar dates. The two contract links above open the original data. Check those records for amendments.</p>
+<p>Adapted from the Australian Government Department of Finance, AusTender, under <a href="https://creativecommons.org/licenses/by/3.0/au/">CC BY 3.0 Australia</a>. We selected fields, shortened the display names in the illustration and used eastern Australian calendar dates. The contract links open the original data. The amendment example compares two reported values for a separate contract. Check those records for amendments.</p>
 <a data-product-id="company-profile-evidence-review" data-post-id="ussa72-au-awards-product" href="/products/company-profile-evidence-review.html">See the CRM options in The Ultimate Sales Signals App</a></section>
 </div></article></main>
 <footer><div class="wrap"><a href="/">Howth Technology Factory</a><a href="/insights/">Insights</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></div></footer>

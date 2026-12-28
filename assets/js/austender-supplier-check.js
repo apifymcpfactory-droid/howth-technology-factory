@@ -49,3 +49,20 @@
     horizon.hidden = false;
   }
 })();
+
+(() => {
+  const button = document.getElementById('au-copy');
+  if (!button || !navigator.clipboard || !navigator.clipboard.writeText) return;
+  const status = document.getElementById('au-copy-status');
+  const input = document.getElementById('au-input');
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(input.textContent);
+      status.textContent = 'Copied. Open Apify and paste into Input → JSON.';
+    } catch {
+      document.getElementById('au-settings').open = true;
+      status.textContent = 'Select the settings below and copy them manually.';
+    }
+  });
+})();
