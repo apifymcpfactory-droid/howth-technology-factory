@@ -111,3 +111,24 @@ footer a{color:var(--sea)}
 #python summary{color:#b4e3ff}
 @media(max-width:850px){.check-grid{grid-template-columns:1fr}}
 @media(max-width:510px){.check-rows{padding-inline:1rem}.check-row{gap:.65rem}.mast .python-jump{display:block;margin-left:0}.howto pre{font-size:.89rem}.howto .codeout{white-space:pre-line}.check-jump{gap:.88rem}}
+/* Live search settings follow the minimum time in this example. */
+#bid-seven{display:inline-flex;align-items:center;min-height:44px;font-weight:720}
+#bid-seven[hidden],#bid-run[hidden]{display:none}
+#bid-run{background:#edf6fb;border:1px solid #c1d9e7;border-radius:1rem;padding:1rem;scroll-margin-block:1.75rem;text-align:left}
+#bid-run p{margin:.5rem 0;font-size:.95rem;line-height:1.45}
+#bid-run #bid-heading{font-size:1.07rem;font-weight:760;margin:0}
+#bid-run .bid-steps{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem 1rem;margin:.75rem 0}
+#bid-run button,#bid-open{min-height:44px;display:inline-flex;align-items:center;justify-content:center;font:700 .95rem/1.26 system-ui,sans-serif}
+#bid-run button{border:0;border-radius:.65rem;background:var(--ink);color:#fff;padding:.64rem .87rem;cursor:pointer}
+#bid-run button:hover{background:#1b4872}
+#bid-run details{margin:.5rem 0 0}
+#bid-run summary{display:list-item;padding:.45rem 0;font-size:.92rem;min-height:44px}
+#bid-run pre{color:var(--ink);background:#fff;font-size:.84rem;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;line-height:1.5;padding:.75rem;border-radius:.5rem;margin:.25rem 0}
+#bid-run .fine{font-size:.87rem;margin:.5rem 0 0}
+#bid-run #bid-feedback{color:#145276;font-weight:680}
+#bid-feedback:empty{display:none}
+.mast .panel :focus-visible,.mast .panel input:focus-visible+span{outline-color:#11548b}
+.mast .panel:focus-visible{outline:3px solid var(--sea)}
+.mast .panel #bid-run:focus{outline:3px solid #11548b;outline-offset:3px}
+a.cta>.bid-label{min-width:0;overflow-wrap:anywhere}
+a.cta{max-width:100%;text-align:center}
